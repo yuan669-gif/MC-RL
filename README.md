@@ -135,7 +135,16 @@ Git; send the small JSON report separately if coordination requires it.
 - Git initialized at `/D:/2027-1/AI/Assignment2`.
 - Feature branch: `feature/expert-bc`; remote: `origin` →
   `git@github.com:yuan669-gif/MC-RL.git`.
-- Local data collection for non-course maps 78101/78111 was running when this README was
-  written; do not duplicate those batches without checking first.
-- The next local step is to train the three-head BC once the collection completes, then
-  evaluate per-head held-out accuracy and decide which heads to integrate into live control.
+- 24 non-course full-day/demo maps have been collected:
+  78101–78112, 78201–78204, 78301–78304, 78501–78504.
+- Compact features are in `route3/expert_data/` (24 NPZ files, ~1.8 MB total):
+  27,838 Opening, 36,141 HomeShaft and 12,751 HuntLine decisions. The manifest records
+  per-map counts and source batches.
+- Final 16/8 training has NOT been started yet; collection is paused pending the user's
+  instruction. The next step is to choose the map-level train/validation split and train
+  the three-head BC, then evaluate it.
+- Some collected maps have no shaft/hunt labels; choose the split after checking per-map
+  counts, and report that coverage honestly.
+
+The per-map compact feature data can be reproduced from the collection batches; the
+original per-run directories remain on disk but are git-ignored.
