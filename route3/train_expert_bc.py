@@ -63,14 +63,16 @@ def parse_maps(text):
     return [int(x) for x in str(text).replace(' ', ',').split(',') if x]
 
 
-def new_head(batch, key, train_seeds, val_seeds):
+def new_head(batch, key, train_seeds, val_seeds, data_dir=None):
     base = HERE / batch
+    if data_dir is not None:
+        base = HERE / data_dir
     if not base.exists():
         return None
     train_data, val_data = [], []
     for seeds, dest in ((train_seeds, train_data), (val_seeds, val_data)):
         for seed in seeds:
-            p = base / str(seed) / 'expert_data.npz'
+            p = (base / f'{seed}.npz') if data_dir is not None else (base / str(seed) / 'expert_data.npz')
             if not p.exists():
                 continue
             with np.load(p, allow_pickle=False) as z:
@@ -120,6 +122,8 @@ def evaluate(model, expert, x, y, mask, batch=512):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('--batch', default='expert_bc07')
+    ap.add_argument('--data-dir', default=None,
+                    help='optional directory containing <seed>.npz compact expert features')
     ap.add_argument('--train-maps', default='78101')
     ap.add_argument('--val-maps', default='78111')
     ap.add_argument('--out', default='expert_bc_runs')
@@ -140,7 +144,7 @@ def main():
     datasets = {'opening': dict(x=otr, y=oy, mask=omask, xv=ova, yv=oyv, maskv=omaskv,
                                 names=OPENING_ACTIONS)}
     for key, names in (('shaft', SHAFT_ACTIONS), ('hunt', HUNT_ACTIONS)):
-        got = new_head(args.batch, key, train_maps, val_maps)
+        got = new_head(args.batch, key, train_maps, val_maps, data_dir=args.data_dir)
         if got is None:
             print('SKIP_HEAD', key, 'no collected data', flush=True)
             continue
