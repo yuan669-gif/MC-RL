@@ -22,12 +22,16 @@ for p in (MC_HW, ROOT, HERE, UPSTREAM):
 
 
 def _worker(args):
-    checkpoint, seed, action_repeat = args
+    kind, checkpoint, seed, action_repeat = args
     os.environ.setdefault('MINERL_GRADLE_USER_HOME', str(Path.home() / '.gradle'))
-    from route3.agent_expert_bc import make_agent
     from survive_day.eval import run_episode, agent_pov_size
     import numpy as np
-    agent = make_agent(checkpoint)
+    if kind == 'teacher':
+        from open_scan import make_agent
+        agent = make_agent()
+    else:
+        from route3.agent_expert_bc import make_agent
+        agent = make_agent(checkpoint)
 
     def contiguous_agent(observation, env):
         # Upstream MineRL can expose a flipped/negative-stride POV view; the
@@ -43,7 +47,8 @@ def _worker(args):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--checkpoint', required=True)
+    ap.add_argument('--checkpoint', default=None)
+    ap.add_argument('--agent-kind', choices=('bc', 'teacher'), default='bc')
     ap.add_argument('--out', required=True)
     ap.add_argument('--workers', type=int, default=2)
     ap.add_argument('--action-repeat', type=int, default=1)
@@ -52,12 +57,15 @@ def main():
     from survive_day.constants import EVAL_SEEDS
     from survive_day.scoring import summarize
     seeds = EVAL_SEEDS if not args.seeds else tuple(int(x) for x in args.seeds.split(','))
-    jobs = [(args.checkpoint, s, args.action_repeat) for s in seeds]
+    if args.agent_kind == 'bc' and not args.checkpoint:
+        raise SystemExit('--agent-kind bc requires --checkpoint')
+    jobs = [(args.agent_kind, args.checkpoint, s, args.action_repeat) for s in seeds]
     ctx = mp.get_context('spawn')
     with ctx.Pool(min(args.workers, len(jobs))) as pool:
         episodes = pool.map(_worker, jobs)
     report = summarize(episodes)
-    report['method'] = 'route4 custom hybrid: frozen teacher + learned Opening BC'
+    report['method'] = ('route4 teacher-only ablation' if args.agent_kind == 'teacher'
+                        else 'route4 custom hybrid: frozen teacher + learned Opening BC')
     report['checkpoint'] = args.checkpoint
     report['action_repeat'] = args.action_repeat
     Path(args.out).write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
