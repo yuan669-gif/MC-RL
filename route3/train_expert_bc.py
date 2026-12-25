@@ -59,7 +59,7 @@ def opening_data():
     return train, val
 
 
-def new_head(batch, key, val_seed=79002, train_seed=79001):
+def new_head(batch, key, val_seed=78111, train_seed=78101):
     base = HERE / batch
     if not base.exists():
         return None
@@ -114,7 +114,7 @@ def evaluate(model, expert, x, y, mask, batch=512):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--batch', default='expert_bc05')
+    ap.add_argument('--batch', default='expert_bc06')
     ap.add_argument('--out', default='expert_bc_runs')
     ap.add_argument('--epochs', type=int, default=40)
     ap.add_argument('--hidden', type=int, default=128)
