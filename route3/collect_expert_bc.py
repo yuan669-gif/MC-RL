@@ -30,7 +30,8 @@ SHAFT_ACTIONS = (
     'center_shaft', 'stop_cave_drop', 'stop_shaft_drift', 'stop_shaft_blocked',
     'shaft_settle', 'shaft_aim', 'equip_pickaxe', 'shaft_dig', 'stop_level_change',
     'stop_return_blocked', 'shaft_back', 'mine_brake', 'stop_four_arms',
-    'mine_walk', 'aim', 'chop',
+    'mine_walk', 'aim', 'chop', 'stop_branch_blocked', 'stop_drift',
+    'stop_layer_timeout', 'stop_no_seam', 'stop_retreat', 'turn_mine', 'stop_blocked',
 )
 HUNT_ACTIONS = ('search', 'pursue')
 SHAFT_INDEX = {name: i for i, name in enumerate(SHAFT_ACTIONS)}
@@ -127,12 +128,14 @@ def main():
     shaft = []
     hunt = []
 
-    class RecordShaft(home_shaft.Shaft):
-        def choose(self, t, s, frame=None):
-            v = shaft_features(self, t, s)
-            name, keys = super().choose(t, s, frame)
-            shaft.append((t, v, SHAFT_INDEX[name]))
-            return name, keys
+    def recording_shaft(shaft_cls):
+        class RecordShaft(shaft_cls):
+            def choose(self, t, s, frame=None):
+                v = shaft_features(self, t, s)
+                name, keys = super().choose(t, s, frame)
+                shaft.append((t, v, SHAFT_INDEX[name]))
+                return name, keys
+        return RecordShaft
 
     class RecordHunt(hunt_line.HuntLine):
         def observe(self, t, s, detail, agent):
@@ -142,10 +145,16 @@ def main():
 
     original_with_shaft = home_shaft.with_shaft
 
-    def with_recorded_shaft(base):
-        return original_with_shaft(base, shaft_type=RecordShaft)
+    def with_recorded_shaft(base, *args, **kwargs):
+        # open_scan may pass LocalShaft positionally; keep its exact decision code
+        # and only add a recording subclass.
+        if args:
+            shaft_cls = args[0]
+        else:
+            shaft_cls = kwargs.pop('shaft_type', home_shaft.Shaft)
+        return original_with_shaft(base, shaft_type=recording_shaft(shaft_cls), **kwargs)
 
-    home_shaft.Shaft = RecordShaft
+    home_shaft.Shaft = recording_shaft(home_shaft.Shaft)
     home_shaft.with_shaft = with_recorded_shaft
     hunt_line.HuntLine = RecordHunt
 
