@@ -1,0 +1,54 @@
+"""Evaluate the Route-4 hybrid agent on the official 10 seeds with two workers.
+
+This uses the same survive_day.make_env / run_episode semantics as the official
+evaluate(agent), but runs independent seeds in parallel Minecraft processes.
+"""
+import argparse
+import json
+import multiprocessing as mp
+import os
+import sys
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parent
+MC_HW = ROOT / 'project' / 'mc_hw'
+for p in (ROOT, HERE, MC_HW):
+    if str(p) not in sys.path:
+        sys.path.insert(0, str(p))
+
+
+def _worker(args):
+    checkpoint, seed, action_repeat = args
+    os.environ.setdefault('MINERL_GRADLE_USER_HOME', str(Path.home() / '.gradle'))
+    from route3.agent_expert_bc import make_agent
+    from survive_day.eval import run_episode
+    agent = make_agent(checkpoint)
+    return run_episode(agent, seed, action_repeat=action_repeat)
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument('--checkpoint', required=True)
+    ap.add_argument('--out', required=True)
+    ap.add_argument('--workers', type=int, default=2)
+    ap.add_argument('--action-repeat', type=int, default=1)
+    ap.add_argument('--seeds', default=None)
+    args = ap.parse_args()
+    from survive_day.constants import EVAL_SEEDS
+    from survive_day.scoring import summarize
+    seeds = EVAL_SEEDS if not args.seeds else tuple(int(x) for x in args.seeds.split(','))
+    jobs = [(args.checkpoint, s, args.action_repeat) for s in seeds]
+    ctx = mp.get_context('spawn')
+    with ctx.Pool(min(args.workers, len(jobs))) as pool:
+        episodes = pool.map(_worker, jobs)
+    report = summarize(episodes)
+    report['method'] = 'route4 custom hybrid: frozen teacher + learned Opening BC'
+    report['checkpoint'] = args.checkpoint
+    report['action_repeat'] = args.action_repeat
+    Path(args.out).write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n')
+    print(json.dumps({k: v for k, v in report.items() if k != 'episodes'}, ensure_ascii=False, indent=2))
+
+
+if __name__ == '__main__':
+    main()
