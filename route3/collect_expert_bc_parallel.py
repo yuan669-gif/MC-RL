@@ -19,6 +19,7 @@ def main():
     ap.add_argument('--batch', required=True)
     ap.add_argument('--seeds', type=int, nargs='+', required=True)
     ap.add_argument('--parallel', type=int, choices=(1, 2), default=2)
+    ap.add_argument('--ticks', type=int, default=24000)
     args = ap.parse_args()
     if len(set(args.seeds)) != len(args.seeds):
         raise SystemExit('duplicate seeds')
@@ -49,7 +50,8 @@ def main():
                 proc = subprocess.Popen(
                     ['xvfb-run', '-a', sys.executable, '-B', '-u',
                      str(HERE / 'collect_expert_bc.py'),
-                     '--batch', args.batch, '--seed', str(seed)],
+                     '--batch', args.batch, '--seed', str(seed),
+                     '--ticks', str(args.ticks)],
                     stdout=log, stderr=subprocess.STDOUT, env=env)
                 jobs[seed] = proc
             if jobs:
