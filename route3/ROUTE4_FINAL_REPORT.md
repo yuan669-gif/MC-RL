@@ -70,6 +70,7 @@
 - 10 种子并行评测器：`route3/eval_route4_parallel.py`
 - 本次评测结果：`route3/ROUTE4_EVAL.json`
 - 10 个种子存活步数：`23998, 23998, 23999, 23999, 23995, 23989, 23999, 23989, 23998, 23980`
+- 当前路线4回放：`route3/route4_replay/route4_seed607.html`（5.5 MB，3000 帧，seed 607，录制 587 秒）
 
 路线4当前代理的定位应诚实写成“**教师调度 + Opening BC 的自定义混合策略**”，不能声称已经完成端到端 BC 或 Manager DAPG。HomeShaft/HuntLine 的 BC 头已训练并离线评估（准确率分别约 91.1% / 100%），但本轮 live agent 只替换了 Opening；这是下一步最明确的扩展点。
 

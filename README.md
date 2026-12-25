@@ -150,8 +150,12 @@ Git; send the small JSON report separately if coordination requires it.
   live contribution is NOT yet demonstrated. This limitation is documented honestly in
   `route3/ROUTE4_FINAL_REPORT.md`.
 - The route-4 custom entry point is `submission.py`; the final weight copy is
-  `weights/best.pt` (local, git-ignored). Remaining work: wire HomeShaft/HuntLine BC
-  into the live agent, add Manager data/BC/DAPG, and produce a fresh route-4 replay.
+  `weights/best.pt` (local, git-ignored).
+- A fresh route-4 replay exists at `route3/route4_replay/route4_seed607.html` (also the
+  compressed NPZ under `route3/route4_replay/replays/`). It is a local artifact and is
+  git-ignored.
+- Remaining research work: wire HomeShaft/HuntLine BC into the live agent, add Manager
+  data/BC/DAPG, and prove a positive live learning-component contribution.
 
 The per-map compact feature data can be reproduced from the collection batches; the
 original per-run directories remain on disk but are git-ignored.
