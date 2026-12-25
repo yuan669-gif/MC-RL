@@ -66,27 +66,47 @@ def common_state(s, t):
     ]
 
 
-def shaft_features(q, t, s):
+def shaft_features(q, t, s, frame=None):
     d = common_state(s, t)
     mode = getattr(q, 'mode', 'return')
-    modes = ('return', 'shaft', 'head', 'feet', 'move', 'back')
+    modes = ('return', 'shaft', 'head', 'feet', 'move', 'back',
+             'seam', 'branch_return', 'retreat')
     d += [float(mode == m) for m in modes]
     home = getattr(q, 'home', (0., 0.))
     base = getattr(q, 'base', None)
     if base is None:
         base = s.get('y', 64)
+    center = getattr(q, 'center', None)
+    if center is None:
+        center = home
     d += [
         min(1., sum(abs(x) for x in (s.get('x', 0) - home[0], s.get('z', 0) - home[1])) / 64.0),
+        min(1., sum(abs(x) for x in (s.get('x', 0) - center[0], s.get('z', 0) - center[1])) / 8.0),
         min(1., abs(s.get('y', 64) - base) / 12.0),
         min(1., getattr(q, 'arm', 0) / 4.0),
+        float(getattr(q, 'side', 0)),
         min(1., getattr(q, 'step', 0) / 3.0),
-        min(1., getattr(q, 'age', 0) / 32.0),
+        min(1., getattr(q, 'age', 0) / 160.0),
         min(1., getattr(q, 'stable', 0) / 3.0),
         min(1., getattr(q, 'tries', 0) / 21.0),
         min(1., getattr(q, 'retry', 0) / 3.0),
         min(1., getattr(q, 'detour', 0) / 19.0),
         min(1., getattr(q, 'depth', 0) / 12.0),
+        min(1., getattr(q, 'swings', 0) / 40.0),
+        min(1., getattr(q, 'failures', 0) / 4.0),
+        min(1., getattr(q, 'still', 0) / 3.0),
+        min(1., getattr(q, 'branch_steps', 0) / 8.0),
+        float(getattr(q, 'pick', False)),
+        min(1., (t - getattr(q, 'layer_tick', t)) / 180.0),
+        min(1., (t - getattr(q, 'since', t)) / 150.0),
     ]
+    if frame is not None:
+        patch = np.asarray(frame[52:76, 52:76], dtype=np.float32) / 255.0
+        outside = np.asarray(frame[54:74, 54:74], dtype=np.float32) / 255.0
+        d += [float(patch.mean()), float(patch.std()), float(outside.mean()), float(outside.std()),
+              float(outside[:, :, 1].mean()), float(outside[:, :, 1].std())]
+    else:
+        d += [0.0] * 6
     return np.asarray(d, dtype=np.float32)
 
 
@@ -134,7 +154,7 @@ def main():
     def recording_shaft(shaft_cls):
         class RecordShaft(shaft_cls):
             def choose(self, t, s, frame=None):
-                v = shaft_features(self, t, s)
+                v = shaft_features(self, t, s, frame)
                 name, keys = super().choose(t, s, frame)
                 shaft.append((t, v, SHAFT_INDEX[name]))
                 return name, keys

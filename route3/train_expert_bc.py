@@ -167,6 +167,7 @@ def main():
         w = class_weight(d['y'], len(d['names']))
         losses[k] = nn.CrossEntropyLoss(weight=torch.tensor(w))
     best = None
+    best_state = None
     epochs = args.epochs
     history = []
     for epoch in range(epochs):
@@ -202,10 +203,12 @@ def main():
         score = float(np.mean(vals)) if vals else 0.0
         if best is None or score > best[0]:
             best = (score, epoch + 1, {k: v for k, v in row.items() if isinstance(v, dict)})
+            best_state = {k: v.detach().cpu().clone() for k, v in model.state_dict().items()}
     out = HERE / args.out
     out.mkdir(parents=True, exist_ok=True)
     stem = f'bc_{args.batch}_e{args.epochs}_h{args.hidden}_s{args.seed}'
-    torch.save(dict(config=model.config(), state_dict=model.state_dict(),
+    torch.save(dict(config=model.config(),
+                    state_dict=best_state if best_state is not None else model.state_dict(),
                     dims=dims, actions=actions, keys=keys,
                     names={k: list(datasets[k]['names']) for k in keys},
                     mean={k: datasets[k]['mean'].tolist() for k in keys},
