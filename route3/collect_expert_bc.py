@@ -72,9 +72,12 @@ def shaft_features(q, t, s):
     modes = ('return', 'shaft', 'head', 'feet', 'move', 'back')
     d += [float(mode == m) for m in modes]
     home = getattr(q, 'home', (0., 0.))
+    base = getattr(q, 'base', None)
+    if base is None:
+        base = s.get('y', 64)
     d += [
         min(1., sum(abs(x) for x in (s.get('x', 0) - home[0], s.get('z', 0) - home[1])) / 64.0),
-        min(1., abs(s.get('y', 64) - getattr(q, 'base', s.get('y', 64))) / 12.0),
+        min(1., abs(s.get('y', 64) - base) / 12.0),
         min(1., getattr(q, 'arm', 0) / 4.0),
         min(1., getattr(q, 'step', 0) / 3.0),
         min(1., getattr(q, 'age', 0) / 32.0),
