@@ -13,7 +13,10 @@ from pathlib import Path
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 MC_HW = ROOT / 'project' / 'mc_hw'
-for p in (ROOT, HERE, MC_HW):
+UPSTREAM = ROOT / 'upstream'
+# The custom route3 agents expect the course's extended survive_day.eval
+# (AgentEnvView); upstream is the canonical copy. Put it before project/mc_hw.
+for p in (MC_HW, ROOT, HERE, UPSTREAM):
     if str(p) not in sys.path:
         sys.path.insert(0, str(p))
 
@@ -22,9 +25,20 @@ def _worker(args):
     checkpoint, seed, action_repeat = args
     os.environ.setdefault('MINERL_GRADLE_USER_HOME', str(Path.home() / '.gradle'))
     from route3.agent_expert_bc import make_agent
-    from survive_day.eval import run_episode
+    from survive_day.eval import run_episode, agent_pov_size
+    import numpy as np
     agent = make_agent(checkpoint)
-    return run_episode(agent, seed, action_repeat=action_repeat)
+
+    def contiguous_agent(observation, env):
+        # Upstream MineRL can expose a flipped/negative-stride POV view; the
+        # custom route3 vision code needs a contiguous tensor input.
+        if 'pov' in observation:
+            observation = dict(observation)
+            observation['pov'] = np.ascontiguousarray(observation['pov'])
+        return agent(observation, env)
+
+    return run_episode(contiguous_agent, seed, action_repeat=action_repeat,
+                       resolution=agent_pov_size(agent))
 
 
 def main():
