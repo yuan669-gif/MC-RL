@@ -11,7 +11,7 @@ on disk and are excluded by the root `.gitignore`.
 - `upstream/repository`: the course starter repository is kept as the `upstream` git submodule
   (it has its own `.git` and remote). Update it only through its own git workflow.
 - Main branch: `main`.
-- New BC/PPO/DAPG work is developed on `feature/mc-rl-bc` and merged only after evidence is reviewed.
+- New BC/PPO/DAPG work is developed on `feature/expert-bc` and merged only after evidence is reviewed.
 
 ## What is intentionally not in git
 

@@ -117,7 +117,7 @@ def main():
     if args.seed in (11, 23, 47, 83, 149, 211, 307, 401, 503, 607):
         raise SystemExit('course seeds are not training data')
     out = HERE / args.batch
-    out.mkdir(parents=True, exist_ok=False)
+    out.mkdir(parents=True, exist_ok=True)
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
 
