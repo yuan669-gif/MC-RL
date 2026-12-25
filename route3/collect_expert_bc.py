@@ -185,6 +185,14 @@ def main():
     Day = student_opening.wrap(base, opening, None)
 
     class Game(Day):
+        def advance(self, t, s, placed):
+            phase = super().advance(t, s, placed)
+            # The decision heads are exercised before the shelter half; stop the
+            # data-collection episode at the requested horizon to save CPU.
+            if t >= args.ticks:
+                return 'end'
+            return phase
+
         def summary(self, t, s):
             return dict(super().summary(t, s), policy='expert_bc_collect',
                         batch=args.batch, seed=args.seed)
