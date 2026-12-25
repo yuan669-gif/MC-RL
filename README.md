@@ -140,11 +140,18 @@ Git; send the small JSON report separately if coordination requires it.
 - Compact features are in `route3/expert_data/` (24 NPZ files, ~1.8 MB total):
   27,838 Opening, 36,141 HomeShaft and 12,751 HuntLine decisions. The manifest records
   per-map counts and source batches.
-- Final 16/8 training has NOT been started yet; collection is paused pending the user's
-  instruction. The next step is to choose the map-level train/validation split and train
-  the three-head BC, then evaluate it.
-- Some collected maps have no shaft/hunt labels; choose the split after checking per-map
-  counts, and report that coverage honestly.
+- The 16/8 map split is recorded in `route3/expert_data/split.json`; the three-head BC
+  was trained and is recorded in `route3/ROUTE4_BC_TRAIN.json`.
+- Official Route 3 ten-seed evaluation (`action_repeat=1`) is complete:
+  median survival 23,987, 8/10 seeds at the 23,800 threshold.
+- Route 4 hybrid ten-seed evaluation (`action_repeat=1`) is complete: median survival
+  23,998, 10/10 seeds at the 23,800 threshold.
+- Teacher-only ablation is also 10/10 at median 23,998, so the learned Opening BC's
+  live contribution is NOT yet demonstrated. This limitation is documented honestly in
+  `route3/ROUTE4_FINAL_REPORT.md`.
+- The route-4 custom entry point is `submission.py`; the final weight copy is
+  `weights/best.pt` (local, git-ignored). Remaining work: wire HomeShaft/HuntLine BC
+  into the live agent, add Manager data/BC/DAPG, and produce a fresh route-4 replay.
 
 The per-map compact feature data can be reproduced from the collection batches; the
 original per-run directories remain on disk but are git-ignored.
