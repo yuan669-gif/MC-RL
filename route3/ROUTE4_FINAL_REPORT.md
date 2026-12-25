@@ -65,6 +65,8 @@
 - 底层 Opening 使用新训练的 24-map BC 头；
 - HomeShaft、HuntLine、合成、进食、庇护和顶层调度暂时由现有教师规则提供；
 - 代理定义：`route3/agent_expert_bc.py`
+- 提交入口：`submission.py`（导入 `agent` 成功，`pov_size=128`）
+- 权重副本：`weights/best.pt`（本地生成，按 `.gitignore` 不进入 Git）
 - 10 种子并行评测器：`route3/eval_route4_parallel.py`
 - 本次评测结果：`route3/ROUTE4_EVAL.json`
 - 10 个种子存活步数：`23998, 23998, 23999, 23999, 23995, 23989, 23999, 23989, 23998, 23980`
