@@ -59,19 +59,24 @@ def opening_data():
     return train, val
 
 
-def new_head(batch, key, val_seed=78111, train_seed=78101):
+def parse_maps(text):
+    return [int(x) for x in str(text).replace(' ', ',').split(',') if x]
+
+
+def new_head(batch, key, train_seeds, val_seeds):
     base = HERE / batch
     if not base.exists():
         return None
     train_data, val_data = [], []
-    for seed, dest in ((train_seed, train_data), (val_seed, val_data)):
-        p = base / str(seed) / 'expert_data.npz'
-        if not p.exists():
-            continue
-        with np.load(p, allow_pickle=False) as z:
-            if f'{key}_vec' not in z:
+    for seeds, dest in ((train_seeds, train_data), (val_seeds, val_data)):
+        for seed in seeds:
+            p = base / str(seed) / 'expert_data.npz'
+            if not p.exists():
                 continue
-            dest.append((z[f'{key}_vec'], z[f'{key}_labels']))
+            with np.load(p, allow_pickle=False) as z:
+                if f'{key}_vec' not in z:
+                    continue
+                dest.append((z[f'{key}_vec'], z[f'{key}_labels']))
     if not train_data:
         return None
     x = np.concatenate([a for a, _ in train_data])
@@ -114,12 +119,19 @@ def evaluate(model, expert, x, y, mask, batch=512):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument('--batch', default='expert_bc06')
+    ap.add_argument('--batch', default='expert_bc07')
+    ap.add_argument('--train-maps', default='78101')
+    ap.add_argument('--val-maps', default='78111')
     ap.add_argument('--out', default='expert_bc_runs')
     ap.add_argument('--epochs', type=int, default=40)
     ap.add_argument('--hidden', type=int, default=128)
     ap.add_argument('--seed', type=int, default=0)
     args = ap.parse_args()
+    train_maps, val_maps = parse_maps(args.train_maps), parse_maps(args.val_maps)
+    if set(train_maps) & set(val_maps):
+        raise SystemExit('train/val maps overlap')
+    if set(train_maps + val_maps) & COURSE:
+        raise SystemExit('course maps are diagnostic-only, not training maps')
     torch.manual_seed(args.seed)
     np.random.seed(args.seed)
     torch.set_num_threads(1)
@@ -128,7 +140,7 @@ def main():
     datasets = {'opening': dict(x=otr, y=oy, mask=omask, xv=ova, yv=oyv, maskv=omaskv,
                                 names=OPENING_ACTIONS)}
     for key, names in (('shaft', SHAFT_ACTIONS), ('hunt', HUNT_ACTIONS)):
-        got = new_head(args.batch, key)
+        got = new_head(args.batch, key, train_maps, val_maps)
         if got is None:
             print('SKIP_HEAD', key, 'no collected data', flush=True)
             continue
