@@ -14,6 +14,7 @@ import numpy as np
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
+sys.path.insert(0, str(ROOT / 'experiments' / 'hunt_20261214'))
 sys.path.insert(0, str(HERE))
 
 from joint_day import run, make_env
@@ -24,12 +25,14 @@ import open_scan
 import student_opening
 
 SHAFT_ACTIONS = (
-    'stop_flood', 'surface', 'stop_return_timeout', 'return_home', 'home_brake',
-    'equip_pickaxe', 'stop_cave_drop', 'stop_shaft_drift', 'stop_shaft_blocked',
-    'shaft_settle', 'shaft_aim', 'shaft_dig', 'stop_level_change', 'shaft_back',
-    'mine_brake', 'stop_return_blocked', 'stop_four_arms', 'mine_walk', 'aim', 'chop',
+    'surface', 'stop_flood', 'soil_look', 'soil_land', 'empty_hand', 'punch_soil',
+    'return_clear', 'return_home', 'stop_center_blocked', 'home_brake',
+    'center_shaft', 'stop_cave_drop', 'stop_shaft_drift', 'stop_shaft_blocked',
+    'shaft_settle', 'shaft_aim', 'equip_pickaxe', 'shaft_dig', 'stop_level_change',
+    'stop_return_blocked', 'shaft_back', 'mine_brake', 'stop_four_arms',
+    'mine_walk', 'aim', 'chop',
 )
-HUNT_ACTIONS = ('hunt_out', 'hunt_return', 'hunt_beyond')
+HUNT_ACTIONS = ('search', 'pursue')
 SHAFT_INDEX = {name: i for i, name in enumerate(SHAFT_ACTIONS)}
 HUNT_INDEX = {name: i for i, name in enumerate(HUNT_ACTIONS)}
 
@@ -83,22 +86,24 @@ def shaft_features(q, t, s):
     return np.asarray(d, dtype=np.float32)
 
 
-def hunt_features(line, t, s, i):
+def hunt_features(line, t, s, detail):
     d = common_state(s, t)
     origin = getattr(line, 'origin', (s.get('x', 0), s.get('y', 64), s.get('z', 0)))
     dx, dz = origin[0] - s.get('x', 0), origin[2] - s.get('z', 0)
-    ret = getattr(line, 'return_tick', None)
-    arr = getattr(line, 'arrival', None)
     start = getattr(line, 'start', t)
+    target = detail.get('target') or {}
     d += [
+        float(getattr(line, 'mode', 'search') == 'pursue'),
         min(1., (dx * dx + dz * dz) ** .5 / 32.0),
         min(1., (t - start) / 5000.0),
-        float(ret is not None),
-        min(1., ((t - ret) if ret is not None else 0) / 2000.0),
-        float(arr is not None),
+        min(1., getattr(line, 'lost_checks', 0) / 6.0),
         min(1., getattr(line, 'detours', 0) / 8.0),
-        float(getattr(line, 'offset', 0)) / 90.0,
-        float(i) / 3.0,
+        float(getattr(line, 'target', None) is not None),
+        float(bool(target)),
+        min(1., float(target.get('range_estimate') or 0) / 16.0)
+        if target.get('range_estimate') is not None else 0.0,
+        float(detail.get('pack_risk', False)),
+        float(detail.get('wolf_conflict', False)),
     ]
     return np.asarray(d, dtype=np.float32)
 
@@ -112,6 +117,7 @@ def main():
     if args.seed in (11, 23, 47, 83, 149, 211, 307, 401, 503, 607):
         raise SystemExit('course seeds are not training data')
     out = HERE / args.batch
+    out.mkdir(parents=True, exist_ok=False)
     torch.set_num_threads(1)
     torch.set_num_interop_threads(1)
 
@@ -120,20 +126,25 @@ def main():
     hunt = []
 
     class RecordShaft(home_shaft.Shaft):
-        def choose(self, t, s):
+        def choose(self, t, s, frame=None):
             v = shaft_features(self, t, s)
-            name, keys = super().choose(t, s)
+            name, keys = super().choose(t, s, frame)
             shaft.append((t, v, SHAFT_INDEX[name]))
             return name, keys
 
     class RecordHunt(hunt_line.HuntLine):
-        def search(self, t, s, row, i):
-            v = hunt_features(self, t, s, i)
-            name, keys = super().search(t, s, row, i)
-            hunt.append((t, v, HUNT_INDEX[name]))
-            return name, keys
+        def observe(self, t, s, detail, agent):
+            super().observe(t, s, detail, agent)
+            hunt.append((t, hunt_features(self, t, s, detail),
+                         HUNT_INDEX[getattr(self, 'mode', 'search')]))
+
+    original_with_shaft = home_shaft.with_shaft
+
+    def with_recorded_shaft(base):
+        return original_with_shaft(base, shaft_type=RecordShaft)
 
     home_shaft.Shaft = RecordShaft
+    home_shaft.with_shaft = with_recorded_shaft
     hunt_line.HuntLine = RecordHunt
 
     base = open_scan.controller()
