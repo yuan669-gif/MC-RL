@@ -8,3 +8,6 @@ results/
 .pytest_cache/
 .mypy_cache/
 release/
+
+# Feasibility/evaluation runs for assignment route 3
+runs/route3_*/

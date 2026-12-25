@@ -59,6 +59,29 @@ def opening_data():
     return train, val
 
 
+def opening_from_maps(data_dir, train_seeds, val_seeds):
+    """Use the same 24-map split for Opening as for Shaft/Hunt (no teacher split leak)."""
+    base = HERE / data_dir
+    parts = {}
+    for split, seeds in (('train', train_seeds), ('val', val_seeds)):
+        data = []
+        for seed in seeds:
+            p = base / f'{seed}.npz'
+            if not p.exists():
+                continue
+            with np.load(p, allow_pickle=False) as z:
+                if 'opening_vec' not in z.files:
+                    continue
+                names = tuple(str(x) for x in z['opening_names'])
+                if names != tuple(OPENING_ACTIONS):
+                    raise RuntimeError(f'opening action names differ in {p}: {names}')
+                data.append((z['opening_vec'], z['opening_mask'].astype(bool), z['opening_labels']))
+        if not data:
+            raise SystemExit(f'no opening data for {split}')
+        parts[split] = [np.concatenate([d[i] for d in data]) for i in range(3)]
+    return parts['train'], parts['val']
+
+
 def parse_maps(text):
     return [int(x) for x in str(text).replace(' ', ',').split(',') if x]
 
@@ -126,6 +149,8 @@ def main():
                     help='optional directory containing <seed>.npz compact expert features')
     ap.add_argument('--train-maps', default='78101')
     ap.add_argument('--val-maps', default='78111')
+    ap.add_argument('--opening-from-data', action='store_true',
+                    help='load Opening from the same data-dir/maps instead of teacher18')
     ap.add_argument('--out', default='expert_bc_runs')
     ap.add_argument('--epochs', type=int, default=40)
     ap.add_argument('--hidden', type=int, default=128)
@@ -140,7 +165,12 @@ def main():
     np.random.seed(args.seed)
     torch.set_num_threads(1)
 
-    (otr, omask, oy), (ova, omaskv, oyv) = opening_data()
+    if args.opening_from_data:
+        if not args.data_dir:
+            raise SystemExit('--opening-from-data requires --data-dir')
+        (otr, omask, oy), (ova, omaskv, oyv) = opening_from_maps(args.data_dir, train_maps, val_maps)
+    else:
+        (otr, omask, oy), (ova, omaskv, oyv) = opening_data()
     datasets = {'opening': dict(x=otr, y=oy, mask=omask, xv=ova, yv=oyv, maskv=omaskv,
                                 names=OPENING_ACTIONS)}
     for key, names in (('shaft', SHAFT_ACTIONS), ('hunt', HUNT_ACTIONS)):
