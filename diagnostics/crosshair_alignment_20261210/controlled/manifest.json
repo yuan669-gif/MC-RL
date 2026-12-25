@@ -1,0 +1,44 @@
+{
+  "columns": {
+    "-3": "quartz_block",
+    "-2": "redstone_block",
+    "-1": "gold_block",
+    "0": "log",
+    "1": "lapis_block",
+    "2": "emerald_block",
+    "3": "obsidian"
+  },
+  "scene": "drawn diagnostic world, not task evaluation",
+  "action_repeat": 1,
+  "resolution": [
+    64,
+    64
+  ],
+  "ticks": 307,
+  "training": false,
+  "elapsed": 36.4514262676239,
+  "selected": [
+    24,
+    37,
+    50,
+    63,
+    76,
+    89,
+    102,
+    111,
+    120,
+    129,
+    138,
+    147,
+    156,
+    169,
+    189,
+    202,
+    215,
+    228,
+    241,
+    254,
+    267,
+    307
+  ]
+}

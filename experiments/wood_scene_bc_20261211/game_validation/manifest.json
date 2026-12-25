@@ -1,0 +1,23 @@
+{
+  "seeds": [
+    32149,
+    32211,
+    33601,
+    33602,
+    33603,
+    33604
+  ],
+  "tick_budget": 2400,
+  "action_repeat": 1,
+  "mode": "argmax",
+  "obs": "standard RGB, standard state and legal-action mask",
+  "best_epochs": {
+    "plain_bc": 22,
+    "scene_weighted_bc": 8
+  },
+  "training": false,
+  "checkpoints": {
+    "plain_bc": "422cc9c99d1f9414a075d7b93c8f7963457daeb4c4736a25adb7df2d248334fd",
+    "scene_weighted_bc": "fcb823dded3d2cbba764f033bb478f104c082e7e4a46451ae91ec63cb4cdee81"
+  }
+}

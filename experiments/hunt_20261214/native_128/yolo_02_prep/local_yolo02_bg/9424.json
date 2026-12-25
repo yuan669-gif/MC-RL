@@ -1,0 +1,24 @@
+{
+  "seed": 9424,
+  "split": "test",
+  "frames": 360,
+  "groups": {
+    "drop": 60,
+    "level": 60,
+    "flower": 60,
+    "birch": 60,
+    "stone": 60,
+    "hill": 60
+  },
+  "sequences": 12,
+  "source_poses": 176,
+  "bands": [
+    "drop",
+    "level",
+    "flower",
+    "birch",
+    "stone",
+    "hill"
+  ],
+  "note": "continuous 30-frame rotating scans over controlled hard terrain; no animals"
+}

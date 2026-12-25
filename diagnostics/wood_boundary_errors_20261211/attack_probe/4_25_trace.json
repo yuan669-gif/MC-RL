@@ -1,0 +1,977 @@
+[
+  {
+    "tick": 1,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "604518795e7c5d6ccec56c5e58f156537484d351bb37096d9b7a6517487eff94"
+  },
+  {
+    "tick": 2,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "98ae7869b20221d43d45ca8a4378ecc00354088c66d55e947f52d006bc03cfbd"
+  },
+  {
+    "tick": 3,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "aa143b53704e251b537571c2282b9f887110beaee32181a68e74f9f5cd8458b4"
+  },
+  {
+    "tick": 4,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "e00aaa7e5aee46908afc1aaf3068a53156b6233f2527a4c360273ea6d7254b07"
+  },
+  {
+    "tick": 5,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "8eafc80c901253f68948a6d6156dc3164d7b149ddee7ba92ebe4de507e29c1ce"
+  },
+  {
+    "tick": 6,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "6ab6d4bbd84711f35ff9c8c5eb6eb4f44df50c9bd8b1f91afd68e05cd557e607"
+  },
+  {
+    "tick": 7,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "3b1c34dc9f6b13411f58667e4aed01d95df05728130d1d889828a5b3525378a1"
+  },
+  {
+    "tick": 8,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "7757d4af0ed03a81f9a78a85f3f035cda798ed72794ee8262a34ed58fdbd4df2"
+  },
+  {
+    "tick": 9,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "62d2430e36fb4450b2db16b36f588601bd02890467198d479ad90c54c97eb7c6"
+  },
+  {
+    "tick": 10,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "6eb8fb8b2b4b3438bd21f7b9f92f2811b047247675ba2da752ddd39b00953110"
+  },
+  {
+    "tick": 11,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "aba46f11e1d133930aa7f10900dbb73918fe26b17f29909129975e97fb124bf1"
+  },
+  {
+    "tick": 12,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "484254504a7cffda26af34b9c278607632bca2b7bc4861aa97899d6eae5188b6"
+  },
+  {
+    "tick": 13,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "0e0a5f1890bd4d3022ccf4ef1af5f84bdaa72f47c5657eb9b4146d33254d599d"
+  },
+  {
+    "tick": 14,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "73f0c1b14597513f64b4bc5da9162d56afa1548f9e0d9603cb8257c76f139190"
+  },
+  {
+    "tick": 15,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "56bfdb27ca8a66e38b63c71ba9315bdf71c15acf3989d1da9952de2058c92b27"
+  },
+  {
+    "tick": 16,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "4a60bd7cce65f9ca024f4e8a14106da663d93366c0616492e3a0abd2cf24b242"
+  },
+  {
+    "tick": 17,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "6e77875da187cbbc6a39f2abdf89cc61272447f51c91b272204cb06e1c7e4807"
+  },
+  {
+    "tick": 18,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "8b257a172c04d389a525ff27784e82b7ed9bc0d46984a849f6f8b67b16327cd1"
+  },
+  {
+    "tick": 19,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "a068756d2133f0e2b75469e13bd72a1eb6982fc8b8d725cfd272f9bc5dd5d7e0"
+  },
+  {
+    "tick": 20,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "11c11fe65f409206fd87fdfbefc82d637c7ce81da882b636d141f16e581b421a"
+  },
+  {
+    "tick": 21,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "be19881b680466def10044da6ffa2b8c67311c036340c4b6bab0d4d94bf7bf55"
+  },
+  {
+    "tick": 22,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "2721eb0eb9fceb5cf53ceff56924b972c4757331740c712779e41a571fe8be5c"
+  },
+  {
+    "tick": 23,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "fe124b15a23292bdd473c95d58b5ede9e62efde01e492661295d594480be1335"
+  },
+  {
+    "tick": 24,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "288256cb1300c53249b72a8407dfb7fa98a32303c27a45ee802976f632534038"
+  },
+  {
+    "tick": 25,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "9d287f1eb51183f2b50a9871e4719517ac762637f7a027fda946772945375db0"
+  },
+  {
+    "tick": 26,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "3d6986947d7ceadbc702b5e63a23ef637952a79fa407984d1c71270c4bf38345"
+  },
+  {
+    "tick": 27,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "cc9de37223ea0084b0c7d4fdd765e1832788ad77db3f677f8179f391bd8dfef7"
+  },
+  {
+    "tick": 28,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "4b6f83d25410578f89f5488a7c17fa040cd06b18dc1ffd5e31a905a32e7ed4d3"
+  },
+  {
+    "tick": 29,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "ec4d70ef33054c9c299924c51cbf65db189c1ecdcf3b9244e5ecfa83e1c6ba7f"
+  },
+  {
+    "tick": 30,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "e49f05332b5406f28b79ec7c53e76c3af329f9a8a05882919a5c30df8e44af64"
+  },
+  {
+    "tick": 31,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "2cc14235bea17c8d5275bd9f9d15a9a9620e46bb03e44e013fa93bba41e37212"
+  },
+  {
+    "tick": 32,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "f34d4c2533459e01e21099dd695a1d3da92073a06a9a8290dd4a8ecd09f31cf6"
+  },
+  {
+    "tick": 33,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "9b55a103e7c7167b7a585104c280632514974f55483c0c4e7d7e49a1001aaf6a"
+  },
+  {
+    "tick": 34,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "d2cc13f6000fff1ede6c5fe688a3c51e3d1ebcbf5ecb2dfa6b2d2512facdba9c"
+  },
+  {
+    "tick": 35,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "5ec639c25bb220e66c9d681e1be7a26d99cdb8c33f2b23c42b42361bb0200d6f"
+  },
+  {
+    "tick": 36,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "2e8def74f0244a1acfcdf713c91f65f0f35cf40c3fe5a1e97e182a03ee5d7b94"
+  },
+  {
+    "tick": 37,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "fd0c8ff93ae4ce2ca982a4a3923451fb1d688ea9b312b9a0763b3f8d9b627511"
+  },
+  {
+    "tick": 38,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "5cda7fb2c58039a39d50224f997786ea4e658c6e1db1ba5c560b1865f966fdaf"
+  },
+  {
+    "tick": 39,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "b600d3057c89b4a3d7f727bdbdc753efd7f5389084e7eac60216fbd5575a1271"
+  },
+  {
+    "tick": 40,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "43e4cd18251ce9bd7ae6298f84b742e9fcba65047d1809cdbf1c2c465a9c0967"
+  },
+  {
+    "tick": 41,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "b3ba3d118479f7a1a8e9a772a986fa873a84c984252c864656054b024e57f6e6"
+  },
+  {
+    "tick": 42,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "7eccf395ece62e00c815b758a509d9be7c5b7bd853b62338973e229b8a93da59"
+  },
+  {
+    "tick": 43,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "1eaba1218d4ae09608eada3a9b6e35f599956f82b392e6ebee3f41ad4c122ede"
+  },
+  {
+    "tick": 44,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "883bf59605c2fdcc0a4dd861bced39cfb22be18d7131cd9930a8379efb713430"
+  },
+  {
+    "tick": 45,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "eb521c1d9e945a773beccd11310226049f5489f4f8214179fbef4b2d87a1f485"
+  },
+  {
+    "tick": 46,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "85785a4940c3f09414d72fb29ad595e84312ad8376cc421e40bb7aea288328ec"
+  },
+  {
+    "tick": 47,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "4ecf06496a2254ce23690947dffaf57ebe8dfbbc42b563f2e9b50798b0d1c0ba"
+  },
+  {
+    "tick": 48,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "bc816b9a018c7e8727c9e0ba4895ca277992c01ea0ed92a93baa72efee1280f5"
+  },
+  {
+    "tick": 49,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "22c74b297fc4662440086cd41f6e9c421e5dcf7cf9c9156a94f479a215cb2599"
+  },
+  {
+    "tick": 50,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "ae2e256ebb7c4af5ab8d4c453c6c97551a8b241a314ba9dd13c8ccb62c6ec094"
+  },
+  {
+    "tick": 51,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "095c0cdc0b0872d687819edda5c88a2e036d1bda670b970b4debe803003924e5"
+  },
+  {
+    "tick": 52,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "b969267ab0adcf54ce44088c2cf4fe6d6430eb3bfb17773e0125d3af3d809ca8"
+  },
+  {
+    "tick": 53,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "2483b33c44a15935d63446998eed75176853f4c4b39bd17faad1319b02a77471"
+  },
+  {
+    "tick": 54,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "6ee8f1b741e396ed160d9c76fa3ef184db3b6b5a53441eb511c7551476a9c3f6"
+  },
+  {
+    "tick": 55,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "21b4117981570ffac5dd892a4edc0b9598f980a63fbb20937e45365bf1f3ee54"
+  },
+  {
+    "tick": 56,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "f85cdbbd73818ee3c99b143b8691e260fd7f2cae3ce25255415b68e119344736"
+  },
+  {
+    "tick": 57,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "92d512b9fdc15bb6f36b33142b36f5313f0c1f22ea7a5c2e8b97e867c23ae566"
+  },
+  {
+    "tick": 58,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "2cd2d670df01dbf641a6945221d0591cbb52bcfa414b59e73f7efdc5d0adf14a"
+  },
+  {
+    "tick": 59,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "637e4250175dbedd3940df6bc84e9752c8784ecef50e36581b02ca8bef67e69b"
+  },
+  {
+    "tick": 60,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999995,
+      "y": 65.62000000476837,
+      "z": 5.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 4.25
+    },
+    "log": 0.0,
+    "frame_sha256": "250536fffb280c929a6802de221090e024cf7b1948d6c6a8967f6902de0d9689"
+  },
+  {
+    "tick": 61,
+    "ray": {
+      "hitType": "block",
+      "x": 0.4999999999999993,
+      "y": 65.62000000476837,
+      "z": 7.0,
+      "type": "stone",
+      "variant": "stone",
+      "inRange": false,
+      "distance": 6.25
+    },
+    "log": 0.0,
+    "frame_sha256": "3aa5fe0951ff4f8404c2cb352196bf615ac1616ed9af144c49d401b9cb4a5e9a"
+  }
+]

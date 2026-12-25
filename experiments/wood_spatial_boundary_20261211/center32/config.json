@@ -1,0 +1,116 @@
+{
+  "train_maps": [
+    33401,
+    33410,
+    33411,
+    33412,
+    33413,
+    33415,
+    33420,
+    33421,
+    33422,
+    33424
+  ],
+  "validation_maps": [
+    33402,
+    33414,
+    33416,
+    33417,
+    33423,
+    33425,
+    33426,
+    33427
+  ],
+  "range_train_maps": [
+    33401,
+    33412,
+    33422,
+    33424
+  ],
+  "range_validation_maps": [
+    33402,
+    33425
+  ],
+  "boundary_train_maps": [
+    33412,
+    33422
+  ],
+  "boundary_validation_maps": [
+    33402
+  ],
+  "boundary_map_plan": {
+    "33410": "train",
+    "33412": "train",
+    "33421": "train",
+    "33422": "train",
+    "33402": "validation",
+    "33414": "validation",
+    "33423": "validation"
+  },
+  "common_epoch_budget": true,
+  "train_frames": 933,
+  "validation_frames": 782,
+  "removed_train_duplicates": 0,
+  "training_counts": {
+    "center_log": {
+      "negative": 357,
+      "positive": 241,
+      "unknown": 335
+    },
+    "log_reachable": {
+      "negative": 40,
+      "positive": 63,
+      "unknown": 830
+    },
+    "joint_choppable": {
+      "negative": 738,
+      "positive": 195,
+      "unknown": 0
+    }
+  },
+  "validation_counts": {
+    "center_log": {
+      "negative": 238,
+      "positive": 126,
+      "unknown": 418
+    },
+    "log_reachable": {
+      "negative": 19,
+      "positive": 32,
+      "unknown": 731
+    },
+    "joint_choppable": {
+      "negative": 681,
+      "positive": 101,
+      "unknown": 0
+    }
+  },
+  "threshold": 0.5,
+  "seed": 1211,
+  "max_epochs": 25,
+  "lr": 0.0005,
+  "patience": 7,
+  "gate": {
+    "material": {
+      "precision": 0.85,
+      "recall": 0.7
+    },
+    "reach": {
+      "recall": 0.7,
+      "specificity": 0.7
+    },
+    "joint": {
+      "precision": 0.9,
+      "recall": 0.5,
+      "minimum_predictions": 10
+    },
+    "boundary_reach": {
+      "recall": 0.7,
+      "specificity": 0.7
+    }
+  },
+  "input": "RGB only",
+  "reach_view": "center32",
+  "split_note": "All sources for a map remain in one split. Validation maps were chosen from development terrain.",
+  "objective": "Separate class-balanced BCE losses, unknown labels excluded."
+}

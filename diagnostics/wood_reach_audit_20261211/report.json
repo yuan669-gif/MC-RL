@@ -1,0 +1,289 @@
+{
+  "epoch": 1,
+  "maps": {
+    "33401": {
+      "metrics": {
+        "tp": 18,
+        "fp": 0,
+        "tn": 9,
+        "fn": 6,
+        "precision": 1.0,
+        "recall": 0.75,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.875,
+        "brier": 0.17599385976791382
+      },
+      "auc": 1.0,
+      "reachable": {
+        "count": 24,
+        "min": 0.4567558467388153,
+        "median": 0.6128311157226562,
+        "max": 0.6363610625267029
+      },
+      "far": {
+        "count": 9,
+        "min": 0.3577956259250641,
+        "median": 0.39113131165504456,
+        "max": 0.4452613592147827
+      },
+      "centered": [
+        {
+          "distance": 1.8255441188812256,
+          "score": 0.6319707036018372
+        },
+        {
+          "distance": 3.1133553981781006,
+          "score": 0.496328204870224
+        },
+        {
+          "distance": 4.832835674285889,
+          "score": 0.3953344225883484
+        }
+      ]
+    },
+    "33424": {
+      "metrics": {
+        "tp": 16,
+        "fp": 1,
+        "tn": 7,
+        "fn": 5,
+        "precision": 0.9411764705882353,
+        "recall": 0.7619047619047619,
+        "specificity": 0.875,
+        "balanced_accuracy": 0.8184523809523809,
+        "brier": 0.1753118634223938
+      },
+      "auc": 0.9464285969734192,
+      "reachable": {
+        "count": 21,
+        "min": 0.4268978238105774,
+        "median": 0.6096447110176086,
+        "max": 0.6179449558258057
+      },
+      "far": {
+        "count": 8,
+        "min": 0.2371968775987625,
+        "median": 0.27940160036087036,
+        "max": 0.6058153510093689
+      },
+      "centered": [
+        {
+          "distance": 1.9957507848739624,
+          "score": 0.6140604019165039
+        },
+        {
+          "distance": 3.282935380935669,
+          "score": 0.49024662375450134
+        },
+        {
+          "distance": 5.004887104034424,
+          "score": 0.26463085412979126
+        }
+      ]
+    },
+    "33425": {
+      "metrics": {
+        "tp": 0,
+        "fp": 6,
+        "tn": 0,
+        "fn": 24,
+        "precision": 0.0,
+        "recall": 0.0,
+        "specificity": 0.0,
+        "balanced_accuracy": 0.0,
+        "brier": 0.43028491735458374
+      },
+      "auc": 0.0,
+      "reachable": {
+        "count": 24,
+        "min": 0.2766091525554657,
+        "median": 0.30869564414024353,
+        "max": 0.35793036222457886
+      },
+      "far": {
+        "count": 6,
+        "min": 0.5075055360794067,
+        "median": 0.5129003524780273,
+        "max": 0.5254661440849304
+      },
+      "centered": [
+        {
+          "distance": 2.3024983406066895,
+          "score": 0.3024950325489044
+        },
+        {
+          "distance": 3.3765788078308105,
+          "score": 0.3224928081035614
+        },
+        {
+          "distance": 4.701686382293701,
+          "score": 0.5092629194259644
+        }
+      ]
+    }
+  },
+  "context_swaps": [
+    {
+      "requested_range": 2.5,
+      "donor": 33401,
+      "center_width": 24,
+      "original": 0.3024950325489044,
+      "replace_surroundings": 0.6179013848304749,
+      "replace_core": 0.3082621693611145,
+      "donor_score": 0.6319707036018372
+    },
+    {
+      "requested_range": 2.5,
+      "donor": 33401,
+      "center_width": 32,
+      "original": 0.3024950325489044,
+      "replace_surroundings": 0.5935426950454712,
+      "replace_core": 0.3233491778373718,
+      "donor_score": 0.6319707036018372
+    },
+    {
+      "requested_range": 2.5,
+      "donor": 33401,
+      "center_width": 40,
+      "original": 0.3024950325489044,
+      "replace_surroundings": 0.5455821752548218,
+      "replace_core": 0.36001312732696533,
+      "donor_score": 0.6319707036018372
+    },
+    {
+      "requested_range": 2.5,
+      "donor": 33424,
+      "center_width": 24,
+      "original": 0.3024950325489044,
+      "replace_surroundings": 0.5954208374023438,
+      "replace_core": 0.31137263774871826,
+      "donor_score": 0.6140604019165039
+    },
+    {
+      "requested_range": 2.5,
+      "donor": 33424,
+      "center_width": 32,
+      "original": 0.3024950325489044,
+      "replace_surroundings": 0.5717536807060242,
+      "replace_core": 0.32613006234169006,
+      "donor_score": 0.6140604019165039
+    },
+    {
+      "requested_range": 2.5,
+      "donor": 33424,
+      "center_width": 40,
+      "original": 0.3024950325489044,
+      "replace_surroundings": 0.5287810564041138,
+      "replace_core": 0.35759422183036804,
+      "donor_score": 0.6140604019165039
+    },
+    {
+      "requested_range": 3.8,
+      "donor": 33401,
+      "center_width": 24,
+      "original": 0.3224928081035614,
+      "replace_surroundings": 0.4622292220592499,
+      "replace_core": 0.3490762412548065,
+      "donor_score": 0.496328204870224
+    },
+    {
+      "requested_range": 3.8,
+      "donor": 33401,
+      "center_width": 32,
+      "original": 0.3224928081035614,
+      "replace_surroundings": 0.4254468083381653,
+      "replace_core": 0.3827989995479584,
+      "donor_score": 0.496328204870224
+    },
+    {
+      "requested_range": 3.8,
+      "donor": 33401,
+      "center_width": 40,
+      "original": 0.3224928081035614,
+      "replace_surroundings": 0.3797503709793091,
+      "replace_core": 0.42948824167251587,
+      "donor_score": 0.496328204870224
+    },
+    {
+      "requested_range": 3.8,
+      "donor": 33424,
+      "center_width": 24,
+      "original": 0.3224928081035614,
+      "replace_surroundings": 0.45387497544288635,
+      "replace_core": 0.35113975405693054,
+      "donor_score": 0.49024662375450134
+    },
+    {
+      "requested_range": 3.8,
+      "donor": 33424,
+      "center_width": 32,
+      "original": 0.3224928081035614,
+      "replace_surroundings": 0.42154547572135925,
+      "replace_core": 0.38095971941947937,
+      "donor_score": 0.49024662375450134
+    },
+    {
+      "requested_range": 3.8,
+      "donor": 33424,
+      "center_width": 40,
+      "original": 0.3224928081035614,
+      "replace_surroundings": 0.3801421523094177,
+      "replace_core": 0.422855943441391,
+      "donor_score": 0.49024662375450134
+    },
+    {
+      "requested_range": 5.5,
+      "donor": 33401,
+      "center_width": 24,
+      "original": 0.5092629194259644,
+      "replace_surroundings": 0.3758193850517273,
+      "replace_core": 0.529394805431366,
+      "donor_score": 0.3953344225883484
+    },
+    {
+      "requested_range": 5.5,
+      "donor": 33401,
+      "center_width": 32,
+      "original": 0.5092629194259644,
+      "replace_surroundings": 0.37824490666389465,
+      "replace_core": 0.5268376469612122,
+      "donor_score": 0.3953344225883484
+    },
+    {
+      "requested_range": 5.5,
+      "donor": 33401,
+      "center_width": 40,
+      "original": 0.5092629194259644,
+      "replace_surroundings": 0.3919890522956848,
+      "replace_core": 0.5117688775062561,
+      "donor_score": 0.3953344225883484
+    },
+    {
+      "requested_range": 5.5,
+      "donor": 33424,
+      "center_width": 24,
+      "original": 0.5092629194259644,
+      "replace_surroundings": 0.2514789402484894,
+      "replace_core": 0.5285972952842712,
+      "donor_score": 0.26463085412979126
+    },
+    {
+      "requested_range": 5.5,
+      "donor": 33424,
+      "center_width": 32,
+      "original": 0.5092629194259644,
+      "replace_surroundings": 0.2612033784389496,
+      "replace_core": 0.5149766206741333,
+      "donor_score": 0.26463085412979126
+    },
+    {
+      "requested_range": 5.5,
+      "donor": 33424,
+      "center_width": 40,
+      "original": 0.5092629194259644,
+      "replace_surroundings": 0.28747645020484924,
+      "replace_core": 0.4784817397594452,
+      "donor_score": 0.26463085412979126
+    }
+  ]
+}

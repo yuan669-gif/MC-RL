@@ -1,0 +1,56 @@
+[
+  {
+    "seed": 307,
+    "ticks": 12000,
+    "pose": "natural",
+    "spawn": [
+      -240.5,
+      68.0,
+      246.5,
+      0.0,
+      0.0
+    ],
+    "log1": 292,
+    "log3": 2435,
+    "logs2400": 2,
+    "dist32": null,
+    "pick": 2513,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "shelter_deadline",
+    "night": null,
+    "day": false,
+    "near": {
+      "kept_approach": 4,
+      "near_model_cut": 3,
+      "escape_scan": 2,
+      "escape_walk": 48,
+      "blocked_repeat_jump": 1
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 40.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 35.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 45.0
+    },
+    "visual": {
+      "wood_proposal": 383,
+      "multiple_trunks": 354,
+      "orange_checks": 35,
+      "hunt_checks": 82,
+      "hunt_veto_weak": 28,
+      "hunt_veto_other": 20,
+      "hunt_support": 1,
+      "ore_checks": 17
+    },
+    "done": false
+  }
+]

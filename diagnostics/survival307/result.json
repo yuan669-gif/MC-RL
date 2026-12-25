@@ -1,0 +1,64 @@
+{
+  "seed": 307,
+  "ticks": 12000,
+  "done": false,
+  "life": 20.0,
+  "food": 20.0,
+  "official_ten_seed_score": false,
+  "diagnostic_only": true,
+  "phase_history": [
+    [
+      168,
+      "safety_water_avoid"
+    ],
+    [
+      264,
+      "safety_water_avoid"
+    ],
+    [
+      272,
+      "safety_water_avoid"
+    ],
+    [
+      1592,
+      "safety_water_avoid"
+    ],
+    [
+      1616,
+      "safety_water_avoid"
+    ],
+    [
+      4536,
+      "safety_water_avoid"
+    ],
+    [
+      6800,
+      "safety_water_avoid"
+    ],
+    [
+      6808,
+      "safety_water_avoid"
+    ],
+    [
+      8016,
+      "safety_water_avoid"
+    ],
+    [
+      8648,
+      "safety_water_avoid"
+    ],
+    [
+      8672,
+      "safety_water_avoid"
+    ],
+    [
+      8688,
+      "safety_water_avoid"
+    ],
+    [
+      8696,
+      "safety_water_avoid"
+    ]
+  ],
+  "elapsed": 530.9611623287201
+}

@@ -1,0 +1,70 @@
+{
+  "wood_batch_order_20261211_32211_replay_r2": {
+    "0": {
+      "x": 31.5,
+      "y": 32.0,
+      "width": 4.0,
+      "height": 13,
+      "material": 0.06686961650848389,
+      "canopy": 0.9545454545454546
+    },
+    "8": {
+      "x": 35.5,
+      "y": 32.0,
+      "width": 4.0,
+      "height": 13,
+      "material": 0.06897072494029999,
+      "canopy": 0.9545454545454546
+    }
+  },
+  "wood_batch_order_20261211_32211_natural/argmax_32211": {
+    "0": {
+      "x": 39.5,
+      "y": 36.0,
+      "width": 6.0,
+      "height": 13,
+      "material": 0.07724311947822571,
+      "canopy": 0.9545454545454546
+    },
+    "8": {
+      "x": 35.0,
+      "y": 35.5,
+      "width": 5.0,
+      "height": 12,
+      "material": 0.07837831974029541,
+      "canopy": 0.9797979797979798
+    },
+    "40": null,
+    "48": {
+      "x": 49.5,
+      "y": 32.5,
+      "width": 18.0,
+      "height": 32,
+      "material": 0.0767330676317215,
+      "canopy": 0.8842975206611571
+    }
+  },
+  "close_33402": {
+    "start": null,
+    "first_swing": null
+  },
+  "close_33425": {
+    "start": null,
+    "first_swing": null
+  },
+  "close_33562": {
+    "start": {
+      "x": 30.0,
+      "y": 28.5,
+      "width": 4.0,
+      "height": 14,
+      "material": 0.038820743560791016,
+      "canopy": 0.8512396694214877
+    },
+    "first_swing": null
+  },
+  "close_33563": {
+    "start": null,
+    "first_swing": null
+  }
+}

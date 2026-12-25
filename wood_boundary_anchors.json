@@ -1,0 +1,9 @@
+[
+  {"seed": 33410, "row": 31, "source": "diagnostics/wood_crosshair_data_20261210/33410/records.jsonl", "split": "train"},
+  {"seed": 33412, "row": 4, "source": "diagnostics/wood_crosshair_data_20261210/33412/records.jsonl", "split": "train"},
+  {"seed": 33421, "row": 6, "source": "diagnostics/wood_crosshair_guided_20261210/33421/records.jsonl", "split": "train"},
+  {"seed": 33422, "row": 12, "source": "diagnostics/wood_crosshair_guided_20261210/33422/records.jsonl", "split": "train"},
+  {"seed": 33402, "row": 11, "source": "diagnostics/wood_audited_20261210/33402/records.jsonl", "split": "validation"},
+  {"seed": 33414, "row": 40, "source": "diagnostics/wood_crosshair_data_20261210/33414/records.jsonl", "split": "validation"},
+  {"seed": 33423, "row": 8, "source": "diagnostics/wood_crosshair_guided_20261210/33423/records.jsonl", "split": "validation"}
+]

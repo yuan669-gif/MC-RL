@@ -1,0 +1,33 @@
+[
+  {
+    "seed": 33563,
+    "initial_recorded_distance": 4.74708366394043,
+    "final_target_distance": 3.3723284019955155,
+    "swing_target_distance": 3.3723284019955155,
+    "stopped_in_target": false,
+    "would_swing": true,
+    "reason": "would_swing",
+    "fit": {
+      "distance": 3.825,
+      "patches": [
+        3.85,
+        3.8000000000000003
+      ],
+      "lateral_displacement": 0.7696043110703152
+    },
+    "observation_keys": [
+      "equipped_items",
+      "inventory",
+      "life_stats",
+      "location_stats",
+      "pov"
+    ],
+    "final_pose": {
+      "x": 94.79935945568442,
+      "y": 64.0,
+      "z": 246.80052766953744,
+      "yaw": 18.379576,
+      "pitch": 1.3037122
+    }
+  }
+]

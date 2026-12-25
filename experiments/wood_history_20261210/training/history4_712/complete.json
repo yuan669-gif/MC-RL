@@ -1,0 +1,9 @@
+{
+  "arm": "history4",
+  "seed": 712,
+  "best_epoch": 0,
+  "best_macro_recall": 0.31091684065759184,
+  "baseline": 0.31091684065759184,
+  "epochs": 8,
+  "game_tested": false
+}

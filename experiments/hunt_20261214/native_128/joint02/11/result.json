@@ -1,0 +1,139 @@
+{
+  "seed": 11,
+  "ticks": 7200,
+  "done": false,
+  "transitions": [
+    {
+      "phase": "explore",
+      "start": 0,
+      "end": 248,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "wood",
+      "start": 248,
+      "end": 2400,
+      "reason": "timeout",
+      "logs": 2.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "craft",
+      "start": 2400,
+      "end": 2443,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "tools",
+      "start": 2443,
+      "end": 2462,
+      "reason": "sword_only",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "hunt",
+      "start": 2462,
+      "end": 2707,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 3.0,
+      "food": 20.0
+    },
+    {
+      "phase": "eat",
+      "start": 2707,
+      "end": 7200,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 3.0,
+      "food": 20.0
+    }
+  ],
+  "marks": {
+    "wood": {
+      "log1": 1047
+    },
+    "craft": {
+      "log1": 1047,
+      "planks": 2403,
+      "stick": 2419,
+      "table": 2427,
+      "placed": 2443
+    },
+    "tools": {},
+    "shelter": {},
+    "nightfall": {},
+    "survive_day": {
+      "log1": 1047,
+      "table": 2427,
+      "t6000": 6000
+    },
+    "hunt": {
+      "meat1": 2707,
+      "meat3": 2707,
+      "healthy": 6000
+    },
+    "eat": {
+      "meat1": 2707,
+      "hold": 2710
+    },
+    "torch": {},
+    "explore": {
+      "dist8": 40,
+      "dist16": 125,
+      "dist32": 248,
+      "unhurt": 1600
+    }
+  },
+  "times": {
+    "log1": 1047,
+    "table": 2427,
+    "placed": 2443,
+    "sword": 2454,
+    "wield": 2462,
+    "meat": 2707
+  },
+  "final": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -48.75086251699163,
+    "y": 61.0,
+    "z": 340.36817747830236,
+    "yaw": 15.0,
+    "pitch": 8.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": -5.0,
+    "hand": "porkchop",
+    "planks": 0.0,
+    "stick": 3.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 1.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 3.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 12.0,
+    "sun": 1.0
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 2400,
+    "craft": 3600,
+    "tools": 4200,
+    "hunt": 6000,
+    "eat": 7200
+  }
+}

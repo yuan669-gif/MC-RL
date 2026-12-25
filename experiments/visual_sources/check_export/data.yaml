@@ -1,0 +1,11 @@
+names:
+- lava
+- pumpkin
+- coal_ore
+- cow
+- pig
+- sheep
+- chicken
+test: test.txt
+train: train.txt
+val: val.txt

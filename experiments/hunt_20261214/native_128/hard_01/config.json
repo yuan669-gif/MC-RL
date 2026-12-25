@@ -1,0 +1,74 @@
+{
+  "files": {
+    "native_128/transfer_01/public_then_local/candidate.pt": "dae50fde43d60e82df3d38b1ff591cbb4edda6cee87a0fe18da9fb535e2a5b97",
+    "native_128/9010.npz": "15d3a23b3ae1405b01f41bb25b2cdca0b9972d8d4e44cc33e3134d7f811eea3a",
+    "native_128/9011.npz": "77c6d5bac0e1822ec43a6073572b2100f3703f5a584e5747c349e5246c2fcbe8",
+    "native_128/9012.npz": "5c591d7bd1217ed738311704cef68bcfc8960dad8ba6f2b4c482ef559f8b1b6a",
+    "native_128/9020.npz": "887c818609f44fbb83b9094b479495737fd411d88ab5f5261dc777d94bd30a19",
+    "native_128/9030.npz": "0d69e024b60683a0b5b51f754cbce53bcb35df7cb714447f5fc32a721460c6aa",
+    "native_128/9031.npz": "c949606d398e885d630fd83f3611473ec04322debf16c17da2d84a52d96e09b1",
+    "native_128/edges_01/9210.npz": "4d159411cbe513a547eb8c548f72e7b72861848a8d8b6114de8156754a008595",
+    "native_128/edges_01/9211.npz": "f577fede75126d6ead4253fede75fa0d235e1290dfe555aa184e67cd2ba725c5",
+    "native_128/edges_01/9212.npz": "58cf3efee3fdbb7c3e258d8f307bf82fca0ae9b096662c94906567202c422194",
+    "native_128/edges_01/9220.npz": "22e6381c0d3165fa7b65f0c9d16c9601b44c9dc9a3e263cad899a4498d8b7905",
+    "native_128/edges_01/9230.npz": "19c92d4ff213806fdb5e62ab8afea7a104844af6b3064a2ee06b5cf32c96bd3b",
+    "native_128/edges_01/9231.npz": "3cfc71e52e1a8dc573fe31de502cf5349778b0bcbf5d21ef35aca10098bf8a16",
+    "train_edges.py": "132e2688705cb803b97a526476d8d68732856898493228116938d492723d2dd7",
+    "hunt_guard.py": "e6cfcd7e45da12e097b3daef254c3af188c0afbbe9e27c7df041d3ba88a5b3f8",
+    "edge_samples.py": "98741335b600d6c6ae562b846056a2a1d1a7bbbc486a3d27b87fa0da56d25afd",
+    "collect_edges.py": "5d7fb3b65ee82bbd4760b6894efc727399f788f811a2787f17ceb21216f3e4d4"
+  },
+  "seed": 121621,
+  "fit": [
+    9010,
+    9011,
+    9012,
+    9210,
+    9211,
+    9212
+  ],
+  "cal": [
+    9020,
+    9220
+  ],
+  "test": [
+    9030,
+    9031,
+    9230,
+    9231
+  ],
+  "epochs": [
+    10,
+    20
+  ],
+  "steps": 80,
+  "patches": {
+    "drop": 240,
+    "level": 240,
+    "flower": 144,
+    "birch": 144,
+    "stone": 144,
+    "hill": 127
+  },
+  "baseline": {
+    "threshold": 0.45,
+    "score": 0.3511709401709401,
+    "native": {
+      "empty": 3,
+      "cow": 17,
+      "pig": 17,
+      "sheep": 122,
+      "far": 24,
+      "moving": 62,
+      "near_sheep": 28
+    },
+    "background": {
+      "drop": 40,
+      "level": 40,
+      "flower": 23,
+      "birch": 21,
+      "stone": 23,
+      "hill": 18
+    }
+  }
+}

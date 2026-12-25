@@ -1,0 +1,179 @@
+[
+  {
+    "seed": 32211,
+    "mode": "argmax",
+    "policy_seed": 0,
+    "budget_ticks": 850,
+    "ticks": 850,
+    "done": false,
+    "success": false,
+    "first_log_tick": null,
+    "third_log_tick": null,
+    "final_state": {
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "x": -166.20871529110624,
+      "y": 71.0,
+      "z": 190.08232402957384,
+      "yaw": 25.0,
+      "pitch": -3.75,
+      "log": 0.0,
+      "dirt": 0.0,
+      "cobblestone": 0.0,
+      "sky": 0.0,
+      "dy": -1.0
+    },
+    "decisions": 104,
+    "action_ticks": {
+      "turn_right": 16,
+      "aim_right": 32,
+      "aim_down": 322,
+      "chop": 96,
+      "noop": 24,
+      "aim_left": 16,
+      "tree_step": 8,
+      "turn_left": 8,
+      "aim_up": 328
+    },
+    "action_decisions": {
+      "turn_right": 2,
+      "aim_right": 4,
+      "aim_down": 41,
+      "chop": 2,
+      "noop": 3,
+      "aim_left": 2,
+      "tree_step": 8,
+      "turn_left": 1,
+      "aim_up": 41
+    },
+    "max_consecutive_swing_ticks_without_log": 96,
+    "initial": {
+      "state": {
+        "life": 20.0,
+        "food": 20.0,
+        "air": 300.0,
+        "x": -165.5,
+        "y": 72.0,
+        "z": 188.5,
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "log": 0.0,
+        "dirt": 0.0,
+        "cobblestone": 0.0,
+        "sky": 1.0,
+        "dy": 0.0
+      },
+      "pov_sha256": "89e7b1ab0c269da3997c8bdb414aca4ddb3194aba46a0d668be9ae8a2e4f9939"
+    },
+    "elapsed": 113.24848556518555,
+    "big_yaw": 30.0,
+    "cut_order": [
+      "initial",
+      "below",
+      "above"
+    ],
+    "batch_attempts": [
+      {
+        "confirmed_breaks": 0,
+        "pickup_started": false,
+        "logs_gained": 0,
+        "reason": "block_break_not_confirmed",
+        "breaks": [],
+        "checks": [
+          {
+            "target": "initial",
+            "pitch": 10.0,
+            "phase": "verify_first",
+            "patch_change": 30.759259259259263,
+            "changed_fraction": 0.4166666666666667,
+            "core_change": 47.02083333333333,
+            "core_changed_fraction": 0.5625,
+            "removed": true
+          },
+          {
+            "target": "initial",
+            "pitch": 10.0,
+            "phase": "verify_second",
+            "patch_change": 30.111111111111118,
+            "changed_fraction": 0.4166666666666667,
+            "core_change": 44.89583333333333,
+            "core_changed_fraction": 0.5,
+            "removed": false
+          }
+        ],
+        "pickup_moves": 0
+      }
+    ]
+  },
+  {
+    "seed": 32149,
+    "mode": "argmax",
+    "policy_seed": 0,
+    "budget_ticks": 850,
+    "ticks": 850,
+    "done": false,
+    "success": false,
+    "first_log_tick": null,
+    "third_log_tick": null,
+    "final_state": {
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "x": 227.91862788706396,
+      "y": 62.0,
+      "z": 266.8685957751003,
+      "yaw": 223.75,
+      "pitch": 5.0,
+      "log": 0.0,
+      "dirt": 0.0,
+      "cobblestone": 0.0,
+      "sky": 0.0,
+      "dy": -6.0
+    },
+    "decisions": 107,
+    "action_ticks": {
+      "forward": 104,
+      "aim_left": 8,
+      "aim_down": 8,
+      "turn_right_big": 136,
+      "turn_right": 474,
+      "turn_left_big": 120
+    },
+    "action_decisions": {
+      "forward": 13,
+      "aim_left": 1,
+      "aim_down": 1,
+      "turn_right_big": 17,
+      "turn_right": 60,
+      "turn_left_big": 15
+    },
+    "max_consecutive_swing_ticks_without_log": 0,
+    "initial": {
+      "state": {
+        "life": 20.0,
+        "food": 20.0,
+        "air": 300.0,
+        "x": 226.5,
+        "y": 68.0,
+        "z": 247.5,
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "log": 0.0,
+        "dirt": 0.0,
+        "cobblestone": 0.0,
+        "sky": 1.0,
+        "dy": 0.0
+      },
+      "pov_sha256": "c1af1d0b7a7d5d424665c7693d1d0f01ed5c5001b9f5344981cf0119920f39d5"
+    },
+    "elapsed": 68.98475003242493,
+    "big_yaw": 30.0,
+    "cut_order": [
+      "initial",
+      "below",
+      "above"
+    ],
+    "batch_attempts": []
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "status": "selected_checkpoint_updated_official_evaluation_pending",
+  "policy_sha256": "3861aa6c68abe0752d9ef6b37c2719d518bd7cdd086b1011e2cacc7b1ddb0fd8",
+  "current_selection": "final_bc_wood/manifest.json",
+  "development_evaluation": "final_bc_wood/development_evaluation.json",
+  "historical_result_metadata": {
+    "status": "complete",
+    "policy_sha256": "327ca90c8d606bea79d2117925f04d659d3e1222a5bc7ba1c1026ce1b5784477",
+    "prior_online_decisions": 61777,
+    "prior_online_completed_episodes": 100,
+    "new_online_ppo_or_dagger_updates": 0,
+    "new_teacher_episodes": 12,
+    "training_seeds": [
+      1100,
+      1101,
+      1102,
+      1103,
+      1104,
+      1105,
+      1106,
+      1107,
+      1108,
+      1109,
+      1110,
+      1111
+    ],
+    "development_seeds": [
+      1006,
+      1007,
+      1008,
+      1009,
+      1010,
+      1011
+    ],
+    "formal_seeds": [
+      11,
+      23,
+      47,
+      83,
+      149,
+      211,
+      307,
+      401,
+      503,
+      607
+    ],
+    "formal_action_repeat": 1,
+    "formal_horizon": 24000,
+    "explicit_rule_components": [
+      "canopy/shape/color constraints",
+      "camera aiming and approach",
+      "stage scheduler",
+      "crafting recipes"
+    ],
+    "neural_components": [
+      "wood ActorCritic",
+      "local RGB trunk detector",
+      "pretrained survival ActorCritic"
+    ]
+  },
+  "warning": "Existing policy.json/formal_raw.json/report/slides refer to earlier weights. Do not treat them as results for the current checkpoint."
+}

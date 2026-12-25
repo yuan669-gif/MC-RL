@@ -1,0 +1,120 @@
+[
+  {
+    "seed": 33702,
+    "initial_difference": {},
+    "matching_pixels": false,
+    "before": {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "logs": 0.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 0.93,
+      "turn_decisions": 295,
+      "chop_ticks": 0,
+      "water_ticks": {},
+      "offline_nav_net": -5.84,
+      "confirmed_exits": 0
+    },
+    "after": {
+      "ticks": 756,
+      "first": 561,
+      "third": 756,
+      "logs": 3.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 22.71,
+      "turn_decisions": 27,
+      "chop_ticks": 228,
+      "water_ticks": {
+        "scan_bank": 88,
+        "face_bank": 40,
+        "swim_bank": 192
+      },
+      "offline_nav_net": -0.12,
+      "confirmed_exits": 0
+    }
+  },
+  {
+    "seed": 33705,
+    "initial_difference": {
+      "air": 34.0
+    },
+    "matching_pixels": false,
+    "before": {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "logs": 0.0,
+      "minimum_life": 18.0,
+      "minimum_air": -18.0,
+      "low_air_ticks_estimate": 2000,
+      "max_horizontal_distance": 10.45,
+      "turn_decisions": 147,
+      "chop_ticks": 0,
+      "water_ticks": {},
+      "offline_nav_net": 0,
+      "confirmed_exits": 0
+    },
+    "after": {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "logs": 0.0,
+      "minimum_life": 20.0,
+      "minimum_air": 184.0,
+      "low_air_ticks_estimate": 112,
+      "max_horizontal_distance": 47.73,
+      "turn_decisions": 115,
+      "chop_ticks": 0,
+      "water_ticks": {
+        "surface": 112,
+        "scan_bank": 264,
+        "face_bank": 80,
+        "swim_bank": 912
+      },
+      "offline_nav_net": -1.04,
+      "confirmed_exits": 1
+    }
+  },
+  {
+    "seed": 33706,
+    "initial_difference": {},
+    "matching_pixels": false,
+    "before": {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "logs": 0.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 16.69,
+      "turn_decisions": 99,
+      "chop_ticks": 0,
+      "water_ticks": {},
+      "offline_nav_net": -2.87,
+      "confirmed_exits": 3
+    },
+    "after": {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "logs": 0.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 18.18,
+      "turn_decisions": 164,
+      "chop_ticks": 0,
+      "water_ticks": {
+        "scan_bank": 56
+      },
+      "offline_nav_net": -2.085,
+      "confirmed_exits": 3
+    }
+  }
+]

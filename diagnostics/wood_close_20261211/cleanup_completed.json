@@ -1,0 +1,102 @@
+[
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_approach_20261211\\33401\\frames_partial.npz",
+    "bytes": 618157
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_approach_20261211\\33402\\frames_partial.npz",
+    "bytes": 904179
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_approach_20261211\\33412\\frames_partial.npz",
+    "bytes": 509319
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_approach_20261211\\33422\\frames_partial.npz",
+    "bytes": 669674
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_approach_20261211\\33425\\frames_partial.npz",
+    "bytes": 301256
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_approach_20261211\\33562\\frames_partial.npz",
+    "bytes": 892355
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_approach_20261211\\33563\\frames_partial.npz",
+    "bytes": 653303
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_pairs_20261210\\33560\\frames_partial.npz",
+    "bytes": 2797232
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_pairs_20261210\\33561\\frames_partial.npz",
+    "bytes": 1419743
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_pairs_anchored_20261211\\33401\\frames_partial.npz",
+    "bytes": 567507
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_pairs_anchored_20261211\\33424\\frames_partial.npz",
+    "bytes": 501336
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_pairs_anchored_20261211\\33425\\frames_partial.npz",
+    "bytes": 447922
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_pairs_boundary_20261211\\33402\\frames_partial.npz",
+    "bytes": 432895
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_pairs_boundary_20261211\\33412\\frames_partial.npz",
+    "bytes": 214062
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_pairs_boundary_20261211\\33422\\frames_partial.npz",
+    "bytes": 362455
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\crosshair_alignment_20261210\\rich_sensor_smoke\\33551\\student_partial.npz",
+    "bytes": 9425
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_crosshair_guided_20261210\\33420\\student_partial.npz",
+    "bytes": 293592
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_crosshair_guided_20261210\\33421\\student_partial.npz",
+    "bytes": 79894
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_crosshair_guided_20261210\\33422\\student_partial.npz",
+    "bytes": 344827
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_crosshair_guided_20261210\\33423\\student_partial.npz",
+    "bytes": 156413
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_crosshair_guided_20261210\\33424\\student_partial.npz",
+    "bytes": 227525
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_crosshair_guided_20261210\\33425\\student_partial.npz",
+    "bytes": 186749
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_crosshair_guided_20261210\\33426\\student_partial.npz",
+    "bytes": 76461
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_crosshair_guided_20261210\\33427\\student_partial.npz",
+    "bytes": 1371833
+  },
+  {
+    "path": "D:\\2027-1\\AI\\Assignment2\\diagnostics\\wood_guided_mock_20261210\\33420\\student_partial.npz",
+    "bytes": 1287
+  }
+]

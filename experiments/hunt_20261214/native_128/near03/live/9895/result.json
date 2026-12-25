@@ -1,0 +1,27 @@
+{
+  "seed": 9895,
+  "kind": "Pig",
+  "ticks": 480,
+  "meat": {},
+  "actions": {
+    "approach": 45,
+    "aim": 36,
+    "attempt": 3,
+    "observe": 1,
+    "pickup": 1,
+    "drop_search": 3,
+    "drop_wait": 1,
+    "level": 10,
+    "survey": 10,
+    "reacquire": 10
+  },
+  "feedback": {
+    "no_flash": 1,
+    "flash": 2
+  },
+  "attempts": [
+    52,
+    88,
+    368
+  ]
+}

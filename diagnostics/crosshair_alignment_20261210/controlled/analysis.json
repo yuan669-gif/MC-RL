@@ -1,0 +1,748 @@
+{
+  "reference_rgb": {
+    "redstone_block": [
+      118.75,
+      17.5,
+      5.5
+    ],
+    "gold_block": [
+      204.5,
+      199.5,
+      61.5
+    ],
+    "log": [
+      90.0,
+      71.5,
+      42.75
+    ],
+    "lapis_block": [
+      30.25,
+      53.25,
+      113.25
+    ],
+    "emerald_block": [
+      69.25,
+      178.25,
+      98.75
+    ],
+    "stone": [
+      122.5,
+      122.5,
+      122.5
+    ]
+  },
+  "static_holds": [
+    {
+      "tick": 24,
+      "phase": "initial",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        90.0,
+        71.5,
+        42.75
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.5
+      ]
+    },
+    {
+      "tick": 37,
+      "phase": "column_-2",
+      "ray": "redstone_block",
+      "pixel_class": "redstone_block",
+      "center_rgb": [
+        118.75,
+        17.5,
+        5.5
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        0.0,
+        4.030932426452637
+      ]
+    },
+    {
+      "tick": 50,
+      "phase": "column_-1",
+      "ray": "gold_block",
+      "pixel_class": "gold_block",
+      "center_rgb": [
+        204.5,
+        199.5,
+        61.5
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        0.0,
+        3.6399781703948975
+      ]
+    },
+    {
+      "tick": 63,
+      "phase": "column_0",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        90.0,
+        71.5,
+        42.75
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.5
+      ]
+    },
+    {
+      "tick": 76,
+      "phase": "column_1",
+      "ray": "lapis_block",
+      "pixel_class": "lapis_block",
+      "center_rgb": [
+        30.25,
+        53.25,
+        113.25
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        0.0,
+        3.640077829360962
+      ]
+    },
+    {
+      "tick": 89,
+      "phase": "column_2",
+      "ray": "emerald_block",
+      "pixel_class": "emerald_block",
+      "center_rgb": [
+        69.25,
+        178.25,
+        98.75
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        0.0,
+        4.031153202056885
+      ]
+    },
+    {
+      "tick": 102,
+      "phase": "column_0",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        90.0,
+        71.5,
+        42.75
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.5
+      ]
+    },
+    {
+      "tick": 111,
+      "phase": "yaw5_hold_0",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        84.5,
+        67.0,
+        40.75
+      ],
+      "distance_to_reference": 7.3824115301167,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.5133628845214844
+      ]
+    },
+    {
+      "tick": 120,
+      "phase": "yaw5_hold_1",
+      "ray": "gold_block",
+      "pixel_class": "stone",
+      "center_rgb": [
+        140.0,
+        129.0,
+        52.25
+      ],
+      "distance_to_reference": 72.68811801113027,
+      "legacy_ray_array": [
+        1.0,
+        0.0,
+        3.553966522216797
+      ]
+    },
+    {
+      "tick": 129,
+      "phase": "yaw5_hold_2",
+      "ray": "gold_block",
+      "pixel_class": "gold_block",
+      "center_rgb": [
+        204.5,
+        199.75,
+        61.75
+      ],
+      "distance_to_reference": 0.3535533905932738,
+      "legacy_ray_array": [
+        1.0,
+        0.0,
+        3.6234045028686523
+      ]
+    },
+    {
+      "tick": 138,
+      "phase": "yaw5_hold_3",
+      "ray": "gold_block",
+      "pixel_class": "gold_block",
+      "center_rgb": [
+        202.25,
+        195.0,
+        60.25
+      ],
+      "distance_to_reference": 5.18411033833193,
+      "legacy_ray_array": [
+        1.0,
+        0.0,
+        3.7245066165924072
+      ]
+    },
+    {
+      "tick": 147,
+      "phase": "yaw5_hold_4",
+      "ray": "redstone_block",
+      "pixel_class": "log",
+      "center_rgb": [
+        156.25,
+        102.5,
+        30.0
+      ],
+      "distance_to_reference": 74.24705381360259,
+      "legacy_ray_array": [
+        1.0,
+        0.0,
+        3.8618035316467285
+      ]
+    },
+    {
+      "tick": 156,
+      "phase": "yaw5_hold_5",
+      "ray": "redstone_block",
+      "pixel_class": "redstone_block",
+      "center_rgb": [
+        128.0,
+        20.0,
+        6.0
+      ],
+      "distance_to_reference": 9.594920531197744,
+      "legacy_ray_array": [
+        1.0,
+        0.0,
+        4.041377544403076
+      ]
+    },
+    {
+      "tick": 169,
+      "phase": "return_zero",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        90.0,
+        71.5,
+        42.75
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.5
+      ]
+    },
+    {
+      "tick": 189,
+      "phase": "yaw5_over8_settle",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        84.5,
+        67.0,
+        40.75
+      ],
+      "distance_to_reference": 7.3824115301167,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.5133628845214844
+      ]
+    },
+    {
+      "tick": 202,
+      "phase": "zero_after_slow",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        90.0,
+        71.5,
+        42.75
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.5
+      ]
+    },
+    {
+      "tick": 215,
+      "phase": "pitch_-15",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        88.0,
+        69.75,
+        42.0
+      ],
+      "distance_to_reference": 2.7613402542968153,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.6234045028686523
+      ]
+    },
+    {
+      "tick": 228,
+      "phase": "pitch_15",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        78.5,
+        62.25,
+        37.75
+      ],
+      "distance_to_reference": 15.582442042247422,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.623410701751709
+      ]
+    },
+    {
+      "tick": 241,
+      "phase": "pitch_30",
+      "ray": "stone",
+      "pixel_class": "stone",
+      "center_rgb": [
+        107.75,
+        107.75,
+        107.75
+      ],
+      "distance_to_reference": 25.54774941164094,
+      "legacy_ray_array": [
+        1.0,
+        5.0,
+        3.2400448322296143
+      ]
+    },
+    {
+      "tick": 254,
+      "phase": "pitch_45",
+      "ray": "stone",
+      "pixel_class": "stone",
+      "center_rgb": [
+        122.5,
+        122.5,
+        122.5
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        5.0,
+        2.2910258769989014
+      ]
+    },
+    {
+      "tick": 267,
+      "phase": "pitch_0",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        90.0,
+        71.5,
+        42.75
+      ],
+      "distance_to_reference": 0.0,
+      "legacy_ray_array": [
+        1.0,
+        2.0,
+        3.5
+      ]
+    },
+    {
+      "tick": 307,
+      "phase": "out_of_range",
+      "ray": "log",
+      "pixel_class": "log",
+      "center_rgb": [
+        86.25,
+        68.25,
+        41.75
+      ],
+      "distance_to_reference": 5.062114182829147,
+      "legacy_ray_array": [
+        0.0,
+        0.0,
+        0.0
+      ]
+    }
+  ],
+  "lag_diagnostic": [
+    {
+      "rgb_offset_ticks": -3,
+      "samples": 287,
+      "matches": 254
+    },
+    {
+      "rgb_offset_ticks": -2,
+      "samples": 288,
+      "matches": 266
+    },
+    {
+      "rgb_offset_ticks": -1,
+      "samples": 289,
+      "matches": 278
+    },
+    {
+      "rgb_offset_ticks": 0,
+      "samples": 290,
+      "matches": 290
+    },
+    {
+      "rgb_offset_ticks": 1,
+      "samples": 289,
+      "matches": 280
+    },
+    {
+      "rgb_offset_ticks": 2,
+      "samples": 288,
+      "matches": 270
+    },
+    {
+      "rgb_offset_ticks": 3,
+      "samples": 287,
+      "matches": 260
+    }
+  ],
+  "turn_steps": [
+    {
+      "tick": 25,
+      "phase": "column_-2_turn",
+      "yaw": 29.74488,
+      "pitch": 0.0,
+      "ray": "redstone_block",
+      "pixel_class": "redstone_block",
+      "rgb_error": 0.0,
+      "next_ray": "redstone_block",
+      "next_pixel_class": "redstone_block"
+    },
+    {
+      "tick": 38,
+      "phase": "column_-1_turn",
+      "yaw": 15.945396,
+      "pitch": 0.0,
+      "ray": "gold_block",
+      "pixel_class": "gold_block",
+      "rgb_error": 0.0,
+      "next_ray": "gold_block",
+      "next_pixel_class": "gold_block"
+    },
+    {
+      "tick": 51,
+      "phase": "column_0_turn",
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 0.0,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 64,
+      "phase": "column_1_turn",
+      "yaw": -15.945395,
+      "pitch": 0.0,
+      "ray": "lapis_block",
+      "pixel_class": "lapis_block",
+      "rgb_error": 0.0,
+      "next_ray": "lapis_block",
+      "next_pixel_class": "lapis_block"
+    },
+    {
+      "tick": 77,
+      "phase": "column_2_turn",
+      "yaw": -29.74488,
+      "pitch": 0.0,
+      "ray": "emerald_block",
+      "pixel_class": "emerald_block",
+      "rgb_error": 0.0,
+      "next_ray": "emerald_block",
+      "next_pixel_class": "emerald_block"
+    },
+    {
+      "tick": 90,
+      "phase": "column_0_turn",
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 0.0,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 103,
+      "phase": "yaw5_step_0",
+      "yaw": 5.0,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 7.3824115301167,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 112,
+      "phase": "yaw5_step_1",
+      "yaw": 10.0,
+      "pitch": 0.0,
+      "ray": "gold_block",
+      "pixel_class": "stone",
+      "rgb_error": 72.68811801113027,
+      "next_ray": "gold_block",
+      "next_pixel_class": "stone"
+    },
+    {
+      "tick": 121,
+      "phase": "yaw5_step_2",
+      "yaw": 15.0,
+      "pitch": 0.0,
+      "ray": "gold_block",
+      "pixel_class": "gold_block",
+      "rgb_error": 0.3535533905932738,
+      "next_ray": "gold_block",
+      "next_pixel_class": "gold_block"
+    },
+    {
+      "tick": 130,
+      "phase": "yaw5_step_3",
+      "yaw": 20.0,
+      "pitch": 0.0,
+      "ray": "gold_block",
+      "pixel_class": "gold_block",
+      "rgb_error": 5.18411033833193,
+      "next_ray": "gold_block",
+      "next_pixel_class": "gold_block"
+    },
+    {
+      "tick": 139,
+      "phase": "yaw5_step_4",
+      "yaw": 25.0,
+      "pitch": 0.0,
+      "ray": "redstone_block",
+      "pixel_class": "log",
+      "rgb_error": 74.24705381360259,
+      "next_ray": "redstone_block",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 148,
+      "phase": "yaw5_step_5",
+      "yaw": 30.0,
+      "pitch": 0.0,
+      "ray": "redstone_block",
+      "pixel_class": "redstone_block",
+      "rgb_error": 9.594920531197744,
+      "next_ray": "redstone_block",
+      "next_pixel_class": "redstone_block"
+    },
+    {
+      "tick": 157,
+      "phase": "return_zero_turn",
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 0.0,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 170,
+      "phase": "yaw5_over8",
+      "yaw": 0.625,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 1.224744871391589,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 171,
+      "phase": "yaw5_over8",
+      "yaw": 1.25,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 1.224744871391589,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 172,
+      "phase": "yaw5_over8",
+      "yaw": 1.875,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 1.224744871391589,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 173,
+      "phase": "yaw5_over8",
+      "yaw": 2.5,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 7.533259586659682,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 174,
+      "phase": "yaw5_over8",
+      "yaw": 3.125,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 7.685213074469699,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 175,
+      "phase": "yaw5_over8",
+      "yaw": 3.75,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 7.685213074469699,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 176,
+      "phase": "yaw5_over8",
+      "yaw": 4.375,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 7.3824115301167,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 177,
+      "phase": "yaw5_over8",
+      "yaw": 5.0,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 7.3824115301167,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 190,
+      "phase": "zero_after_slow_turn",
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 0.0,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 203,
+      "phase": "pitch_-15_turn",
+      "yaw": 0.0,
+      "pitch": -15.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 2.7613402542968153,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 216,
+      "phase": "pitch_15_turn",
+      "yaw": 0.0,
+      "pitch": 15.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 15.582442042247422,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    },
+    {
+      "tick": 229,
+      "phase": "pitch_30_turn",
+      "yaw": 0.0,
+      "pitch": 30.0,
+      "ray": "stone",
+      "pixel_class": "stone",
+      "rgb_error": 25.54774941164094,
+      "next_ray": "stone",
+      "next_pixel_class": "stone"
+    },
+    {
+      "tick": 242,
+      "phase": "pitch_45_turn",
+      "yaw": 0.0,
+      "pitch": 45.0,
+      "ray": "stone",
+      "pixel_class": "stone",
+      "rgb_error": 0.0,
+      "next_ray": "stone",
+      "next_pixel_class": "stone"
+    },
+    {
+      "tick": 255,
+      "phase": "pitch_0_turn",
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "ray": "log",
+      "pixel_class": "log",
+      "rgb_error": 0.0,
+      "next_ray": "log",
+      "next_pixel_class": "log"
+    }
+  ],
+  "caveat": "Simple color prototypes are diagnostic for the known wall only. Boundary pixels can blend; this is not a universal segmentation metric.",
+  "legacy_field_note": "The initial controlled records legacy_ray field was invalid because extract requires priv_grid and this scene intentionally only has priv_ray. Here legacy_ray_array is correctly re-evaluated directly from each saved raw JSON using the original handler; full_ray/RGB/pose were unaffected."
+}

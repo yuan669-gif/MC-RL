@@ -1,0 +1,12 @@
+{
+  "spawn_from": "diagnostics/wood_batch_three_20261211_natural_r2/argmax_32211/initial.json",
+  "placement": {
+    "x": -167.5,
+    "y": 71.0,
+    "z": 188.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "checkpoint": "experiments/wood_scene_bc_20261211/plain_bc/best.pt",
+  "training": false
+}

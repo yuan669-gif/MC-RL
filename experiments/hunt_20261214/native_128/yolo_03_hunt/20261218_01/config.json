@@ -1,0 +1,28 @@
+{
+  "weight": {
+    "path": "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_02/B/B_final.pt",
+    "sha256": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830"
+  },
+  "epochs": 12,
+  "steps": 120,
+  "batch": 16,
+  "lr": 0.0003,
+  "weight_decay": 0.0005,
+  "optimizer": "AdamW",
+  "scheduler": "OneCycle",
+  "pct_start": 0.08,
+  "grad_clip": 10.0,
+  "threads": 2,
+  "seed": 20261218,
+  "aux_lambda": 0.5,
+  "classes": [
+    "cow",
+    "pig",
+    "sheep",
+    "chicken",
+    "wolf",
+    "other"
+  ],
+  "model": "TinyYolo02Aux",
+  "test_loaded": false
+}

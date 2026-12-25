@@ -1,0 +1,488 @@
+{
+  "primary_split": {
+    "train": {
+      "public_scenes": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "yolo01_maps": [
+        9010,
+        9011,
+        9012,
+        9210,
+        9211,
+        9212
+      ],
+      "new_maps": [
+        9410,
+        9411
+      ],
+      "new_bg_maps": [
+        9420
+      ]
+    },
+    "cal": {
+      "public_scene": 8,
+      "yolo01_maps": [],
+      "new_maps": [
+        9412,
+        9413
+      ],
+      "new_bg_maps": [
+        9421,
+        9422
+      ]
+    },
+    "test": {
+      "public_scenes": [
+        7,
+        9
+      ],
+      "yolo01_maps": [],
+      "new_maps": [
+        9414,
+        9415
+      ],
+      "new_bg_maps": [
+        9423,
+        9424
+      ]
+    }
+  },
+  "data_dir": {
+    "public": "public6_fixed",
+    "local_animals": "local_yolo02_fixed",
+    "local_background": "local_yolo02_bg",
+    "raw_public": "public6",
+    "raw_local": "local_yolo02"
+  },
+  "legacy_diagnostic": {
+    "yolo01_maps": [
+      9020,
+      9030,
+      9031,
+      9220,
+      9230,
+      9231
+    ],
+    "note": "not used for YOLO02 calibration/test"
+  },
+  "public_scene_split": {
+    "0": "train",
+    "1": "train",
+    "2": "train",
+    "3": "train",
+    "4": "train",
+    "5": "train",
+    "6": "train",
+    "7": "test",
+    "8": "cal",
+    "9": "test"
+  },
+  "headings": [
+    "split",
+    "source",
+    "group_key",
+    "unit",
+    "n",
+    "n_backgrounds",
+    "class_counts",
+    "map_or_source",
+    "groups",
+    "notes"
+  ],
+  "rows": [
+    {
+      "split": "train",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:0",
+      "unit": "sprites",
+      "n": 328,
+      "n_backgrounds": 101,
+      "class_counts": "{\"cow\": 16, \"pig\": 13, \"sheep\": 17, \"chicken\": 7, \"wolf\": 8, \"other\": 267}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "train",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:1",
+      "unit": "sprites",
+      "n": 329,
+      "n_backgrounds": 102,
+      "class_counts": "{\"cow\": 11, \"pig\": 12, \"sheep\": 15, \"chicken\": 7, \"wolf\": 5, \"other\": 279}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "train",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:2",
+      "unit": "sprites",
+      "n": 294,
+      "n_backgrounds": 102,
+      "class_counts": "{\"cow\": 9, \"pig\": 16, \"sheep\": 22, \"chicken\": 11, \"wolf\": 1, \"other\": 235}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "train",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:3",
+      "unit": "sprites",
+      "n": 342,
+      "n_backgrounds": 102,
+      "class_counts": "{\"cow\": 14, \"pig\": 17, \"sheep\": 16, \"chicken\": 12, \"wolf\": 2, \"other\": 281}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "train",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:4",
+      "unit": "sprites",
+      "n": 364,
+      "n_backgrounds": 102,
+      "class_counts": "{\"cow\": 16, \"pig\": 14, \"sheep\": 17, \"chicken\": 12, \"wolf\": 3, \"other\": 302}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "train",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:5",
+      "unit": "sprites",
+      "n": 299,
+      "n_backgrounds": 101,
+      "class_counts": "{\"cow\": 10, \"pig\": 10, \"sheep\": 17, \"chicken\": 10, \"wolf\": 2, \"other\": 250}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "train",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:6",
+      "unit": "sprites",
+      "n": 354,
+      "n_backgrounds": 101,
+      "class_counts": "{\"cow\": 16, \"pig\": 15, \"sheep\": 20, \"chicken\": 15, \"wolf\": 3, \"other\": 285}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "test",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:7",
+      "unit": "sprites",
+      "n": 345,
+      "n_backgrounds": 101,
+      "class_counts": "{\"cow\": 12, \"pig\": 24, \"sheep\": 23, \"chicken\": 9, \"wolf\": 5, \"other\": 272}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "cal",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:8",
+      "unit": "sprites",
+      "n": 366,
+      "n_backgrounds": 101,
+      "class_counts": "{\"cow\": 15, \"pig\": 13, \"sheep\": 18, \"chicken\": 14, \"wolf\": 5, \"other\": 301}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "test",
+      "source": "public_minecraft_mobs_fixed",
+      "group_key": "public:scene:9",
+      "unit": "sprites",
+      "n": 320,
+      "n_backgrounds": 101,
+      "class_counts": "{\"cow\": 8, \"pig\": 7, \"sheep\": 18, \"chicken\": 6, \"wolf\": 6, \"other\": 275}",
+      "map_or_source": "scene",
+      "notes": "public scene; mooshroom->cow, rabbit removed"
+    },
+    {
+      "split": "train",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9010",
+      "unit": "frames",
+      "n": 272,
+      "n_backgrounds": 80,
+      "class_counts": "{\"cow\": 18, \"pig\": 18, \"sheep\": 156, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "existing YOLO01 controlled training map",
+      "groups": "{\"wall\": 44, \"open\": 36, \"near\": 47, \"far\": 27, \"red_phase\": 32, \"moving\": 86}"
+    },
+    {
+      "split": "train",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9011",
+      "unit": "frames",
+      "n": 260,
+      "n_backgrounds": 80,
+      "class_counts": "{\"cow\": 18, \"pig\": 18, \"sheep\": 144, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "existing YOLO01 controlled training map",
+      "groups": "{\"wall\": 44, \"open\": 36, \"near\": 47, \"far\": 27, \"red_phase\": 32, \"moving\": 74}"
+    },
+    {
+      "split": "train",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9012",
+      "unit": "frames",
+      "n": 269,
+      "n_backgrounds": 80,
+      "class_counts": "{\"cow\": 18, \"pig\": 18, \"sheep\": 153, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "existing YOLO01 controlled training map",
+      "groups": "{\"wall\": 44, \"open\": 36, \"near\": 47, \"far\": 27, \"red_phase\": 32, \"moving\": 83}"
+    },
+    {
+      "split": "train",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9210",
+      "unit": "frames",
+      "n": 176,
+      "n_backgrounds": 176,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "existing YOLO01 controlled training map",
+      "groups": "{\"drop\": 40, \"level\": 40, \"flower\": 24, \"birch\": 24, \"stone\": 24, \"hill\": 24}"
+    },
+    {
+      "split": "train",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9211",
+      "unit": "frames",
+      "n": 176,
+      "n_backgrounds": 176,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "existing YOLO01 controlled training map",
+      "groups": "{\"drop\": 40, \"level\": 40, \"flower\": 24, \"birch\": 24, \"stone\": 24, \"hill\": 24}"
+    },
+    {
+      "split": "train",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9212",
+      "unit": "frames",
+      "n": 176,
+      "n_backgrounds": 176,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "existing YOLO01 controlled training map",
+      "groups": "{\"drop\": 40, \"level\": 40, \"flower\": 24, \"birch\": 24, \"stone\": 24, \"hill\": 24}"
+    },
+    {
+      "split": "legacy",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9020",
+      "unit": "frames",
+      "n": 265,
+      "n_backgrounds": "",
+      "class_counts": "{\"cow\": 18, \"pig\": 17, \"sheep\": 150, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "YOLO01 legacy holdout; not used for YOLO02 selection"
+    },
+    {
+      "split": "legacy",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9030",
+      "unit": "frames",
+      "n": 251,
+      "n_backgrounds": "",
+      "class_counts": "{\"cow\": 18, \"pig\": 18, \"sheep\": 135, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "YOLO01 legacy holdout; not used for YOLO02 selection"
+    },
+    {
+      "split": "legacy",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9031",
+      "unit": "frames",
+      "n": 268,
+      "n_backgrounds": "",
+      "class_counts": "{\"cow\": 18, \"pig\": 18, \"sheep\": 152, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "YOLO01 legacy holdout; not used for YOLO02 selection"
+    },
+    {
+      "split": "legacy",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9220",
+      "unit": "frames",
+      "n": 176,
+      "n_backgrounds": 176,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "YOLO01 legacy holdout; not used for YOLO02 selection"
+    },
+    {
+      "split": "legacy",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9230",
+      "unit": "frames",
+      "n": 176,
+      "n_backgrounds": 176,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "YOLO01 legacy holdout; not used for YOLO02 selection"
+    },
+    {
+      "split": "legacy",
+      "source": "yolo01_local_controlled",
+      "group_key": "yolo01:map:9231",
+      "unit": "frames",
+      "n": 176,
+      "n_backgrounds": 176,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "YOLO01 legacy holdout; not used for YOLO02 selection"
+    },
+    {
+      "split": "train",
+      "source": "yolo02_local_controlled_fixed",
+      "group_key": "new:map:9410",
+      "unit": "frames",
+      "n": 304,
+      "n_backgrounds": 0,
+      "class_counts": "{\"cow\": 64, \"pig\": 51, \"sheep\": 84, \"chicken\": 36, \"wolf\": 65, \"other\": 14}",
+      "map_or_source": "map",
+      "notes": "fixed boxes; rabbit excluded; moving dedup by sequence",
+      "groups": "{\"normal_near\": 20, \"normal_far\": 20, \"close\": 20, \"hit\": 90, \"black_sheep\": 4, \"black_sheep_hit\": 12, \"group_wolf\": 6, \"other\": 14, \"moving\": 118}"
+    },
+    {
+      "split": "train",
+      "source": "yolo02_local_controlled_fixed",
+      "group_key": "new:map:9411",
+      "unit": "frames",
+      "n": 314,
+      "n_backgrounds": 0,
+      "class_counts": "{\"cow\": 64, \"pig\": 39, \"sheep\": 101, \"chicken\": 39, \"wolf\": 67, \"other\": 14}",
+      "map_or_source": "map",
+      "notes": "fixed boxes; rabbit excluded; moving dedup by sequence",
+      "groups": "{\"normal_near\": 20, \"normal_far\": 20, \"close\": 20, \"hit\": 90, \"black_sheep\": 4, \"black_sheep_hit\": 12, \"group_wolf\": 6, \"other\": 14, \"moving\": 128}"
+    },
+    {
+      "split": "cal",
+      "source": "yolo02_local_controlled_fixed",
+      "group_key": "new:map:9412",
+      "unit": "frames",
+      "n": 349,
+      "n_backgrounds": 0,
+      "class_counts": "{\"cow\": 64, \"pig\": 63, \"sheep\": 94, \"chicken\": 50, \"wolf\": 74, \"other\": 14}",
+      "map_or_source": "map",
+      "notes": "fixed boxes; rabbit excluded; moving dedup by sequence",
+      "groups": "{\"normal_near\": 20, \"normal_far\": 18, \"close\": 20, \"hit\": 90, \"black_sheep\": 4, \"black_sheep_hit\": 12, \"group_wolf\": 6, \"other\": 14, \"moving\": 165}"
+    },
+    {
+      "split": "cal",
+      "source": "yolo02_local_controlled_fixed",
+      "group_key": "new:map:9413",
+      "unit": "frames",
+      "n": 340,
+      "n_backgrounds": 0,
+      "class_counts": "{\"cow\": 62, \"pig\": 42, \"sheep\": 108, \"chicken\": 51, \"wolf\": 73, \"other\": 14}",
+      "map_or_source": "map",
+      "notes": "fixed boxes; rabbit excluded; moving dedup by sequence",
+      "groups": "{\"normal_near\": 20, \"normal_far\": 20, \"close\": 20, \"hit\": 90, \"black_sheep\": 4, \"black_sheep_hit\": 12, \"group_wolf\": 6, \"other\": 14, \"moving\": 154}"
+    },
+    {
+      "split": "test",
+      "source": "yolo02_local_controlled_fixed",
+      "group_key": "new:map:9414",
+      "unit": "frames",
+      "n": 335,
+      "n_backgrounds": 0,
+      "class_counts": "{\"cow\": 64, \"pig\": 61, \"sheep\": 107, \"chicken\": 40, \"wolf\": 56, \"other\": 14}",
+      "map_or_source": "map",
+      "notes": "fixed boxes; rabbit excluded; moving dedup by sequence",
+      "groups": "{\"normal_near\": 20, \"normal_far\": 20, \"close\": 20, \"hit\": 90, \"black_sheep\": 4, \"black_sheep_hit\": 12, \"group_wolf\": 5, \"other\": 14, \"moving\": 150}"
+    },
+    {
+      "split": "test",
+      "source": "yolo02_local_controlled_fixed",
+      "group_key": "new:map:9415",
+      "unit": "frames",
+      "n": 299,
+      "n_backgrounds": 0,
+      "class_counts": "{\"cow\": 60, \"pig\": 55, \"sheep\": 92, \"chicken\": 38, \"wolf\": 47, \"other\": 14}",
+      "map_or_source": "map",
+      "notes": "fixed boxes; rabbit excluded; moving dedup by sequence",
+      "groups": "{\"normal_near\": 20, \"normal_far\": 20, \"close\": 20, \"hit\": 90, \"black_sheep\": 4, \"black_sheep_hit\": 12, \"group_wolf\": 5, \"other\": 14, \"moving\": 114}"
+    },
+    {
+      "split": "train",
+      "source": "yolo02_local_continuous_hardbg",
+      "group_key": "new:bgmap:9420",
+      "unit": "frames",
+      "n": 360,
+      "n_backgrounds": 360,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "continuous hard background scans; no objects",
+      "groups": "{\"drop\": 60, \"level\": 60, \"flower\": 60, \"birch\": 60, \"stone\": 60, \"hill\": 60}"
+    },
+    {
+      "split": "cal",
+      "source": "yolo02_local_continuous_hardbg",
+      "group_key": "new:bgmap:9421",
+      "unit": "frames",
+      "n": 360,
+      "n_backgrounds": 360,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "continuous hard background scans; no objects",
+      "groups": "{\"drop\": 60, \"level\": 60, \"flower\": 60, \"birch\": 60, \"stone\": 60, \"hill\": 60}"
+    },
+    {
+      "split": "cal",
+      "source": "yolo02_local_continuous_hardbg",
+      "group_key": "new:bgmap:9422",
+      "unit": "frames",
+      "n": 360,
+      "n_backgrounds": 360,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "continuous hard background scans; no objects",
+      "groups": "{\"drop\": 60, \"level\": 60, \"flower\": 60, \"birch\": 60, \"stone\": 60, \"hill\": 60}"
+    },
+    {
+      "split": "test",
+      "source": "yolo02_local_continuous_hardbg",
+      "group_key": "new:bgmap:9423",
+      "unit": "frames",
+      "n": 360,
+      "n_backgrounds": 360,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "continuous hard background scans; no objects",
+      "groups": "{\"drop\": 60, \"level\": 60, \"flower\": 60, \"birch\": 60, \"stone\": 60, \"hill\": 60}"
+    },
+    {
+      "split": "test",
+      "source": "yolo02_local_continuous_hardbg",
+      "group_key": "new:bgmap:9424",
+      "unit": "frames",
+      "n": 360,
+      "n_backgrounds": 360,
+      "class_counts": "{\"cow\": 0, \"pig\": 0, \"sheep\": 0, \"chicken\": 0, \"wolf\": 0, \"other\": 0}",
+      "map_or_source": "map",
+      "notes": "continuous hard background scans; no objects",
+      "groups": "{\"drop\": 60, \"level\": 60, \"flower\": 60, \"birch\": 60, \"stone\": 60, \"hill\": 60}"
+    }
+  ],
+  "fixes": {
+    "boxes": "all stored object_box regenerated from object_mask",
+    "rabbit": "excluded from public and local",
+    "mooshroom": "mapped to cow",
+    "moving": "exact duplicate frames removed per moving sequence"
+  },
+  "note": "Training must use public6_fixed and local_yolo02_fixed. Original public6/local_yolo02 preserved."
+}

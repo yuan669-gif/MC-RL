@@ -1,0 +1,48 @@
+{
+  "spawn": "/mnt/d/2027-1/AI/Assignment2/diagnostics/wood_generalization_20261212",
+  "totals": {
+    "recovered": 1,
+    "stalls": 1,
+    "censored": 0,
+    "confirmed_exits": 0,
+    "automatic": 3,
+    "logs": 3.0,
+    "maps": 1,
+    "first": 1,
+    "third": 1
+  },
+  "cases": [
+    {
+      "ticks": 1821,
+      "first": 1641,
+      "third": 1821,
+      "logs": 3.0,
+      "minimum_life": 20.0,
+      "minimum_air": 137.0,
+      "low_air_ticks_estimate": 112,
+      "max_horizontal_distance": 47.73,
+      "turn_decisions": 46,
+      "chop_ticks": 269,
+      "water_ticks": {
+        "surface": 112,
+        "scan_bank": 264,
+        "face_bank": 80,
+        "swim_bank": 912
+      },
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [
+        1464
+      ],
+      "rejected_blind_chops": 1,
+      "offline_nav_net": 0,
+      "confirmed_exits": 0,
+      "seed": 33705,
+      "recovered": 1,
+      "stalls": 1,
+      "censored": 0,
+      "detours": [],
+      "automatic": 3
+    }
+  ]
+}

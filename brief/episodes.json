@@ -1,0 +1,114 @@
+[
+  {
+    "seed": 1850,
+    "task": "shelter",
+    "begin": 0,
+    "end": 289,
+    "success": true
+  },
+  {
+    "seed": 1122,
+    "task": "explore",
+    "begin": 289,
+    "end": 343,
+    "success": true
+  },
+  {
+    "seed": 1856,
+    "task": "shelter",
+    "begin": 343,
+    "end": 632,
+    "success": true
+  },
+  {
+    "seed": 1370,
+    "task": "explore",
+    "begin": 632,
+    "end": 655,
+    "success": true
+  },
+  {
+    "seed": 1148,
+    "task": "survive_day",
+    "begin": 655,
+    "end": 1958,
+    "success": false
+  },
+  {
+    "seed": 1204,
+    "task": "wood",
+    "begin": 1958,
+    "end": 2005,
+    "success": true
+  },
+  {
+    "seed": 1260,
+    "task": "shelter",
+    "begin": 2005,
+    "end": 2289,
+    "success": true
+  },
+  {
+    "seed": 1063,
+    "task": "hunt",
+    "begin": 2289,
+    "end": 2555,
+    "success": false
+  },
+  {
+    "seed": 1704,
+    "task": "survive_day",
+    "begin": 2555,
+    "end": 3695,
+    "success": false
+  },
+  {
+    "seed": 1980,
+    "task": "hunt",
+    "begin": 3695,
+    "end": 3865,
+    "success": true
+  },
+  {
+    "seed": 1458,
+    "task": "tools",
+    "begin": 3865,
+    "end": 3926,
+    "success": true
+  },
+  {
+    "seed": 1649,
+    "task": "wood",
+    "begin": 3926,
+    "end": 4170,
+    "success": false
+  },
+  {
+    "seed": 1299,
+    "task": "shelter",
+    "begin": 4170,
+    "end": 4290,
+    "success": false
+  },
+  {
+    "seed": 1259,
+    "task": "survive_day",
+    "begin": 4290,
+    "end": 7106,
+    "success": true
+  },
+  {
+    "seed": 1894,
+    "task": "survive_day",
+    "begin": 7106,
+    "end": 9353,
+    "success": false
+  },
+  {
+    "seed": 1457,
+    "task": "craft",
+    "begin": 9353,
+    "end": 9420,
+    "success": true
+  }
+]

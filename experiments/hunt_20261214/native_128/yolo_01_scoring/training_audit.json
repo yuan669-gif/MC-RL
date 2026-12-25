@@ -1,0 +1,142 @@
+{
+  "config": {
+    "epochs": 24,
+    "steps": 80,
+    "batch": 16,
+    "parameters": 237748,
+    "fit": [
+      9010,
+      9011,
+      9012,
+      9210,
+      9211,
+      9212
+    ],
+    "seed": 237
+  },
+  "raw_counts": {
+    "cow/far": 27,
+    "cow/near": 27,
+    "pig/far": 27,
+    "pig/near": 27,
+    "sheep/far": 27,
+    "sheep/moving": 243,
+    "sheep/near": 87,
+    "sheep/red_phase": 96
+  },
+  "local_sprite_counts": {
+    "cow/far": 27,
+    "cow/near": 27,
+    "pig/far": 27,
+    "pig/near": 27,
+    "sheep/far": 27,
+    "sheep/moving": 243,
+    "sheep/near": 87,
+    "sheep/red_phase": 96
+  },
+  "public_sprite_counts": {
+    "sheep": 175,
+    "cow": 110,
+    "pig": 132
+  },
+  "extra_sprite_counts": {
+    "other": 156,
+    "wolf": 45
+  },
+  "sprites": {
+    "cow": 164,
+    "pig": 186,
+    "sheep": 628,
+    "wolf": 45,
+    "other": 156
+  },
+  "backgrounds": {
+    "wall": 132,
+    "open": 108,
+    "drop": 120,
+    "level": 120,
+    "flower": 72,
+    "birch": 72,
+    "stone": 72,
+    "hill": 72
+  },
+  "backgrounds_total": 1207,
+  "exposure": {
+    "raw_red": 96,
+    "raw_sheep": 453,
+    "red_sprite_share_of_sheep": 0.15286624203821655,
+    "p_raw_branch_is_red_sheep": 0.021192052980132447,
+    "p_composite_has_red_sheep": 0.04715228488510659,
+    "p_sample_has_red_sheep": 0.05419865239970706,
+    "expected_red_objects_per_sample": 0.05483485552790314,
+    "expected_sheep_objects_per_sample": 0.32008,
+    "red_share_of_sheep_object_exposures": 0.17131609450107205,
+    "training_samples": 30720,
+    "expected_red_sheep_object_exposures": 1684.5267618171845,
+    "expected_samples_with_red_sheep": 1664.9826017190007,
+    "note": "exact expectation from yolo_data.SceneSampler probabilities; counts include raw-direct and composite sprites"
+  },
+  "fit_metrics": [
+    {
+      "group": "cow",
+      "n": 54,
+      "s1_presence": 52,
+      "s1_strict": 52,
+      "s2_presence": 54,
+      "s2_strict": 54
+    },
+    {
+      "group": "pig",
+      "n": 54,
+      "s1_presence": 54,
+      "s1_strict": 54,
+      "s2_presence": 54,
+      "s2_strict": 54
+    },
+    {
+      "group": "normal_sheep",
+      "n": 357,
+      "s1_presence": 319,
+      "s1_strict": 319,
+      "s2_presence": 327,
+      "s2_strict": 323
+    },
+    {
+      "group": "red_sheep",
+      "n": 96,
+      "s1_presence": 57,
+      "s1_strict": 23,
+      "s2_presence": 79,
+      "s2_strict": 30
+    }
+  ],
+  "red_phase_fit": {
+    "n": 96,
+    "unique_pose_sequences": 24,
+    "frames_per_pose": {
+      "4": 24
+    },
+    "mask_area_median": 178.0,
+    "mask_area_q10": 90.5,
+    "mask_area_q90": 300.5,
+    "s2_class_prob_mean": {
+      "cow": 0.005904509897823651,
+      "pig": 0.45949829535988823,
+      "sheep": 0.521579988921682,
+      "wolf": 0.007568458144987744,
+      "other": 0.0054487548536978165
+    },
+    "s2_class_prob_median": {
+      "cow": 0.0009969235979951918,
+      "pig": 0.5062647759914398,
+      "sheep": 0.46206800639629364,
+      "wolf": 0.0024327097926288843,
+      "other": 0.0011373283341526985
+    },
+    "s2_argmax_counts": {
+      "pig": 53,
+      "sheep": 43
+    }
+  },
+  "note": "FIT evaluation is train-set raw-frame fit, not held-out.  The checkpoint is epoch 17; no per-epoch red-phase metric was saved."
+}

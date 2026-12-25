@@ -1,0 +1,2 @@
+# Factorized close-range pilot
+Frozen visual model and original navigation/search. RGB sequence policy inputs only. Privileged teacher labels never enter student inputs. Unknown distance excluded. Separate training, validation and holdout worlds. Validation and holdout must both pass before dynamic candidate/original-controller comparisons. Supplied sword/animal, not full survival. Wood and final submission untouched.

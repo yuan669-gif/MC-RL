@@ -1,0 +1,56 @@
+[
+  {
+    "mode": "FullDay",
+    "night": {
+      "start": 11000,
+      "depth": 3.0,
+      "confirmed": 11095,
+      "stay400": 11494,
+      "longest_stay": 12905,
+      "seal_attempts": 1,
+      "dapg_actions": {
+        "dig_down": 2,
+        "sneak": 2
+      },
+      "rule_actions": {
+        "seal_above": 1
+      }
+    },
+    "times": {
+      "t6000": 11001,
+      "shelter": 11095,
+      "t12000": 12000,
+      "t18000": 18000,
+      "t24000": 23800,
+      "fed": 24000
+    },
+    "end": 24000,
+    "life": 20.0
+  },
+  {
+    "mode": "Rules",
+    "night": {
+      "start": 11000,
+      "depth": 3.0,
+      "confirmed": 11079,
+      "stay400": 11478,
+      "longest_stay": 12921,
+      "seal_attempts": 1,
+      "dapg_actions": {},
+      "rule_actions": {
+        "dig_down": 2,
+        "seal_above": 1
+      }
+    },
+    "times": {
+      "t6000": 11001,
+      "shelter": 11079,
+      "t12000": 12000,
+      "t18000": 18000,
+      "t24000": 23800,
+      "fed": 24000
+    },
+    "end": 24000,
+    "life": 20.0
+  }
+]

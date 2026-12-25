@@ -1,0 +1,1 @@
+User-retained natural_pairs_01 detector frozen. Train RGB-local verifier only; natural hard negatives plus prior-scene replay. Newly collected train/validation/fresh-test worlds. Previous natural test worlds 6840..6843 excluded. Compare fixed .25 retained baseline and validation-calibrated baseline. Static supplied animals only; no hunting integration or automatic promotion.

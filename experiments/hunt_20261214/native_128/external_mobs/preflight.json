@@ -1,0 +1,169 @@
+{
+  "hashes": {
+    "train_01/candidate.pt": "0e6b6e41cfb8fcadbac3d26135dfda63be1a244914e4e1205bc133db3c458c68",
+    "external_mobs/pairs.npz": "3941faab45a8c4fc7dd18335bb5ed24acd8b1cf7bfc258cecebd7b477477ada3",
+    "external_mobs/manifest.json": "6949cbdc371c81ce804a52bd267d5008db2130c83fb86647000451984ec27e1a",
+    "train_01/config.json": "5e2c52a048d0e511b31f0fe4ee2761b9fcd701819dc625dd7026429e9aab5619"
+  },
+  "code": "919661b393488c7539611ede6d889e6d5caf3a911fe14aa79d4eeab06476a0da",
+  "train": [
+    9010,
+    9011,
+    9012
+  ],
+  "calibration": [
+    9020
+  ],
+  "test": [
+    9030,
+    9031
+  ],
+  "replay": [
+    8910,
+    8911
+  ],
+  "seed": 121509,
+  "arms": [
+    "local_only",
+    "public_then_local"
+  ],
+  "warm": 3,
+  "tune": 7,
+  "steps": 80,
+  "patches": {
+    "local": {
+      "wall": 485,
+      "random": 480,
+      "open": 431,
+      "near_cow": 219,
+      "near_pig": 165,
+      "near_sheep": 562,
+      "far_cow": 110,
+      "far_pig": 109,
+      "far_sheep": 108,
+      "red_phase": 590,
+      "moving": 1198
+    },
+    "public": {
+      "cow": 220,
+      "pig": 268,
+      "sheep": 350,
+      "paired": 838,
+      "hard": 1262
+    }
+  },
+  "baseline_calibration": {
+    "empty": {
+      "n": 80,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 2,
+      "high_wrong": 0
+    },
+    "cow": {
+      "n": 18,
+      "localized": 17,
+      "typed": 17,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "pig": {
+      "n": 17,
+      "localized": 17,
+      "typed": 17,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "sheep": {
+      "n": 150,
+      "localized": 125,
+      "typed": 118,
+      "wrong": 6,
+      "high_wrong": 1
+    },
+    "wall": {
+      "n": 44,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "open": {
+      "n": 36,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "near": {
+      "n": 47,
+      "localized": 46,
+      "typed": 46,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "far": {
+      "n": 26,
+      "localized": 24,
+      "typed": 23,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "moving": {
+      "n": 80,
+      "localized": 59,
+      "typed": 58,
+      "wrong": 5,
+      "high_wrong": 1
+    },
+    "red_phase": {
+      "n": 32,
+      "localized": 30,
+      "typed": 25,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "near_cow": {
+      "n": 9,
+      "localized": 9,
+      "typed": 9,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "near_pig": {
+      "n": 9,
+      "localized": 9,
+      "typed": 9,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "near_sheep": {
+      "n": 29,
+      "localized": 28,
+      "typed": 28,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "far_cow": {
+      "n": 9,
+      "localized": 8,
+      "typed": 8,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "far_pig": {
+      "n": 8,
+      "localized": 8,
+      "typed": 8,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "far_sheep": {
+      "n": 9,
+      "localized": 8,
+      "typed": 7,
+      "wrong": 0,
+      "high_wrong": 0
+    }
+  }
+}

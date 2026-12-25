@@ -1,0 +1,86 @@
+[
+  {
+    "seed": 1200,
+    "decisions": 740,
+    "meat": 0.0,
+    "ticks": 6000,
+    "complete_episode": true
+  },
+  {
+    "seed": 1201,
+    "decisions": 306,
+    "meat": 4.0,
+    "ticks": 2992,
+    "complete_episode": true
+  },
+  {
+    "seed": 1202,
+    "decisions": 750,
+    "meat": 0.0,
+    "ticks": 6000,
+    "complete_episode": true
+  },
+  {
+    "seed": 1203,
+    "decisions": 527,
+    "meat": 4.0,
+    "ticks": 4712,
+    "complete_episode": true
+  },
+  {
+    "seed": 1204,
+    "decisions": 452,
+    "meat": 0.0,
+    "ticks": 5020,
+    "complete_episode": true
+  },
+  {
+    "seed": 1205,
+    "decisions": 469,
+    "meat": 0.0,
+    "ticks": 6032,
+    "complete_episode": true
+  },
+  {
+    "seed": 1206,
+    "decisions": 609,
+    "meat": 0.0,
+    "ticks": 6000,
+    "complete_episode": true
+  },
+  {
+    "seed": 1207,
+    "decisions": 529,
+    "meat": 0.0,
+    "ticks": 6000,
+    "complete_episode": true
+  },
+  {
+    "seed": 1208,
+    "decisions": 520,
+    "meat": 0.0,
+    "ticks": 6040,
+    "complete_episode": true
+  },
+  {
+    "seed": 1209,
+    "decisions": 106,
+    "meat": 3.0,
+    "ticks": 1296,
+    "complete_episode": true
+  },
+  {
+    "seed": 1210,
+    "decisions": 402,
+    "meat": 0.0,
+    "ticks": 6000,
+    "complete_episode": true
+  },
+  {
+    "seed": 1211,
+    "decisions": 705,
+    "meat": 0.0,
+    "ticks": 6000,
+    "complete_episode": true
+  }
+]

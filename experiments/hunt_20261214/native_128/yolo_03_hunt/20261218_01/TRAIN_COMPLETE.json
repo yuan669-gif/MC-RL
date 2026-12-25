@@ -1,0 +1,26 @@
+{
+  "complete": true,
+  "best_epoch": 2,
+  "selected": {
+    "threshold": 0.52,
+    "wolf_fp": 0,
+    "bg_fp": 2,
+    "bg_rate": 0.001885014137606032,
+    "prey_tp": 500,
+    "prey_n": 724,
+    "prey_recall": 0.6906077348066298,
+    "other_fp": 39,
+    "other_n": 347,
+    "wolf_n": 164,
+    "bg_n": 1061,
+    "feasible": true,
+    "epoch": 2,
+    "train_seconds": 11.716198009999971
+  },
+  "epochs": 12,
+  "steps": 120,
+  "batch": 16,
+  "images": 23040,
+  "best_sha256": "86559dcee1e6e838b5397b857294a72756d6c0e1a9f029f44d1ae8ebd1b6fc84",
+  "last_sha256": "fc6af2de6fd90927752e2dfce2fdf516bce65d39d85e2b5db4b05968b2b88b7d"
+}

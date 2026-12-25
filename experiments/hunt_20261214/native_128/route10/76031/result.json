@@ -1,0 +1,36 @@
+{
+  "seed": 76031,
+  "fixture": [
+    "wooden_pickaxe",
+    "stick"
+  ],
+  "ticks": 1400,
+  "marks": {
+    "cobblestone": 536,
+    "coal": 1388,
+    "torch": 1392,
+    "placed": 1400
+  },
+  "actions": {
+    "pitch30": 17,
+    "pitch5": 6,
+    "chop": 214,
+    "recheck": 1,
+    "yaw30": 5,
+    "walk": 19,
+    "settle": 39,
+    "yaw10": 1,
+    "yaw-15": 1,
+    "pitch-15": 4,
+    "pitch15": 8,
+    "yaw5": 1,
+    "pitch-30": 16,
+    "pitch-20": 3,
+    "pitch10": 5,
+    "pitch-10": 4,
+    "pitch-5": 2,
+    "yaw15": 2,
+    "craft_torch": 1,
+    "place_torch": 1
+  }
+}

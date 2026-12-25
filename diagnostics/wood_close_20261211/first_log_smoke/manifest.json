@@ -1,0 +1,17 @@
+{
+  "seeds": [
+    33402,
+    33425,
+    33562,
+    33563
+  ],
+  "focal": 14.0,
+  "target_stop_distance": 2.5,
+  "verification_distance": 4.0,
+  "blocked_swing_estimated_distance": 3.0,
+  "startup": "Poses from previously audited, centered natural-tree samples. No extra observations.",
+  "checkpoint": "experiments/wood_spatial_boundary_20261211/center32/diagnostic.pt",
+  "checkpoint_sha256": "446e9822b2c2676321aa2f76746aaf804af21def674d7e9bfba1c04243b99b47",
+  "training": false,
+  "validated_from": "diagnostics/wood_close_20261211/motion_revised"
+}

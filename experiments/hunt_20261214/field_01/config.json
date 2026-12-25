@@ -1,0 +1,13 @@
+{
+  "files": {
+    "pursuit.py": "896afde42c73d9e791f1cb99652b610cf601962dc3fd24956281066f126e259c",
+    "terrain.py": "6b87235c7b588bcfbc2688d9a502f62a9808cc9c451e5a7cc832f8b0445a394b",
+    "hunt_probe.py": "702db375825a16fe4d2ce2bc491a8048184ca15915b9c16e0ff4467c5dc4ba65"
+  },
+  "seeds": [
+    8520,
+    8521,
+    8522
+  ],
+  "ticks": 1200
+}

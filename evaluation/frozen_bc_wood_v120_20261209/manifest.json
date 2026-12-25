@@ -1,0 +1,20 @@
+{
+  "checkpoint_sha256": "3861aa6c68abe0752d9ef6b37c2719d518bd7cdd086b1011e2cacc7b1ddb0fd8",
+  "upstream": "/home/nxz/mc_upstream",
+  "submission": "/home/nxz/mc_work/submission_frozen_20261209",
+  "seeds": [
+    11,
+    23,
+    47,
+    83,
+    149,
+    211,
+    307,
+    401,
+    503,
+    607
+  ],
+  "action_repeat": 1,
+  "entry": "unmodified survive_day.eval.evaluate",
+  "training": false
+}

@@ -1,0 +1,93 @@
+{
+  "totals": {
+    "labeled_hit": 390,
+    "bank_lost": 0,
+    "animal": 46,
+    "lost": 0,
+    "bank_attempt": 6,
+    "bank_blocked": 6
+  },
+  "steer": [
+    [
+      260,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      264,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      268,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      272,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      276,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      280,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      284,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      288,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      292,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      296,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      300,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      304,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      308,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      312,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      316,
+      "center_fleece",
+      -15.0
+    ],
+    [
+      320,
+      "center_fleece",
+      -15.0
+    ]
+  ],
+  "hash": "b1f7f61fdd4bf457110f71701f65534b33b5c07620947689e9b04f00f2e9cb19"
+}

@@ -1,0 +1,65 @@
+{
+  "seed": 32211,
+  "recorded_start": "diagnostics/wood_batch_three_20261211_natural_r2/argmax_32211/initial.json",
+  "yaw_verified": 30.0,
+  "first_log_confirmation": {
+    "confirmed": true,
+    "logit": 0.08148506283760071,
+    "mode": "raw_rgb"
+  },
+  "batches": [
+    {
+      "confirmed_breaks": 1,
+      "pickup_started": false,
+      "logs_gained": 0,
+      "reason": "next_trunk_block_not_confirmed",
+      "breaks": [
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_second",
+          "patch_change": 57.17592592592593,
+          "changed_fraction": 0.5555555555555556,
+          "core_change": 122.85416666666667,
+          "core_changed_fraction": 1.0,
+          "removed": true
+        }
+      ],
+      "checks": [
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_first",
+          "patch_change": 55.74074074074074,
+          "changed_fraction": 0.5555555555555556,
+          "core_change": 119.625,
+          "core_changed_fraction": 1.0,
+          "removed": true
+        },
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_second",
+          "patch_change": 57.17592592592593,
+          "changed_fraction": 0.5555555555555556,
+          "core_change": 122.85416666666667,
+          "core_changed_fraction": 1.0,
+          "removed": true
+        },
+        {
+          "target": "below",
+          "pitch": 21.037512,
+          "phase": "verify_first",
+          "patch_change": 30.73148148148148,
+          "changed_fraction": 0.4166666666666667,
+          "core_change": 40.229166666666664,
+          "core_changed_fraction": 0.6875,
+          "removed": false
+        }
+      ],
+      "pickup_moves": 0
+    }
+  ],
+  "final_logs": 0.0,
+  "training": false
+}

@@ -1,0 +1,1401 @@
+{
+  "cue": "material_width_0.00",
+  "threshold": 27.5,
+  "checkpoint": "experiments/wood_spatial_boundary_20261211/center32/diagnostic.pt",
+  "calibration_maps": [
+    33401,
+    33424
+  ],
+  "validation_maps": [
+    33425
+  ],
+  "calibration": {
+    "near": 2,
+    "far": 2,
+    "near_accepted": 2,
+    "far_rejected": 2,
+    "recall": 1.0,
+    "specificity": 1.0
+  },
+  "centered_validation": {
+    "near": 1,
+    "far": 1,
+    "near_accepted": 0,
+    "far_rejected": 1,
+    "recall": 0.0,
+    "specificity": 1.0
+  },
+  "all_validation": {
+    "near": 12,
+    "far": 4,
+    "near_accepted": 0,
+    "far_rejected": 4,
+    "recall": 0.0,
+    "specificity": 1.0
+  },
+  "centered": [
+    {
+      "seed": 33401,
+      "row": 113,
+      "distance": 1.8255441188812256,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.02452009916305542,
+        "color_width_18": 9.0,
+        "color_width_28": 19.5,
+        "color_width_40": 19.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 281,
+      "distance": 3.1133553981781006,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.024004485458135605,
+        "color_width_18": 7.0,
+        "color_width_28": 10.0,
+        "color_width_40": 12.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 451,
+      "distance": 4.832835674285889,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.023505311459302902,
+        "color_width_18": 5.0,
+        "color_width_28": 8.0,
+        "color_width_40": 13.0,
+        "material_width_0.00": 25.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 110,
+      "distance": 1.9957507848739624,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.03397543728351593,
+        "color_width_18": 7.0,
+        "color_width_28": 7.0,
+        "color_width_40": 19.0,
+        "material_width_0.00": 28.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 278,
+      "distance": 3.282935380935669,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.029763706028461456,
+        "color_width_18": 5.0,
+        "color_width_28": 7.0,
+        "color_width_40": 22.0,
+        "material_width_0.00": 26.5,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 448,
+      "distance": 5.004887104034424,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.029310286045074463,
+        "color_width_18": 4.0,
+        "color_width_28": 12.0,
+        "color_width_40": 18.5,
+        "material_width_0.00": 27.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 137,
+      "distance": 2.3024983406066895,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.016187066212296486,
+        "color_width_18": 23.0,
+        "color_width_28": 27.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 8.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 306,
+      "distance": 3.3765788078308105,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.010986385866999626,
+        "color_width_18": 23.5,
+        "color_width_28": 29.5,
+        "color_width_40": 31.0,
+        "material_width_0.00": 6.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 477,
+      "distance": 4.701686382293701,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.010695939883589745,
+        "color_width_18": 19.5,
+        "color_width_28": 30.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 4.5,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    }
+  ],
+  "rows": [
+    {
+      "seed": 33401,
+      "row": 49,
+      "distance": 2.3538036346435547,
+      "yaw_offset": -12,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.020236263051629066,
+        "color_width_18": 9.0,
+        "color_width_28": 10.0,
+        "color_width_40": 17.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 58,
+      "distance": 2.015357494354248,
+      "yaw_offset": -6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.027589432895183563,
+        "color_width_18": 7.0,
+        "color_width_28": 9.0,
+        "color_width_40": 16.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 67,
+      "distance": 1.826414704322815,
+      "yaw_offset": 0,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.027017321437597275,
+        "color_width_18": 8.0,
+        "color_width_28": 12.0,
+        "color_width_40": 17.5,
+        "material_width_0.00": 31.5,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 76,
+      "distance": 2.036569118499756,
+      "yaw_offset": 6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.02386300265789032,
+        "color_width_18": 8.5,
+        "color_width_28": 14.0,
+        "color_width_40": 18.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 85,
+      "distance": 2.330209493637085,
+      "yaw_offset": 12,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.02283567376434803,
+        "color_width_18": 9.0,
+        "color_width_28": 15.0,
+        "color_width_40": 16.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 95,
+      "distance": 2.3526816368103027,
+      "yaw_offset": -12,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.024375345557928085,
+        "color_width_18": 9.5,
+        "color_width_28": 13.0,
+        "color_width_40": 20.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 104,
+      "distance": 2.014396905899048,
+      "yaw_offset": -6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.024607066065073013,
+        "color_width_18": 9.5,
+        "color_width_28": 15.5,
+        "color_width_40": 21.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 113,
+      "distance": 1.8255441188812256,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.02452009916305542,
+        "color_width_18": 9.0,
+        "color_width_28": 19.5,
+        "color_width_40": 19.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 122,
+      "distance": 2.0355982780456543,
+      "yaw_offset": 6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.023144269362092018,
+        "color_width_18": 9.0,
+        "color_width_28": 13.5,
+        "color_width_40": 19.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 131,
+      "distance": 2.329098701477051,
+      "yaw_offset": 12,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.020321140065789223,
+        "color_width_18": 9.0,
+        "color_width_28": 15.0,
+        "color_width_40": 19.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 141,
+      "distance": 2.377572536468506,
+      "yaw_offset": -12,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.025939378887414932,
+        "color_width_18": 9.0,
+        "color_width_28": 13.5,
+        "color_width_40": 26.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 150,
+      "distance": 2.0357089042663574,
+      "yaw_offset": -6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.023319611325860023,
+        "color_width_18": 11.0,
+        "color_width_28": 17.0,
+        "color_width_40": 22.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 159,
+      "distance": 1.8448580503463745,
+      "yaw_offset": 0,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.024131467565894127,
+        "color_width_18": 9.5,
+        "color_width_28": 16.0,
+        "color_width_40": 22.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 168,
+      "distance": 2.0571343898773193,
+      "yaw_offset": 6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.022067934274673462,
+        "color_width_18": 8.5,
+        "color_width_28": 12.5,
+        "color_width_40": 28.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 177,
+      "distance": 2.3537402153015137,
+      "yaw_offset": 12,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.0195506252348423,
+        "color_width_18": 9.5,
+        "color_width_28": 15.5,
+        "color_width_40": 27.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 226,
+      "distance": 3.4811487197875977,
+      "yaw_offset": -6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.020246455445885658,
+        "color_width_18": 5.0,
+        "color_width_28": 10.5,
+        "color_width_40": 14.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 235,
+      "distance": 3.1201295852661133,
+      "yaw_offset": 0,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.028354104608297348,
+        "color_width_18": 6.0,
+        "color_width_28": 11.0,
+        "color_width_40": 15.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 244,
+      "distance": 3.4791433811187744,
+      "yaw_offset": 6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.025441668927669525,
+        "color_width_18": 8.0,
+        "color_width_28": 12.0,
+        "color_width_40": 20.5,
+        "material_width_0.00": 26.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 272,
+      "distance": 3.473590850830078,
+      "yaw_offset": -6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.023139886558055878,
+        "color_width_18": 6.5,
+        "color_width_28": 9.5,
+        "color_width_40": 15.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 281,
+      "distance": 3.1133553981781006,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.024004485458135605,
+        "color_width_18": 7.0,
+        "color_width_28": 10.0,
+        "color_width_40": 12.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 290,
+      "distance": 3.471590042114258,
+      "yaw_offset": 6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.023580074310302734,
+        "color_width_18": 6.5,
+        "color_width_28": 11.0,
+        "color_width_40": 16.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 318,
+      "distance": 3.5043344497680664,
+      "yaw_offset": -6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.027016855776309967,
+        "color_width_18": 6.5,
+        "color_width_28": 9.5,
+        "color_width_40": 18.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 327,
+      "distance": 3.1409108638763428,
+      "yaw_offset": 0,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.01869206130504608,
+        "color_width_18": 6.0,
+        "color_width_28": 8.0,
+        "color_width_40": 15.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 336,
+      "distance": 3.5023159980773926,
+      "yaw_offset": 6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.019108731299638748,
+        "color_width_18": 6.0,
+        "color_width_28": 9.5,
+        "color_width_40": 16.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 442,
+      "distance": 5.421180248260498,
+      "yaw_offset": -6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.0268566757440567,
+        "color_width_18": 9.0,
+        "color_width_28": 12.5,
+        "color_width_40": 19.0,
+        "material_width_0.00": 27.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 451,
+      "distance": 4.832835674285889,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.023505311459302902,
+        "color_width_18": 5.0,
+        "color_width_28": 8.0,
+        "color_width_40": 13.0,
+        "material_width_0.00": 25.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 460,
+      "distance": 5.388920307159424,
+      "yaw_offset": 6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.020946642383933067,
+        "color_width_18": 7.5,
+        "color_width_28": 13.5,
+        "color_width_40": 22.5,
+        "material_width_0.00": 23.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33401,
+      "row": 497,
+      "distance": 4.870594501495361,
+      "yaw_offset": 0,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.01660214364528656,
+        "color_width_18": 6.5,
+        "color_width_28": 12.5,
+        "color_width_40": 13.0,
+        "material_width_0.00": 26.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 46,
+      "distance": 2.1417856216430664,
+      "yaw_offset": -12,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.020502759143710136,
+        "color_width_18": 8.0,
+        "color_width_28": 11.0,
+        "color_width_40": 25.0,
+        "material_width_0.00": 26.5,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 55,
+      "distance": 2.0554025173187256,
+      "yaw_offset": -6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.0336289182305336,
+        "color_width_18": 8.0,
+        "color_width_28": 9.0,
+        "color_width_40": 26.0,
+        "material_width_0.00": 29.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 64,
+      "distance": 1.9966933727264404,
+      "yaw_offset": 0,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.03473781794309616,
+        "color_width_18": 7.0,
+        "color_width_28": 7.0,
+        "color_width_40": 22.5,
+        "material_width_0.00": 28.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 73,
+      "distance": 1.9621952772140503,
+      "yaw_offset": 6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.02774754911661148,
+        "color_width_18": 7.0,
+        "color_width_28": 9.5,
+        "color_width_40": 18.0,
+        "material_width_0.00": 28.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 92,
+      "distance": 2.1407744884490967,
+      "yaw_offset": -12,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.027214016765356064,
+        "color_width_18": 8.0,
+        "color_width_28": 16.5,
+        "color_width_40": 32.0,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 101,
+      "distance": 2.0544321537017822,
+      "yaw_offset": -6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.033006589859724045,
+        "color_width_18": 8.0,
+        "color_width_28": 11.5,
+        "color_width_40": 24.0,
+        "material_width_0.00": 31.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 110,
+      "distance": 1.9957507848739624,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.03397543728351593,
+        "color_width_18": 7.0,
+        "color_width_28": 7.0,
+        "color_width_40": 19.0,
+        "material_width_0.00": 28.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 119,
+      "distance": 1.9612690210342407,
+      "yaw_offset": 6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.029949866235256195,
+        "color_width_18": 7.5,
+        "color_width_28": 14.5,
+        "color_width_40": 17.5,
+        "material_width_0.00": 28.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 138,
+      "distance": 2.163445472717285,
+      "yaw_offset": -12,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.0215064138174057,
+        "color_width_18": 7.5,
+        "color_width_28": 11.0,
+        "color_width_40": 28.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 147,
+      "distance": 2.076188802719116,
+      "yaw_offset": -6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.031786464154720306,
+        "color_width_18": 8.0,
+        "color_width_28": 12.0,
+        "color_width_40": 25.5,
+        "material_width_0.00": 32.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 156,
+      "distance": 2.016885995864868,
+      "yaw_offset": 0,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.03444506973028183,
+        "color_width_18": 7.0,
+        "color_width_28": 11.5,
+        "color_width_40": 19.5,
+        "material_width_0.00": 30.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 165,
+      "distance": 1.982038974761963,
+      "yaw_offset": 6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.03373080864548683,
+        "color_width_18": 8.0,
+        "color_width_28": 14.0,
+        "color_width_40": 18.5,
+        "material_width_0.00": 29.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 223,
+      "distance": 3.3863792419433594,
+      "yaw_offset": -6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.03706337884068489,
+        "color_width_18": 5.0,
+        "color_width_28": 12.0,
+        "color_width_40": 26.5,
+        "material_width_0.00": 27.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 232,
+      "distance": 3.2900781631469727,
+      "yaw_offset": 0,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.03520297631621361,
+        "color_width_18": 5.0,
+        "color_width_28": 5.5,
+        "color_width_40": 24.5,
+        "material_width_0.00": 28.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 241,
+      "distance": 3.2335338592529297,
+      "yaw_offset": 6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.026218481361865997,
+        "color_width_18": 5.0,
+        "color_width_28": 14.0,
+        "color_width_40": 25.0,
+        "material_width_0.00": 24.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 269,
+      "distance": 3.3790271282196045,
+      "yaw_offset": -6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.03020130656659603,
+        "color_width_18": 5.0,
+        "color_width_28": 7.0,
+        "color_width_40": 23.5,
+        "material_width_0.00": 29.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 278,
+      "distance": 3.282935380935669,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.029763706028461456,
+        "color_width_18": 5.0,
+        "color_width_28": 7.0,
+        "color_width_40": 22.0,
+        "material_width_0.00": 26.5,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 287,
+      "distance": 3.2265138626098633,
+      "yaw_offset": 6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.026900846511125565,
+        "color_width_18": 5.0,
+        "color_width_28": 12.0,
+        "color_width_40": 20.5,
+        "material_width_0.00": 27.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 315,
+      "distance": 3.4089787006378174,
+      "yaw_offset": -6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.022974025458097458,
+        "color_width_18": 5.0,
+        "color_width_28": 12.5,
+        "color_width_40": 23.0,
+        "material_width_0.00": 31.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 324,
+      "distance": 3.312035083770752,
+      "yaw_offset": 0,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.03355460613965988,
+        "color_width_18": 5.0,
+        "color_width_28": 12.0,
+        "color_width_40": 22.5,
+        "material_width_0.00": 28.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 333,
+      "distance": 3.255113363265991,
+      "yaw_offset": 6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.03318405896425247,
+        "color_width_18": 5.0,
+        "color_width_28": 16.0,
+        "color_width_40": 25.5,
+        "material_width_0.00": 26.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 439,
+      "distance": 5.150990962982178,
+      "yaw_offset": -6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.014512475579977036,
+        "color_width_18": 4.0,
+        "color_width_28": 14.0,
+        "color_width_40": 24.0,
+        "material_width_0.00": 29.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33424,
+      "row": 448,
+      "distance": 5.004887104034424,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.029310286045074463,
+        "color_width_18": 4.0,
+        "color_width_28": 12.0,
+        "color_width_40": 18.5,
+        "material_width_0.00": 27.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 82,
+      "distance": 2.312971591949463,
+      "yaw_offset": -6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.015677932649850845,
+        "color_width_18": 8.5,
+        "color_width_28": 24.0,
+        "color_width_40": 28.0,
+        "material_width_0.00": 9.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 91,
+      "distance": 2.3047993183135986,
+      "yaw_offset": 0,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.0186548363417387,
+        "color_width_18": 10.5,
+        "color_width_28": 28.0,
+        "color_width_40": 28.0,
+        "material_width_0.00": 7.5,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 100,
+      "distance": 2.3220317363739014,
+      "yaw_offset": 6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.01679137721657753,
+        "color_width_18": 9.0,
+        "color_width_28": 28.0,
+        "color_width_40": 28.0,
+        "material_width_0.00": 9.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 109,
+      "distance": 2.3656222820281982,
+      "yaw_offset": 12,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.0070355674251914024,
+        "color_width_18": 19.5,
+        "color_width_28": 30.0,
+        "color_width_40": 31.0,
+        "material_width_0.00": 9.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 128,
+      "distance": 2.3106627464294434,
+      "yaw_offset": -6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.014513865113258362,
+        "color_width_18": 9.5,
+        "color_width_28": 25.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 8.5,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 137,
+      "distance": 2.3024983406066895,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.016187066212296486,
+        "color_width_18": 23.0,
+        "color_width_28": 27.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 8.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 146,
+      "distance": 2.319713830947876,
+      "yaw_offset": 6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.013967889361083508,
+        "color_width_18": 10.5,
+        "color_width_28": 29.0,
+        "color_width_40": 31.5,
+        "material_width_0.00": 9.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 155,
+      "distance": 2.3632607460021973,
+      "yaw_offset": 12,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.005551297217607498,
+        "color_width_18": 21.5,
+        "color_width_28": 31.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 9.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 174,
+      "distance": 2.3338775634765625,
+      "yaw_offset": -6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.011186408810317516,
+        "color_width_18": 8.0,
+        "color_width_28": 32.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 9.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 183,
+      "distance": 2.325631618499756,
+      "yaw_offset": 0,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.012029007077217102,
+        "color_width_18": 11.0,
+        "color_width_28": 32.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 8.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 192,
+      "distance": 2.34302020072937,
+      "yaw_offset": 6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.011190783232450485,
+        "color_width_18": 10.0,
+        "color_width_28": 32.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 9.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 201,
+      "distance": 2.38700532913208,
+      "yaw_offset": 12,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.004571875557303429,
+        "color_width_18": 23.0,
+        "color_width_28": 32.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 9.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 251,
+      "distance": 3.397181987762451,
+      "yaw_offset": -6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.007039018906652927,
+        "color_width_18": 19.5,
+        "color_width_28": 22.5,
+        "color_width_40": 26.0,
+        "material_width_0.00": 7.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 260,
+      "distance": 3.3841633796691895,
+      "yaw_offset": 0,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.009898596443235874,
+        "color_width_18": 21.5,
+        "color_width_28": 25.0,
+        "color_width_40": 26.0,
+        "material_width_0.00": 6.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 269,
+      "distance": 3.4084277153015137,
+      "yaw_offset": 6,
+      "pitch_offset": -6,
+      "cues": {
+        "material": 0.010368147864937782,
+        "color_width_18": 18.5,
+        "color_width_28": 26.5,
+        "color_width_40": 27.0,
+        "material_width_0.00": 7.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 297,
+      "distance": 3.389568328857422,
+      "yaw_offset": -6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.007353556342422962,
+        "color_width_18": 21.5,
+        "color_width_28": 26.5,
+        "color_width_40": 31.5,
+        "material_width_0.00": 7.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 306,
+      "distance": 3.3765788078308105,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.010986385866999626,
+        "color_width_18": 23.5,
+        "color_width_28": 29.5,
+        "color_width_40": 31.0,
+        "material_width_0.00": 6.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 315,
+      "distance": 3.4007887840270996,
+      "yaw_offset": 6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.01060132309794426,
+        "color_width_18": 25.5,
+        "color_width_28": 27.5,
+        "color_width_40": 27.5,
+        "material_width_0.00": 7.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 343,
+      "distance": 3.4193708896636963,
+      "yaw_offset": -6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.00549369677901268,
+        "color_width_18": 19.0,
+        "color_width_28": 30.5,
+        "color_width_40": 32.0,
+        "material_width_0.00": 7.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 352,
+      "distance": 3.4062674045562744,
+      "yaw_offset": 0,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.008137619122862816,
+        "color_width_18": 26.0,
+        "color_width_28": 31.0,
+        "color_width_40": 31.5,
+        "material_width_0.00": 6.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 361,
+      "distance": 3.4306905269622803,
+      "yaw_offset": 6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.00655018724501133,
+        "color_width_18": 18.5,
+        "color_width_28": 28.0,
+        "color_width_40": 30.0,
+        "material_width_0.00": 7.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 477,
+      "distance": 4.701686382293701,
+      "yaw_offset": 0,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.010695939883589745,
+        "color_width_18": 19.5,
+        "color_width_28": 30.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 4.5,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 486,
+      "distance": 4.73439359664917,
+      "yaw_offset": 6,
+      "pitch_offset": 0,
+      "cues": {
+        "material": 0.005632078740745783,
+        "color_width_18": 24.0,
+        "color_width_28": 29.0,
+        "color_width_40": 29.0,
+        "material_width_0.00": 3.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 523,
+      "distance": 4.739033222198486,
+      "yaw_offset": 0,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.006636646576225758,
+        "color_width_18": 23.0,
+        "color_width_28": 30.0,
+        "color_width_40": 30.0,
+        "material_width_0.00": 1.0,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    },
+    {
+      "seed": 33425,
+      "row": 532,
+      "distance": 4.772000789642334,
+      "yaw_offset": 6,
+      "pitch_offset": 6,
+      "cues": {
+        "material": 0.004545733332633972,
+        "color_width_18": 25.0,
+        "color_width_28": 29.0,
+        "color_width_40": 32.0,
+        "material_width_0.00": 2.5,
+        "material_width_0.10": 0.0,
+        "material_width_0.20": 0.0
+      }
+    }
+  ],
+  "fitted_weights": false
+}

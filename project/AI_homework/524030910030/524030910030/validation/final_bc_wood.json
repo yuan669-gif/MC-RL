@@ -1,0 +1,42 @@
+{
+  "passed": true,
+  "mock_steps": 80,
+  "action_repeats": [
+    1,
+    8
+  ],
+  "wood_and_survival_weights_exact": true,
+  "namespace_only_changes_verified": true,
+  "entry_import_does_not_launch_minecraft": true,
+  "protected_framework_files": [
+    {
+      "path": "survive_day/constants.py",
+      "matches_original_sha256": true
+    },
+    {
+      "path": "survive_day/eval.py",
+      "matches_original_sha256": true
+    },
+    {
+      "path": "survive_day/scoring.py",
+      "matches_original_sha256": true
+    },
+    {
+      "path": "survive_day/survive_specs.py",
+      "matches_original_sha256": true
+    },
+    {
+      "path": "survive_day/wrappers.py",
+      "matches_original_sha256": true
+    },
+    {
+      "path": "survive_day/__init__.py",
+      "matches_original_sha256": true
+    },
+    {
+      "path": "mc_rl/tasks.py",
+      "matches_original_sha256": true
+    }
+  ],
+  "formal_evaluation_run": false
+}

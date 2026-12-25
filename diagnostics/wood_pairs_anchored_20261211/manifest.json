@@ -1,0 +1,73 @@
+{
+  "seeds": [
+    33401,
+    33424,
+    33425
+  ],
+  "budget_ticks": 1800,
+  "navigation_budget": 800,
+  "requested_horizontal_ranges": [
+    2.5,
+    3.8,
+    5.5
+  ],
+  "yaw_offsets": [
+    -12,
+    -6,
+    0,
+    6,
+    12
+  ],
+  "pitch_offsets": [
+    -6,
+    0,
+    6
+  ],
+  "action_repeat": 1,
+  "resolution": [
+    64,
+    64
+  ],
+  "training": false,
+  "kind": "minerl",
+  "anchors": {
+    "33401": {
+      "seed": 33401,
+      "row": 20,
+      "source": "diagnostics/wood_audited_20261210/33401/records.jsonl",
+      "placement": {
+        "x": 179.8845126160934,
+        "y": 72.0,
+        "z": 249.0544322366898,
+        "yaw": -45.0,
+        "pitch": 0.0
+      }
+    },
+    "33424": {
+      "seed": 33424,
+      "row": 10,
+      "source": "diagnostics/wood_crosshair_guided_20261210/33424/records.jsonl",
+      "placement": {
+        "x": -301.8744139866212,
+        "y": 71.0,
+        "z": 226.3636989950503,
+        "yaw": 165.0,
+        "pitch": 0.0
+      }
+    },
+    "33425": {
+      "seed": 33425,
+      "row": 39,
+      "source": "diagnostics/wood_crosshair_guided_20261210/33425/records.jsonl",
+      "placement": {
+        "x": -22.590071795002906,
+        "y": 73.0,
+        "z": 248.30000001192093,
+        "yaw": -180.0,
+        "pitch": 0.0
+      }
+    }
+  },
+  "notes": "Natural terrain sensor diagnostic. Anchors, if set, specify the initial player placement from prior observed poses. Keep each map/target in one split.",
+  "source_sha256": "493856d3f3add8cb4253146ac1826492746d6c5f4de9b876e2e9c93f84283d67"
+}

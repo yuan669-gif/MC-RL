@@ -1,0 +1,14 @@
+{
+  "changes": [
+    [
+      0,
+      "scan"
+    ],
+    [
+      12,
+      "wood"
+    ]
+  ],
+  "decisions": 1385,
+  "first_explore": null
+}

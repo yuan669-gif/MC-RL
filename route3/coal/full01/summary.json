@@ -1,0 +1,872 @@
+{
+  "official": {
+    "episodes": [
+      {
+        "seed": 11,
+        "survival_steps": 23987,
+        "survived_day": true,
+        "alive": true,
+        "life": 20.0,
+        "food": 20.0,
+        "completed_day": true
+      },
+      {
+        "seed": 47,
+        "survival_steps": 23999,
+        "survived_day": true,
+        "alive": true,
+        "life": 20.0,
+        "food": 20.0,
+        "completed_day": true
+      },
+      {
+        "seed": 83,
+        "survival_steps": 23998,
+        "survived_day": true,
+        "alive": true,
+        "life": 20.0,
+        "food": 20.0,
+        "completed_day": true
+      },
+      {
+        "seed": 149,
+        "survival_steps": 23999,
+        "survived_day": true,
+        "alive": true,
+        "life": 20.0,
+        "food": 20.0,
+        "completed_day": true
+      },
+      {
+        "seed": 211,
+        "survival_steps": 23998,
+        "survived_day": true,
+        "alive": true,
+        "life": 20.0,
+        "food": 20.0,
+        "completed_day": true
+      },
+      {
+        "seed": 307,
+        "survival_steps": 23999,
+        "survived_day": true,
+        "alive": true,
+        "life": 20.0,
+        "food": 20.0,
+        "completed_day": true
+      },
+      {
+        "seed": 401,
+        "survival_steps": 23994,
+        "survived_day": true,
+        "alive": true,
+        "life": 20.0,
+        "food": 20.0,
+        "completed_day": true
+      },
+      {
+        "seed": 503,
+        "survival_steps": 23999,
+        "survived_day": true,
+        "alive": true,
+        "life": 20.0,
+        "food": 20.0,
+        "completed_day": true
+      },
+      {
+        "seed": 607,
+        "survival_steps": 23988,
+        "survived_day": true,
+        "alive": true,
+        "life": 20.0,
+        "food": 20.0,
+        "completed_day": true
+      }
+    ],
+    "median_survival_steps": 23998.0,
+    "survived_day_count": 9,
+    "completed_day_count": 9,
+    "completion_threshold": 23800,
+    "max_episode_steps": 24000,
+    "seeds": [
+      11,
+      47,
+      83,
+      149,
+      211,
+      307,
+      401,
+      503,
+      607
+    ]
+  },
+  "skills": {
+    "explore": {
+      "success": 3,
+      "mean": 69.44444444444444,
+      "full": 3
+    },
+    "wood": {
+      "success": 6,
+      "mean": 54.44444444444444,
+      "full": 0
+    },
+    "craft": {
+      "success": 8,
+      "mean": 90,
+      "full": 8
+    },
+    "tools": {
+      "success": 7,
+      "mean": 86.11111111111111,
+      "full": 7
+    },
+    "hunt": {
+      "success": 3,
+      "mean": 25,
+      "full": 0
+    },
+    "eat": {
+      "success": 0,
+      "mean": 10,
+      "full": 0
+    },
+    "shelter": {
+      "success": 0,
+      "mean": 0,
+      "full": 0
+    },
+    "nightfall": {
+      "success": 9,
+      "mean": 91.11111111111111,
+      "full": 6
+    },
+    "survive_day": {
+      "success": 9,
+      "mean": 97.22222222222223,
+      "full": 6
+    },
+    "torch": {
+      "success": 2,
+      "mean": 42.77777777777778,
+      "full": 2
+    }
+  },
+  "counts": {
+    "log1": 9,
+    "log3": 7,
+    "cumulative3": 8,
+    "placed": 8,
+    "sword": 8,
+    "pickaxe": 7,
+    "meat": 3,
+    "ate": 0,
+    "mine": 7,
+    "cobblestone": 5,
+    "coal": 3,
+    "torch": 2,
+    "light": 2,
+    "roof": 8,
+    "stay": 8
+  },
+  "pace": {
+    "creep_ticks": 1485,
+    "creep_blocks": 126.92040933387428,
+    "walk_ticks": 1389,
+    "walk_blocks": 240.64081854028217
+  },
+  "rows": [
+    {
+      "seed": 11,
+      "survival_steps": 23987,
+      "survived_day": true,
+      "alive": true,
+      "life": 20.0,
+      "food": 20.0,
+      "scores": {
+        "explore": 70,
+        "wood": 75,
+        "craft": 100,
+        "tools": 100,
+        "hunt": 75,
+        "eat": 30,
+        "shelter": 0,
+        "nightfall": 65,
+        "survive_day": 90,
+        "torch": 20
+      },
+      "success": {
+        "explore": false,
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "hunt": true,
+        "eat": false,
+        "shelter": false,
+        "nightfall": true,
+        "survive_day": true,
+        "torch": false
+      },
+      "times": {
+        "log1": 1661,
+        "log3": 1837,
+        "cumulative3": 1837,
+        "placed": 1888,
+        "sword": 1899,
+        "pickaxe": 1915,
+        "meat": 3360,
+        "ate": null,
+        "mine": 3360,
+        "cobblestone": null,
+        "coal": null,
+        "torch": null,
+        "light": null,
+        "roof": null,
+        "stay": null
+      },
+      "decisions": {
+        "dig_down -> dig_down": 1,
+        "seal_above -> sneak": 628
+      },
+      "sampled_food": 20,
+      "rule_seal": 314,
+      "dist32": null,
+      "stop": "picks_exhausted",
+      "sunset": null,
+      "walk": 198,
+      "pace": {
+        "creep_ticks": 157,
+        "creep_blocks": 15.23507908871455,
+        "walk_ticks": 191,
+        "walk_blocks": 34.33320148624871
+      },
+      "impacts": [],
+      "dapg": {
+        "dig_down": 1,
+        "sneak": 628
+      },
+      "waypoint": [
+        -114.5,
+        238.5,
+        59
+      ],
+      "drill": null,
+      "five": null
+    },
+    {
+      "seed": 47,
+      "survival_steps": 23999,
+      "survived_day": true,
+      "alive": true,
+      "life": 20.0,
+      "food": 20.0,
+      "scores": {
+        "explore": 70,
+        "wood": 75,
+        "craft": 100,
+        "tools": 100,
+        "hunt": 75,
+        "eat": 30,
+        "shelter": 0,
+        "nightfall": 100,
+        "survive_day": 100,
+        "torch": 100
+      },
+      "success": {
+        "explore": false,
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "hunt": true,
+        "eat": false,
+        "shelter": false,
+        "nightfall": true,
+        "survive_day": true,
+        "torch": true
+      },
+      "times": {
+        "log1": 178,
+        "log3": 354,
+        "cumulative3": 354,
+        "placed": 405,
+        "sword": 416,
+        "pickaxe": 432,
+        "meat": 2477,
+        "ate": null,
+        "mine": 2477,
+        "cobblestone": 3506,
+        "coal": 3404,
+        "torch": 3407,
+        "light": 3415,
+        "roof": 3569,
+        "stay": 3968
+      },
+      "decisions": {
+        "dig_down -> dig_down": 3,
+        "seal_above -> sneak": 2
+      },
+      "sampled_food": 20,
+      "rule_seal": 1,
+      "dist32": null,
+      "stop": "placed",
+      "sunset": 3569,
+      "walk": 0,
+      "pace": {},
+      "impacts": [],
+      "dapg": {
+        "dig_down": 3,
+        "sneak": 2
+      },
+      "waypoint": [
+        -135.5,
+        251.5,
+        67
+      ],
+      "drill": 3278,
+      "five": null
+    },
+    {
+      "seed": 83,
+      "survival_steps": 23998,
+      "survived_day": true,
+      "alive": true,
+      "life": 20.0,
+      "food": 20.0,
+      "scores": {
+        "explore": 0,
+        "wood": 75,
+        "craft": 100,
+        "tools": 100,
+        "hunt": 0,
+        "eat": 0,
+        "shelter": 0,
+        "nightfall": 100,
+        "survive_day": 100,
+        "torch": 100
+      },
+      "success": {
+        "explore": false,
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "hunt": false,
+        "eat": false,
+        "shelter": false,
+        "nightfall": true,
+        "survive_day": true,
+        "torch": true
+      },
+      "times": {
+        "log1": 157,
+        "log3": 1206,
+        "cumulative3": 1206,
+        "placed": 1257,
+        "sword": 1268,
+        "pickaxe": 1284,
+        "meat": null,
+        "ate": null,
+        "mine": 6000,
+        "cobblestone": 6351,
+        "coal": 6681,
+        "torch": 6684,
+        "light": 6696,
+        "roof": 6873,
+        "stay": 7272
+      },
+      "decisions": {
+        "dig_down -> dig_down": 3,
+        "seal_above -> sneak": 2
+      },
+      "sampled_food": null,
+      "rule_seal": 1,
+      "dist32": null,
+      "stop": "placed",
+      "sunset": 6873,
+      "walk": 23,
+      "pace": {
+        "creep_ticks": 27,
+        "creep_blocks": 1.8645634540548566,
+        "walk_ticks": 19,
+        "walk_blocks": 2.9740326458244484
+      },
+      "impacts": [],
+      "dapg": {
+        "dig_down": 3,
+        "sneak": 2
+      },
+      "waypoint": [
+        -249.5,
+        174.5,
+        54
+      ],
+      "drill": 6244,
+      "five": null
+    },
+    {
+      "seed": 149,
+      "survival_steps": 23999,
+      "survived_day": true,
+      "alive": true,
+      "life": 20.0,
+      "food": 20.0,
+      "scores": {
+        "explore": 45,
+        "wood": 75,
+        "craft": 100,
+        "tools": 100,
+        "hunt": 0,
+        "eat": 0,
+        "shelter": 0,
+        "nightfall": 100,
+        "survive_day": 100,
+        "torch": 20
+      },
+      "success": {
+        "explore": false,
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "hunt": false,
+        "eat": false,
+        "shelter": false,
+        "nightfall": true,
+        "survive_day": true,
+        "torch": false
+      },
+      "times": {
+        "log1": 100,
+        "log3": 273,
+        "cumulative3": 273,
+        "placed": 324,
+        "sword": 335,
+        "pickaxe": 351,
+        "meat": null,
+        "ate": null,
+        "mine": 6000,
+        "cobblestone": null,
+        "coal": null,
+        "torch": null,
+        "light": null,
+        "roof": 11126,
+        "stay": 11525
+      },
+      "decisions": {
+        "dig_down -> dig_down": 1,
+        "seal_above -> sneak": 4
+      },
+      "sampled_food": null,
+      "rule_seal": 2,
+      "dist32": null,
+      "stop": "shelter_deadline",
+      "sunset": 11126,
+      "walk": 0,
+      "pace": {},
+      "impacts": [
+        [
+          2404,
+          3.6,
+          1.0
+        ]
+      ],
+      "dapg": {
+        "dig_down": 1,
+        "sneak": 4
+      },
+      "waypoint": [
+        35.5,
+        202.5,
+        68
+      ],
+      "drill": null,
+      "five": null
+    },
+    {
+      "seed": 211,
+      "survival_steps": 23998,
+      "survived_day": true,
+      "alive": true,
+      "life": 20.0,
+      "food": 20.0,
+      "scores": {
+        "explore": 70,
+        "wood": 0,
+        "craft": 100,
+        "tools": 100,
+        "hunt": 0,
+        "eat": 0,
+        "shelter": 0,
+        "nightfall": 100,
+        "survive_day": 100,
+        "torch": 40
+      },
+      "success": {
+        "explore": false,
+        "wood": false,
+        "craft": true,
+        "tools": true,
+        "hunt": false,
+        "eat": false,
+        "shelter": false,
+        "nightfall": true,
+        "survive_day": true,
+        "torch": false
+      },
+      "times": {
+        "log1": 2984,
+        "log3": 3160,
+        "cumulative3": 3160,
+        "placed": 3211,
+        "sword": 3222,
+        "pickaxe": 3238,
+        "meat": null,
+        "ate": null,
+        "mine": 6000,
+        "cobblestone": 7811,
+        "coal": null,
+        "torch": null,
+        "light": null,
+        "roof": 10925,
+        "stay": 11324
+      },
+      "decisions": {
+        "dig_down -> dig_down": 6,
+        "seal_above -> sneak": 2
+      },
+      "sampled_food": null,
+      "rule_seal": 1,
+      "dist32": null,
+      "stop": "picks_exhausted",
+      "sunset": 10925,
+      "walk": 300,
+      "pace": {
+        "creep_ticks": 289,
+        "creep_blocks": 23.70962647943398,
+        "walk_ticks": 273,
+        "walk_blocks": 46.880953839506105
+      },
+      "impacts": [],
+      "dapg": {
+        "dig_down": 6,
+        "sneak": 2
+      },
+      "waypoint": [
+        -102.5,
+        241.5,
+        77
+      ],
+      "drill": null,
+      "five": null
+    },
+    {
+      "seed": 307,
+      "survival_steps": 23999,
+      "survived_day": true,
+      "alive": true,
+      "life": 20.0,
+      "food": 20.0,
+      "scores": {
+        "explore": 100,
+        "wood": 75,
+        "craft": 100,
+        "tools": 100,
+        "hunt": 0,
+        "eat": 0,
+        "shelter": 0,
+        "nightfall": 100,
+        "survive_day": 100,
+        "torch": 65
+      },
+      "success": {
+        "explore": true,
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "hunt": false,
+        "eat": false,
+        "shelter": false,
+        "nightfall": true,
+        "survive_day": true,
+        "torch": false
+      },
+      "times": {
+        "log1": 1429,
+        "log3": 1730,
+        "cumulative3": 1730,
+        "placed": 1837,
+        "sword": 1848,
+        "pickaxe": 1864,
+        "meat": null,
+        "ate": null,
+        "mine": 6000,
+        "cobblestone": 8742,
+        "coal": 11064,
+        "torch": null,
+        "light": null,
+        "roof": 11155,
+        "stay": 11554
+      },
+      "decisions": {
+        "dig_down -> dig_down": 3,
+        "seal_above -> sneak": 2
+      },
+      "sampled_food": null,
+      "rule_seal": 1,
+      "dist32": 348,
+      "stop": "shelter_deadline",
+      "sunset": 11155,
+      "walk": 224,
+      "pace": {
+        "creep_ticks": 201,
+        "creep_blocks": 18.373667458807812,
+        "walk_ticks": 215,
+        "walk_blocks": 38.11937281059618
+      },
+      "impacts": [],
+      "dapg": {
+        "dig_down": 3,
+        "sneak": 2
+      },
+      "waypoint": [
+        -245.5,
+        240.5,
+        59
+      ],
+      "drill": null,
+      "five": null
+    },
+    {
+      "seed": 401,
+      "survival_steps": 23994,
+      "survived_day": true,
+      "alive": true,
+      "life": 20.0,
+      "food": 20.0,
+      "scores": {
+        "explore": 100,
+        "wood": 0,
+        "craft": 100,
+        "tools": 75,
+        "hunt": 0,
+        "eat": 0,
+        "shelter": 0,
+        "nightfall": 100,
+        "survive_day": 100,
+        "torch": 0
+      },
+      "success": {
+        "explore": true,
+        "wood": false,
+        "craft": true,
+        "tools": false,
+        "hunt": false,
+        "eat": false,
+        "shelter": false,
+        "nightfall": true,
+        "survive_day": true,
+        "torch": false
+      },
+      "times": {
+        "log1": 3011,
+        "log3": null,
+        "cumulative3": 3299,
+        "placed": 3259,
+        "sword": 3270,
+        "pickaxe": null,
+        "meat": null,
+        "ate": null,
+        "mine": null,
+        "cobblestone": null,
+        "coal": null,
+        "torch": null,
+        "light": null,
+        "roof": 6158,
+        "stay": 6557
+      },
+      "decisions": {
+        "dig_down -> dig_down": 2,
+        "seal_above -> seal_above": 2
+      },
+      "sampled_food": null,
+      "rule_seal": 0,
+      "dist32": 1183,
+      "stop": "no_pickaxe",
+      "sunset": 6158,
+      "walk": 229,
+      "pace": {
+        "creep_ticks": 285,
+        "creep_blocks": 23.197978566109207,
+        "walk_ticks": 201,
+        "walk_blocks": 33.58786432913908
+      },
+      "impacts": [],
+      "dapg": {
+        "dig_down": 2,
+        "seal_above": 2
+      },
+      "waypoint": [
+        224.5,
+        254.5,
+        59
+      ],
+      "drill": null,
+      "five": null
+    },
+    {
+      "seed": 503,
+      "survival_steps": 23999,
+      "survived_day": true,
+      "alive": true,
+      "life": 20.0,
+      "food": 20.0,
+      "scores": {
+        "explore": 70,
+        "wood": 40,
+        "craft": 10,
+        "tools": 0,
+        "hunt": 0,
+        "eat": 0,
+        "shelter": 0,
+        "nightfall": 90,
+        "survive_day": 95,
+        "torch": 0
+      },
+      "success": {
+        "explore": false,
+        "wood": false,
+        "craft": false,
+        "tools": false,
+        "hunt": false,
+        "eat": false,
+        "shelter": false,
+        "nightfall": true,
+        "survive_day": true,
+        "torch": false
+      },
+      "times": {
+        "log1": 1872,
+        "log3": null,
+        "cumulative3": null,
+        "placed": null,
+        "sword": null,
+        "pickaxe": null,
+        "meat": null,
+        "ate": null,
+        "mine": null,
+        "cobblestone": null,
+        "coal": null,
+        "torch": null,
+        "light": null,
+        "roof": 6194,
+        "stay": 6593
+      },
+      "decisions": {
+        "dig_down -> dig_down": 2,
+        "seal_above -> seal_above": 2,
+        "seal_above -> sneak": 2
+      },
+      "sampled_food": null,
+      "rule_seal": 1,
+      "dist32": null,
+      "stop": "no_pickaxe",
+      "sunset": 6194,
+      "walk": 386,
+      "pace": {
+        "creep_ticks": 428,
+        "creep_blocks": 35.10537994282806,
+        "walk_ticks": 366,
+        "walk_blocks": 62.883796024409975
+      },
+      "impacts": [],
+      "dapg": {
+        "dig_down": 2,
+        "seal_above": 2,
+        "sneak": 2
+      },
+      "waypoint": [
+        -7.5,
+        211.5,
+        65
+      ],
+      "drill": null,
+      "five": null
+    },
+    {
+      "seed": 607,
+      "survival_steps": 23988,
+      "survived_day": true,
+      "alive": true,
+      "life": 20.0,
+      "food": 20.0,
+      "scores": {
+        "explore": 100,
+        "wood": 75,
+        "craft": 100,
+        "tools": 100,
+        "hunt": 75,
+        "eat": 30,
+        "shelter": 0,
+        "nightfall": 65,
+        "survive_day": 90,
+        "torch": 40
+      },
+      "success": {
+        "explore": true,
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "hunt": true,
+        "eat": false,
+        "shelter": false,
+        "nightfall": true,
+        "survive_day": true,
+        "torch": false
+      },
+      "times": {
+        "log1": 990,
+        "log3": 1193,
+        "cumulative3": 1193,
+        "placed": 1244,
+        "sword": 1255,
+        "pickaxe": 1271,
+        "meat": 1416,
+        "ate": null,
+        "mine": 1416,
+        "cobblestone": 6815,
+        "coal": null,
+        "torch": null,
+        "light": null,
+        "roof": 7302,
+        "stay": 7701
+      },
+      "decisions": {
+        "dig_down -> dig_down": 7,
+        "dig_down -> sneak": 10,
+        "seal_above -> sneak": 2
+      },
+      "sampled_food": 20,
+      "rule_seal": 1,
+      "dist32": 547,
+      "stop": "budget",
+      "sunset": null,
+      "walk": 131,
+      "pace": {
+        "creep_ticks": 98,
+        "creep_blocks": 9.434114343925827,
+        "walk_ticks": 124,
+        "walk_blocks": 21.861597404557667
+      },
+      "impacts": [],
+      "dapg": {
+        "dig_down": 7,
+        "sneak": 12
+      },
+      "waypoint": [
+        -215.5,
+        198.5,
+        67
+      ],
+      "drill": null,
+      "five": null
+    }
+  ]
+}

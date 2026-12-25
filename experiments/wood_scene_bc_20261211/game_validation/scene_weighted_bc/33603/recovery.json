@@ -1,0 +1,93 @@
+{
+  "seed": 33603,
+  "first_log_tick": null,
+  "logs": 0.0,
+  "start_frame": "e774090a7b71180f589ef5b4d8b62052f422ef92ed98827ede73ae01fd447466",
+  "start_position": [
+    102.5,
+    238.5
+  ],
+  "recovery_attempts": 13,
+  "recovered": 13,
+  "censored": 0,
+  "recovery_events": [
+    {
+      "stalled_at_tick": 136,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 0.8456658288812833
+    },
+    {
+      "stalled_at_tick": 360,
+      "status": "recovered",
+      "evaluated_macros": 5,
+      "farthest_displacement": 1.469321342813578
+    },
+    {
+      "stalled_at_tick": 616,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.9234209812695724
+    },
+    {
+      "stalled_at_tick": 944,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.923420913614501
+    },
+    {
+      "stalled_at_tick": 1152,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.4693213428135496
+    },
+    {
+      "stalled_at_tick": 1288,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.38736608514738
+    },
+    {
+      "stalled_at_tick": 1320,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.38736608514738
+    },
+    {
+      "stalled_at_tick": 1352,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.4693212675042076
+    },
+    {
+      "stalled_at_tick": 1488,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.4693213428135496
+    },
+    {
+      "stalled_at_tick": 1600,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.4693212675042076
+    },
+    {
+      "stalled_at_tick": 1744,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.469321342813578
+    },
+    {
+      "stalled_at_tick": 1888,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 1.9234209812696008
+    },
+    {
+      "stalled_at_tick": 1936,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 0.8456658288812833
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "9940_before": 4,
+    "9941_before": 2,
+    "9942_before": 2,
+    "9942_after": 1,
+    "9943_before": 2,
+    "9912_before": 167,
+    "9912_after": 167,
+    "9913_before": 176,
+    "9913_after": 176,
+    "red": 84
+  },
+  "weights": {
+    "/mnt/d/2027-1/AI/Assignment2/project/mc_hw/experiments/food_tools/runs/hunting_close_factor_03/weights/visual.pt": "fc26bea580faaba429693103c017f5f67d978f5dadd2f83b64b74a621f7e6d7b",
+    "/home/nxz/mc_hw/experiments/food_tools/runs/hunting_hard_terrain_01/weights/retained_detector.pt": "e148b7f6979d339969db8d3e57f68947ddbe377379a02a767d08c56c203b861b",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/wood_spatial_boundary_20261211/center32/diagnostic.pt": "446e9822b2c2676321aa2f76746aaf804af21def674d7e9bfba1c04243b99b47",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/hunt04/best.pt": "0f901ae662939b9b0083fc96e1aef0335f715ebf77476918d76be5fc235a2ad2"
+  },
+  "code": "003a2c83c0c96199195087dfc7a53603d9a016d30e8f76fdc3c969ca9e17460c"
+}

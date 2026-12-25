@@ -1,0 +1,115 @@
+{
+  "wood_pairs_anchored_20261211": {
+    "counts": {
+      "label1:before1:after1": 92,
+      "label0:before1:after1": 33,
+      "label-1:before1:after1": 2,
+      "label0:before0:after1": 8
+    },
+    "changes": [
+      {
+        "seed": 33425,
+        "row": 242,
+        "label": 0,
+        "confirmed": true,
+        "logit": -0.0027407039888203144,
+        "mode": "shadow_compensation",
+        "adjusted_scores": [
+          0.007122346665710211,
+          0.018971901386976242
+        ]
+      },
+      {
+        "seed": 33425,
+        "row": 288,
+        "label": 0,
+        "confirmed": true,
+        "logit": -0.0014938237145543098,
+        "mode": "shadow_compensation",
+        "adjusted_scores": [
+          0.008258269168436527,
+          0.01954437792301178
+        ]
+      },
+      {
+        "seed": 33425,
+        "row": 334,
+        "label": 0,
+        "confirmed": true,
+        "logit": -0.000940993893891573,
+        "mode": "shadow_compensation",
+        "adjusted_scores": [
+          0.009384388104081154,
+          0.020956553518772125
+        ]
+      },
+      {
+        "seed": 33425,
+        "row": 413,
+        "label": 0,
+        "confirmed": true,
+        "logit": -0.006547052413225174,
+        "mode": "shadow_compensation",
+        "adjusted_scores": [
+          0.003338790498673916,
+          0.014818924479186535
+        ]
+      },
+      {
+        "seed": 33425,
+        "row": 422,
+        "label": 0,
+        "confirmed": true,
+        "logit": -0.004161701537668705,
+        "mode": "shadow_compensation",
+        "adjusted_scores": [
+          0.006008278578519821,
+          0.018050719052553177
+        ]
+      },
+      {
+        "seed": 33425,
+        "row": 449,
+        "label": 0,
+        "confirmed": true,
+        "logit": -0.003984637558460236,
+        "mode": "shadow_compensation",
+        "adjusted_scores": [
+          0.004434254020452499,
+          0.015011494047939777
+        ]
+      },
+      {
+        "seed": 33425,
+        "row": 459,
+        "label": 0,
+        "confirmed": true,
+        "logit": -0.0054649063386023045,
+        "mode": "shadow_compensation",
+        "adjusted_scores": [
+          0.003443530760705471,
+          0.014628156088292599
+        ]
+      },
+      {
+        "seed": 33425,
+        "row": 495,
+        "label": 0,
+        "confirmed": true,
+        "logit": -0.003985854331403971,
+        "mode": "shadow_compensation",
+        "adjusted_scores": [
+          0.004610318224877119,
+          0.015404785983264446
+        ]
+      }
+    ]
+  },
+  "wood_pairs_boundary_20261211": {
+    "counts": {
+      "label1:before1:after1": 74,
+      "label0:before1:after1": 10
+    },
+    "changes": []
+  }
+}

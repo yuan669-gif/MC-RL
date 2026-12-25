@@ -1,0 +1,93 @@
+{
+  "seed": 32149,
+  "mode": "argmax",
+  "policy_seed": 0,
+  "budget_ticks": 136,
+  "ticks": 136,
+  "done": false,
+  "success": false,
+  "first_log_tick": 81,
+  "third_log_tick": null,
+  "final_state": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": 184.56233531112565,
+    "y": 64.0,
+    "z": 277.30000001192093,
+    "yaw": 150.0,
+    "pitch": 63.249725,
+    "log": 1.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": 0.0
+  },
+  "decisions": 17,
+  "action_ticks": {
+    "forward": 8,
+    "chop": 112,
+    "noop": 8,
+    "tree_aim": 8
+  },
+  "action_decisions": {
+    "forward": 1,
+    "chop": 14,
+    "noop": 1,
+    "tree_aim": 1
+  },
+  "max_consecutive_swing_ticks_without_log": 72,
+  "initial": {
+    "state": {
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "x": 185.4196176161581,
+      "y": 64.0,
+      "z": 277.4634891405898,
+      "yaw": 150.0,
+      "pitch": -5.0,
+      "log": 0.0,
+      "dirt": 0.0,
+      "cobblestone": 0.0,
+      "sky": 0.0,
+      "dy": 0.0
+    },
+    "pov_sha256": "c26d5011217646fadc2f3b1ffdef66a87a3a922da36a82e8f32c598c6d137b68"
+  },
+  "elapsed": 42.62899136543274,
+  "big_yaw": 30.0,
+  "harvest": "one_log_at_a_time",
+  "single_attempts": [
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 0,
+      "automatic_pickup": true,
+      "cut_pitch": -5.0,
+      "position": [
+        184.68487559079253,
+        64.0,
+        277.30000001192093
+      ],
+      "estimated_horizontal_range": 0.4827586206896552,
+      "attack_ticks": 72
+    },
+    {
+      "reason": "episode_ended",
+      "logs_gained": 0,
+      "confirmed_break": false,
+      "pickup_moves": 0,
+      "automatic_pickup": false,
+      "cut_pitch": 63.249725,
+      "position": [
+        184.56233531112565,
+        64.0,
+        277.30000001192093
+      ],
+      "estimated_horizontal_range": 0.4827586206896552,
+      "attack_ticks": 40
+    }
+  ]
+}

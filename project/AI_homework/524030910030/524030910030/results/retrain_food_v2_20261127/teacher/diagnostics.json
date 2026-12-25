@@ -1,0 +1,134 @@
+[
+  {
+    "seed": 1300,
+    "animal_visible_steps": 0,
+    "attack_steps": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 0.0,
+    "ticks": 6040,
+    "samples": 533
+  },
+  {
+    "seed": 1301,
+    "animal_visible_steps": 463,
+    "attack_steps": 52,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 2.0,
+    "ticks": 6000,
+    "samples": 608
+  },
+  {
+    "seed": 1302,
+    "animal_visible_steps": 0,
+    "attack_steps": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 624
+  },
+  {
+    "seed": 1303,
+    "animal_visible_steps": 0,
+    "attack_steps": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 0.0,
+    "ticks": 6040,
+    "samples": 125
+  },
+  {
+    "seed": 1304,
+    "animal_visible_steps": 390,
+    "attack_steps": 4,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 2.0,
+    "ticks": 6000,
+    "samples": 560
+  },
+  {
+    "seed": 1305,
+    "animal_visible_steps": 0,
+    "attack_steps": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 0.0,
+    "ticks": 6008,
+    "samples": 541
+  },
+  {
+    "seed": 1306,
+    "animal_visible_steps": 558,
+    "attack_steps": 66,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 1.0,
+    "ticks": 6008,
+    "samples": 601
+  },
+  {
+    "seed": 1307,
+    "animal_visible_steps": 107,
+    "attack_steps": 11,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 4.0,
+    "ticks": 944,
+    "samples": 107
+  },
+  {
+    "seed": 1308,
+    "animal_visible_steps": 231,
+    "attack_steps": 13,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 1.0,
+    "ticks": 6000,
+    "samples": 671
+  },
+  {
+    "seed": 1309,
+    "animal_visible_steps": 0,
+    "attack_steps": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 564
+  },
+  {
+    "seed": 1310,
+    "animal_visible_steps": 0,
+    "attack_steps": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 546
+  },
+  {
+    "seed": 1311,
+    "animal_visible_steps": 38,
+    "attack_steps": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 0,
+    "beta": 1.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 564
+  }
+]

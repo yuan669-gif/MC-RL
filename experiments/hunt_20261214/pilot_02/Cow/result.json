@@ -1,0 +1,21 @@
+{
+  "species": "Cow",
+  "seed": 8510,
+  "ticks": 397,
+  "actions": {
+    "aim": 39,
+    "approach": 34,
+    "attempt": 4,
+    "wait": 6,
+    "reposition": 1,
+    "reacquire": 15,
+    "search": 1
+  },
+  "meat": {
+    "beef": 2.0
+  },
+  "standard_only": true,
+  "supplied_animal": true,
+  "supplied_sword": true,
+  "flat": true
+}

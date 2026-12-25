@@ -1,0 +1,197 @@
+{
+  "public": {
+    "sprites": 3341,
+    "classes": {
+      "other": 2747,
+      "wolf": 40,
+      "chicken": 103,
+      "sheep": 183,
+      "cow": 127,
+      "pig": 141
+    },
+    "by_split": {
+      "train": {
+        "other": 1899,
+        "wolf": 24,
+        "chicken": 74,
+        "sheep": 124,
+        "cow": 92,
+        "pig": 97
+      },
+      "cal": {
+        "sheep": 18,
+        "other": 301,
+        "cow": 15,
+        "pig": 13,
+        "chicken": 14,
+        "wolf": 5
+      },
+      "test": {
+        "other": 547,
+        "pig": 31,
+        "cow": 20,
+        "wolf": 11,
+        "chicken": 15,
+        "sheep": 41
+      }
+    },
+    "backgrounds": 1014,
+    "background_by_split": {
+      "train": 711,
+      "test": 202,
+      "cal": 101
+    },
+    "stored_box_mask_mismatches": 0,
+    "rabbit_remaining": 0,
+    "scene_split_ok": true
+  },
+  "local": {
+    "frames": 1941,
+    "objects": 1995,
+    "classes": {
+      "cow": 378,
+      "pig": 311,
+      "sheep": 586,
+      "chicken": 254,
+      "wolf": 382,
+      "other": 84
+    },
+    "by_split": {
+      "train": {
+        "cow": 128,
+        "pig": 90,
+        "sheep": 185,
+        "chicken": 75,
+        "wolf": 132,
+        "other": 28
+      },
+      "cal": {
+        "cow": 126,
+        "pig": 105,
+        "sheep": 202,
+        "chicken": 101,
+        "wolf": 147,
+        "other": 28
+      },
+      "test": {
+        "cow": 124,
+        "pig": 116,
+        "sheep": 199,
+        "chicken": 78,
+        "wolf": 103,
+        "other": 28
+      }
+    },
+    "groups": {
+      "train": {
+        "normal_near": 40,
+        "normal_far": 40,
+        "close": 40,
+        "hit": 180,
+        "black_sheep": 8,
+        "black_sheep_hit": 24,
+        "group_wolf": 12,
+        "other": 28,
+        "moving": 246
+      },
+      "cal": {
+        "normal_near": 40,
+        "normal_far": 38,
+        "close": 40,
+        "hit": 180,
+        "black_sheep": 8,
+        "black_sheep_hit": 24,
+        "group_wolf": 12,
+        "other": 28,
+        "moving": 319
+      },
+      "test": {
+        "normal_near": 40,
+        "normal_far": 40,
+        "close": 40,
+        "hit": 180,
+        "black_sheep": 8,
+        "black_sheep_hit": 24,
+        "group_wolf": 10,
+        "other": 28,
+        "moving": 264
+      }
+    },
+    "stored_box_mask_mismatches": 0,
+    "rabbit_frames": 0,
+    "moving_duplicate_frames": 0,
+    "cross_split_image_hash_groups": 0
+  },
+  "new_background": {
+    "frames": 1800,
+    "by_split": {
+      "train": 360,
+      "cal": 720,
+      "test": 720
+    }
+  },
+  "old_yolo01_train": {
+    "object_masks": {
+      "cow": 54,
+      "pig": 54,
+      "sheep": 453
+    },
+    "objects": 561,
+    "stored_box_arrays": 0,
+    "note": "old single-mask maps have no object_box; loader always derives boxes from masks"
+  },
+  "sha256": {
+    "public6_fixed/backgrounds.npz": "f2fa6bb63fd14471162ae16dc939d6b40624216857794e300855e91c50a1fb0b",
+    "public6_fixed/sprites.npz": "080a9765a43f8ebe203963cfcb2a4fbadda5e347cf9fc4b5aa06ed3faa734298",
+    "local_yolo02_fixed/9410.npz": "d0d35d9bc73d7138f3d0acd09174c4779b07987c232296432020010cd978e3ee",
+    "local_yolo02_fixed/9411.npz": "740341304eb9c5fcb42d98c2234b063eca38c0b71b1c1817028a6589e8636608",
+    "local_yolo02_fixed/9412.npz": "be351c8009d05a23bf2e506605d12233cf71824b8cd67b306ac226fe43e9866a",
+    "local_yolo02_fixed/9413.npz": "cfc7254045d2bae7a4edb4f8922b55fcbb860dc890dee3711253b16b2b1ff0d8",
+    "local_yolo02_fixed/9414.npz": "33686fdcaffcbd01c01de8e0ba0a561c923a4c23e56950cedf6184645374f314",
+    "local_yolo02_fixed/9415.npz": "54f582f62277d66db460726b913e6e7c7106e5300881a45b368aa1fa64816f45",
+    "local_yolo02_bg/9420.npz": "8b0f616a3c43328d8bbed45765770f22203f5a92333f784cc0bbff2786ad1e01",
+    "local_yolo02_bg/9421.npz": "a2ca05c91e0018bebb7b6756ffa88d777048dcb1bb0432ca2f4c32f03bc9eb4d",
+    "local_yolo02_bg/9422.npz": "d3941ebdefb1354fcc4fc70997b269ac40fe03bdff535041dd8c2093a6765ef3",
+    "local_yolo02_bg/9423.npz": "abd0240ee10c37690b2dc39c06d7a01fdbae670502fb06a5eef86fa30f51b171",
+    "local_yolo02_bg/9424.npz": "1cac074abdbf9a49ec7ef7c5244be497e6576b640e4abb77a1c7ff498cb0f0f7"
+  },
+  "verdict": "PASS: all stored boxes match masks; no cross-split duplicate images; rabbit excluded; mooshroom->cow",
+  "aggregate": {
+    "objects": {
+      "train": {
+        "other": 1927,
+        "wolf": 156,
+        "chicken": 149,
+        "sheep": 762,
+        "cow": 274,
+        "pig": 241
+      },
+      "cal": {
+        "sheep": 220,
+        "other": 329,
+        "cow": 141,
+        "pig": 118,
+        "chicken": 115,
+        "wolf": 152
+      },
+      "test": {
+        "other": 575,
+        "pig": 147,
+        "cow": 144,
+        "wolf": 114,
+        "chicken": 93,
+        "sheep": 240
+      }
+    },
+    "object_totals": {
+      "train": 3509,
+      "cal": 1075,
+      "test": 1313
+    },
+    "backgrounds": {
+      "train": 1839,
+      "test": 922,
+      "cal": 821
+    }
+  }
+}

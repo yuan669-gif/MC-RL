@@ -1,0 +1,606 @@
+[
+  {
+    "new": {
+      "seed": 307,
+      "spawn": [
+        -240.5,
+        68.0,
+        248.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23992,
+      "life": 20.0,
+      "explore": 326,
+      "first": 896,
+      "wood": 1114,
+      "eventual": 1114,
+      "table": 1165,
+      "pick": 1192,
+      "meat": null,
+      "ate": null,
+      "mine": 6000,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": 11243,
+      "day": true,
+      "scores": {
+        "wood": 75.0,
+        "craft": 100.0,
+        "tools": 100.0,
+        "shelter": 0.0,
+        "nightfall": 100.0,
+        "survive_day": 100.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 20.0,
+        "explore": 100.0
+      },
+      "early": [
+        {
+          "start": 48,
+          "signal": "yolo_trunk",
+          "stop": 208,
+          "logs": 0,
+          "reason": "resume_course"
+        }
+      ],
+      "near": {
+        "kept_approach": 2,
+        "near_model_cut": 1
+      },
+      "corrections": {
+        "timber": 16
+      },
+      "sprint": 42,
+      "first_near": 753,
+      "attempts": {
+        "log_collected": 2
+      }
+    }
+  },
+  {
+    "new": {
+      "seed": 211,
+      "spawn": [
+        -98.5,
+        82.0,
+        246.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23967,
+      "life": 20.0,
+      "explore": null,
+      "first": 1114,
+      "wood": 1933,
+      "eventual": 1933,
+      "table": 2040,
+      "pick": 2067,
+      "meat": 4948,
+      "ate": null,
+      "mine": 4948,
+      "lane": 0.5257,
+      "stone": 5753,
+      "flat": 5990,
+      "coal": 6849,
+      "torch": 6861,
+      "shelter": 7019,
+      "day": true,
+      "scores": {
+        "wood": 75.0,
+        "craft": 100.0,
+        "tools": 100.0,
+        "shelter": 0.0,
+        "nightfall": 100.0,
+        "survive_day": 100.0,
+        "hunt": 75.0,
+        "eat": 30.0,
+        "torch": 100.0,
+        "explore": 0.0
+      },
+      "early": [
+        {
+          "start": 0,
+          "signal": "yolo_trunk",
+          "stop": 312,
+          "logs": 0,
+          "reason": "resume_course"
+        }
+      ],
+      "near": {
+        "near_model_cut": 1
+      },
+      "corrections": {
+        "timber": 51,
+        "contact": 17,
+        "collect_item": 3
+      },
+      "sprint": 3,
+      "first_near": 1860,
+      "attempts": {
+        "log_collected": 1,
+        "pickup_timeout": 1
+      }
+    }
+  },
+  {
+    "new": {
+      "seed": 401,
+      "spawn": [
+        232.5,
+        69.0,
+        250.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23990,
+      "life": 20.0,
+      "explore": 1187,
+      "first": null,
+      "wood": null,
+      "eventual": null,
+      "table": null,
+      "pick": null,
+      "meat": null,
+      "ate": null,
+      "mine": null,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": 6879,
+      "day": true,
+      "scores": {
+        "wood": 0.0,
+        "craft": 0.0,
+        "tools": 0.0,
+        "shelter": 0.0,
+        "nightfall": 90.0,
+        "survive_day": 90.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 0.0,
+        "explore": 100.0
+      },
+      "early": [
+        {
+          "start": 0,
+          "signal": "yolo_trunk",
+          "stop": 160,
+          "logs": 0,
+          "reason": "resume_course"
+        }
+      ],
+      "near": {},
+      "corrections": {
+        "timber": 3
+      },
+      "sprint": 18,
+      "first_near": null,
+      "attempts": {}
+    }
+  },
+  {
+    "new": {
+      "seed": 149,
+      "spawn": [
+        49.5,
+        72.0,
+        195.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23999,
+      "life": 20.0,
+      "explore": null,
+      "first": null,
+      "wood": null,
+      "eventual": null,
+      "table": null,
+      "pick": null,
+      "meat": null,
+      "ate": null,
+      "mine": null,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": 6104,
+      "day": true,
+      "scores": {
+        "wood": 0.0,
+        "craft": 0.0,
+        "tools": 0.0,
+        "shelter": 0.0,
+        "nightfall": 90.0,
+        "survive_day": 90.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 0.0,
+        "explore": 45.0
+      },
+      "early": [
+        {
+          "start": 0,
+          "signal": "yolo_trunk",
+          "stop": 160,
+          "logs": 0,
+          "reason": "resume_course"
+        }
+      ],
+      "near": {},
+      "corrections": {},
+      "sprint": 2,
+      "first_near": null,
+      "attempts": {}
+    }
+  },
+  {
+    "new": {
+      "seed": 47,
+      "spawn": [
+        -146.5,
+        71.0,
+        250.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23958,
+      "life": 20.0,
+      "explore": null,
+      "first": 2457,
+      "wood": null,
+      "eventual": 2700,
+      "table": 2751,
+      "pick": 2778,
+      "meat": null,
+      "ate": null,
+      "mine": 6000,
+      "lane": 0.5362,
+      "stone": 6360,
+      "flat": 6713,
+      "coal": 7719,
+      "torch": 7733,
+      "shelter": 7850,
+      "day": true,
+      "scores": {
+        "wood": 0.0,
+        "craft": 100.0,
+        "tools": 100.0,
+        "shelter": 0.0,
+        "nightfall": 100.0,
+        "survive_day": 100.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 100.0,
+        "explore": 0.0
+      },
+      "early": [
+        {
+          "start": 0,
+          "signal": "yolo_trunk",
+          "stop": 179,
+          "logs": 0,
+          "reason": "resume_course"
+        }
+      ],
+      "near": {
+        "near_model_cut": 1
+      },
+      "corrections": {
+        "timber": 11,
+        "distant_crop": 185
+      },
+      "sprint": 6,
+      "first_near": 2379,
+      "attempts": {
+        "block_break_not_confirmed": 1,
+        "log_collected": 2
+      }
+    }
+  },
+  {
+    "new": {
+      "seed": 503,
+      "spawn": [
+        -2.5,
+        72.0,
+        206.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23988,
+      "life": 20.0,
+      "explore": null,
+      "first": null,
+      "wood": null,
+      "eventual": null,
+      "table": null,
+      "pick": null,
+      "meat": null,
+      "ate": null,
+      "mine": null,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": 6107,
+      "day": true,
+      "scores": {
+        "wood": 0.0,
+        "craft": 0.0,
+        "tools": 0.0,
+        "shelter": 0.0,
+        "nightfall": 90.0,
+        "survive_day": 90.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 0.0,
+        "explore": 0.0
+      },
+      "early": [
+        {
+          "start": 336,
+          "signal": "yolo_trunk",
+          "stop": 496,
+          "logs": 0,
+          "reason": "resume_course"
+        }
+      ],
+      "near": {},
+      "corrections": {},
+      "sprint": 0,
+      "first_near": null,
+      "attempts": {}
+    }
+  },
+  {
+    "new": {
+      "seed": 607,
+      "spawn": [
+        -203.5,
+        71.0,
+        189.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23958,
+      "life": 20.0,
+      "explore": 561,
+      "first": 2123,
+      "wood": 2347,
+      "eventual": 2347,
+      "table": 2398,
+      "pick": 2425,
+      "meat": null,
+      "ate": null,
+      "mine": 6000,
+      "lane": 0.4594,
+      "stone": 6355,
+      "flat": 6592,
+      "coal": null,
+      "torch": null,
+      "shelter": 9328,
+      "day": true,
+      "scores": {
+        "wood": 75.0,
+        "craft": 100.0,
+        "tools": 100.0,
+        "shelter": 0.0,
+        "nightfall": 100.0,
+        "survive_day": 100.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 40.0,
+        "explore": 100.0
+      },
+      "early": [
+        {
+          "start": 0,
+          "signal": "yolo_trunk",
+          "stop": 160,
+          "logs": 0,
+          "reason": "resume_course"
+        }
+      ],
+      "near": {},
+      "corrections": {
+        "timber": 13
+      },
+      "sprint": 63,
+      "first_near": null,
+      "attempts": {
+        "log_collected": 2
+      }
+    }
+  },
+  {
+    "new": {
+      "seed": 83,
+      "spawn": [
+        -248.5,
+        69.0,
+        177.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23986,
+      "life": 20.0,
+      "explore": null,
+      "first": 424,
+      "wood": 511,
+      "eventual": 511,
+      "table": 562,
+      "pick": 589,
+      "meat": null,
+      "ate": null,
+      "mine": 6000,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": 6451,
+      "day": true,
+      "scores": {
+        "wood": 75.0,
+        "craft": 100.0,
+        "tools": 100.0,
+        "shelter": 0.0,
+        "nightfall": 100.0,
+        "survive_day": 100.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 20.0,
+        "explore": 0.0
+      },
+      "early": [
+        {
+          "start": 0,
+          "signal": "upright_bark",
+          "stop": 511,
+          "logs": 3
+        }
+      ],
+      "near": {
+        "near_model_cut": 1
+      },
+      "corrections": {
+        "timber": 61
+      },
+      "sprint": 0,
+      "first_near": 157,
+      "attempts": {
+        "visible_stump": 1,
+        "log_collected": 1
+      }
+    }
+  },
+  {
+    "new": {
+      "seed": 11,
+      "spawn": [
+        -119.5,
+        65.0,
+        236.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23975,
+      "life": 20.0,
+      "explore": null,
+      "first": 728,
+      "wood": 915,
+      "eventual": 915,
+      "table": 966,
+      "pick": 993,
+      "meat": null,
+      "ate": null,
+      "mine": 6000,
+      "lane": 0.4722,
+      "stone": 6448,
+      "flat": 6906,
+      "coal": null,
+      "torch": null,
+      "shelter": 8992,
+      "day": true,
+      "scores": {
+        "wood": 75.0,
+        "craft": 100.0,
+        "tools": 100.0,
+        "shelter": 0.0,
+        "nightfall": 100.0,
+        "survive_day": 100.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 40.0,
+        "explore": 70.0
+      },
+      "early": [
+        {
+          "start": 176,
+          "signal": "yolo_trunk",
+          "stop": 336,
+          "logs": 0,
+          "reason": "resume_course"
+        }
+      ],
+      "near": {
+        "near_model_cut": 1
+      },
+      "corrections": {
+        "timber": 200,
+        "contact": 1,
+        "collect_item": 2
+      },
+      "sprint": 56,
+      "first_near": 655,
+      "attempts": {
+        "log_collected": 2
+      }
+    }
+  },
+  {
+    "new": {
+      "seed": 23,
+      "spawn": [
+        178.5,
+        73.0,
+        247.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 23998,
+      "life": 20.0,
+      "explore": null,
+      "first": null,
+      "wood": null,
+      "eventual": null,
+      "table": null,
+      "pick": null,
+      "meat": null,
+      "ate": null,
+      "mine": null,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": 2073,
+      "day": true,
+      "scores": {
+        "wood": 0.0,
+        "craft": 0.0,
+        "tools": 0.0,
+        "shelter": 80.0,
+        "nightfall": 90.0,
+        "survive_day": 90.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 0.0,
+        "explore": 70.0
+      },
+      "early": [
+        {
+          "start": 200,
+          "signal": "yolo_trunk",
+          "stop": 402,
+          "logs": 0,
+          "reason": "resume_course"
+        }
+      ],
+      "near": {},
+      "corrections": {},
+      "sprint": 7,
+      "first_near": null,
+      "attempts": {}
+    }
+  }
+]

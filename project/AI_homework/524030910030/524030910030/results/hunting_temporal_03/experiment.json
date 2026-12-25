@@ -1,0 +1,63 @@
+{
+  "parent": "hunting_temporal_02",
+  "method": "quality-filtered BC; separately trained approach and readiness; combine only after component gates",
+  "wood_sha256": "3861aa6c68abe0752d9ef6b37c2719d518bd7cdd086b1011e2cacc7b1ddb0fd8",
+  "data": "new own demonstrations only; actual moving item targets; failed or camera-loop episodes excluded",
+  "inference": "standard RGB and masked standard state, independent temporal readiness network",
+  "gates": {
+    "approach_balanced_accuracy": 0.35,
+    "movement_recall": 0.4,
+    "attack_precision": 0.8,
+    "attack_recall": 0.3
+  },
+  "limitations": "Small controlled flat scene diagnostics; no claim of natural-spawn hunting until full evaluation.",
+  "split": {
+    "train": [
+      2200,
+      2201,
+      2202,
+      2203,
+      2204,
+      2205,
+      2206,
+      2207,
+      2208,
+      2209,
+      2210,
+      2211,
+      2212,
+      2213,
+      2214,
+      2215,
+      2216,
+      2217,
+      2218,
+      2219,
+      2220,
+      2221,
+      2222,
+      2223
+    ],
+    "validation": [
+      2240,
+      2241,
+      2242,
+      2243,
+      2244,
+      2245,
+      2246,
+      2247,
+      2248,
+      2249,
+      2250,
+      2251
+    ],
+    "test": [
+      2280,
+      2281,
+      2282,
+      2283
+    ],
+    "note": "Fixed before collection. Validation is for development and calibration; game test seeds are separate. No correction episodes added in this experiment."
+  }
+}

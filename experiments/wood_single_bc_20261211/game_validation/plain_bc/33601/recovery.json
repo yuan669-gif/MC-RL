@@ -1,0 +1,29 @@
+{
+  "seed": 33601,
+  "first_log_tick": null,
+  "logs": 0.0,
+  "start_frame": "16faceb5c236a71195c518fac5f4c6dc48c2db6de657fd0ba84fa45eb34aac78",
+  "start_position": [
+    512.5,
+    497.5
+  ],
+  "recovery_attempts": 1,
+  "recovered": 0,
+  "censored": 0,
+  "recovery_events": [
+    {
+      "stalled_at_tick": 208,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.0
+    }
+  ],
+  "start_pose": {
+    "x": 512.5,
+    "y": 71.0,
+    "z": 497.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "third_log_tick": null
+}

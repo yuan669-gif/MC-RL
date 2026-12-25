@@ -1,0 +1,98 @@
+[
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3152.log",
+    "seeds": [
+      11
+    ],
+    "death_messages": [
+      "[22:09:07] [Server thread/INFO]: MineRLAgent0 joined the game"
+    ]
+  },
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3153.log",
+    "seeds": [
+      23
+    ],
+    "death_messages": [
+      "[22:20:09] [Server thread/INFO]: MineRLAgent0 joined the game",
+      "[22:43:51] [Server thread/INFO]: MineRLAgent0 drowned"
+    ]
+  },
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3154.log",
+    "seeds": [
+      47
+    ],
+    "death_messages": [
+      "[22:44:23] [Server thread/INFO]: MineRLAgent0 joined the game",
+      "[22:51:04] [Server thread/INFO]: MineRLAgent0 was slain by Zombie"
+    ]
+  },
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3155.log",
+    "seeds": [
+      83
+    ],
+    "death_messages": [
+      "[22:51:36] [Server thread/INFO]: MineRLAgent0 joined the game"
+    ]
+  },
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3156.log",
+    "seeds": [
+      149
+    ],
+    "death_messages": [
+      "[23:01:35] [Server thread/INFO]: MineRLAgent0 joined the game",
+      "[23:13:08] [Server thread/INFO]: MineRLAgent0 was slain by Spider"
+    ]
+  },
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3157.log",
+    "seeds": [
+      211
+    ],
+    "death_messages": [
+      "[23:13:41] [Server thread/INFO]: MineRLAgent0 joined the game",
+      "[23:24:11] [Server thread/INFO]: MineRLAgent0 was shot by Skeleton"
+    ]
+  },
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3158.log",
+    "seeds": [
+      307
+    ],
+    "death_messages": [
+      "[23:24:42] [Server thread/INFO]: MineRLAgent0 joined the game",
+      "[23:30:47] [Server thread/INFO]: MineRLAgent0 tried to swim in lava"
+    ]
+  },
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3159.log",
+    "seeds": [
+      401
+    ],
+    "death_messages": [
+      "[23:31:20] [Server thread/INFO]: MineRLAgent0 joined the game"
+    ]
+  },
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3160.log",
+    "seeds": [
+      503
+    ],
+    "death_messages": [
+      "[23:42:39] [Server thread/INFO]: MineRLAgent0 joined the game",
+      "[23:52:22] [Server thread/INFO]: MineRLAgent0 was slain by Spider"
+    ]
+  },
+  {
+    "file": "/home/nxz/mc_hw/logs/mc_3161.log",
+    "seeds": [
+      607
+    ],
+    "death_messages": [
+      "[23:52:56] [Server thread/INFO]: MineRLAgent0 joined the game"
+    ]
+  }
+]

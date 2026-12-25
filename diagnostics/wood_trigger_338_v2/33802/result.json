@@ -1,0 +1,109 @@
+{
+  "seed": 33802,
+  "mode": "argmax",
+  "policy_seed": 0,
+  "budget_ticks": 336,
+  "ticks": 304,
+  "done": false,
+  "success": true,
+  "first_log_tick": 73,
+  "third_log_tick": 304,
+  "final_state": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": 222.59984509300236,
+    "y": 71.0,
+    "z": -490.69999998807907,
+    "yaw": 240.0,
+    "pitch": -56.309937,
+    "log": 3.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": 0.0
+  },
+  "decisions": 43,
+  "action_ticks": {
+    "chop": 208,
+    "noop": 75,
+    "tree_aim": 16,
+    "tree_step": 5
+  },
+  "action_decisions": {
+    "chop": 26,
+    "noop": 10,
+    "tree_aim": 2,
+    "tree_step": 5
+  },
+  "max_consecutive_swing_ticks_without_log": 72,
+  "initial": {
+    "state": {
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "x": 221.69999998807907,
+      "y": 71.0,
+      "z": -490.69999998807907,
+      "yaw": 240.0,
+      "pitch": 0.0,
+      "log": 0.0,
+      "dirt": 0.0,
+      "cobblestone": 0.0,
+      "sky": 0.0,
+      "dy": 0.0
+    },
+    "pov_sha256": "9a3e02a6ff72c48a3f38c2b4ffeac1c95bd19a6f87997092295271f5cda69eab"
+  },
+  "elapsed": 57.02184510231018,
+  "big_yaw": 30.0,
+  "navigation": true,
+  "harvest": "one_log_at_a_time",
+  "single_attempts": [
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 0,
+      "automatic_pickup": true,
+      "cut_pitch": 0.0,
+      "position": [
+        221.69999998807907,
+        71.0,
+        -490.69999998807907
+      ],
+      "estimated_horizontal_range": 0.6666666666666666,
+      "attack_ticks": 64
+    },
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 0,
+      "automatic_pickup": true,
+      "cut_pitch": 56.309933,
+      "position": [
+        221.69999998807907,
+        71.0,
+        -490.69999998807907
+      ],
+      "estimated_horizontal_range": 0.6666666666666666,
+      "attack_ticks": 72
+    },
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 5,
+      "automatic_pickup": false,
+      "cut_pitch": -56.309937,
+      "position": [
+        221.69999998807907,
+        71.0,
+        -490.69999998807907
+      ],
+      "estimated_horizontal_range": 0.6666666666666666,
+      "attack_ticks": 72
+    }
+  ]
+}

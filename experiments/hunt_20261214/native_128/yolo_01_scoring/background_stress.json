@@ -1,0 +1,14 @@
+{
+  "empty": {
+    "frames": 80,
+    "active_frames": 4,
+    "fresh_frames": 2,
+    "note": "artificial 3-tick stream of independent teleport poses"
+  },
+  "hard": {
+    "frames": 176,
+    "active_frames": 12,
+    "fresh_frames": 4,
+    "note": "artificial 3-tick stream of independent teleport poses"
+  }
+}

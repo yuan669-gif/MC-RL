@@ -1,0 +1,88 @@
+{
+  "seed": 33603,
+  "first_log_tick": null,
+  "logs": 0.0,
+  "start_frame": "b764bce7684423fa68e96936a884752f60185298748be2b64dbdb63b1a9333a1",
+  "start_position": [
+    100.5,
+    237.5
+  ],
+  "recovery_attempts": 11,
+  "recovered": 10,
+  "censored": 0,
+  "recovery_events": [
+    {
+      "stalled_at_tick": 24,
+      "status": "recovered",
+      "evaluated_macros": 3,
+      "farthest_displacement": 0.5228254639128288
+    },
+    {
+      "stalled_at_tick": 632,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 1.9234210185056242
+    },
+    {
+      "stalled_at_tick": 696,
+      "status": "recovered",
+      "evaluated_macros": 5,
+      "farthest_displacement": 1.0
+    },
+    {
+      "stalled_at_tick": 792,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 1.0
+    },
+    {
+      "stalled_at_tick": 840,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.4142135623730951
+    },
+    {
+      "stalled_at_tick": 872,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.9234209283326806
+    },
+    {
+      "stalled_at_tick": 920,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 1.9234210317117209
+    },
+    {
+      "stalled_at_tick": 1128,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 1.3214638474492395
+    },
+    {
+      "stalled_at_tick": 1416,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 0.8120677057345631
+    },
+    {
+      "stalled_at_tick": 1472,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 0.6151906989733504
+    },
+    {
+      "stalled_at_tick": 1592,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.0
+    }
+  ],
+  "start_pose": {
+    "x": 100.5,
+    "y": 73.0,
+    "z": 237.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  }
+}

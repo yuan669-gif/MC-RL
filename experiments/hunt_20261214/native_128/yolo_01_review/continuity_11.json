@@ -1,0 +1,1012 @@
+{
+  "04_11_132_364": {
+    "run": "04",
+    "seed": "11",
+    "first_tick": 132,
+    "last_tick": 364,
+    "decisions": 59,
+    "old_seen": 55,
+    "yolo_any_ge_cut": 42,
+    "yolo_near_center": 16,
+    "yolo_missing_while_old_seen": [
+      132,
+      136,
+      144,
+      152,
+      160,
+      164,
+      212,
+      228,
+      256,
+      272,
+      296,
+      328,
+      348,
+      352
+    ],
+    "n_yolo_missing_while_old_seen": 14,
+    "gaps_yolo_any": [
+      [
+        132,
+        144,
+        4
+      ],
+      [
+        152,
+        164,
+        4
+      ],
+      [
+        212,
+        212,
+        1
+      ],
+      [
+        228,
+        228,
+        1
+      ],
+      [
+        256,
+        256,
+        1
+      ],
+      [
+        272,
+        272,
+        1
+      ],
+      [
+        296,
+        300,
+        2
+      ],
+      [
+        328,
+        328,
+        1
+      ],
+      [
+        348,
+        352,
+        2
+      ]
+    ],
+    "longest_gap_yolo_any": [
+      132,
+      144,
+      4
+    ],
+    "gaps_yolo_near_center": [
+      [
+        132,
+        176,
+        12
+      ],
+      [
+        192,
+        192,
+        1
+      ],
+      [
+        204,
+        212,
+        3
+      ],
+      [
+        220,
+        228,
+        3
+      ],
+      [
+        236,
+        260,
+        7
+      ],
+      [
+        272,
+        288,
+        5
+      ],
+      [
+        296,
+        328,
+        9
+      ],
+      [
+        348,
+        352,
+        2
+      ],
+      [
+        364,
+        364,
+        1
+      ]
+    ],
+    "longest_gap_yolo_near_center": [
+      132,
+      176,
+      12
+    ],
+    "old_seen_false_ticks": [
+      140,
+      148,
+      156,
+      300
+    ],
+    "gaps_old_and_yolo_any": [
+      [
+        132,
+        164,
+        9
+      ],
+      [
+        212,
+        212,
+        1
+      ],
+      [
+        228,
+        228,
+        1
+      ],
+      [
+        256,
+        256,
+        1
+      ],
+      [
+        272,
+        272,
+        1
+      ],
+      [
+        296,
+        300,
+        2
+      ],
+      [
+        328,
+        328,
+        1
+      ],
+      [
+        348,
+        352,
+        2
+      ]
+    ],
+    "longest_gap_old_and_yolo_any": [
+      132,
+      164,
+      9
+    ],
+    "top_kind_counts": {
+      "cow": 10,
+      "pig": 49
+    },
+    "attacks": [
+      {
+        "tick": 196,
+        "old_pred": "pig",
+        "old_score": 0.9713513031671042,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.4795209467411041,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "4.123105625617661"
+      },
+      {
+        "tick": 212,
+        "old_pred": "pig",
+        "old_score": 0.9647857759552905,
+        "yolo_top_kind": "cow",
+        "yolo_top_score": 0.38807132840156555,
+        "yolo_any": false,
+        "yolo_nearest_contains_center": false,
+        "nearest_dist": ""
+      },
+      {
+        "tick": 352,
+        "old_pred": "pig",
+        "old_score": 0.9502744367497815,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.386653870344162,
+        "yolo_any": false,
+        "yolo_nearest_contains_center": false,
+        "nearest_dist": ""
+      }
+    ]
+  },
+  "05_11_748_972": {
+    "run": "05",
+    "seed": "11",
+    "first_tick": 748,
+    "last_tick": 972,
+    "decisions": 57,
+    "old_seen": 54,
+    "yolo_any_ge_cut": 43,
+    "yolo_near_center": 22,
+    "yolo_missing_while_old_seen": [
+      768,
+      804,
+      816,
+      864,
+      868,
+      884,
+      900,
+      904,
+      936,
+      940,
+      968
+    ],
+    "n_yolo_missing_while_old_seen": 11,
+    "gaps_yolo_any": [
+      [
+        752,
+        752,
+        1
+      ],
+      [
+        768,
+        768,
+        1
+      ],
+      [
+        804,
+        804,
+        1
+      ],
+      [
+        816,
+        816,
+        1
+      ],
+      [
+        864,
+        868,
+        2
+      ],
+      [
+        876,
+        884,
+        3
+      ],
+      [
+        900,
+        904,
+        2
+      ],
+      [
+        936,
+        940,
+        2
+      ],
+      [
+        968,
+        968,
+        1
+      ]
+    ],
+    "longest_gap_yolo_any": [
+      876,
+      884,
+      3
+    ],
+    "gaps_yolo_near_center": [
+      [
+        748,
+        752,
+        2
+      ],
+      [
+        768,
+        772,
+        2
+      ],
+      [
+        796,
+        816,
+        6
+      ],
+      [
+        828,
+        852,
+        7
+      ],
+      [
+        864,
+        904,
+        11
+      ],
+      [
+        932,
+        940,
+        3
+      ],
+      [
+        948,
+        956,
+        3
+      ],
+      [
+        968,
+        968,
+        1
+      ]
+    ],
+    "longest_gap_yolo_near_center": [
+      864,
+      904,
+      11
+    ],
+    "old_seen_false_ticks": [
+      752,
+      876,
+      880
+    ],
+    "gaps_old_and_yolo_any": [
+      [
+        752,
+        752,
+        1
+      ],
+      [
+        768,
+        768,
+        1
+      ],
+      [
+        804,
+        804,
+        1
+      ],
+      [
+        816,
+        816,
+        1
+      ],
+      [
+        864,
+        868,
+        2
+      ],
+      [
+        876,
+        884,
+        3
+      ],
+      [
+        900,
+        904,
+        2
+      ],
+      [
+        936,
+        940,
+        2
+      ],
+      [
+        968,
+        968,
+        1
+      ]
+    ],
+    "longest_gap_old_and_yolo_any": [
+      876,
+      884,
+      3
+    ],
+    "top_kind_counts": {
+      "pig": 51,
+      "sheep": 3,
+      "cow": 3
+    },
+    "attacks": [
+      {
+        "tick": 788,
+        "old_pred": "pig",
+        "old_score": 0.9825920856355935,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.6756823062896729,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "6.4031242374328485"
+      },
+      {
+        "tick": 944,
+        "old_pred": "pig",
+        "old_score": 0.9815868952421046,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.4936736226081848,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "19.209372712298546"
+      },
+      {
+        "tick": 960,
+        "old_pred": "pig",
+        "old_score": 0.9774147716748527,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.6646493673324585,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "14.317821063276353"
+      }
+    ]
+  },
+  "05_11_132_972": {
+    "run": "05",
+    "seed": "11",
+    "first_tick": 132,
+    "last_tick": 972,
+    "decisions": 211,
+    "old_seen": 201,
+    "yolo_any_ge_cut": 161,
+    "yolo_near_center": 94,
+    "yolo_missing_while_old_seen": [
+      148,
+      264,
+      288,
+      292,
+      312,
+      384,
+      396,
+      416,
+      420,
+      436,
+      448,
+      452,
+      456,
+      460,
+      464,
+      468,
+      472,
+      476,
+      488,
+      500,
+      508,
+      524,
+      536,
+      552,
+      572,
+      576,
+      584,
+      604,
+      608,
+      768,
+      804,
+      816,
+      864,
+      868,
+      884,
+      900,
+      904,
+      936,
+      940,
+      968
+    ],
+    "n_yolo_missing_while_old_seen": 40,
+    "gaps_yolo_any": [
+      [
+        148,
+        148,
+        1
+      ],
+      [
+        264,
+        264,
+        1
+      ],
+      [
+        288,
+        292,
+        2
+      ],
+      [
+        312,
+        312,
+        1
+      ],
+      [
+        384,
+        384,
+        1
+      ],
+      [
+        396,
+        396,
+        1
+      ],
+      [
+        416,
+        420,
+        2
+      ],
+      [
+        436,
+        436,
+        1
+      ],
+      [
+        448,
+        476,
+        8
+      ],
+      [
+        488,
+        488,
+        1
+      ],
+      [
+        500,
+        500,
+        1
+      ],
+      [
+        508,
+        508,
+        1
+      ],
+      [
+        524,
+        524,
+        1
+      ],
+      [
+        536,
+        536,
+        1
+      ],
+      [
+        552,
+        552,
+        1
+      ],
+      [
+        572,
+        596,
+        7
+      ],
+      [
+        604,
+        608,
+        2
+      ],
+      [
+        652,
+        656,
+        2
+      ],
+      [
+        744,
+        744,
+        1
+      ],
+      [
+        752,
+        752,
+        1
+      ],
+      [
+        768,
+        768,
+        1
+      ],
+      [
+        804,
+        804,
+        1
+      ],
+      [
+        816,
+        816,
+        1
+      ],
+      [
+        864,
+        868,
+        2
+      ],
+      [
+        876,
+        884,
+        3
+      ],
+      [
+        900,
+        904,
+        2
+      ],
+      [
+        936,
+        940,
+        2
+      ],
+      [
+        968,
+        968,
+        1
+      ]
+    ],
+    "longest_gap_yolo_any": [
+      448,
+      476,
+      8
+    ],
+    "gaps_yolo_near_center": [
+      [
+        140,
+        140,
+        1
+      ],
+      [
+        148,
+        148,
+        1
+      ],
+      [
+        168,
+        168,
+        1
+      ],
+      [
+        196,
+        200,
+        2
+      ],
+      [
+        264,
+        264,
+        1
+      ],
+      [
+        288,
+        340,
+        14
+      ],
+      [
+        384,
+        388,
+        2
+      ],
+      [
+        396,
+        408,
+        4
+      ],
+      [
+        416,
+        508,
+        24
+      ],
+      [
+        524,
+        524,
+        1
+      ],
+      [
+        536,
+        536,
+        1
+      ],
+      [
+        544,
+        608,
+        17
+      ],
+      [
+        620,
+        656,
+        10
+      ],
+      [
+        704,
+        704,
+        1
+      ],
+      [
+        740,
+        752,
+        4
+      ],
+      [
+        768,
+        772,
+        2
+      ],
+      [
+        796,
+        816,
+        6
+      ],
+      [
+        828,
+        852,
+        7
+      ],
+      [
+        864,
+        904,
+        11
+      ],
+      [
+        932,
+        940,
+        3
+      ],
+      [
+        948,
+        956,
+        3
+      ],
+      [
+        968,
+        968,
+        1
+      ]
+    ],
+    "longest_gap_yolo_near_center": [
+      416,
+      508,
+      24
+    ],
+    "old_seen_false_ticks": [
+      580,
+      588,
+      592,
+      596,
+      652,
+      656,
+      744,
+      752,
+      876,
+      880
+    ],
+    "gaps_old_and_yolo_any": [
+      [
+        148,
+        148,
+        1
+      ],
+      [
+        264,
+        264,
+        1
+      ],
+      [
+        288,
+        292,
+        2
+      ],
+      [
+        312,
+        312,
+        1
+      ],
+      [
+        384,
+        384,
+        1
+      ],
+      [
+        396,
+        396,
+        1
+      ],
+      [
+        416,
+        420,
+        2
+      ],
+      [
+        436,
+        436,
+        1
+      ],
+      [
+        448,
+        476,
+        8
+      ],
+      [
+        488,
+        488,
+        1
+      ],
+      [
+        500,
+        500,
+        1
+      ],
+      [
+        508,
+        508,
+        1
+      ],
+      [
+        524,
+        524,
+        1
+      ],
+      [
+        536,
+        536,
+        1
+      ],
+      [
+        552,
+        552,
+        1
+      ],
+      [
+        572,
+        596,
+        7
+      ],
+      [
+        604,
+        608,
+        2
+      ],
+      [
+        652,
+        656,
+        2
+      ],
+      [
+        744,
+        744,
+        1
+      ],
+      [
+        752,
+        752,
+        1
+      ],
+      [
+        768,
+        768,
+        1
+      ],
+      [
+        804,
+        804,
+        1
+      ],
+      [
+        816,
+        816,
+        1
+      ],
+      [
+        864,
+        868,
+        2
+      ],
+      [
+        876,
+        884,
+        3
+      ],
+      [
+        900,
+        904,
+        2
+      ],
+      [
+        936,
+        940,
+        2
+      ],
+      [
+        968,
+        968,
+        1
+      ]
+    ],
+    "longest_gap_old_and_yolo_any": [
+      448,
+      476,
+      8
+    ],
+    "top_kind_counts": {
+      "pig": 171,
+      "sheep": 19,
+      "cow": 21
+    },
+    "attacks": [
+      {
+        "tick": 132,
+        "old_pred": "pig",
+        "old_score": 0.9821321839016516,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.7547047734260559,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "8.602325267042627"
+      },
+      {
+        "tick": 252,
+        "old_pred": "pig",
+        "old_score": 0.9684239158661962,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.6811806559562683,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "13.45362404707371"
+      },
+      {
+        "tick": 376,
+        "old_pred": "pig",
+        "old_score": 0.9842024387715897,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.6836192011833191,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "11.180339887498949"
+      },
+      {
+        "tick": 392,
+        "old_pred": "pig",
+        "old_score": 0.6936503313789408,
+        "yolo_top_kind": "cow",
+        "yolo_top_score": 0.722065269947052,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "8.602325267042627"
+      },
+      {
+        "tick": 536,
+        "old_pred": "pig",
+        "old_score": 0.9180765548958464,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.34578418731689453,
+        "yolo_any": false,
+        "yolo_nearest_contains_center": false,
+        "nearest_dist": ""
+      },
+      {
+        "tick": 692,
+        "old_pred": "sheep",
+        "old_score": 0.9842723785866132,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.6849749088287354,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "11.704699910719626"
+      },
+      {
+        "tick": 788,
+        "old_pred": "pig",
+        "old_score": 0.9825920856355935,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.6756823062896729,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "6.4031242374328485"
+      },
+      {
+        "tick": 944,
+        "old_pred": "pig",
+        "old_score": 0.9815868952421046,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.4936736226081848,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "19.209372712298546"
+      },
+      {
+        "tick": 960,
+        "old_pred": "pig",
+        "old_score": 0.9774147716748527,
+        "yolo_top_kind": "pig",
+        "yolo_top_score": 0.6646493673324585,
+        "yolo_any": true,
+        "yolo_nearest_contains_center": true,
+        "nearest_dist": "14.317821063276353"
+      }
+    ]
+  }
+}

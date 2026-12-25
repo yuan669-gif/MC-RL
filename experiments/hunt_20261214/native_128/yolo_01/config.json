@@ -1,0 +1,66 @@
+{
+  "seed": 237,
+  "epochs": 24,
+  "steps": 80,
+  "batch": 16,
+  "fit": [
+    9010,
+    9011,
+    9012,
+    9210,
+    9211,
+    9212
+  ],
+  "cal": [
+    9020,
+    9220
+  ],
+  "test": [
+    9030,
+    9031,
+    9230,
+    9231
+  ],
+  "torch": "2.4.1+cpu",
+  "parameters": 237748,
+  "sprites": {
+    "cow": 164,
+    "pig": 186,
+    "sheep": 628,
+    "wolf": 45,
+    "other": 156
+  },
+  "backgrounds": 1207,
+  "source": {
+    "source": "https://huggingface.co/datasets/OlleOltorp/minecraft-mobs",
+    "revision": "be74c8480a9c67adcedf44facd58d556e34c08d3",
+    "author": "OlleOltorp",
+    "license": "CC BY-NC 4.0",
+    "terms": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "files": {
+      "train-00000-of-00035.parquet": "5f7897791ce4c00592038dd3d8808683820048cffd954212bee313258100f012",
+      "train-00010-of-00035.parquet": "08f0cb09aaa3fe4e3a315816c2c404b5d3e4926ec8eb122b14d71f2e3673befa"
+    }
+  },
+  "sha256": {
+    "train_yolo.py": "d91358f120c73a6ecd6f648add8a2cdb7f51c78d5551ecb407097ed3107fc6f1",
+    "yolo_data.py": "cb8fca49fd266162645f3697cbcb74d8d2c3a79cfc88b74ba2d3692e59b0e956",
+    "tiny_yolo.py": "3abe6d554993d86013fb6cf0c73e1391a28e6a94aa82213b2505e8784f623a18",
+    "prepare_yolo.py": "10e66cde092132632745a230ed8bf9be032d97c20f4ac91e6aa66de62457aa91",
+    "native_128/9010.npz": "15d3a23b3ae1405b01f41bb25b2cdca0b9972d8d4e44cc33e3134d7f811eea3a",
+    "native_128/9011.npz": "77c6d5bac0e1822ec43a6073572b2100f3703f5a584e5747c349e5246c2fcbe8",
+    "native_128/9012.npz": "5c591d7bd1217ed738311704cef68bcfc8960dad8ba6f2b4c482ef559f8b1b6a",
+    "native_128/edges_01/9210.npz": "4d159411cbe513a547eb8c548f72e7b72861848a8d8b6114de8156754a008595",
+    "native_128/edges_01/9211.npz": "f577fede75126d6ead4253fede75fa0d235e1290dfe555aa184e67cd2ba725c5",
+    "native_128/edges_01/9212.npz": "58cf3efee3fdbb7c3e258d8f307bf82fca0ae9b096662c94906567202c422194",
+    "native_128/9020.npz": "887c818609f44fbb83b9094b479495737fd411d88ab5f5261dc777d94bd30a19",
+    "native_128/edges_01/9220.npz": "22e6381c0d3165fa7b65f0c9d16c9601b44c9dc9a3e263cad899a4498d8b7905",
+    "native_128/9030.npz": "0d69e024b60683a0b5b51f754cbce53bcb35df7cb714447f5fc32a721460c6aa",
+    "native_128/9031.npz": "c949606d398e885d630fd83f3611473ec04322debf16c17da2d84a52d96e09b1",
+    "native_128/edges_01/9230.npz": "19c92d4ff213806fdb5e62ab8afea7a104844af6b3064a2ee06b5cf32c96bd3b",
+    "native_128/edges_01/9231.npz": "3cfc71e52e1a8dc573fe31de502cf5349778b0bcbf5d21ef35aca10098bf8a16",
+    "native_128/external_mobs/pairs.npz": "3941faab45a8c4fc7dd18335bb5ed24acd8b1cf7bfc258cecebd7b477477ada3",
+    "native_128/yolo_01/nonprey.npz": "ce48ea56a8cc3b3f9456a14976a7bd35805b477399d349c28c252ab8511ad71e",
+    "native_128/decision_review/scores.csv": "62852a76669d951bb882e4d6569c7bfa91376653523d603a2a9c35cfda634695"
+  }
+}

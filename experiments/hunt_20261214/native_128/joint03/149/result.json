@@ -1,0 +1,115 @@
+{
+  "seed": 149,
+  "ticks": 6000,
+  "done": false,
+  "transitions": [
+    {
+      "phase": "explore",
+      "start": 0,
+      "end": 479,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "wood",
+      "start": 479,
+      "end": 2400,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "craft",
+      "start": 2400,
+      "end": 2400,
+      "reason": "insufficient_material",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "tools",
+      "start": 2400,
+      "end": 2400,
+      "reason": "no_table",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "hunt",
+      "start": 2400,
+      "end": 6000,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "eat",
+      "start": 6000,
+      "end": 6000,
+      "reason": "no_meat",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    }
+  ],
+  "marks": {
+    "wood": {},
+    "craft": {},
+    "tools": {},
+    "shelter": {},
+    "nightfall": {},
+    "survive_day": {
+      "t6000": 6000
+    },
+    "hunt": {},
+    "eat": {},
+    "torch": {},
+    "explore": {
+      "dist8": 54,
+      "dist16": 239,
+      "dist32": 479,
+      "unhurt": 1600
+    }
+  },
+  "times": {},
+  "final": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": 83.99792187369265,
+    "y": 66.16610926093821,
+    "z": 220.69999998807907,
+    "yaw": 0.0,
+    "pitch": 8.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": -4.833890739061786,
+    "hand": "air",
+    "planks": 0.0,
+    "stick": 0.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 0.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 0.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 0.0,
+    "sun": 1.0
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 2400,
+    "craft": 3600,
+    "tools": 4200,
+    "hunt": 6000,
+    "eat": 7200
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "verified": [
+    {
+      "path": "diagnostics/wood_approach_20261211/33401/frames_partial.npz",
+      "final": "diagnostics/wood_approach_20261211/33401/frames.npz",
+      "bytes": 618157,
+      "sha256": "c470a256feb137c7f232134f3795b19284c8f5c3498bb0ed3d32892b4c9e4816"
+    },
+    {
+      "path": "diagnostics/wood_approach_20261211/33402/frames_partial.npz",
+      "final": "diagnostics/wood_approach_20261211/33402/frames.npz",
+      "bytes": 904179,
+      "sha256": "3a6c5c19d19e5ad627db6b89548a0c17ca678311d33fa6d6bc4d5c6251579d40"
+    },
+    {
+      "path": "diagnostics/wood_approach_20261211/33412/frames_partial.npz",
+      "final": "diagnostics/wood_approach_20261211/33412/frames.npz",
+      "bytes": 509319,
+      "sha256": "bfca45482f84f73ab0129b8fe54a772b969badd64b60a7f22eb5664ca9f30baf"
+    },
+    {
+      "path": "diagnostics/wood_approach_20261211/33422/frames_partial.npz",
+      "final": "diagnostics/wood_approach_20261211/33422/frames.npz",
+      "bytes": 669674,
+      "sha256": "d498383dd05739c25a64055e0ebc67605766cd649e9e0b83bc7a0fccb92108ca"
+    },
+    {
+      "path": "diagnostics/wood_approach_20261211/33425/frames_partial.npz",
+      "final": "diagnostics/wood_approach_20261211/33425/frames.npz",
+      "bytes": 301256,
+      "sha256": "1b53c0e2891ad81077ca4fab9f4b3308ae31bac96b73e194f85043ded840a96a"
+    },
+    {
+      "path": "diagnostics/wood_approach_20261211/33562/frames_partial.npz",
+      "final": "diagnostics/wood_approach_20261211/33562/frames.npz",
+      "bytes": 892355,
+      "sha256": "b7579e1c83273201eb880f2e2a915b046e8bd7a97158e7ee6369d5d7611de6a0"
+    },
+    {
+      "path": "diagnostics/wood_approach_20261211/33563/frames_partial.npz",
+      "final": "diagnostics/wood_approach_20261211/33563/frames.npz",
+      "bytes": 653303,
+      "sha256": "1ecbc1d4562bcdc77c4172753e8660e5c7c45a3350edd34cdbd79261d008d56d"
+    },
+    {
+      "path": "diagnostics/wood_pairs_20261210/33560/frames_partial.npz",
+      "final": "diagnostics/wood_pairs_20261210/33560/frames.npz",
+      "bytes": 2797232,
+      "sha256": "bfd1ecac1af16edbf0c58fe0bc0cb42b0e796c866afcac9b2faef0efd5171e92"
+    },
+    {
+      "path": "diagnostics/wood_pairs_20261210/33561/frames_partial.npz",
+      "final": "diagnostics/wood_pairs_20261210/33561/frames.npz",
+      "bytes": 1419743,
+      "sha256": "917783f43bbdbcb61d12628dc1b803946704ed1d207f174fcf8fe85643650659"
+    },
+    {
+      "path": "diagnostics/wood_pairs_anchored_20261211/33401/frames_partial.npz",
+      "final": "diagnostics/wood_pairs_anchored_20261211/33401/frames.npz",
+      "bytes": 567507,
+      "sha256": "cd76d1f9680bedc2d23da3561aac24865759278ba43ea8393da8e559b8577993"
+    },
+    {
+      "path": "diagnostics/wood_pairs_anchored_20261211/33424/frames_partial.npz",
+      "final": "diagnostics/wood_pairs_anchored_20261211/33424/frames.npz",
+      "bytes": 501336,
+      "sha256": "dcf11b3b6b52cfd687d7a419fbec33bdf83d0e940b7a6ffabcfc320e5ee36299"
+    },
+    {
+      "path": "diagnostics/wood_pairs_anchored_20261211/33425/frames_partial.npz",
+      "final": "diagnostics/wood_pairs_anchored_20261211/33425/frames.npz",
+      "bytes": 447922,
+      "sha256": "cca5972eae0f040b6337df85c02bfb7786b72be0deeb92466cd0c34da39d9bf3"
+    },
+    {
+      "path": "diagnostics/wood_pairs_boundary_20261211/33402/frames_partial.npz",
+      "final": "diagnostics/wood_pairs_boundary_20261211/33402/frames.npz",
+      "bytes": 432895,
+      "sha256": "578bd3cd5b298cbdcabe1a9521bc0b880a8a0db1ab268ed274eaf643e8dfcbea"
+    },
+    {
+      "path": "diagnostics/wood_pairs_boundary_20261211/33412/frames_partial.npz",
+      "final": "diagnostics/wood_pairs_boundary_20261211/33412/frames.npz",
+      "bytes": 214062,
+      "sha256": "81123932dd12ab27b5b2797c4aa3b33e7d148e1eb4ae3199c85d2ee62c659a7b"
+    },
+    {
+      "path": "diagnostics/wood_pairs_boundary_20261211/33422/frames_partial.npz",
+      "final": "diagnostics/wood_pairs_boundary_20261211/33422/frames.npz",
+      "bytes": 362455,
+      "sha256": "3bf1bee488a828374d8ee8909e4451071c0bbb59543ca5de1d198e6bc17c0f64"
+    },
+    {
+      "path": "diagnostics/crosshair_alignment_20261210/rich_sensor_smoke/33551/student_partial.npz",
+      "final": "diagnostics/crosshair_alignment_20261210/rich_sensor_smoke/33551/student.npz",
+      "bytes": 9425,
+      "sha256": "80806d63826a985f1aa7491ddbb8e81e8de9c96e81ef1c56f33825ba7af4c4b4"
+    },
+    {
+      "path": "diagnostics/wood_crosshair_guided_20261210/33420/student_partial.npz",
+      "final": "diagnostics/wood_crosshair_guided_20261210/33420/student.npz",
+      "bytes": 293592,
+      "sha256": "0ea48fa3fad436ef6c5d31174a7d8beb8b314b567918f106ac75c344801c42e7"
+    },
+    {
+      "path": "diagnostics/wood_crosshair_guided_20261210/33421/student_partial.npz",
+      "final": "diagnostics/wood_crosshair_guided_20261210/33421/student.npz",
+      "bytes": 79894,
+      "sha256": "b98a2eb002201160d54ff18815312c99f7def5f5741c59c065c48f0222fb9cee"
+    },
+    {
+      "path": "diagnostics/wood_crosshair_guided_20261210/33422/student_partial.npz",
+      "final": "diagnostics/wood_crosshair_guided_20261210/33422/student.npz",
+      "bytes": 344827,
+      "sha256": "00aa82a4144f0a5d4ffbb717da42071465cb432bbf7b3ade21c53b01a48883c6"
+    },
+    {
+      "path": "diagnostics/wood_crosshair_guided_20261210/33423/student_partial.npz",
+      "final": "diagnostics/wood_crosshair_guided_20261210/33423/student.npz",
+      "bytes": 156413,
+      "sha256": "cbfcd1a3322086f4ddb67a5366ab8184e729b2d51482eeb25abb1cd719ff03b3"
+    },
+    {
+      "path": "diagnostics/wood_crosshair_guided_20261210/33424/student_partial.npz",
+      "final": "diagnostics/wood_crosshair_guided_20261210/33424/student.npz",
+      "bytes": 227525,
+      "sha256": "828eb03e14abb3b8b4d0eafd30f96b761a08fb01659914aaee5838094894169a"
+    },
+    {
+      "path": "diagnostics/wood_crosshair_guided_20261210/33425/student_partial.npz",
+      "final": "diagnostics/wood_crosshair_guided_20261210/33425/student.npz",
+      "bytes": 186749,
+      "sha256": "e4dcbc370b83d5ba421421487c6ca5d91aaaf032712ba48f3441a00e80aa260d"
+    },
+    {
+      "path": "diagnostics/wood_crosshair_guided_20261210/33426/student_partial.npz",
+      "final": "diagnostics/wood_crosshair_guided_20261210/33426/student.npz",
+      "bytes": 76461,
+      "sha256": "e0938d73413a309797ec7a672ce76485487f5cc1f0dcc98b9771fb9bbed7c961"
+    },
+    {
+      "path": "diagnostics/wood_crosshair_guided_20261210/33427/student_partial.npz",
+      "final": "diagnostics/wood_crosshair_guided_20261210/33427/student.npz",
+      "bytes": 1371833,
+      "sha256": "ccca2c2e7dca5127d6e31265b353bd2456779cca2450398e4b0e9b82a7b94a81"
+    },
+    {
+      "path": "diagnostics/wood_guided_mock_20261210/33420/student_partial.npz",
+      "final": "diagnostics/wood_guided_mock_20261210/33420/student.npz",
+      "bytes": 1287,
+      "sha256": "12a871f0e27e7dc0f67297d9e857c934f067e945f7fcadbd7b6272c2725f2548"
+    }
+  ],
+  "retained": []
+}

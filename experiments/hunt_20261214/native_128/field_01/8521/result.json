@@ -1,0 +1,28 @@
+{
+  "seed": 8521,
+  "ticks": 1200,
+  "end": "budget",
+  "life": 20.0,
+  "air": 300.0,
+  "actions": {
+    "level": 1,
+    "survey": 7,
+    "aim": 256,
+    "follow": 4,
+    "approach": 19,
+    "wait": 1,
+    "close_gap": 6,
+    "align_body": 6
+  },
+  "resolution": 128,
+  "threshold": 0.55,
+  "alpha": 0.18,
+  "standard_only": true,
+  "supplied_animal": false,
+  "supplied_sword": true,
+  "flat": false,
+  "meat": {},
+  "seen": 282,
+  "confirmed": 1,
+  "attempts": []
+}

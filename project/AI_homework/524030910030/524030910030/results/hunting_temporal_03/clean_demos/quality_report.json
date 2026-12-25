@@ -1,0 +1,363 @@
+[
+  {
+    "seed": 2200,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 11,
+    "samples": 46,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2201,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": false,
+    "reasons": [
+      "continuous_turning"
+    ],
+    "longest_camera_run": 13
+  },
+  {
+    "seed": 2203,
+    "partition": "train",
+    "kind": "search",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 4,
+    "samples": 40,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2204,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": false,
+    "reasons": [
+      "continuous_turning"
+    ],
+    "longest_camera_run": 15
+  },
+  {
+    "seed": 2205,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": false,
+    "reasons": [
+      "continuous_turning"
+    ],
+    "longest_camera_run": 15
+  },
+  {
+    "seed": 2207,
+    "partition": "train",
+    "kind": "search",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 4,
+    "samples": 40,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2208,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 5,
+    "samples": 33,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2209,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 12,
+    "samples": 39,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2211,
+    "partition": "train",
+    "kind": "search",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 4,
+    "samples": 40,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2212,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 11,
+    "samples": 50,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2213,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 7,
+    "samples": 40,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2215,
+    "partition": "train",
+    "kind": "search",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 4,
+    "samples": 40,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2216,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 3,
+    "samples": 44,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2217,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": false,
+    "reasons": [
+      "continuous_turning"
+    ],
+    "longest_camera_run": 13
+  },
+  {
+    "seed": 2219,
+    "partition": "train",
+    "kind": "search",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 4,
+    "samples": 40,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2220,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 3,
+    "samples": 28,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2221,
+    "partition": "train",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 11,
+    "samples": 59,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2223,
+    "partition": "train",
+    "kind": "search",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 4,
+    "samples": 40,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2240,
+    "partition": "validation",
+    "kind": "animal",
+    "accepted": false,
+    "reasons": [
+      "no_meat_acquired"
+    ],
+    "longest_camera_run": 5
+  },
+  {
+    "seed": 2241,
+    "partition": "validation",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 2,
+    "samples": 31,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2243,
+    "partition": "validation",
+    "kind": "search",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 4,
+    "samples": 40,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2244,
+    "partition": "validation",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 6,
+    "samples": 25,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2245,
+    "partition": "validation",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 3,
+    "samples": 26,
+    "attack_positives": 4
+  },
+  {
+    "seed": 2247,
+    "partition": "validation",
+    "kind": "search",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 4,
+    "samples": 40,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2248,
+    "partition": "validation",
+    "kind": "animal",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 6,
+    "samples": 42,
+    "attack_positives": 3
+  },
+  {
+    "seed": 2249,
+    "partition": "validation",
+    "kind": "animal",
+    "accepted": false,
+    "reasons": [
+      "no_meat_acquired",
+      "continuous_turning"
+    ],
+    "longest_camera_run": 16
+  },
+  {
+    "seed": 2251,
+    "partition": "validation",
+    "kind": "search",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 4,
+    "samples": 40,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2202,
+    "partition": "train",
+    "kind": "pickup",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 2,
+    "samples": 4,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2206,
+    "partition": "train",
+    "kind": "pickup",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 2,
+    "samples": 4,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2210,
+    "partition": "train",
+    "kind": "pickup",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 2,
+    "samples": 5,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2214,
+    "partition": "train",
+    "kind": "pickup",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 1,
+    "samples": 2,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2218,
+    "partition": "train",
+    "kind": "pickup",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 2,
+    "samples": 3,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2222,
+    "partition": "train",
+    "kind": "pickup",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 2,
+    "samples": 4,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2242,
+    "partition": "validation",
+    "kind": "pickup",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 2,
+    "samples": 4,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2246,
+    "partition": "validation",
+    "kind": "pickup",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 2,
+    "samples": 3,
+    "attack_positives": 0
+  },
+  {
+    "seed": 2250,
+    "partition": "validation",
+    "kind": "pickup",
+    "accepted": true,
+    "reasons": [],
+    "longest_camera_run": 1,
+    "samples": 2,
+    "attack_positives": 0
+  }
+]

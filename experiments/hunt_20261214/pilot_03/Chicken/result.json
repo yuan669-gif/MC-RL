@@ -1,0 +1,13 @@
+{
+  "species": "Chicken",
+  "seed": 8513,
+  "ticks": 480,
+  "actions": {
+    "search": 120
+  },
+  "meat": {},
+  "standard_only": true,
+  "supplied_animal": true,
+  "supplied_sword": true,
+  "flat": true
+}

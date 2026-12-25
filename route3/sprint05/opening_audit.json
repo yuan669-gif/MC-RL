@@ -1,0 +1,871 @@
+[
+  {
+    "seed": 11,
+    "ticks": 2400,
+    "spawn": [
+      -120.5,
+      65.0,
+      238.5,
+      0.0,
+      0.0
+    ],
+    "logs": 3,
+    "first": 1361,
+    "third": 1619,
+    "distance": null,
+    "radius": 23.87,
+    "table": 1654,
+    "placed": 1670,
+    "pick": 1697,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 70.0
+    },
+    "tasks": {
+      "wood": true,
+      "craft": true,
+      "tools": true,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": false
+    },
+    "cuts": {
+      "log_collected": 2,
+      "block_break_not_confirmed": 1
+    },
+    "opening": [
+      {
+        "tick": 0,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 0
+      },
+      {
+        "tick": 1000,
+        "event": "explore",
+        "reason": "outward",
+        "turns": 0
+      },
+      {
+        "tick": 1272,
+        "event": "wood",
+        "reason": "near_trunk",
+        "turns": 0
+      },
+      {
+        "tick": 1289,
+        "event": "wood",
+        "reason": "finish_action",
+        "turns": 0
+      }
+    ],
+    "visual": {
+      "wood_proposal": 383,
+      "multiple_trunks": 384
+    },
+    "hunt": {
+      "start": 1705,
+      "end": 2400,
+      "duration": 695,
+      "observed": 174,
+      "radius": 0.7,
+      "displacement": 0.7,
+      "actions": {
+        "level": 1,
+        "hunt_out": 121,
+        "survey": 34,
+        "turn": 18
+      },
+      "targets": {},
+      "attacks": [],
+      "feedback": {},
+      "alerts": 53,
+      "turns": 52,
+      "wolf_turns": 52,
+      "detours": 7,
+      "hits": []
+    }
+  },
+  {
+    "seed": 23,
+    "ticks": 2400,
+    "spawn": [
+      174.5,
+      72.0,
+      249.5,
+      0.0,
+      0.0
+    ],
+    "logs": 0,
+    "first": null,
+    "third": null,
+    "distance": null,
+    "radius": 20.88,
+    "table": null,
+    "placed": null,
+    "pick": null,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 0.0,
+      "craft": 0.0,
+      "tools": 0.0,
+      "shelter": 80.0,
+      "nightfall": 35.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 0.0,
+      "explore": 70.0
+    },
+    "tasks": {
+      "wood": false,
+      "craft": false,
+      "tools": false,
+      "shelter": true,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": false
+    },
+    "cuts": {},
+    "opening": [
+      {
+        "tick": 0,
+        "event": "scan",
+        "reason": "find_tree",
+        "turns": 1
+      },
+      {
+        "tick": 12,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 12
+      },
+      {
+        "tick": 1000,
+        "event": "explore",
+        "reason": "outward",
+        "turns": 12
+      }
+    ],
+    "visual": {
+      "wood_proposal": 1
+    }
+  },
+  {
+    "seed": 47,
+    "ticks": 2400,
+    "spawn": [
+      -146.5,
+      72.0,
+      247.5,
+      0.0,
+      0.0
+    ],
+    "logs": 3,
+    "first": 384,
+    "third": 524,
+    "distance": null,
+    "radius": 28.53,
+    "table": 1635,
+    "placed": 1827,
+    "pick": null,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 30.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 0.0,
+      "explore": 70.0
+    },
+    "tasks": {
+      "wood": true,
+      "craft": true,
+      "tools": false,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": false
+    },
+    "cuts": {
+      "visible_stump": 1,
+      "log_collected": 2
+    },
+    "opening": [
+      {
+        "tick": 0,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 0
+      },
+      {
+        "tick": 524,
+        "event": "explore",
+        "reason": "three_logs",
+        "turns": 0
+      }
+    ],
+    "visual": {
+      "wood_proposal": 27,
+      "multiple_trunks": 26,
+      "orange_checks": 74
+    }
+  },
+  {
+    "seed": 83,
+    "ticks": 2400,
+    "spawn": [
+      -249.5,
+      69.0,
+      176.5,
+      0.0,
+      0.0
+    ],
+    "logs": 3,
+    "first": 73,
+    "third": 313,
+    "distance": 694,
+    "radius": 33.53,
+    "table": 729,
+    "placed": 745,
+    "pick": 772,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 100.0
+    },
+    "tasks": {
+      "wood": true,
+      "craft": true,
+      "tools": true,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": true
+    },
+    "cuts": {
+      "log_collected": 3
+    },
+    "opening": [
+      {
+        "tick": 0,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 0
+      },
+      {
+        "tick": 313,
+        "event": "explore",
+        "reason": "three_logs",
+        "turns": 0
+      }
+    ],
+    "visual": {
+      "wood_proposal": 2,
+      "hunt_checks": 58,
+      "hunt_veto_weak": 44,
+      "hunt_veto_other": 47,
+      "hunt_support": 1
+    },
+    "hunt": {
+      "start": 780,
+      "end": 2400,
+      "duration": 1620,
+      "observed": 405,
+      "radius": 2.15,
+      "displacement": 2.15,
+      "actions": {
+        "explore": 3,
+        "hunt_out": 345,
+        "survey": 41,
+        "turn": 16
+      },
+      "targets": {},
+      "attacks": [],
+      "feedback": {},
+      "alerts": 60,
+      "turns": 57,
+      "wolf_turns": 57,
+      "detours": 20,
+      "hits": []
+    }
+  },
+  {
+    "seed": 149,
+    "ticks": 2400,
+    "spawn": [
+      46.5,
+      73.0,
+      196.5,
+      0.0,
+      0.0
+    ],
+    "logs": 0,
+    "first": null,
+    "third": null,
+    "distance": null,
+    "radius": 19.85,
+    "table": null,
+    "placed": null,
+    "pick": null,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 0.0,
+      "craft": 0.0,
+      "tools": 0.0,
+      "shelter": 0.0,
+      "nightfall": 0.0,
+      "survive_day": 0.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 0.0,
+      "explore": 70.0
+    },
+    "tasks": {
+      "wood": false,
+      "craft": false,
+      "tools": false,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": false
+    },
+    "cuts": {},
+    "opening": [
+      {
+        "tick": 0,
+        "event": "scan",
+        "reason": "find_tree",
+        "turns": 1
+      },
+      {
+        "tick": 1,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 1
+      },
+      {
+        "tick": 1000,
+        "event": "explore",
+        "reason": "outward",
+        "turns": 1
+      }
+    ],
+    "visual": {
+      "wood_proposal": 134,
+      "multiple_trunks": 72,
+      "orange_checks": 1
+    }
+  },
+  {
+    "seed": 211,
+    "ticks": 2400,
+    "spawn": [
+      -97.5,
+      80.0,
+      250.5,
+      0.0,
+      0.0
+    ],
+    "logs": 3,
+    "first": 837,
+    "third": 1247,
+    "distance": null,
+    "radius": 22.52,
+    "table": 1635,
+    "placed": 1707,
+    "pick": 1734,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 70.0
+    },
+    "tasks": {
+      "wood": true,
+      "craft": true,
+      "tools": true,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": false
+    },
+    "cuts": {
+      "block_break_not_confirmed": 2,
+      "log_collected": 3
+    },
+    "opening": [
+      {
+        "tick": 0,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 0
+      },
+      {
+        "tick": 1000,
+        "event": "wood",
+        "reason": "finish_action",
+        "turns": 0
+      },
+      {
+        "tick": 1149,
+        "event": "explore",
+        "reason": "outward",
+        "turns": 0
+      },
+      {
+        "tick": 1160,
+        "event": "wood",
+        "reason": "close_trunk",
+        "turns": 0
+      },
+      {
+        "tick": 1169,
+        "event": "wood",
+        "reason": "finish_action",
+        "turns": 0
+      },
+      {
+        "tick": 1247,
+        "event": "explore",
+        "reason": "three_logs",
+        "turns": 0
+      }
+    ],
+    "visual": {
+      "wood_proposal": 120,
+      "multiple_trunks": 75,
+      "orange_checks": 654
+    },
+    "hunt": {
+      "start": 1742,
+      "end": 2400,
+      "duration": 658,
+      "observed": 165,
+      "radius": 0.57,
+      "displacement": 0.57,
+      "actions": {
+        "hunt_out": 85,
+        "turn": 24,
+        "survey": 56
+      },
+      "targets": {},
+      "attacks": [],
+      "feedback": {},
+      "alerts": 80,
+      "turns": 80,
+      "wolf_turns": 80,
+      "detours": 0,
+      "hits": []
+    }
+  },
+  {
+    "seed": 307,
+    "ticks": 2400,
+    "spawn": [
+      -240.5,
+      68.0,
+      246.5,
+      0.0,
+      0.0
+    ],
+    "logs": 3,
+    "first": 549,
+    "third": 761,
+    "distance": 927,
+    "radius": 33.25,
+    "table": 962,
+    "placed": 978,
+    "pick": 1005,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 100.0
+    },
+    "tasks": {
+      "wood": true,
+      "craft": true,
+      "tools": true,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": true
+    },
+    "cuts": {
+      "log_collected": 3
+    },
+    "opening": [
+      {
+        "tick": 0,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 0
+      },
+      {
+        "tick": 761,
+        "event": "explore",
+        "reason": "three_logs",
+        "turns": 0
+      }
+    ],
+    "visual": {
+      "wood_proposal": 191,
+      "multiple_trunks": 190,
+      "orange_checks": 215
+    },
+    "hunt": {
+      "start": 1013,
+      "end": 2400,
+      "duration": 1387,
+      "observed": 347,
+      "radius": 3.3,
+      "displacement": 3.3,
+      "actions": {
+        "hunt_out": 175,
+        "turn": 7,
+        "survey": 131,
+        "explore": 34
+      },
+      "targets": {},
+      "attacks": [],
+      "feedback": {},
+      "alerts": 172,
+      "turns": 138,
+      "wolf_turns": 138,
+      "detours": 6,
+      "hits": []
+    }
+  },
+  {
+    "seed": 401,
+    "ticks": 2400,
+    "spawn": [
+      234.5,
+      69.0,
+      250.5,
+      0.0,
+      0.0
+    ],
+    "logs": 3,
+    "first": 923,
+    "third": 1160,
+    "distance": 1485,
+    "radius": 32.42,
+    "table": 1520,
+    "placed": 1536,
+    "pick": 1563,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 100.0
+    },
+    "tasks": {
+      "wood": true,
+      "craft": true,
+      "tools": true,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": true
+    },
+    "cuts": {
+      "log_collected": 3
+    },
+    "opening": [
+      {
+        "tick": 0,
+        "event": "scan",
+        "reason": "find_tree",
+        "turns": 1
+      },
+      {
+        "tick": 12,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 12
+      },
+      {
+        "tick": 1000,
+        "event": "wood",
+        "reason": "finish_action",
+        "turns": 12
+      },
+      {
+        "tick": 1160,
+        "event": "explore",
+        "reason": "three_logs",
+        "turns": 12
+      }
+    ],
+    "visual": {
+      "wood_proposal": 56,
+      "hunt_checks": 17,
+      "hunt_veto_weak": 18
+    },
+    "hunt": {
+      "start": 1571,
+      "end": 2400,
+      "duration": 829,
+      "observed": 208,
+      "radius": 0.71,
+      "displacement": 0.71,
+      "actions": {
+        "hunt_out": 104,
+        "turn": 26,
+        "survey": 75,
+        "explore": 3
+      },
+      "targets": {},
+      "attacks": [],
+      "feedback": {},
+      "alerts": 104,
+      "turns": 101,
+      "wolf_turns": 101,
+      "detours": 0,
+      "hits": []
+    }
+  },
+  {
+    "seed": 503,
+    "ticks": 2400,
+    "spawn": [
+      -4.5,
+      71.0,
+      207.5,
+      0.0,
+      0.0
+    ],
+    "logs": 3,
+    "first": 2196,
+    "third": 2396,
+    "distance": null,
+    "radius": 24.57,
+    "table": null,
+    "placed": null,
+    "pick": null,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 35.0,
+      "tools": 10.0,
+      "shelter": 0.0,
+      "nightfall": 5.0,
+      "survive_day": 5.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 0.0,
+      "explore": 70.0
+    },
+    "tasks": {
+      "wood": true,
+      "craft": false,
+      "tools": false,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": false
+    },
+    "cuts": {
+      "visible_stump": 1,
+      "log_collected": 2
+    },
+    "opening": [
+      {
+        "tick": 0,
+        "event": "scan",
+        "reason": "find_tree",
+        "turns": 1
+      },
+      {
+        "tick": 1,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 1
+      },
+      {
+        "tick": 1000,
+        "event": "explore",
+        "reason": "outward",
+        "turns": 1
+      }
+    ],
+    "visual": {
+      "wood_proposal": 260,
+      "multiple_trunks": 168
+    }
+  },
+  {
+    "seed": 607,
+    "ticks": 2400,
+    "spawn": [
+      -204.5,
+      71.0,
+      190.5,
+      0.0,
+      0.0
+    ],
+    "logs": 3,
+    "first": 870,
+    "third": 956,
+    "distance": null,
+    "radius": 12.35,
+    "table": 1635,
+    "placed": 1651,
+    "pick": 1678,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 45.0
+    },
+    "tasks": {
+      "wood": true,
+      "craft": true,
+      "tools": true,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": false
+    },
+    "cuts": {
+      "visible_stump": 1,
+      "log_collected": 2
+    },
+    "opening": [
+      {
+        "tick": 0,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 0
+      },
+      {
+        "tick": 956,
+        "event": "explore",
+        "reason": "three_logs",
+        "turns": 0
+      }
+    ],
+    "visual": {
+      "wood_proposal": 204,
+      "multiple_trunks": 176,
+      "orange_checks": 130,
+      "hunt_checks": 59,
+      "hunt_veto_other": 48,
+      "hunt_veto_weak": 8
+    },
+    "hunt": {
+      "start": 1686,
+      "end": 2400,
+      "duration": 714,
+      "observed": 179,
+      "radius": 1.32,
+      "displacement": 1.26,
+      "actions": {
+        "hunt_out": 129,
+        "turn": 20,
+        "survey": 29,
+        "explore": 1
+      },
+      "targets": {},
+      "attacks": [],
+      "feedback": {},
+      "alerts": 50,
+      "turns": 49,
+      "wolf_turns": 49,
+      "detours": 12,
+      "hits": []
+    }
+  }
+]

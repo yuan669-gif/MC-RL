@@ -1,0 +1,16 @@
+{
+  "epochs": 25,
+  "best_epochs": {
+    "plain_bc": 22,
+    "scene_weighted_bc": 8
+  },
+  "scores": {
+    "plain_bc": 0.37446182192995314,
+    "scene_weighted_bc": 0.4351609709949388
+  },
+  "elapsed_seconds": 148.57514071464539,
+  "training_complete": true,
+  "game_validation_complete": true,
+  "eligible_for_dapg": false,
+  "game_validation_result": "game_validation/comparison.json"
+}

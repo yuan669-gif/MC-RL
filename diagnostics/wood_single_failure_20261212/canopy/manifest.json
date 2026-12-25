@@ -1,0 +1,14 @@
+{
+  "seeds": [
+    32149,
+    33602
+  ],
+  "budget": 2400,
+  "standard_observations": true,
+  "action_repeat": 1,
+  "training": false,
+  "controller_sha256": "40e4bef226ec2d1937286cc90bd1ee47f9f97ad8bbb273b17bac96588957c224",
+  "cue_sha256": "0d63ad62ee2707fa309d40f83ad1225b33a57bc8c8286f66a17c558d907d1078",
+  "single_controller_sha256": "1b2ecbd93f08a1c4cc2477cf21df5f616903f728d8d359d7ebfa1cda0d983502",
+  "checkpoint_sha256": "f861ff3cbf9ff62d2aec1132a5b4814f5f3da9c1cc5ba9ce40b8a36c1ce93042"
+}

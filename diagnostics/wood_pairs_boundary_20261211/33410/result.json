@@ -1,0 +1,90 @@
+{
+  "seed": 33410,
+  "ticks": 154,
+  "target_block": [
+    58,
+    65,
+    230
+  ],
+  "selected_samples": 0,
+  "reason": "complete",
+  "coverage": [
+    {
+      "requested_range": 3.65,
+      "reached_geometry": true,
+      "center_hits_same_block": false,
+      "measured_range_accepted": false,
+      "actual_horizontal_range": 4.294151145877568,
+      "full_ray": {
+        "hitType": "block",
+        "x": 59.13973629210032,
+        "y": 65.54567284908038,
+        "z": 232.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 2.664463520050049
+      }
+    },
+    {
+      "requested_range": 3.9,
+      "reached_geometry": true,
+      "center_hits_same_block": false,
+      "measured_range_accepted": false,
+      "actual_horizontal_range": 4.4818881575652805,
+      "full_ray": {
+        "hitType": "block",
+        "x": 59.139034779016875,
+        "y": 65.54370907675896,
+        "z": 232.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 2.852459192276001
+      }
+    },
+    {
+      "requested_range": 4.12,
+      "reached_geometry": true,
+      "center_hits_same_block": false,
+      "measured_range_accepted": false,
+      "actual_horizontal_range": 4.669626489329121,
+      "full_ray": {
+        "hitType": "block",
+        "x": 59.13809636174055,
+        "y": 65.54217562851807,
+        "z": 232.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.0405406951904297
+      }
+    },
+    {
+      "requested_range": 4.38,
+      "reached_geometry": true,
+      "center_hits_same_block": false,
+      "measured_range_accepted": false,
+      "actual_horizontal_range": 4.985989834290001,
+      "full_ray": {
+        "hitType": "block",
+        "x": 59.137699823513884,
+        "y": 65.53954478057965,
+        "z": 232.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.357027292251587
+      }
+    }
+  ],
+  "elapsed": 51.47609901428223
+}

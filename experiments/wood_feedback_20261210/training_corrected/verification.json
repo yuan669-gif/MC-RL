@@ -1,0 +1,15 @@
+{
+  "training_complete": {
+    "best_epoch": 0,
+    "best_macro_recall": 0.3109168388067884,
+    "epochs": 10,
+    "accepted_offline": false,
+    "game_success_tested": false,
+    "training_complete": true
+  },
+  "weights_equal_to_baseline": {
+    "wood_state_dict": true,
+    "survival_state_dict": true
+  },
+  "note": "Different archive hashes can result from torch serialization; tensors match exactly."
+}

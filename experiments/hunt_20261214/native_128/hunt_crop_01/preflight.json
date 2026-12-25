@@ -1,0 +1,124 @@
+{
+  "stats": {
+    "9510": {
+      "split": "train",
+      "unique": {
+        "sheep": 55,
+        "pig": 46,
+        "wolf": 23,
+        "chicken": 19
+      },
+      "sequences": {
+        "sheep": 12,
+        "pig": 10,
+        "wolf": 6,
+        "chicken": 6
+      }
+    },
+    "9511": {
+      "split": "train",
+      "unique": {
+        "chicken": 41,
+        "wolf": 50,
+        "sheep": 60,
+        "pig": 57
+      },
+      "sequences": {
+        "chicken": 10,
+        "wolf": 11,
+        "sheep": 12,
+        "pig": 12
+      }
+    },
+    "9512": {
+      "split": "train",
+      "unique": {
+        "chicken": 41,
+        "pig": 60,
+        "wolf": 53,
+        "sheep": 60
+      },
+      "sequences": {
+        "chicken": 10,
+        "pig": 12,
+        "wolf": 11,
+        "sheep": 12
+      }
+    },
+    "9513": {
+      "split": "cal",
+      "unique": {
+        "wolf": 51,
+        "chicken": 41,
+        "pig": 55,
+        "sheep": 60
+      },
+      "sequences": {
+        "wolf": 11,
+        "chicken": 9,
+        "pig": 11,
+        "sheep": 12
+      }
+    },
+    "9515": {
+      "split": "test",
+      "unique": {
+        "pig": 34,
+        "sheep": 51,
+        "chicken": 9,
+        "wolf": 18
+      },
+      "sequences": {
+        "pig": 8,
+        "sheep": 11,
+        "chicken": 4,
+        "wolf": 6
+      }
+    },
+    "9516": {
+      "split": "cal",
+      "unique": {
+        "chicken": 35,
+        "wolf": 54,
+        "sheep": 56,
+        "pig": 54
+      },
+      "sequences": {
+        "chicken": 10,
+        "wolf": 12,
+        "sheep": 12,
+        "pig": 12
+      }
+    },
+    "9517": {
+      "split": "test",
+      "unique": {
+        "pig": 25,
+        "sheep": 35,
+        "chicken": 24,
+        "wolf": 25
+      },
+      "sequences": {
+        "pig": 7,
+        "sheep": 9,
+        "chicken": 6,
+        "wolf": 10
+      }
+    }
+  },
+  "hashes": {
+    "yolo_02/B/B_final.pt": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830",
+    "hunt_crop_01/collect.py": "c0473c7e9f0d748d4d0de5bb922486cb909ae462675cdf3a4c07c729a25c5e55",
+    "hunt_crop_01/train.py": "673baac520e668a14e3f0f948af3d2b06cdc8f89913f51af2c3a0fa7b75af677",
+    "hunt_crop_01/9510/pairs.npz": "96c2ed91b64c4be5c353fbc253fba884ea3cfcd0a0781d34708dab6545bb87a5",
+    "hunt_crop_01/9511/pairs.npz": "9cbfcb52c4abf799398a44aae2146a2ea3cf1b6d51d0704661ebd99930e1b3e6",
+    "hunt_crop_01/9512/pairs.npz": "d07f8f050d8e07bd68fdd33a00a3faa6ba21d6ae2dd234cc4927e270a5aaa4fd",
+    "hunt_crop_01/9513/pairs.npz": "3f4a9e8e715b702958a1b2d1449f80feb8c97d7c1e90db708769159f59b289d7",
+    "hunt_crop_01/9515/pairs.npz": "fd935539e65bc9db9a565a356cfb2d0abf63b9286e78c51f51fb4494a51bd3b9",
+    "hunt_crop_01/9516/pairs.npz": "4aa650e059596c564c1fdc39f6016e1408be25e3e5a60f45ca9d289ff5d6398b",
+    "hunt_crop_01/9517/pairs.npz": "634324dadc3784d2c3840159f8e8b954004770cef4c5b8a7c0ee1abc0cba436e",
+    "yolo_02_prep/local_yolo02_fixed/9410.npz": "d0d35d9bc73d7138f3d0acd09174c4779b07987c232296432020010cd978e3ee",
+    "yolo_02_prep/local_yolo02_fixed/9411.npz": "740341304eb9c5fcb42d98c2234b063eca38c0b71b1c1817028a6589e8636608"
+  },
+  "seed": 3181
+}

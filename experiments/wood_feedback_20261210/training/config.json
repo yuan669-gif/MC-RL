@@ -1,0 +1,35 @@
+{
+  "epochs": 40,
+  "lr": 3e-05,
+  "batch_size": 64,
+  "seed": 610,
+  "train_samples": 5138,
+  "development_samples": 1329,
+  "selection": "macro recall; chop precision and recall must each be >= baseline minus 0.05",
+  "sampler": "sqrt inverse class count * inverse episode size; capped at 10x median weight",
+  "frozen_survival": true,
+  "training": "BC only",
+  "reserved_game_seeds": [
+    32149,
+    32211
+  ],
+  "checkpoint_sha256": "3861aa6c68abe0752d9ef6b37c2719d518bd7cdd086b1011e2cacc7b1ddb0fd8",
+  "baseline": {
+    "accuracy": 0.5620767494356659,
+    "macro_recall": 0.3066798994274568,
+    "per_class_recall": {
+      "forward": 0.9500924214417745,
+      "forward_jump": 0.2087378640776699,
+      "turn_left": 0.2222222222222222,
+      "turn_right": 0.075,
+      "turn_left_big": 0.24489795918367346,
+      "turn_right_big": 0.0125,
+      "look_up": 0.4375,
+      "look_down": 0.17391304347826086,
+      "look_level": 0.22580645161290322,
+      "chop": 0.5161290322580645
+    },
+    "chop_precision": 0.43537414965986393,
+    "expected_sample_accuracy": 0.40605959394334223
+  }
+}

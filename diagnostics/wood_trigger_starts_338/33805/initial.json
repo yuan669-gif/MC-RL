@@ -1,0 +1,21 @@
+{
+  "source": "diagnostics\\wood_fresh_33801_33806\\33805\\trace.jsonl",
+  "tick": 873,
+  "state": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -94.01958491270322,
+    "y": 64.0,
+    "z": 255.0928928563144,
+    "yaw": -10.0,
+    "pitch": 0.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": 3.0
+  },
+  "original_macro": "forward_jump",
+  "purpose": "trigger reproduction, exclude from full episodes"
+}

@@ -1,0 +1,13 @@
+{
+  "seed": 33604,
+  "pose": {
+    "x": -53.5,
+    "y": 65.0,
+    "z": 17.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "recorded_from": "experiments/wood_level_bc_20261211/game_validation/level_bc/33604/initial.json",
+  "checkpoint": "experiments/wood_level_bc_20261211/best.pt",
+  "training": false
+}

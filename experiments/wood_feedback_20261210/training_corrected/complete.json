@@ -1,0 +1,8 @@
+{
+  "best_epoch": 0,
+  "best_macro_recall": 0.3109168388067884,
+  "epochs": 10,
+  "accepted_offline": false,
+  "game_success_tested": false,
+  "training_complete": true
+}

@@ -1,0 +1,56 @@
+{
+  "train": [
+    {
+      "seed": 33410,
+      "samples": 80,
+      "positive": 11
+    },
+    {
+      "seed": 33411,
+      "samples": 140,
+      "positive": 0
+    },
+    {
+      "seed": 33412,
+      "samples": 44,
+      "positive": 29
+    },
+    {
+      "seed": 33413,
+      "samples": 88,
+      "positive": 11
+    },
+    {
+      "seed": 33414,
+      "samples": 82,
+      "positive": 14
+    },
+    {
+      "seed": 33415,
+      "samples": 120,
+      "positive": 0
+    }
+  ],
+  "development": [
+    {
+      "seed": 33416,
+      "samples": 95,
+      "positive": 2
+    },
+    {
+      "seed": 33417,
+      "samples": 115,
+      "positive": 0
+    }
+  ],
+  "seed": 913,
+  "epochs": 30,
+  "lr": 0.0003,
+  "threshold": 0.9,
+  "input": "RGB center 32x32 only",
+  "target": "pre-action ray is log within 4 blocks",
+  "precision_floor": 0.9,
+  "recall_floor": 0.5,
+  "minimum_predicted_positives": 10,
+  "note": "Development map split, not final holdout. Positive labels describe crosshair/reach, not every visible tree. No policy/survival update."
+}

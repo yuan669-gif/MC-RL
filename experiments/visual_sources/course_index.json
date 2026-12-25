@@ -1,0 +1,352 @@
+[
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1258,
+  "index": 159,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1266,
+  "index": 160,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1274,
+  "index": 161,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1282,
+  "index": 162,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1290,
+  "index": 163,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1298,
+  "index": 164,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1306,
+  "index": 165,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1314,
+  "index": 166,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1322,
+  "index": 167,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1330,
+  "index": 168,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1333,
+  "index": 169,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "diagnostics/wood_safe_explore_1/307/frames.npz",
+  "tick": 890,
+  "index": 113,
+  "seed": 307,
+  "width": 64
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1588,
+  "index": 407,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1596,
+  "index": 409,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1604,
+  "index": 411,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1612,
+  "index": 413,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1620,
+  "index": 415,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1648,
+  "index": 421,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1689,
+  "index": 431,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1720,
+  "index": 438,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1801,
+  "index": 457,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1909,
+  "index": 482,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 2100,
+  "index": 526,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 2448,
+  "index": 607,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 3000,
+  "index": 735,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 3649,
+  "index": 886,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 4800,
+  "index": 1153,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 5460,
+  "index": 1306,
+  "seed": 47,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3164,
+  "index": 688,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3168,
+  "index": 689,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3172,
+  "index": 690,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3704,
+  "index": 823,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3916,
+  "index": 906,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3956,
+  "index": 916,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/dapg/211/frames.npz",
+  "tick": 3930,
+  "index": 1080,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/dapg/211/frames.npz",
+  "tick": 4050,
+  "index": 1110,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/dapg/211/frames.npz",
+  "tick": 4084,
+  "index": 1118,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/dapg/211/frames.npz",
+  "tick": 5238,
+  "index": 1406,
+  "seed": 211,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 2724,
+  "index": 795,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 3272,
+  "index": 932,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 3308,
+  "index": 941,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 3380,
+  "index": 959,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 4476,
+  "index": 1233,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 4544,
+  "index": 1250,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 4568,
+  "index": 1256,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 4768,
+  "index": 1306,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 5104,
+  "index": 1390,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 5368,
+  "index": 1456,
+  "seed": 401,
+  "width": 128
+ },
+ {
+  "source": "experiments/hunt_20261214/native_128/course_hunt_01/11/frames.npz",
+  "tick": 552,
+  "index": 138,
+  "seed": 11,
+  "width": 128
+ },
+ {
+  "source": "experiments/hunt_20261214/native_128/course_hunt_01/211/frames.npz",
+  "tick": 608,
+  "index": 152,
+  "seed": 211,
+  "width": 128
+ }
+]

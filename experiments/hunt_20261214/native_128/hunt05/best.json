@@ -1,0 +1,40 @@
+{
+  "epoch": 1,
+  "metrics": {
+    "threshold": 0.67,
+    "wolf_fp": 0,
+    "bg_fp": 0,
+    "bg_rate": 0.0,
+    "prey_tp": 582,
+    "prey_n": 864,
+    "prey_recall": 0.6736111111111112,
+    "other_fp": 5,
+    "other_n": 46,
+    "wolf_n": 179,
+    "bg_n": 552,
+    "feasible": true,
+    "red": [
+      77,
+      100
+    ],
+    "wolf": [
+      0,
+      20
+    ],
+    "chicken": [
+      31,
+      40
+    ],
+    "large": [
+      40,
+      60
+    ],
+    "hard_fp": 0,
+    "hard_n": 192,
+    "actions": {
+      "prey": 168,
+      "empty": 0,
+      "wolf": 0
+    }
+  }
+}

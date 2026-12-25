@@ -1,0 +1,23 @@
+{
+  "seed": 9897,
+  "kind": "Sheep",
+  "ticks": 177,
+  "meat": {
+    "mutton": 1.0
+  },
+  "actions": {
+    "approach": 19,
+    "reacquire": 7,
+    "attempt": 2,
+    "survey": 8,
+    "aim": 8,
+    "level": 1
+  },
+  "feedback": {
+    "flash": 2
+  },
+  "attempts": [
+    28,
+    164
+  ]
+}

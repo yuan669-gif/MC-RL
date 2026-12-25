@@ -1,0 +1,187 @@
+{
+  "splits": {
+    "training": [
+      6200,
+      6201,
+      6202,
+      6203,
+      6204,
+      6205,
+      6300,
+      6301,
+      6302,
+      6303,
+      6304,
+      6305,
+      6400,
+      6401,
+      6402,
+      6403,
+      6404,
+      6405,
+      6500,
+      6501,
+      6502,
+      6503,
+      6504,
+      6505,
+      6760,
+      6761,
+      6762,
+      6900,
+      6901,
+      6902,
+      6903,
+      6904,
+      6905,
+      7000,
+      7003,
+      8520,
+      8521,
+      8522,
+      8610,
+      8611,
+      8612,
+      8710,
+      8711,
+      8712
+    ],
+    "calibration": [
+      8720,
+      8721
+    ],
+    "validation": [
+      8620,
+      8621,
+      7030,
+      7031
+    ],
+    "fresh": [
+      8730
+    ]
+  },
+  "counts": {
+    "background": 22290,
+    "cow": 2748,
+    "pig": 2225,
+    "near": 62,
+    "paired": 1516,
+    "early": 372,
+    "small": 912,
+    "later": 170,
+    "field": 16,
+    "cow_hard": 633,
+    "pig_hard": 512,
+    "mined": 230,
+    "cow_new": 11,
+    "pig_new": 9,
+    "sheep_new": 11
+  },
+  "fit_false_positives": 230,
+  "fit_empty": 270,
+  "low_confidence_replay": {
+    "cow": 63,
+    "pig": 39
+  },
+  "source_sha256": "5965399201697af73f3542b0bacaac409e0829ba2cf88aa5fefdd19f1c5a47a5",
+  "hashes": {
+    "8710": "c89b6e6fb918158a198444603f88238d482ebb8ee8fc89bee732549c0ef95046",
+    "8711": "53448153525e52b3e152d358ed8b92b89269402e3a56a2bd95458657ad858dc7",
+    "8712": "ea3d990b6aaa73d929ff35437d2e73b88fbd415f55b78596f527a46834c1f758",
+    "8720": "2491263147543472dbd96822722cd9de4ca04e676d4a934b90591fc041a0ae23",
+    "8721": "5f648bc06d78b29ee3b03e85c7b2f376961fdeb812bcfdb77903f4276ad0099d",
+    "8730": "cf395e6cb14cfcc7f19463bbf1f07aa9b824c21c3d4bb3facaccbd5c6d59ab75"
+  },
+  "epochs": 16,
+  "initial_calibration": {
+    "cow": {
+      "n": 19,
+      "localized": 19,
+      "typed": 18,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "empty": {
+      "n": 180,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 138,
+      "high_wrong": 8
+    },
+    "pig": {
+      "n": 18,
+      "localized": 18,
+      "typed": 16,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "sheep": {
+      "n": 18,
+      "localized": 16,
+      "typed": 9,
+      "wrong": 2,
+      "high_wrong": 0
+    },
+    "8720/cow": {
+      "n": 10,
+      "localized": 10,
+      "typed": 9,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8720/empty": {
+      "n": 90,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 57,
+      "high_wrong": 4
+    },
+    "8720/pig": {
+      "n": 10,
+      "localized": 10,
+      "typed": 8,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8720/sheep": {
+      "n": 9,
+      "localized": 8,
+      "typed": 5,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "8721/cow": {
+      "n": 9,
+      "localized": 9,
+      "typed": 9,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8721/empty": {
+      "n": 90,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 81,
+      "high_wrong": 4
+    },
+    "8721/pig": {
+      "n": 8,
+      "localized": 8,
+      "typed": 8,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8721/sheep": {
+      "n": 9,
+      "localized": 8,
+      "typed": 4,
+      "wrong": 1,
+      "high_wrong": 0
+    }
+  },
+  "initial_thresholds": {
+    "cow": 0.65,
+    "pig": 0.17,
+    "sheep": 0.65
+  }
+}

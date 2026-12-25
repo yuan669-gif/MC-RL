@@ -1,0 +1,464 @@
+[
+  {
+    "macro": "noop",
+    "phase": "idle",
+    "breaks": 0,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "turn_left_big",
+    "phase": "idle",
+    "breaks": 0,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": -30.0,
+      "pitch": 0.0,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "turn_right_big",
+    "phase": "idle",
+    "breaks": 0,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": -30.0,
+      "pitch": 0.0,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "idle",
+    "breaks": 0,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "chop",
+    "phase": "cut",
+    "breaks": 0,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "chop",
+    "phase": "cut",
+    "breaks": 0,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "verify_first",
+    "breaks": 0,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "verify_second",
+    "breaks": 0,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "tree_aim",
+    "phase": "scan_settle",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "scan",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "chop",
+    "phase": "cut",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "chop",
+    "phase": "cut",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "verify_first",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "tree_aim",
+    "phase": "scan_settle",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 21.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 26.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "scan",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 26.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 26.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "tree_aim",
+    "phase": "scan_settle",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 26.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 16.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "scan",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 16.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 16.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "tree_aim",
+    "phase": "scan_settle",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 16.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 31.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "scan",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 31.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 31.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "tree_aim",
+    "phase": "scan_settle",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 31.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 11.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "scan",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 11.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 11.037512,
+      "log": 0.0
+    }
+  },
+  {
+    "macro": "noop",
+    "phase": "idle",
+    "breaks": 1,
+    "before": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 11.037512,
+      "log": 0.0
+    },
+    "after": {
+      "x": -167.5,
+      "y": 71.0,
+      "z": 188.5,
+      "yaw": 0.0,
+      "pitch": 11.037512,
+      "log": 0.0
+    }
+  }
+]

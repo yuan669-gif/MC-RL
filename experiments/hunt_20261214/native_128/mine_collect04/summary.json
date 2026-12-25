@@ -1,0 +1,27 @@
+{
+  "76034": {
+    "cobblestone": 792,
+    "coal": 904,
+    "torch": 908,
+    "placed": 916
+  },
+  "76035": {
+    "cobblestone": 816,
+    "coal": 944,
+    "torch": 948,
+    "placed": 956
+  },
+  "76036": {},
+  "76037": {
+    "cobblestone": 596,
+    "coal": 1832,
+    "torch": 1836,
+    "placed": 1844
+  },
+  "76038": {
+    "cobblestone": 584,
+    "coal": 1036,
+    "torch": 1040,
+    "placed": 1048
+  }
+}

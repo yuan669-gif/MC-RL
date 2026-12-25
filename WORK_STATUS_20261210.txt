@@ -1,0 +1,125 @@
+工作约定（2026-12-10）
+用户要求先诊断采木，不启动长时间生存训练。
+以后正式训练：启动并确认正常输出日志后告知用户，不持续盯守；由用户在完成后通知，再检查结果。
+
+当前实验
+原始提交、冻结权重与官方环境保持不变。
+benchmark_wood.py：独立采木短测，仅保留采木网络及原安全层，禁用合成/食物/生存切换；每局2400 ticks，3原木/死亡/预算结束即停止。
+基线 diagnostics/wood_baseline_20261210：4种子×sample/argmax，共8局完成。均未达到3原木；sample 32047拿到2原木，其余0。
+采样适配器8例与原分支动作及RNG消耗相同；argmax检查通过。
+
+确认的问题
+旧采木模型输入61维，官方v1.2环境物品表使输入变67维。第33维起手持、任务和历史字段错位，截断不能修复。
+离线复现历史验证集1329条准确率56.2077%；模拟新物品为0的错位输入55.0038%。错位是确切缺陷，但不能解释全部失败。
+原布局宏平均召回30.668%；forward召回95.0%，chop51.6%，turn_right7.5%，turn_right_big1.25%。
+打乱图片后准确率39.729%，说明模型确实利用视觉，但不足以可靠控制。
+argmax种子32047连续无原木挥击2104 ticks；没有触发脱困。
+
+修复候选
+experiments/wood_schema_fix_20261210/code：仅features.py固定训练时15种物品的字段顺序，未改权重、模型架构、安全规则或正式提交。
+check_wood_schema.py：9种任务/手持组合逐元素等于旧布局，新增肉类非零也不挤动旧字段；全部通过。
+复测 diagnostics/wood_schema_fix_20261210：在开发种子32047、32083，两种动作模式对照，仍每局2400 ticks；未使用预留32149、32211。
+这批仅是诊断，不是正式成绩或最终泛化验证。
+详细数据：diagnostics/wood_input_audit_20261210/audit.json；基线analysis.json与各局montage.jpg、trace.jsonl。
+
+对照限制：同一地图种子重复reset的自然出生位置并不完全相同。基线32047两模式分别出生(-187.5,65,238.5)与(-185.5,65,240.5)。因此不能把局间差异完全归因于动作选择或字段修复；此轮用于发现失败形态。离线同一输入上的字段错位对照才是严格控制观测的比较。最终需要更多独立重复评测；当前没有动用预留种子。
+
+运行交接（2026-12-10）：字段修复4局短测已启动，日志正常，第一局已超过520 ticks。结果尚未齐全，不能宣称修复改善了成功率。
+日志：wood-schema-fix.log
+逐局结果：diagnostics/wood_schema_fix_20261210/<mode>_<seed>/result.json
+全部结束标志：diagnostics/wood_schema_fix_20261210/complete.json
+运行命令：benchmark_wood.py --code-dir /mnt/d/2027-1/AI/Assignment2/experiments/wood_schema_fix_20261210/code --seeds 32047 32083 --out /mnt/d/2027-1/AI/Assignment2/diagnostics/wood_schema_fix_20261210
+下一次继续：先检查complete.json或failure.json；结束后运行summarize_wood.py，查看修复后montage.jpg，比较基线轨迹。不要重跑已完成基线，不要直接启动训练。
+
+采木改进迭代（用户要求“想办法解决采木问题”）
+新增候选 experiments/wood_feedback_20261210：继承61维字段修复；新增wood_feedback.py，在累计192 ticks挥击无原木收益、或挥击后泥土/圆石增加时执行back/look_level/交替转向/forward；所有移动仍经过原安全层。获得原木重置预算。此规则可能影响清路，尚未动态证明提升，不能宣布问题已解决。
+验证：5个反馈单元测试通过；8组正式分支/短测适配器动作及RNG一致；mock纠错采样24步通过，学生只收vec/pov/mask且vec长度61。
+benchmark_wood.py支持--code-dir和--checkpoint，并记录全部候选源码哈希；调用同一个_learned_wood_action以避免测试分支和正式分支不同。
+第一轮旧数据均衡BC：train_wood_balanced.py，实际10轮约28秒提前停止，没有候选通过宏平均召回和挥击质量门槛。training/complete.json best_epoch=0，accepted_offline=false，best.pt仍为基线，未采用新权重。
+随后启动run_wood_corrections.sh串行流程：等字段修复短测complete.json（最多30分钟，遇failure立即退出），然后采集33001–33006六个新开发种子，每局至多3000 ticks，60%学生/40%专家执行，全部由专家给标签。前4局并入训练、后2局并入开发验证。旧历史heldout仅称开发验证；32149/32211预留不动。采样后自动运行仅采木BC，最多40轮、10轮无改善早停，不自动替换正式提交或做长生存训练。
+流程日志：wood-corrections-training.log。最近状态WOOD_PIPELINE_WAITING_FOR_SCHEMA_SHORT_TEST。采样与训练启动由后台脚本自动衔接，不需另起第二个游戏。
+纠错数据：experiments/wood_feedback_20261210/corrections；训练结果：同目录training_corrected/complete.json和best.pt。
+用户要求训练启动后交还，由用户通知结束；不要持续监控或擅自增加训练轮次。
+下次：先读两份流程结果和短测结果；若纠错训练通过离线门槛，再做同代码/同权重的采木短测，并消融反馈规则；没有实测成功之前不宣称采木解决，不把发展种子当正式成绩。
+
+用户通知完成后的核查（2026-12-10）
+此前短测、纠错采样和训练进程均exit 0。schema_fix 4局完整结束：sample32047=0原木/2185ticks死亡，argmax32047=2原木/2400，argmax32083=0，sample32083=0；均未达3原木。
+六局专家混合纠错采样完成，5/6达3原木；这是40%专家参与的采样成绩，不能声称学生成功率。训练新增620条，开发验证新增83条，总5758/1412。
+纠错BC10轮约29.5秒提前停止。best_epoch=0，accepted_offline=false。第7轮宏平均召回31.45%略高于基线31.09%，但chop召回43.70%明显低于基线53.33%，未通过门槛。
+verify_wood_training_result.py逐张量核验：training_corrected/best.pt的wood_state_dict及survival_state_dict均与冻结基线完全相同，torch存档哈希不同只是序列化差异。验证报告training_corrected/verification.json。
+画面证实schema_fix argmax32083在有树的场景静止挥击2320ticks无原木。反馈控制尚未有独立游戏成绩，不要混同此前schema_fix成绩。
+已启动2局反馈对照：原冻结权重+修复字段+WoodFeedback，argmax，32047/32083，每局2400ticks。新一轮是短测而非训练。
+日志wood-feedback-control.log；结果diagnostics/wood_feedback_control_20261210；完成标志complete.json。trace新增feedback_reason和feedback_recoveries，检查是否按192ticks退出、退出后能否真正获得木头。暂未开启其他训练。
+
+三份课件阅读与反馈短测最终核查
+新增Lec5/6/7三份PDF为扫描图片，总540个PDF页；已生成全部单页图/联系图、通览并放大相关章节。阅读记录 inspection/lectures/READING_NOTES_20261210.txt，包含PDF页码及事实/假设区分。
+Lec7 PDF93/95/102/116/142尤其相关：历史依赖、RNN、DAgger、特权教师/时序学生。专家源码会用屏外方块和目标blacklist等隐状态；学生单帧无法可靠拟合是重要待证假设。下一步应审核可观测的老师标签，并做单帧/短历史对照，不盲目扩大BC采样或恢复长生存训练。
+反馈短测2局已complete且exit0：32047=1原木，32083=0；每局2400ticks，均没达3原木；无收益连续挥击最大均192ticks，分别6/9次脱困。规则限制停滞但任务仍失败，不能宣布采木解决。
+本轮没有启动训练或新游戏。
+
+用户授权后已执行标签审核与单帧/短历史对照（2026-12-10）
+audit_wood_labels.py审核703条新增纠错记录的分布和时序，并逐张查看6张分层样本联系图。缺少priv.ray/专家目标/实际动作元数据，不能声称确定了错标率；有遮挡/目标无法确认的转向和挥击。证据diagnostics/wood_label_audit_20261210/FINDINGS.txt。
+wood_history_experiment.py：冻结BC编码器+相同GRU残差头，current_repeat重复当前embedding4次 vs history4真实因果历史；3个配对种子711/712/713。窗口不跨局、无未来，邻接间隔<=192ticks、总跨度<=384，时间回退重置。原始文件顺序提取历史后再过滤监督标签，输入不含老师标签/未来/特权。
+prepare与smoke通过；5758train/1412development，跨文件拆分并校验文件哈希。6组训练实际20.2秒均8轮提前停止，均best_epoch=0，没有通过宏召回提升+chop精确率和召回率下限的候选。没有可部署新权重。
+结果experiments/wood_history_20261210/RESULTS.txt，training/complete.json、每组history.json；日志wood-history-training.log。进程exit0，无继续训练任务或游戏实例。本轮不是“仍在启动中”，已完整结束。
+下一步应先补采样的专家标签依据/实际动作侧表，明确可见目标和清障行为后再设计监督；不能继续盲目重复当前BC，也不能据此否定所有时序架构。训练启动后交还约定保留；这次缓存特征实验在启动核查时已完成。
+
+补齐采样记录与针对性改进（2026-12-10，用户继续授权）
+collect_wood_audited.py增加全决策存储和专家侧表：前后观测哈希/时间/状态，专家实际return分支与选定目标，目标记忆前后，准星，实际执行宏动作、执行来源、宏内部每个底层窗口的动作/后续画面与准星。不重复调用专家，不给学生输入特权。BaseObserver只观测环境转移。
+check_wood_audit.py 32步mock逐项证明专家动作、记忆、RNG和环境结果等价；真实采样2局完整结束，exit0。
+diagnostics/wood_audited_20261210：33401=70决策/1200ticks/2log；33402=61决策/1168ticks/3log。这是专家混合采样，非学生成绩。
+analyze_wood_provenance.py复核图像/标签/向量时间/pitch/前后链，导出target_index.json和provenance_report.json。39个chop标签中36个ray确认原木、3个近距树叶清障；并未发现本批chop标签普遍错误。36次原木chop建议14次实际没执行chop。54个有目标转向中41个目标在粗略角度窗外；角度窗非真实可见性真值，勿夸大为精确不可见比例。侧表不能证明引擎传感器绝对同步。
+新针对性改进：train_wood_crosshair.py，独立RGB中心32x32准星可达原木分类，区别动作模仿与局部目标判断。正负只由pre-action ray产生，模型不输入ray/state/老师动作；单元smoke验证目标距离边界、图像裁剪与有限梯度通过。
+已启动run_wood_crosshair.sh：8个新开发地图33410–33417、每局最多1200ticks，完整采样后自动provenance审核并训练。前6图训练、后2图开发验证；样本数不足则不训练；最多30轮、6轮Brier无改善停。固定阈值.9，precision>=.9/recall>=.5/至少10预测正例才通过离线门槛，不自动接入提交，还需游戏对照。
+启动确认：wood-crosshair-pipeline.log已有33410 50决策/648ticks，正常运行。当前阶段为采样，尚未训练。遵循用户约定交还，不持续监控。流程会自动接上训练。
+下次检查：diagnostics/wood_crosshair_data_20261210/complete.json或failure.json；experiments/wood_crosshair_20261210/training/complete.json；日志wood-crosshair-pipeline.log。不要重复启动。没有生存训练、没用预留地图32149/32211、未改提交。
+本批详细结论diagnostics/wood_audited_20261210/FINDINGS.txt。
+
+用户通知准星流程完成后的检查与补采（2026-12-10）
+wood-crosshair-pipeline.log进程exit0、采样8局complete，共764条；但训练被样本量门槛拦住（CROSSHAIR_DATA_INSUFFICIENT）。训练集65正例，开发集仅2正例（33416=2、33417=0），没有初始化/训练新网络，没有best.pt，不可称模型训练失败或已训练完成。
+保留原8图全部数据，包括开发零命中图。未调整原地图归属、未从旧训练挪样本充开发。
+collect_wood_audited.py新增--expert-fraction和--stop-logs，默认保持.4/3；每25次决策保存student_partial.npz，JSON逐步flush。增加85%专家执行以得到更多真正准星命中样本；不是学生独立评测。
+补充地图预先固定33420–33427；前4图33420–23并入训练，后4图33424–27并入开发，约2000ticks/图或6原木/死亡结束（宏结束检查，可能多出不足48ticks）。后续保留每地图指标，原困难图仍参加验证。
+train_wood_crosshair.py支持--extra-source，将两批分别合并；保留此前最小样本/precision/recall门槛，仍固定RGB中心32x32输入，无特权输入。每轮记录per_map，零正例地图recall=null，记录false_positive，不虚报召回。
+新的mock高专家比/落盘检查、准星网络smoke及语法检查通过。
+已启动run_wood_crosshair_supplement.sh，当前阶段补采，完成后自动审核并训练。日志wood-crosshair-supplement.log；数据diagnostics/wood_crosshair_guided_20261210；最终结果experiments/wood_crosshair_20261210/training_supplemented/complete.json。原训练记录不覆盖。
+遵循训练启动后交还用户的约定，不持续监控。尚未训练，不能说已有候选。预留地图32149/32211仍未动，没有生存训练，不自动提交。
+
+补采训练完成后复核（用户问能否接入短测）
+run_wood_crosshair_supplement.sh exit0；8图采样完整，训练真正执行30轮。878train/149正例，618dev/52正例。best为第29轮Brier=.0447264。阈值.9开发0个正预测，accepted_offline=false。此次与上次不同：不是样本门槛拦截，是实际模型未通过。
+audit_crosshair_scores.py冻结模型输出训练/开发分数、AUC与阈值曲线和错误图；开发AUC=.9613，但.5阈值25TP/16FP（precision60.98%,recall48.08%），.8阈值8TP/0FP（recall15.38%,预测数<10）。不通过precision>=.9/recall>=.5的门槛，未事后改验收标准。
+没有接入控制、没有启动游戏短测或新训练。当前阈值接入会挡掉全部砍击。错误图显示部分树干非中心或与ray语义不对应，需下一步对静止/受控相机观测验证传感器空间对应，再考虑精确空间定位头。不能把软件哈希链校验误说为绝对传感器同步，也不能宣称标签错配已被证明。
+详细experiments/wood_crosshair_20261210/SUPPLEMENT_REVIEW.txt；诊断diagnostics/wood_crosshair_score_audit_20261210/report.json和development_errors.jpg。
+
+准星与画面对应关系核查完成（用户明确要求别重复训练）
+已检查本机MineRL/Malmo源码，307ticks已知彩色方块墙控制实验、1496旧样本完全相同图矛盾检查，以及新版ray记录器192ticks自然环境接口检查。均正常结束，无训练。
+没有看到统一图像空间偏移或全局一帧延迟的证据；已知墙面高置信中心颜色0偏移290/290一致，移位更差（诊断性指标非自然分割真值）。旧图无完全相同输入/相反联合标签的组。
+确证语义损失：旧RayObservation.from_hero对inRange=false返回0。控制场景初始3.5格log在中心，rawray与旧[1,2,3.5]一致；退后至6.95格中心仍log，rawray仍log但旧[0,0,0]。这对旧“可砍”联合标签不是错标，但材质/距离不可混为一项。
+implemented wood_sensor_schema.py / collect_wood_audited.py更新：仅侧表保留完整LineOfSight/rawpose/RGBhash，旧priv_ray不变，student仍vec/pov/mask。真实33551 24步capturehash全部一致，记录了旧过滤掉的6–39格方块。没有用于训练。
+spatial_wood_model.py仅实现未训练的局部材质热图+全图上下文距离候选；maskedloss忽略未知。离线语义/等价/梯度检查通过。不能宣称已定位树干或改善采木。
+旧1496条派生监督索引分离材质正201/负544/未知751；条件距离正201/未知1295，联合目标正201/负1295逐条与原一致。旧数据没有条件距离负例，不能直接用来训练新距离头。索引diagnostics/crosshair_alignment_20261210/separated_targets/labels.json。
+所有细节和诊断字段修正见diagnostics/crosshair_alignment_20261210/FINDINGS.txt；controlled/holds.jpg、analysis.json可复查。旧controlled记录legacy_ray恒None是该诊断脚本缺priv_grid导致的展示错误，已在analysis.json用原handler重放纠正，勿误用。
+下一步先补近/远、中心/边缘同目标可审计样本后再考虑训练；本轮无任何自动续训流程，官方环境与提交权重未改。
+
+2026-12-11 同一原木的近远/中心偏转补采
+33560/33561 自然出生各800ticks未找到可采样目标，0配对，已归档 diagnostics/wood_pairs_20261210。
+三张开发地图33401/33424/33425改用已有射线真值记录的玩家位置和朝向作为诊断出生点。各45张入选图，总135，三图均锁定同一方块并得到可达和超距配对。每帧静止8ticks，完整射线、同一方块身份和RGB哈希复核通过。材质92原木/41其他/2未知，条件距离69可达/23不可达/43不适用。三目标均为橡木，帧跨角度相关，地图/目标不可拆到不同划分。
+旧冻结模型只读推理显示各目标的远距中心分数低于近距，但6张已瞄准的可达中心帧均低于原0.9阈值。33424/33425是已用的开发地图，此批仅诊断。未进行模型训练或采木策略接入。
+报告 diagnostics/wood_pairs_anchored_20261211/FINDINGS.txt，逐帧索引 selected_index.json，旧模型分数 old_model_scores.json。两次采样进程均已结束。
+
+2026-12-11 用户授权启动分开监督的空间模型训练
+已启动 train_spatial_wood.py 单次 CPU 训练，首轮验证日志已写出。最多25轮，7轮总Brier无改善早停。训练与验证按地图隔离，所有来源的相同地图一起划分，且检查精确图像重复；33424在本次整图划入训练，与旧单头实验不同。训练12图1023帧，验证5图608帧。材质已知训练635条/验证243条。条件可达性仅使用配对数据，训练33401/33424共62条（45近/17远），验证33425共30条（24近/6远）。旧射线缺失的材质标签屏蔽。条件距离验证只有一个独立橡木目标，结果只用于决定是否值得做短测。
+日志 wood-spatial-training.log，配置与逐帧划分 experiments/wood_spatial_20261211/training/config.json、data_index.json。新结构用预先固定的0.5判定阈值，联合判断仍要求90%精确率、50%召回率及至少10个预测正例，另检查两头各自表现，详见config。通过全部门槛才写eligible.pt，diagnostic.pt仅供诊断。完成检查complete.json，接受后再制作和运行独立采木短测。用户要求启动后告知并等其通知完成，不持续监控。当前没有自动接入或短测。
+
+2026-12-11 空间模型训练结果
+进程正常退出，8轮早停，三项门槛均未通过，只有diagnostic.pt，没有eligible.pt。验证地图33425的24张可达原木在所有轮次均未被距离头判为可达。联合判断最高召回13/56（23.2%），同轮19次正预测中13次正确（68.4%精确率）。未启动采木短测。证据 experiments/wood_spatial_20261211/training/complete.json 与 history.json。
+
+2026-12-11 可达性诊断及局部输入对照实现
+保存第1轮权重重放：训练图33401/33424近远排序AUC 1.000/0.946；验证图33425可达0.277–0.358、超距0.508–0.525，AUC 0。验证全反序，不能用一个新阈值恢复。8轮均可达召回0，只有第1轮保存权重可复放。
+输入敏感性：固定33425近处中央32x32，仅更换外围为训练图让分数0.302→0.594/0.572；反向只换中央0.323/0.326。合成图仅做敏感性诊断。训练距离62帧来自两棵橡木，训练可达最大3.50格，超距最小4.83格，4格附近覆盖不足。两因素无法据此单独定量。
+spatial_wood_model.py/train_spatial_wood.py 新增可选 center32 距离输入，full64仍可复现原模型。中心版本外围像素变化时距离输出逐元素不变，材质头等价，旧模型重放复现。当前无重训和短测。详细 diagnostics/wood_reach_audit_20261211/FINDINGS.txt 与 report.json。
+
+2026-12-11 四格边界补采与双输入对照已启动
+七张预先分组开发地图使用历史命中位姿做诊断出生点。按射线到方块表面的实测距离验收，目标3.65/3.90/4.12/4.38格。33412/33422训练与33402验证均有同一原木的完整近远配对，各28帧，总84。另四图未达到无遮挡且获准的配对条件，保留日志但无入选。审核逐帧通过。有效距离33412 3.72/3.91/4.16/4.41，33422 3.74/3.93/4.18/4.43，33402 3.70/3.95/4.14/4.39。
+实验用同一地图级划分，旧资料和新资料同一地图始终同侧。33414/33423虽然无新样本仍作为原历史资料的验证地图。总933训练/782验证帧；新边界验证来自33402一个目标，旧可达性验证还包含33425。用--boundary启用中心与全图共用的固定25轮预算、相同初始化和批次、边界附加验证。
+已启动run_wood_boundary_comparison.sh，center32已写出前两轮，随后自动执行full64。结束时比较两组data_index.json完全一致并写experiments/wood_spatial_boundary_20261211/comparison.json。通过全部验证才保存eligible.pt，未设置自动启动短测。日志wood-boundary-training.log；采样diagnostics/wood_pairs_boundary_20261211/analysis.json。按约定等用户报告训练完成再核查。

@@ -1,0 +1,2258 @@
+[
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   53,
+   83,
+   70,
+   98
+  ],
+  "cells": 13,
+  "density": 0.232,
+  "depth": 7.91,
+  "id": "ray_001_0278",
+  "capture": "cap-20260929-064605-890-800",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   87,
+   0,
+   98,
+   6
+  ],
+  "cells": 13,
+  "density": 0.867,
+  "depth": 16.68,
+  "id": "ray_001_0285",
+  "capture": "cap-20260929-064631-248-806",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   122,
+   90,
+   128,
+   98
+  ],
+  "cells": 10,
+  "density": 0.833,
+  "depth": 7.72,
+  "id": "ray_004_0386",
+  "capture": "cap-20260929-084706-380-556",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   51,
+   94,
+   87,
+   122
+  ],
+  "cells": 160,
+  "density": 0.724,
+  "depth": 5.12,
+  "id": "ray_004_0386",
+  "capture": "cap-20260929-084706-380-556",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   73,
+   94,
+   107,
+   113
+  ],
+  "cells": 75,
+  "density": 0.521,
+  "depth": 5.71,
+  "id": "ray_004_0386",
+  "capture": "cap-20260929-084706-380-556",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   79,
+   113,
+   124,
+   128
+  ],
+  "cells": 114,
+  "density": 0.776,
+  "depth": 5.46,
+  "id": "ray_004_0386",
+  "capture": "cap-20260929-084706-380-556",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   83,
+   107,
+   98,
+   126
+  ],
+  "cells": 52,
+  "density": 0.825,
+  "depth": 7.49,
+  "id": "ray_004_0387",
+  "capture": "cap-20260929-084714-497-557",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   32,
+   111,
+   51,
+   128
+  ],
+  "cells": 60,
+  "density": 0.833,
+  "depth": 6.58,
+  "id": "ray_004_0388",
+  "capture": "cap-20260929-084714-497-557",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   92,
+   51,
+   102,
+   62
+  ],
+  "cells": 25,
+  "density": 1.0,
+  "depth": 7.51,
+  "id": "ray_004_0389",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   81,
+   73,
+   96,
+   81
+  ],
+  "cells": 18,
+  "density": 0.643,
+  "depth": 5.7,
+  "id": "ray_004_0389",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   94,
+   75,
+   109,
+   90
+  ],
+  "cells": 46,
+  "density": 0.939,
+  "depth": 5.36,
+  "id": "ray_004_0389",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   75,
+   81,
+   96,
+   102
+  ],
+  "cells": 82,
+  "density": 0.82,
+  "depth": 5.09,
+  "id": "ray_004_0389",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   51,
+   4,
+   62
+  ],
+  "cells": 10,
+  "density": 1.0,
+  "depth": 7.66,
+  "id": "ray_004_0390",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   28,
+   55,
+   43,
+   68
+  ],
+  "cells": 32,
+  "density": 0.762,
+  "depth": 6.62,
+  "id": "ray_004_0390",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   43,
+   64,
+   68,
+   81
+  ],
+  "cells": 69,
+  "density": 0.719,
+  "depth": 5.51,
+  "id": "ray_004_0390",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   66,
+   64,
+   96,
+   81
+  ],
+  "cells": 85,
+  "density": 0.759,
+  "depth": 6.75,
+  "id": "ray_004_0390",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   75,
+   11,
+   90
+  ],
+  "cells": 35,
+  "density": 1.0,
+  "depth": 5.37,
+  "id": "ray_004_0390",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   51,
+   94,
+   87,
+   122
+  ],
+  "cells": 158,
+  "density": 0.715,
+  "depth": 5.11,
+  "id": "ray_004_0390",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   94,
+   94,
+   128,
+   122
+  ],
+  "cells": 145,
+  "density": 0.697,
+  "depth": 7.1,
+  "id": "ray_004_0390",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   79,
+   113,
+   117,
+   128
+  ],
+  "cells": 82,
+  "density": 0.651,
+  "depth": 5.5,
+  "id": "ray_004_0390",
+  "capture": "cap-20260929-084717-170-558",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   36,
+   117,
+   66,
+   128
+  ],
+  "cells": 48,
+  "density": 0.686,
+  "depth": 6.83,
+  "id": "ray_004_0391",
+  "capture": "cap-20260929-084722-961-559",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   60,
+   58,
+   79,
+   75
+  ],
+  "cells": 58,
+  "density": 0.806,
+  "depth": 6.79,
+  "id": "ray_004_0393",
+  "capture": "cap-20260929-084725-332-560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   90,
+   62,
+   102,
+   75
+  ],
+  "cells": 27,
+  "density": 0.75,
+  "depth": 7.1,
+  "id": "ray_004_0393",
+  "capture": "cap-20260929-084725-332-560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   32,
+   70,
+   68,
+   94
+  ],
+  "cells": 132,
+  "density": 0.706,
+  "depth": 5.54,
+  "id": "ray_004_0393",
+  "capture": "cap-20260929-084725-332-560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   94,
+   73,
+   100,
+   90
+  ],
+  "cells": 16,
+  "density": 0.667,
+  "depth": 5.45,
+  "id": "ray_004_0393",
+  "capture": "cap-20260929-084725-332-560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   75,
+   81,
+   96,
+   102
+  ],
+  "cells": 83,
+  "density": 0.83,
+  "depth": 5.09,
+  "id": "ray_004_0393",
+  "capture": "cap-20260929-084725-332-560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   83,
+   23,
+   113
+  ],
+  "cells": 99,
+  "density": 0.643,
+  "depth": 6.66,
+  "id": "ray_004_0393",
+  "capture": "cap-20260929-084725-332-560",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   96,
+   51,
+   107,
+   58
+  ],
+  "cells": 14,
+  "density": 0.933,
+  "depth": 23.69,
+  "id": "ray_005_0275",
+  "capture": "cap-20260929-090136-205-657",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   111,
+   49,
+   126,
+   58
+  ],
+  "cells": 17,
+  "density": 0.607,
+  "depth": 23.73,
+  "id": "ray_005_0281",
+  "capture": "cap-20260929-090152-377-664",
+  "left": 368
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   0,
+   38,
+   45,
+   70
+  ],
+  "cells": 196,
+  "density": 0.622,
+  "depth": 18.76,
+  "id": "ray_008_0187",
+  "capture": "cap-20260929-094959-948-1150",
+  "left": 0
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   64,
+   102,
+   128,
+   128
+  ],
+  "cells": 220,
+  "density": 0.611,
+  "depth": 18.99,
+  "id": "ray_008_0198",
+  "capture": "cap-20260929-095015-560-1155",
+  "left": 368
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   0,
+   105,
+   68,
+   128
+  ],
+  "cells": 205,
+  "density": 0.582,
+  "depth": 19.22,
+  "id": "ray_008_0200",
+  "capture": "cap-20260929-095016-945-1156",
+  "left": 0
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   23,
+   49,
+   75,
+   68
+  ],
+  "cells": 124,
+  "density": 0.574,
+  "depth": 18.98,
+  "id": "ray_008_0201",
+  "capture": "cap-20260929-095018-250-1157",
+  "left": 0
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   73,
+   109,
+   128,
+   128
+  ],
+  "cells": 149,
+  "density": 0.637,
+  "depth": 20.3,
+  "id": "ray_008_0214",
+  "capture": "cap-20260929-095028-209-1163",
+  "left": 368
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   0,
+   111,
+   60,
+   128
+  ],
+  "cells": 136,
+  "density": 0.607,
+  "depth": 20.66,
+  "id": "ray_008_0218",
+  "capture": "cap-20260929-095029-625-1164",
+  "left": 0
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   11,
+   47,
+   66,
+   68
+  ],
+  "cells": 161,
+  "density": 0.619,
+  "depth": 18.84,
+  "id": "ray_008_0221",
+  "capture": "cap-20260929-095030-880-1165",
+  "left": 0
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   83,
+   119,
+   128,
+   128
+  ],
+  "cells": 38,
+  "density": 0.452,
+  "depth": 22.05,
+  "id": "ray_008_0231",
+  "capture": "cap-20260929-095039-484-1170",
+  "left": 368
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   6,
+   122,
+   47,
+   128
+  ],
+  "cells": 48,
+  "density": 0.842,
+  "depth": 22.16,
+  "id": "ray_008_0232",
+  "capture": "cap-20260929-095041-231-1171",
+  "left": 0
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   0,
+   43,
+   58,
+   68
+  ],
+  "cells": 209,
+  "density": 0.645,
+  "depth": 18.76,
+  "id": "ray_008_0233",
+  "capture": "cap-20260929-095042-773-1172",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   100,
+   55,
+   119,
+   66
+  ],
+  "cells": 30,
+  "density": 0.667,
+  "depth": 15.43,
+  "id": "ray_009_0062",
+  "capture": "cap-20260929-100037-547-1455",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   64,
+   100,
+   75,
+   109
+  ],
+  "cells": 16,
+  "density": 0.8,
+  "depth": 15.41,
+  "id": "ray_009_0063",
+  "capture": "cap-20260929-100039-264-1456",
+  "left": 0
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   87,
+   100,
+   128,
+   128
+  ],
+  "cells": 208,
+  "density": 0.842,
+  "depth": 5.38,
+  "id": "ray_009_0119",
+  "capture": "cap-20260929-100248-724-2662",
+  "left": 368
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   64,
+   64,
+   128,
+   128
+  ],
+  "cells": 528,
+  "density": 0.587,
+  "depth": 5.82,
+  "id": "ray_009_0122",
+  "capture": "cap-20260929-100254-173-2664",
+  "left": 0
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   0,
+   64,
+   53,
+   128
+  ],
+  "cells": 322,
+  "density": 0.429,
+  "depth": 6.53,
+  "id": "ray_009_0123",
+  "capture": "cap-20260929-100254-173-2664",
+  "left": 368
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   9,
+   117,
+   21,
+   128
+  ],
+  "cells": 10,
+  "density": 0.333,
+  "depth": 11.07,
+  "id": "ray_009_0127",
+  "capture": "cap-20260929-100258-572-2666",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   77,
+   119,
+   115,
+   128
+  ],
+  "cells": 52,
+  "density": 0.722,
+  "depth": 6.29,
+  "id": "ray_009_0319",
+  "capture": "cap-20260929-101125-641-1427",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   119,
+   30,
+   128,
+   36
+  ],
+  "cells": 11,
+  "density": 0.917,
+  "depth": 13.71,
+  "id": "ray_009_0321",
+  "capture": "cap-20260929-101127-085-1428",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   66,
+   41,
+   100,
+   64
+  ],
+  "cells": 131,
+  "density": 0.744,
+  "depth": 6.17,
+  "id": "ray_009_0321",
+  "capture": "cap-20260929-101127-085-1428",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   45,
+   98,
+   55,
+   105
+  ],
+  "cells": 14,
+  "density": 0.933,
+  "depth": 19.66,
+  "id": "ray_009_0322",
+  "capture": "cap-20260929-101130-417-1429",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   21,
+   102,
+   41,
+   109
+  ],
+  "cells": 23,
+  "density": 0.852,
+  "depth": 13.75,
+  "id": "ray_009_0322",
+  "capture": "cap-20260929-101130-417-1429",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   43,
+   21,
+   55,
+   30
+  ],
+  "cells": 17,
+  "density": 0.708,
+  "depth": 19.68,
+  "id": "ray_009_0324",
+  "capture": "cap-20260929-101132-123-1430",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   26,
+   28,
+   43,
+   32
+  ],
+  "cells": 15,
+  "density": 0.938,
+  "depth": 13.67,
+  "id": "ray_009_0324",
+  "capture": "cap-20260929-101132-123-1430",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   0,
+   49,
+   32,
+   77
+  ],
+  "cells": 164,
+  "density": 0.841,
+  "depth": 6.11,
+  "id": "ray_009_0324",
+  "capture": "cap-20260929-101132-123-1430",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   68,
+   53,
+   87,
+   64
+  ],
+  "cells": 21,
+  "density": 0.467,
+  "depth": 7.37,
+  "id": "ray_011_0109",
+  "capture": "cap-20260929-103148-012-3063",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   66,
+   64,
+   105,
+   96
+  ],
+  "cells": 100,
+  "density": 0.37,
+  "depth": 5.58,
+  "id": "ray_011_0109",
+  "capture": "cap-20260929-103148-012-3063",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   51,
+   64,
+   77,
+   85
+  ],
+  "cells": 47,
+  "density": 0.392,
+  "depth": 5.55,
+  "id": "ray_011_0135",
+  "capture": "cap-20260929-103218-479-3078",
+  "left": 368
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   73,
+   94,
+   128,
+   105
+  ],
+  "cells": 50,
+  "density": 0.385,
+  "depth": 16.78,
+  "id": "ray_013_0134",
+  "capture": "cap-20260929-110250-274-2073",
+  "left": 368
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   75,
+   30,
+   128,
+   43
+  ],
+  "cells": 51,
+  "density": 0.34,
+  "depth": 16.09,
+  "id": "ray_013_0136",
+  "capture": "cap-20260929-110251-611-2074",
+  "left": 368
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   0,
+   92,
+   73,
+   100
+  ],
+  "cells": 58,
+  "density": 0.426,
+  "depth": 16.11,
+  "id": "ray_013_0138",
+  "capture": "cap-20260929-110255-266-2075",
+  "left": 0
+ },
+ {
+  "kind": "lava",
+  "raw": "lava",
+  "box": [
+   2,
+   28,
+   73,
+   36
+  ],
+  "cells": 58,
+  "density": 0.439,
+  "depth": 16.62,
+  "id": "ray_013_0142",
+  "capture": "cap-20260929-110256-540-2076",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   85,
+   92,
+   109,
+   96
+  ],
+  "cells": 19,
+  "density": 0.864,
+  "depth": 9.45,
+  "id": "ray_013_0336",
+  "capture": "cap-20260929-111115-917-2157",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   43,
+   94,
+   64,
+   117
+  ],
+  "cells": 33,
+  "density": 0.3,
+  "depth": 4.98,
+  "id": "ray_013_0336",
+  "capture": "cap-20260929-111115-917-2157",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   62,
+   96,
+   107,
+   128
+  ],
+  "cells": 250,
+  "density": 0.794,
+  "depth": 4.75,
+  "id": "ray_013_0336",
+  "capture": "cap-20260929-111115-917-2157",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   90,
+   96,
+   128,
+   128
+  ],
+  "cells": 164,
+  "density": 0.607,
+  "depth": 5.43,
+  "id": "ray_013_0336",
+  "capture": "cap-20260929-111115-917-2157",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   122,
+   98,
+   128,
+   113
+  ],
+  "cells": 11,
+  "density": 0.524,
+  "depth": 5.71,
+  "id": "ray_013_0336",
+  "capture": "cap-20260929-111115-917-2157",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   87,
+   28,
+   111,
+   34
+  ],
+  "cells": 23,
+  "density": 0.697,
+  "depth": 9.54,
+  "id": "ray_013_0338",
+  "capture": "cap-20260929-111117-553-2158",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   41,
+   30,
+   60,
+   49
+  ],
+  "cells": 25,
+  "density": 0.309,
+  "depth": 4.94,
+  "id": "ray_013_0338",
+  "capture": "cap-20260929-111117-553-2158",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   55,
+   32,
+   96,
+   58
+  ],
+  "cells": 177,
+  "density": 0.776,
+  "depth": 4.75,
+  "id": "ray_013_0338",
+  "capture": "cap-20260929-111117-553-2158",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   83,
+   32,
+   117,
+   58
+  ],
+  "cells": 116,
+  "density": 0.604,
+  "depth": 5.44,
+  "id": "ray_013_0338",
+  "capture": "cap-20260929-111117-553-2158",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   105,
+   36,
+   128,
+   66
+  ],
+  "cells": 98,
+  "density": 0.636,
+  "depth": 5.6,
+  "id": "ray_013_0338",
+  "capture": "cap-20260929-111117-553-2158",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   19,
+   28,
+   41,
+   34
+  ],
+  "cells": 22,
+  "density": 0.733,
+  "depth": 9.53,
+  "id": "ray_013_0340",
+  "capture": "cap-20260929-111128-054-2160",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   51,
+   30,
+   79,
+   49
+  ],
+  "cells": 95,
+  "density": 0.812,
+  "depth": 5.52,
+  "id": "ray_013_0340",
+  "capture": "cap-20260929-111128-054-2160",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   17,
+   32,
+   58,
+   55
+  ],
+  "cells": 91,
+  "density": 0.435,
+  "depth": 5.39,
+  "id": "ray_013_0340",
+  "capture": "cap-20260929-111128-054-2160",
+  "left": 0
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   0,
+   36,
+   45,
+   68
+  ],
+  "cells": 260,
+  "density": 0.825,
+  "depth": 4.67,
+  "id": "ray_013_0340",
+  "capture": "cap-20260929-111128-054-2160",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   100,
+   115,
+   107,
+   124
+  ],
+  "cells": 10,
+  "density": 0.833,
+  "depth": 9.53,
+  "id": "ray_014_0205",
+  "capture": "cap-20260929-112314-389-2319",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   2,
+   115,
+   9,
+   124
+  ],
+  "cells": 10,
+  "density": 0.833,
+  "depth": 9.53,
+  "id": "ray_014_0206",
+  "capture": "cap-20260929-112314-389-2319",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   83,
+   73,
+   105,
+   94
+  ],
+  "cells": 63,
+  "density": 0.63,
+  "depth": 3.67,
+  "id": "ray_014_0215",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   102,
+   75,
+   124,
+   94
+  ],
+  "cells": 85,
+  "density": 0.944,
+  "depth": 3.52,
+  "id": "ray_014_0215",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   124,
+   75,
+   128,
+   94
+  ],
+  "cells": 18,
+  "density": 1.0,
+  "depth": 3.57,
+  "id": "ray_014_0215",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   98,
+   68,
+   128
+  ],
+  "cells": 237,
+  "density": 0.529,
+  "depth": 2.6,
+  "id": "ray_014_0215",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   34,
+   98,
+   98,
+   128
+  ],
+  "cells": 283,
+  "density": 0.674,
+  "depth": 2.05,
+  "id": "ray_014_0215",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   119,
+   64,
+   128,
+   83
+  ],
+  "cells": 22,
+  "density": 0.611,
+  "depth": 2.9,
+  "id": "ray_014_0216",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   75,
+   6,
+   94
+  ],
+  "cells": 21,
+  "density": 0.778,
+  "depth": 3.56,
+  "id": "ray_014_0216",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   4,
+   75,
+   26,
+   94
+  ],
+  "cells": 85,
+  "density": 0.944,
+  "depth": 3.52,
+  "id": "ray_014_0216",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   26,
+   75,
+   45,
+   94
+  ],
+  "cells": 78,
+  "density": 0.963,
+  "depth": 3.65,
+  "id": "ray_014_0216",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   45,
+   75,
+   58,
+   81
+  ],
+  "cells": 12,
+  "density": 0.667,
+  "depth": 6.2,
+  "id": "ray_014_0216",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   58,
+   75,
+   85,
+   92
+  ],
+  "cells": 54,
+  "density": 0.519,
+  "depth": 6.09,
+  "id": "ray_014_0216",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   81,
+   77,
+   96,
+   90
+  ],
+  "cells": 32,
+  "density": 0.762,
+  "depth": 8.14,
+  "id": "ray_014_0216",
+  "capture": "cap-20260929-112330-219-2559",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   81,
+   17,
+   102,
+   41
+  ],
+  "cells": 78,
+  "density": 0.709,
+  "depth": 3.67,
+  "id": "ray_014_0218",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   102,
+   17,
+   126,
+   41
+  ],
+  "cells": 114,
+  "density": 0.942,
+  "depth": 3.52,
+  "id": "ray_014_0218",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   124,
+   17,
+   128,
+   41
+  ],
+  "cells": 18,
+  "density": 0.818,
+  "depth": 3.56,
+  "id": "ray_014_0218",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   15,
+   45,
+   73,
+   83
+  ],
+  "cells": 282,
+  "density": 0.58,
+  "depth": 2.73,
+  "id": "ray_014_0218",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   53,
+   45,
+   100,
+   83
+  ],
+  "cells": 225,
+  "density": 0.568,
+  "depth": 2.14,
+  "id": "ray_014_0218",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   17,
+   4,
+   41
+  ],
+  "cells": 21,
+  "density": 0.955,
+  "depth": 3.56,
+  "id": "ray_014_0219",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   4,
+   17,
+   28,
+   41
+  ],
+  "cells": 114,
+  "density": 0.942,
+  "depth": 3.52,
+  "id": "ray_014_0219",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   26,
+   17,
+   49,
+   41
+  ],
+  "cells": 103,
+  "density": 0.851,
+  "depth": 3.64,
+  "id": "ray_014_0219",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   49,
+   19,
+   64,
+   26
+  ],
+  "cells": 17,
+  "density": 0.81,
+  "depth": 6.18,
+  "id": "ray_014_0219",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   64,
+   19,
+   94,
+   38
+  ],
+  "cells": 67,
+  "density": 0.532,
+  "depth": 6.07,
+  "id": "ray_014_0219",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   85,
+   21,
+   105,
+   36
+  ],
+  "cells": 41,
+  "density": 0.651,
+  "depth": 8.11,
+  "id": "ray_014_0219",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   115,
+   41,
+   128,
+   60
+  ],
+  "cells": 28,
+  "density": 0.519,
+  "depth": 2.91,
+  "id": "ray_014_0219",
+  "capture": "cap-20260929-112333-048-2560",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   70,
+   70,
+   105,
+   98
+  ],
+  "cells": 186,
+  "density": 0.894,
+  "depth": 2.7,
+  "id": "ray_014_0221",
+  "capture": "cap-20260929-112337-902-2561",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   73,
+   13,
+   81
+  ],
+  "cells": 17,
+  "density": 0.708,
+  "depth": 6.4,
+  "id": "ray_014_0221",
+  "capture": "cap-20260929-112337-902-2561",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   11,
+   73,
+   49,
+   92
+  ],
+  "cells": 81,
+  "density": 0.5,
+  "depth": 6.04,
+  "id": "ray_014_0221",
+  "capture": "cap-20260929-112337-902-2561",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   47,
+   77,
+   58,
+   90
+  ],
+  "cells": 23,
+  "density": 0.767,
+  "depth": 8.07,
+  "id": "ray_014_0221",
+  "capture": "cap-20260929-112337-902-2561",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   70,
+   6,
+   98
+  ],
+  "cells": 35,
+  "density": 0.897,
+  "depth": 2.62,
+  "id": "ray_014_0222",
+  "capture": "cap-20260929-112337-902-2561",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   30,
+   77,
+   45,
+   87
+  ],
+  "cells": 13,
+  "density": 0.371,
+  "depth": 5.75,
+  "id": "ray_014_0222",
+  "capture": "cap-20260929-112337-902-2561",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   4,
+   11,
+   19,
+   17
+  ],
+  "cells": 16,
+  "density": 0.762,
+  "depth": 13.82,
+  "id": "ray_014_0223",
+  "capture": "cap-20260929-112340-060-2562",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   64,
+   13,
+   105,
+   45
+  ],
+  "cells": 234,
+  "density": 0.821,
+  "depth": 2.71,
+  "id": "ray_014_0223",
+  "capture": "cap-20260929-112340-060-2562",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   17,
+   45,
+   38
+  ],
+  "cells": 97,
+  "density": 0.462,
+  "depth": 5.98,
+  "id": "ray_014_0223",
+  "capture": "cap-20260929-112340-060-2562",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   102,
+   17,
+   107,
+   38
+  ],
+  "cells": 12,
+  "density": 0.6,
+  "depth": 4.15,
+  "id": "ray_014_0223",
+  "capture": "cap-20260929-112340-060-2562",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   38,
+   21,
+   53,
+   36
+  ],
+  "cells": 32,
+  "density": 0.653,
+  "depth": 8.04,
+  "id": "ray_014_0223",
+  "capture": "cap-20260929-112340-060-2562",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   15,
+   6,
+   45
+  ],
+  "cells": 35,
+  "density": 0.833,
+  "depth": 2.74,
+  "id": "ray_014_0224",
+  "capture": "cap-20260929-112340-060-2562",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   4,
+   17,
+   9,
+   38
+  ],
+  "cells": 12,
+  "density": 0.6,
+  "depth": 4.15,
+  "id": "ray_014_0224",
+  "capture": "cap-20260929-112340-060-2562",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   32,
+   21,
+   49,
+   32
+  ],
+  "cells": 15,
+  "density": 0.375,
+  "depth": 5.76,
+  "id": "ray_014_0224",
+  "capture": "cap-20260929-112340-060-2562",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   75,
+   6,
+   102,
+   36
+  ],
+  "cells": 115,
+  "density": 0.632,
+  "depth": 3.68,
+  "id": "ray_014_0227",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   100,
+   9,
+   128,
+   36
+  ],
+  "cells": 158,
+  "density": 0.935,
+  "depth": 3.52,
+  "id": "ray_014_0227",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   43,
+   62,
+   87
+  ],
+  "cells": 396,
+  "density": 0.65,
+  "depth": 2.73,
+  "id": "ray_014_0227",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   43,
+   43,
+   96,
+   87
+  ],
+  "cells": 306,
+  "density": 0.583,
+  "depth": 2.13,
+  "id": "ray_014_0227",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   83,
+   4,
+   96,
+   11
+  ],
+  "cells": 10,
+  "density": 0.556,
+  "depth": 13.72,
+  "id": "ray_014_0228",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   28,
+   6,
+   55,
+   36
+  ],
+  "cells": 147,
+  "density": 0.808,
+  "depth": 3.64,
+  "id": "ray_014_0228",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   9,
+   4,
+   36
+  ],
+  "cells": 15,
+  "density": 0.577,
+  "depth": 3.55,
+  "id": "ray_014_0228",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   2,
+   9,
+   30,
+   36
+  ],
+  "cells": 158,
+  "density": 0.935,
+  "depth": 3.52,
+  "id": "ray_014_0228",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   73,
+   11,
+   109,
+   32
+  ],
+  "cells": 95,
+  "density": 0.559,
+  "depth": 6.08,
+  "id": "ray_014_0228",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   53,
+   13,
+   73,
+   19
+  ],
+  "cells": 24,
+  "density": 0.889,
+  "depth": 6.21,
+  "id": "ray_014_0228",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   100,
+   13,
+   124,
+   30
+  ],
+  "cells": 57,
+  "density": 0.648,
+  "depth": 8.13,
+  "id": "ray_014_0228",
+  "capture": "cap-20260929-112357-316-2567",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   55,
+   2,
+   102,
+   43
+  ],
+  "cells": 350,
+  "density": 0.837,
+  "depth": 2.71,
+  "id": "ray_014_0229",
+  "capture": "cap-20260929-112400-044-2569",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   9,
+   32,
+   34
+  ],
+  "cells": 96,
+  "density": 0.533,
+  "depth": 6.04,
+  "id": "ray_014_0229",
+  "capture": "cap-20260929-112400-044-2569",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   100,
+   9,
+   105,
+   34
+  ],
+  "cells": 14,
+  "density": 0.583,
+  "depth": 3.97,
+  "id": "ray_014_0229",
+  "capture": "cap-20260929-112400-044-2569",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   23,
+   13,
+   43,
+   30
+  ],
+  "cells": 49,
+  "density": 0.681,
+  "depth": 8.09,
+  "id": "ray_014_0229",
+  "capture": "cap-20260929-112400-044-2569",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   0,
+   6,
+   4,
+   41
+  ],
+  "cells": 25,
+  "density": 0.781,
+  "depth": 3.08,
+  "id": "ray_014_0230",
+  "capture": "cap-20260929-112400-044-2569",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   2,
+   9,
+   6,
+   34
+  ],
+  "cells": 14,
+  "density": 0.583,
+  "depth": 3.97,
+  "id": "ray_014_0230",
+  "capture": "cap-20260929-112400-044-2569",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   36,
+   13,
+   58,
+   30
+  ],
+  "cells": 24,
+  "density": 0.3,
+  "depth": 5.78,
+  "id": "ray_014_0230",
+  "capture": "cap-20260929-112400-044-2569",
+  "left": 368
+ },
+ {
+  "kind": "melon",
+  "raw": "melon",
+  "box": [
+   28,
+   77,
+   34,
+   85
+  ],
+  "cells": 10,
+  "density": 0.833,
+  "depth": 18.21,
+  "id": "ray_015_0108",
+  "capture": "cap-20260929-113606-991-2725",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   66,
+   87,
+   77,
+   94
+  ],
+  "cells": 11,
+  "density": 0.733,
+  "depth": 20.32,
+  "id": "ray_015_0232",
+  "capture": "cap-20260929-114040-357-2771",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   66,
+   34,
+   75,
+   41
+  ],
+  "cells": 10,
+  "density": 0.833,
+  "depth": 20.2,
+  "id": "ray_015_0234",
+  "capture": "cap-20260929-114042-375-2772",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   21,
+   90,
+   34,
+   96
+  ],
+  "cells": 18,
+  "density": 1.0,
+  "depth": 20.33,
+  "id": "ray_015_0237",
+  "capture": "cap-20260929-114045-356-2773",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   23,
+   36,
+   36,
+   43
+  ],
+  "cells": 16,
+  "density": 0.889,
+  "depth": 20.26,
+  "id": "ray_015_0239",
+  "capture": "cap-20260929-114046-719-2774",
+  "left": 0
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   53,
+   11,
+   62,
+   17
+  ],
+  "cells": 10,
+  "density": 0.833,
+  "depth": 15.49,
+  "id": "ray_016_0332",
+  "capture": "cap-20260929-115736-771-2793",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   47,
+   17,
+   55,
+   26
+  ],
+  "cells": 12,
+  "density": 0.75,
+  "depth": 14.49,
+  "id": "ray_016_0332",
+  "capture": "cap-20260929-115736-771-2793",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   60,
+   0,
+   70,
+   9
+  ],
+  "cells": 13,
+  "density": 0.65,
+  "depth": 15.5,
+  "id": "ray_016_0337",
+  "capture": "cap-20260929-115746-271-2800",
+  "left": 368
+ },
+ {
+  "kind": "pumpkin",
+  "raw": "pumpkin",
+  "box": [
+   53,
+   6,
+   64,
+   19
+  ],
+  "cells": 19,
+  "density": 0.633,
+  "depth": 14.58,
+  "id": "ray_016_0337",
+  "capture": "cap-20260929-115746-271-2800",
+  "left": 368
+ }
+]

@@ -1,0 +1,34 @@
+{
+  "selection": {
+    "base_scheme": "scheme2 prey-sum score, threshold .40",
+    "retain_threshold": 0.25,
+    "grace_ticks": 6,
+    "conflict_mass": 0.5,
+    "conflict_rule": "all_kind nonprey OR nonprey_sum >= conflict_mass",
+    "assoc_iou": 0.1,
+    "assoc_center_px": 8.0,
+    "selection": "CAL only; maximize mean presence over cow/pig/normal-sheep/red-sheep, minus 1.5*empty_fp_rate and hard_fp_rate; ties prefer shorter grace and higher retain threshold",
+    "note": "CAL background frames are independent teleports; retention risk on background streams is not counted"
+  },
+  "cut": 0.4,
+  "runs": [
+    "04",
+    "05"
+  ],
+  "seeds": [
+    11,
+    23,
+    47,
+    83,
+    149,
+    211,
+    307,
+    401,
+    503,
+    607
+  ],
+  "checkpoint_epoch": 17,
+  "checkpoint_cut": 0.4,
+  "decisions": 5400,
+  "timing_seconds": 30.0
+}

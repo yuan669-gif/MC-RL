@@ -1,0 +1,894 @@
+[
+  {
+    "run": "04",
+    "seed": "11",
+    "tick": 196,
+    "label": "pig",
+    "old": 1,
+    "new": 0,
+    "prey": 0.6936167478561401,
+    "kind": "chicken"
+  },
+  {
+    "run": "04",
+    "seed": "11",
+    "tick": 212,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "11",
+    "tick": 352,
+    "label": "pig",
+    "old": 1,
+    "new": 0,
+    "prey": 0.9069105982780457,
+    "kind": "sheep"
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 44,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 60,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 96,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 260,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 292,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 308,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 324,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 400,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 416,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 480,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 496,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 524,
+    "label": "pig",
+    "old": 1,
+    "new": 1,
+    "prey": 0.9999346733093262,
+    "kind": "pig"
+  },
+  {
+    "run": "04",
+    "seed": "211",
+    "tick": 572,
+    "label": "pig",
+    "old": 1,
+    "new": 1,
+    "prey": 0.9985566139221191,
+    "kind": "pig"
+  },
+  {
+    "run": "04",
+    "seed": "307",
+    "tick": 404,
+    "label": "cow",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "307",
+    "tick": 456,
+    "label": "cow",
+    "old": 1,
+    "new": 1,
+    "prey": 0.9999929070472717,
+    "kind": "cow"
+  },
+  {
+    "run": "04",
+    "seed": "307",
+    "tick": 508,
+    "label": "cow",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "307",
+    "tick": 680,
+    "label": "cow",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "307",
+    "tick": 696,
+    "label": "cow",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "307",
+    "tick": 720,
+    "label": "cow",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "307",
+    "tick": 856,
+    "label": "cow",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "307",
+    "tick": 872,
+    "label": "cow",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "401",
+    "tick": 628,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "401",
+    "tick": 644,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "401",
+    "tick": 868,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "401",
+    "tick": 884,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "401",
+    "tick": 900,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "47",
+    "tick": 912,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "47",
+    "tick": 928,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "47",
+    "tick": 944,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "47",
+    "tick": 960,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "47",
+    "tick": 980,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "47",
+    "tick": 996,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "607",
+    "tick": 628,
+    "label": "sheep",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "607",
+    "tick": 644,
+    "label": "sheep",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "607",
+    "tick": 696,
+    "label": "sheep",
+    "old": 1,
+    "new": 1,
+    "prey": 0.9955508708953857,
+    "kind": "sheep"
+  },
+  {
+    "run": "04",
+    "seed": "607",
+    "tick": 788,
+    "label": "unclear",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "607",
+    "tick": 884,
+    "label": "sheep",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "607",
+    "tick": 968,
+    "label": "sheep",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "607",
+    "tick": 1004,
+    "label": "sheep",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "83",
+    "tick": 1172,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "04",
+    "seed": "83",
+    "tick": 1188,
+    "label": "background",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "11",
+    "tick": 132,
+    "label": "pig",
+    "old": 1,
+    "new": 1,
+    "prey": 0.9973568320274353,
+    "kind": "pig"
+  },
+  {
+    "run": "05",
+    "seed": "11",
+    "tick": 252,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "11",
+    "tick": 376,
+    "label": "pig",
+    "old": 1,
+    "new": 0,
+    "prey": 0.7507007718086243,
+    "kind": "sheep"
+  },
+  {
+    "run": "05",
+    "seed": "11",
+    "tick": 392,
+    "label": "pig",
+    "old": 1,
+    "new": 1,
+    "prey": 0.9947526454925537,
+    "kind": "cow"
+  },
+  {
+    "run": "05",
+    "seed": "11",
+    "tick": 536,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "11",
+    "tick": 692,
+    "label": "pig",
+    "old": 1,
+    "new": 0,
+    "prey": 0.34758085012435913,
+    "kind": "wolf"
+  },
+  {
+    "run": "05",
+    "seed": "11",
+    "tick": 788,
+    "label": "pig",
+    "old": 1,
+    "new": 0,
+    "prey": 0.33759263157844543,
+    "kind": "wolf"
+  },
+  {
+    "run": "05",
+    "seed": "11",
+    "tick": 944,
+    "label": "pig",
+    "old": 1,
+    "new": 0,
+    "prey": 0.4331601858139038,
+    "kind": "wolf"
+  },
+  {
+    "run": "05",
+    "seed": "11",
+    "tick": 960,
+    "label": "pig",
+    "old": 1,
+    "new": 0,
+    "prey": 0.5078227519989014,
+    "kind": "wolf"
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 88,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 128,
+    "label": "pig",
+    "old": 1,
+    "new": 0,
+    "prey": 0.8927933573722839,
+    "kind": "pig"
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 200,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 220,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 236,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 252,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 268,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 284,
+    "label": "pig",
+    "old": 1,
+    "new": 0,
+    "prey": 0.9002342224121094,
+    "kind": "chicken"
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 300,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "211",
+    "tick": 740,
+    "label": "pig",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "307",
+    "tick": 420,
+    "label": "cow",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "307",
+    "tick": 436,
+    "label": "cow",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "607",
+    "tick": 608,
+    "label": "sheep",
+    "old": 1,
+    "new": 0,
+    "prey": 0.8460587859153748,
+    "kind": "sheep"
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 460,
+    "label": "",
+    "old": 1,
+    "new": 0,
+    "prey": 0.8528658747673035,
+    "kind": "sheep"
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 464,
+    "label": "",
+    "old": 1,
+    "new": 1,
+    "prey": 0.980853796005249,
+    "kind": "sheep"
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 468,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 472,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 476,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 480,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 484,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 488,
+    "label": "",
+    "old": 1,
+    "new": 1,
+    "prey": 0.9965018630027771,
+    "kind": "sheep"
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 492,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 496,
+    "label": "",
+    "old": 1,
+    "new": 0,
+    "prey": 0.9682722091674805,
+    "kind": "sheep"
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 500,
+    "label": "",
+    "old": 1,
+    "new": 1,
+    "prey": 0.9923931360244751,
+    "kind": "sheep"
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 504,
+    "label": "wolf",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 508,
+    "label": "",
+    "old": 1,
+    "new": 0,
+    "prey": 0.5817050933837891,
+    "kind": "sheep"
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 512,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 516,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 520,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 524,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 528,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 532,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 536,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 540,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 544,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 548,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 552,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 556,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 560,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 564,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 568,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 572,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 576,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 580,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 584,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 588,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 592,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 596,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 600,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 604,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 608,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 612,
+    "label": "",
+    "old": 0,
+    "new": 0
+  },
+  {
+    "run": "05",
+    "seed": "83",
+    "tick": 616,
+    "label": "",
+    "old": 0,
+    "new": 0
+  }
+]

@@ -1,0 +1,21 @@
+{
+  "seed": 8520,
+  "ticks": 1200,
+  "actions": {
+    "level": 12,
+    "aim": 57,
+    "reacquire": 82,
+    "survey": 53,
+    "follow": 39,
+    "turn": 13,
+    "explore": 25,
+    "approach": 2,
+    "close_gap": 17
+  },
+  "life": 20.0,
+  "meat": {},
+  "standard_only": true,
+  "supplied_animal": false,
+  "supplied_sword": true,
+  "flat": false
+}

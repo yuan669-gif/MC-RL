@@ -1,0 +1,84 @@
+{
+  "expert": {
+    "dig_down": 7,
+    "dapg_dig_down": 7,
+    "adjusted_dig_down": 7,
+    "bc_dig_down": 6,
+    "combined_dig_down": 7,
+    "seal_above": 3,
+    "dapg_seal_above": 0,
+    "adjusted_seal_above": 1,
+    "bc_seal_above": 3,
+    "combined_seal_above": 3
+  },
+  "eligibility": {
+    "experiments/hunt_20261214/native_128/joint03/23": {
+      "eligible": 1704,
+      "coastal": 944
+    },
+    "experiments/hunt_20261214/native_128/joint04/23": {
+      "eligible": null,
+      "coastal": null
+    },
+    "experiments/hunt_20261214/native_128/joint05/23": {
+      "eligible": 1648,
+      "coastal": 672
+    },
+    "experiments/hunt_20261214/native_128/joint06/23": {
+      "eligible": 1763,
+      "coastal": null
+    },
+    "experiments/hunt_20261214/native_128/joint07/23": {
+      "eligible": 1696,
+      "coastal": 472
+    },
+    "experiments/hunt_20261214/native_128/joint08/23": {
+      "eligible": 1656,
+      "coastal": 1176
+    },
+    "experiments/hunt_20261214/native_128/joint_mine01/23": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/full01/11": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/full01/149": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/full01/211": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/full01/307": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/full01/401": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/full01/47": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/full01/503": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/full01/607": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/full01/83": {
+      "eligible": null,
+      "coastal": null
+    },
+    "route3/coal/refuge01/23": {
+      "eligible": null,
+      "coastal": 304
+    }
+  }
+}

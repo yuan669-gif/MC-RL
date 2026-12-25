@@ -1,0 +1,3082 @@
+[
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 0,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   53,
+   42,
+   84,
+   82
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 1,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   53,
+   42,
+   84,
+   82
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 2,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   25,
+   31,
+   87,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 3,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   25,
+   31,
+   87,
+   96
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 4,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   36,
+   36,
+   93,
+   75
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 5,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   40,
+   36,
+   93,
+   74
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 6,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   47,
+   54,
+   70,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 7,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   47,
+   50,
+   75,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 8,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   54,
+   47,
+   76,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 9,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   59,
+   48,
+   73,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 10,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   59,
+   48,
+   71,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 11,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   30,
+   49,
+   79,
+   82
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 12,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   30,
+   49,
+   79,
+   82
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 13,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   39,
+   35,
+   128,
+   109
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 14,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   39,
+   35,
+   128,
+   109
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 15,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   41,
+   43,
+   125,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 16,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   41,
+   43,
+   125,
+   88
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 17,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   53,
+   55,
+   74,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 18,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   53,
+   50,
+   80,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 19,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   49,
+   50,
+   72,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 20,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   57,
+   51,
+   78,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 21,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   57,
+   50,
+   78,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 22,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   54,
+   44,
+   77,
+   82
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 23,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   54,
+   44,
+   77,
+   83
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 24,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   30,
+   34,
+   89,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 25,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   25,
+   34,
+   89,
+   96
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 26,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   7,
+   42,
+   90,
+   79
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 27,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   11,
+   42,
+   86,
+   77
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 28,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   57,
+   54,
+   78,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 29,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   51,
+   50,
+   78,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 30,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   53,
+   48,
+   83,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 31,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   47,
+   52,
+   68,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 32,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   47,
+   51,
+   68,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 33,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   51,
+   47,
+   91,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 34,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   51,
+   47,
+   91,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 35,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   9,
+   39,
+   128,
+   94
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 36,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   9,
+   39,
+   128,
+   94
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 37,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   31,
+   39,
+   77,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 38,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   31,
+   39,
+   77,
+   93
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 39,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   54,
+   49,
+   71,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 40,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   50,
+   49,
+   74,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 41,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   52,
+   50,
+   84,
+   77
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 42,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   56,
+   55,
+   77,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 43,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   51,
+   51,
+   77,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 44,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   52,
+   46,
+   83,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 45,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   52,
+   46,
+   83,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 46,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   40,
+   37,
+   90,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 47,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   40,
+   37,
+   90,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 48,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   44,
+   40,
+   86,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 49,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   44,
+   40,
+   86,
+   92
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 50,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   50,
+   55,
+   70,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 51,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   50,
+   52,
+   75,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 52,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   53,
+   49,
+   71,
+   84
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 53,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   52,
+   50,
+   69,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 54,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   48,
+   50,
+   72,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 55,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   36,
+   51,
+   73,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 56,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   36,
+   51,
+   73,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 57,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   0,
+   40,
+   85,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 58,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   0,
+   40,
+   85,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 59,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   42,
+   46,
+   89,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 60,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   42,
+   46,
+   89,
+   88
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 61,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   51,
+   51,
+   69,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 62,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   51,
+   51,
+   70,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 63,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   51,
+   50,
+   82,
+   76
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 64,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   57,
+   55,
+   71,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 65,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   56,
+   54,
+   76,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 66,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   46,
+   48,
+   79,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 67,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   46,
+   48,
+   79,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 68,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   40,
+   40,
+   87,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 69,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   40,
+   40,
+   87,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 70,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   51,
+   45,
+   116,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 71,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   51,
+   46,
+   111,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 72,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   52,
+   52,
+   69,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 73,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   52,
+   52,
+   69,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 74,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   45,
+   51,
+   75,
+   76
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 75,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   51,
+   52,
+   69,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 76,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   51,
+   52,
+   69,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 77,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   51,
+   48,
+   73,
+   80
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 78,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   51,
+   48,
+   73,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 79,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   37,
+   43,
+   90,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 80,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   37,
+   43,
+   90,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 81,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   43,
+   47,
+   95,
+   84
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 82,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   43,
+   47,
+   95,
+   84
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 83,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   59,
+   53,
+   75,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 84,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   59,
+   53,
+   75,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 85,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   59,
+   53,
+   80,
+   76
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 86,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   56,
+   54,
+   73,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 87,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   56,
+   53,
+   77,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 88,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   42,
+   54,
+   73,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 89,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   42,
+   54,
+   73,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 90,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   35,
+   48,
+   75,
+   82
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 91,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   33,
+   48,
+   75,
+   82
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 92,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   39,
+   50,
+   74,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 93,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   39,
+   50,
+   74,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 94,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   61,
+   53,
+   74,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 95,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   59,
+   53,
+   77,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 96,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   59,
+   55,
+   75,
+   74
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 97,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   52,
+   54,
+   66,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 98,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   52,
+   54,
+   66,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 99,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   51,
+   57,
+   72,
+   75
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 100,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   51,
+   57,
+   72,
+   75
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 101,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   57,
+   52,
+   73,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 102,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   57,
+   52,
+   73,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 103,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   47,
+   53,
+   71,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 104,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   47,
+   53,
+   72,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 105,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   57,
+   57,
+   68,
+   70
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 106,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   57,
+   57,
+   71,
+   70
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 107,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   55,
+   57,
+   69,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 108,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   60,
+   56,
+   70,
+   70
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 109,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   59,
+   56,
+   71,
+   70
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 110,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   39,
+   44,
+   78,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 111,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   41,
+   42,
+   75,
+   75
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 112,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   34,
+   33,
+   128,
+   90
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 113,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   34,
+   33,
+   128,
+   92
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 114,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   2,
+   39,
+   93,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 115,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   2,
+   39,
+   93,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 116,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   55,
+   49,
+   74,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 117,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   52,
+   49,
+   77,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 118,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   50,
+   50,
+   81,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 119,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   58,
+   49,
+   78,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 120,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   56,
+   49,
+   79,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 121,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   44,
+   48,
+   94,
+   80
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 122,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   48,
+   43,
+   87,
+   75
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 123,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   38,
+   33,
+   88,
+   77
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 124,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   40,
+   33,
+   84,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 125,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   35,
+   41,
+   122,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 126,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   35,
+   41,
+   122,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 127,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   52,
+   49,
+   69,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 128,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   47,
+   49,
+   74,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 129,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   51,
+   47,
+   72,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 130,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   54,
+   48,
+   70,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 131,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   48,
+   48,
+   75,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 132,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   36,
+   49,
+   83,
+   82
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 133,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   36,
+   49,
+   83,
+   82
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 134,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   46,
+   34,
+   104,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 135,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   46,
+   34,
+   104,
+   90
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 136,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   20,
+   41,
+   96,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 137,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   20,
+   41,
+   96,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 138,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   59,
+   51,
+   80,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 139,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   59,
+   50,
+   80,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 140,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   49,
+   48,
+   75,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 141,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   55,
+   49,
+   71,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 142,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   50,
+   49,
+   76,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 143,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   52,
+   50,
+   92,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 144,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   52,
+   50,
+   92,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 145,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   19,
+   36,
+   107,
+   90
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 146,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   26,
+   36,
+   99,
+   84
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 147,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   33,
+   38,
+   92,
+   83
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 148,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   39,
+   39,
+   88,
+   79
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 149,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   60,
+   49,
+   74,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 150,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   59,
+   49,
+   75,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 151,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   54,
+   48,
+   71,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 152,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   55,
+   49,
+   70,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 153,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   50,
+   49,
+   76,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 154,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   47,
+   46,
+   77,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 155,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   47,
+   46,
+   77,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 156,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   31,
+   37,
+   82,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 157,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   31,
+   37,
+   82,
+   95
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 158,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   42,
+   43,
+   112,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 159,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   42,
+   43,
+   112,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 160,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   60,
+   52,
+   79,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 161,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   60,
+   51,
+   79,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 162,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   54,
+   49,
+   71,
+   84
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 163,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   59,
+   49,
+   73,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 164,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   59,
+   49,
+   73,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 165,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   54,
+   51,
+   93,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 166,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   54,
+   51,
+   93,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 167,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   15,
+   41,
+   101,
+   88
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 168,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   15,
+   41,
+   101,
+   88
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 169,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   43,
+   42,
+   84,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 170,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   43,
+   42,
+   84,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 171,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   52,
+   54,
+   71,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 172,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   52,
+   52,
+   76,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 173,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   48,
+   53,
+   81,
+   76
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 174,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   54,
+   50,
+   70,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 175,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   50,
+   50,
+   73,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 176,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   53,
+   49,
+   86,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 177,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   53,
+   49,
+   86,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 178,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   35,
+   40,
+   78,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 179,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   35,
+   40,
+   78,
+   94
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 180,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   50,
+   47,
+   94,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 181,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   50,
+   47,
+   94,
+   87
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 182,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   58,
+   50,
+   71,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 183,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   58,
+   50,
+   71,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 184,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   48,
+   52,
+   80,
+   76
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 185,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   55,
+   50,
+   68,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 186,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   49,
+   50,
+   69,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 187,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   45,
+   52,
+   80,
+   80
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 188,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   45,
+   52,
+   80,
+   80
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 189,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   42,
+   43,
+   78,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 190,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   42,
+   43,
+   78,
+   92
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 191,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   51,
+   45,
+   89,
+   84
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 192,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   51,
+   45,
+   89,
+   84
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 193,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   55,
+   55,
+   72,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 194,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   50,
+   53,
+   72,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 195,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   46,
+   53,
+   76,
+   76
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 196,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   58,
+   55,
+   76,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 197,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   54,
+   53,
+   76,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 198,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   55,
+   52,
+   81,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 199,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   55,
+   52,
+   81,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 200,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   51,
+   47,
+   81,
+   83
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 201,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   51,
+   47,
+   81,
+   86
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 202,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   45,
+   48,
+   72,
+   81
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 203,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   45,
+   48,
+   73,
+   85
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 204,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   59,
+   53,
+   70,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 205,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   56,
+   53,
+   74,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 206,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   60,
+   55,
+   73,
+   74
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 207,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   60,
+   56,
+   74,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 208,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   56,
+   55,
+   74,
+   71
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 209,
+  "kind": "pig",
+  "red": false,
+  "box": [
+   54,
+   57,
+   75,
+   75
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 210,
+  "kind": "pig",
+  "red": true,
+  "box": [
+   54,
+   57,
+   75,
+   75
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 211,
+  "kind": "cow",
+  "red": false,
+  "box": [
+   52,
+   51,
+   79,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 212,
+  "kind": "cow",
+  "red": true,
+  "box": [
+   52,
+   51,
+   79,
+   78
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 213,
+  "kind": "sheep",
+  "red": false,
+  "box": [
+   49,
+   53,
+   72,
+   77
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 214,
+  "kind": "sheep",
+  "red": true,
+  "box": [
+   49,
+   53,
+   72,
+   77
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 215,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   56,
+   56,
+   66,
+   70
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 216,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   56,
+   56,
+   66,
+   70
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 217,
+  "kind": "wolf",
+  "red": false,
+  "box": [
+   58,
+   57,
+   74,
+   72
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 218,
+  "kind": "chicken",
+  "red": false,
+  "box": [
+   57,
+   58,
+   65,
+   70
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ },
+ {
+  "source": "local",
+  "seed": 9912,
+  "index": 219,
+  "kind": "chicken",
+  "red": true,
+  "box": [
+   53,
+   58,
+   67,
+   70
+  ],
+  "file": "experiments/hunt_20261214/native_128/hunt04/9912/pairs.npz"
+ }
+]

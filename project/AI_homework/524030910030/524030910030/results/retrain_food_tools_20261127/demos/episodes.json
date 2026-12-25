@@ -1,0 +1,455 @@
+[
+  {
+    "task": "wood",
+    "score": 100.0,
+    "success": true,
+    "milestones": {
+      "log1": 136,
+      "log3": 744,
+      "log5": 1008
+    },
+    "collected": {
+      "log": 5.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.013,
+      "milestone": 24.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 1.6219047479756934,
+    "achievements": {
+      "unhurt": 1008
+    },
+    "seed": 1100,
+    "survival_steps": 1008,
+    "decisions": 36,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 26.013
+  },
+  {
+    "task": "wood",
+    "score": 100.0,
+    "success": true,
+    "milestones": {
+      "log1": 104,
+      "log3": 848,
+      "log5": 1024
+    },
+    "collected": {
+      "log": 5.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.0,
+      "milestone": 24.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 2.715970759996215,
+    "achievements": {
+      "unhurt": 1024
+    },
+    "seed": 1103,
+    "survival_steps": 1024,
+    "decisions": 43,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 26.0
+  },
+  {
+    "task": "wood",
+    "score": 0,
+    "success": false,
+    "milestones": {},
+    "collected": {
+      "log": 0.0,
+      "dirt": 6.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.022,
+      "milestone": 0.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 71.41904506410413,
+    "achievements": {
+      "unhurt": 2400
+    },
+    "seed": 1106,
+    "survival_steps": 2400,
+    "decisions": 275,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 2.022
+  },
+  {
+    "task": "wood",
+    "score": 100.0,
+    "success": true,
+    "milestones": {
+      "log1": 1472,
+      "log3": 1720,
+      "log5": 2304
+    },
+    "collected": {
+      "log": 5.0,
+      "dirt": 13.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.587,
+      "milestone": 24.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 76.32483211630691,
+    "achievements": {
+      "unhurt": 2304
+    },
+    "seed": 1109,
+    "survival_steps": 2304,
+    "decisions": 183,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 26.587
+  },
+  {
+    "task": "wood",
+    "score": 100.0,
+    "success": true,
+    "milestones": {
+      "log1": 96,
+      "log3": 312,
+      "log5": 848
+    },
+    "collected": {
+      "log": 5.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.0,
+      "milestone": 24.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 2.8138174327444396,
+    "achievements": {
+      "unhurt": 848
+    },
+    "seed": 1101,
+    "survival_steps": 848,
+    "decisions": 36,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 26.0
+  },
+  {
+    "task": "wood",
+    "score": 40.0,
+    "success": false,
+    "milestones": {
+      "log1": 376
+    },
+    "collected": {
+      "log": 2.0,
+      "dirt": 6.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.174,
+      "milestone": 10.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 4.252058323972433,
+    "achievements": {
+      "unhurt": 2440
+    },
+    "seed": 1104,
+    "survival_steps": 2440,
+    "decisions": 100,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 12.174
+  },
+  {
+    "task": "wood",
+    "score": 100.0,
+    "success": true,
+    "milestones": {
+      "log1": 232,
+      "log3": 976,
+      "log5": 1096
+    },
+    "collected": {
+      "log": 5.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.008,
+      "milestone": 24.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 3.2062432815636686,
+    "achievements": {
+      "unhurt": 1096
+    },
+    "seed": 1107,
+    "survival_steps": 1096,
+    "decisions": 52,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 26.008
+  },
+  {
+    "task": "wood",
+    "score": 100.0,
+    "success": true,
+    "milestones": {
+      "log1": 184,
+      "log3": 440,
+      "log5": 696
+    },
+    "collected": {
+      "log": 5.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.432,
+      "milestone": 24.0,
+      "achievement": 4.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 10.280077804018665,
+    "achievements": {
+      "speed": 696,
+      "unhurt": 696
+    },
+    "seed": 1110,
+    "survival_steps": 696,
+    "decisions": 37,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 28.432
+  },
+  {
+    "task": "wood",
+    "score": 0,
+    "success": false,
+    "milestones": {},
+    "collected": {
+      "log": 0.0,
+      "dirt": 9.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.0,
+      "milestone": 0.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 17.8770923542892,
+    "achievements": {
+      "unhurt": 2440
+    },
+    "seed": 1102,
+    "survival_steps": 2440,
+    "decisions": 170,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 2.0
+  },
+  {
+    "task": "wood",
+    "score": 75.0,
+    "success": true,
+    "milestones": {
+      "log1": 568,
+      "log3": 960
+    },
+    "collected": {
+      "log": 4.0,
+      "dirt": 1.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.414,
+      "milestone": 18.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 82.3700109054666,
+    "achievements": {
+      "unhurt": 2432
+    },
+    "seed": 1105,
+    "survival_steps": 2432,
+    "decisions": 154,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 20.414
+  },
+  {
+    "task": "wood",
+    "score": 100.0,
+    "success": true,
+    "milestones": {
+      "log1": 944,
+      "log3": 1200,
+      "log5": 1536
+    },
+    "collected": {
+      "log": 5.0,
+      "dirt": 8.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.52,
+      "milestone": 24.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 33.07225291092431,
+    "achievements": {
+      "unhurt": 1536
+    },
+    "seed": 1108,
+    "survival_steps": 1536,
+    "decisions": 97,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 26.52
+  },
+  {
+    "task": "wood",
+    "score": 100.0,
+    "success": true,
+    "milestones": {
+      "log1": 248,
+      "log3": 616,
+      "log5": 1864
+    },
+    "collected": {
+      "log": 6.0,
+      "dirt": 2.0
+    },
+    "events": {},
+    "reward_parts": {
+      "alive": 0.0,
+      "damage": 0.0,
+      "death": 0.0,
+      "hunger": 0.0,
+      "night_exposed": 0.0,
+      "night_sheltered": 0.0,
+      "approach": 0.501,
+      "milestone": 24.0,
+      "achievement": 2.0
+    },
+    "shaft_depth": 0.0,
+    "max_dist": 20.57189829168255,
+    "achievements": {
+      "unhurt": 1864
+    },
+    "seed": 1111,
+    "survival_steps": 1864,
+    "decisions": 128,
+    "died": false,
+    "death_cause": null,
+    "life": 20.0,
+    "food": 20.0,
+    "return_": 26.501
+  }
+]

@@ -1,0 +1,257 @@
+{
+  "replay": [
+    6200,
+    6201,
+    6202,
+    6203,
+    6204,
+    6205,
+    6300,
+    6301,
+    6302,
+    6303,
+    6304,
+    6305,
+    6400,
+    6401,
+    6402,
+    6403,
+    6404,
+    6405,
+    6500,
+    6501,
+    6502,
+    6503,
+    6504,
+    6505,
+    6760,
+    6761,
+    6762,
+    6900,
+    6901,
+    6902,
+    6903,
+    6904,
+    6905,
+    7000,
+    7003
+  ],
+  "train": [
+    8610,
+    8611,
+    8612
+  ],
+  "field_negatives": [
+    8520,
+    8521,
+    8522
+  ],
+  "validation": [
+    8620,
+    8621
+  ],
+  "retention": [
+    7030,
+    7031
+  ],
+  "counts": {
+    "background": 22290,
+    "cow": 2748,
+    "pig": 2225,
+    "near": 62,
+    "paired": 1516,
+    "early": 372,
+    "small": 912,
+    "later": 170,
+    "field": 16
+  },
+  "frames": {
+    "8610": {
+      "early": 60,
+      "empty": 12,
+      "later": 14,
+      "near": 10,
+      "small": 163
+    },
+    "8611": {
+      "early": 60,
+      "empty": 12,
+      "later": 27,
+      "near": 10,
+      "small": 151
+    },
+    "8612": {
+      "early": 66,
+      "empty": 12,
+      "later": 44,
+      "near": 11,
+      "small": 142
+    },
+    "8620": {
+      "early": 66,
+      "empty": 12,
+      "later": 56,
+      "near": 11,
+      "small": 135
+    },
+    "8621": {
+      "early": 54,
+      "empty": 12,
+      "later": 24,
+      "near": 9,
+      "small": 102
+    }
+  },
+  "baseline": {
+    "empty": {
+      "n": 104,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 6,
+      "high_wrong": 1
+    },
+    "8620/empty": {
+      "n": 12,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 5,
+      "high_wrong": 1
+    },
+    "near": {
+      "n": 20,
+      "covered": 20,
+      "localized": 9,
+      "wrong": 8,
+      "high_wrong": 5
+    },
+    "8620/near": {
+      "n": 11,
+      "covered": 11,
+      "localized": 4,
+      "wrong": 6,
+      "high_wrong": 5
+    },
+    "early": {
+      "n": 120,
+      "covered": 120,
+      "localized": 90,
+      "wrong": 11,
+      "high_wrong": 6
+    },
+    "8620/early": {
+      "n": 66,
+      "covered": 66,
+      "localized": 48,
+      "wrong": 9,
+      "high_wrong": 6
+    },
+    "small": {
+      "n": 237,
+      "covered": 233,
+      "localized": 38,
+      "wrong": 50,
+      "high_wrong": 27
+    },
+    "8620/small": {
+      "n": 135,
+      "covered": 133,
+      "localized": 17,
+      "wrong": 48,
+      "high_wrong": 27
+    },
+    "later": {
+      "n": 80,
+      "covered": 79,
+      "localized": 35,
+      "wrong": 19,
+      "high_wrong": 4
+    },
+    "8620/later": {
+      "n": 56,
+      "covered": 55,
+      "localized": 30,
+      "wrong": 13,
+      "high_wrong": 4
+    },
+    "8621/empty": {
+      "n": 12,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8621/near": {
+      "n": 9,
+      "covered": 9,
+      "localized": 5,
+      "wrong": 2,
+      "high_wrong": 0
+    },
+    "8621/early": {
+      "n": 54,
+      "covered": 54,
+      "localized": 42,
+      "wrong": 2,
+      "high_wrong": 0
+    },
+    "8621/small": {
+      "n": 102,
+      "covered": 100,
+      "localized": 21,
+      "wrong": 2,
+      "high_wrong": 0
+    },
+    "8621/later": {
+      "n": 24,
+      "covered": 24,
+      "localized": 5,
+      "wrong": 6,
+      "high_wrong": 0
+    },
+    "7030/empty": {
+      "n": 40,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "cow": {
+      "n": 20,
+      "covered": 18,
+      "localized": 14,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "7030/cow": {
+      "n": 20,
+      "covered": 18,
+      "localized": 14,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "pig": {
+      "n": 17,
+      "covered": 17,
+      "localized": 16,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "7030/pig": {
+      "n": 17,
+      "covered": 17,
+      "localized": 16,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "7031/empty": {
+      "n": 40,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 0,
+      "high_wrong": 0
+    }
+  },
+  "threshold": 0.17,
+  "alpha": 0.5,
+  "epochs": 16
+}

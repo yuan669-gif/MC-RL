@@ -1,0 +1,93 @@
+{
+  "seed": 33802,
+  "mode": "argmax",
+  "policy_seed": 0,
+  "budget_ticks": 336,
+  "ticks": 336,
+  "done": false,
+  "success": false,
+  "first_log_tick": 336,
+  "third_log_tick": null,
+  "final_state": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": 222.1204845799602,
+    "y": 72.20000004768372,
+    "z": -489.69999998807907,
+    "yaw": 245.0,
+    "pitch": -30.0,
+    "log": 1.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": 1.2000000476837158
+  },
+  "decisions": 59,
+  "action_ticks": {
+    "chop": 64,
+    "noop": 56,
+    "tree_step": 19,
+    "forward_jump": 37,
+    "turn_right": 56,
+    "aim_left": 16,
+    "turn_right_big": 16,
+    "turn_left_big": 32,
+    "forward": 8,
+    "turn_left": 16,
+    "look_up": 16
+  },
+  "action_decisions": {
+    "chop": 8,
+    "noop": 7,
+    "tree_step": 19,
+    "forward_jump": 5,
+    "turn_right": 7,
+    "aim_left": 2,
+    "turn_right_big": 2,
+    "turn_left_big": 4,
+    "forward": 1,
+    "turn_left": 2,
+    "look_up": 2
+  },
+  "max_consecutive_swing_ticks_without_log": 64,
+  "initial": {
+    "state": {
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "x": 221.69999998807907,
+      "y": 71.0,
+      "z": -490.69999998807907,
+      "yaw": 240.0,
+      "pitch": 0.0,
+      "log": 0.0,
+      "dirt": 0.0,
+      "cobblestone": 0.0,
+      "sky": 0.0,
+      "dy": 0.0
+    },
+    "pov_sha256": "b1ca9e986644aa7b476c0f5a35a593834136916caa76ac069158e043985e9ed9"
+  },
+  "elapsed": 57.540996074676514,
+  "big_yaw": 30.0,
+  "navigation": true,
+  "harvest": "one_log_at_a_time",
+  "single_attempts": [
+    {
+      "reason": "pickup_timeout",
+      "logs_gained": 0,
+      "confirmed_break": true,
+      "pickup_moves": 20,
+      "automatic_pickup": false,
+      "cut_pitch": 0.0,
+      "position": [
+        221.69999998807907,
+        71.0,
+        -490.69999998807907
+      ],
+      "estimated_horizontal_range": 0.6666666666666666,
+      "attack_ticks": 64
+    }
+  ]
+}

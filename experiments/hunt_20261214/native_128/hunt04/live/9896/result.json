@@ -1,0 +1,24 @@
+{
+  "seed": 9896,
+  "kind": "Cow",
+  "ticks": 480,
+  "meat": {},
+  "actions": {
+    "approach": 58,
+    "reacquire": 6,
+    "attempt": 2,
+    "aim": 2,
+    "survey": 29,
+    "timeout": 2,
+    "level": 1,
+    "turn": 2,
+    "explore": 18
+  },
+  "feedback": {
+    "flash": 2
+  },
+  "attempts": [
+    20,
+    36
+  ]
+}

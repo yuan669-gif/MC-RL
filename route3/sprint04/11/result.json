@@ -1,0 +1,609 @@
+{
+  "seed": 11,
+  "ticks": 12000,
+  "done": false,
+  "transitions": [
+    {
+      "phase": "explore",
+      "start": 0,
+      "end": 590,
+      "reason": "stalled_exploration",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "wood",
+      "start": 590,
+      "end": 1600,
+      "reason": "success",
+      "logs": 3.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "craft",
+      "start": 1600,
+      "end": 1651,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "tools",
+      "start": 1651,
+      "end": 1686,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "hunt",
+      "start": 1686,
+      "end": 6000,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "mine",
+      "start": 6000,
+      "end": 8955,
+      "reason": "picks_exhausted"
+    }
+  ],
+  "marks": {
+    "wood": {
+      "log1": 1065,
+      "log3": 1294
+    },
+    "craft": {
+      "log1": 1065,
+      "log3": 1294,
+      "planks": 1603,
+      "stick": 1627,
+      "table": 1635,
+      "placed": 1651
+    },
+    "tools": {
+      "log3": 1294,
+      "table": 1635,
+      "placed": 1651,
+      "sword": 1662,
+      "pickaxe": 1678,
+      "wield": 1686
+    },
+    "shelter": {},
+    "nightfall": {
+      "log3": 1294,
+      "table": 1635,
+      "shelter": 9463
+    },
+    "survive_day": {
+      "log1": 1065,
+      "table": 1635,
+      "t6000": 6000,
+      "shelter": 9463,
+      "t12000": 12000
+    },
+    "hunt": {},
+    "eat": {},
+    "torch": {
+      "pickaxe": 1678,
+      "cobble": 6452
+    },
+    "explore": {
+      "dist8": 1448,
+      "dist16": 1547,
+      "unhurt": 1600
+    }
+  },
+  "times": {
+    "log1": 1065,
+    "log3": 1294,
+    "table": 1635,
+    "placed": 1651,
+    "sword": 1662,
+    "pickaxe": 1678,
+    "wield": 1686
+  },
+  "final": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -72.55638975209499,
+    "y": 55.0,
+    "z": 261.4774770477865,
+    "yaw": 8.2499695,
+    "pitch": -70.0,
+    "log": 0.0,
+    "dirt": 3.0,
+    "cobblestone": 43.0,
+    "sky": 0.0,
+    "dy": -11.0,
+    "hand": "air",
+    "planks": 1.0,
+    "stick": 1.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 1.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 0.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 0.0,
+    "sun": 0.928843
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 12000,
+    "craft": 12000,
+    "tools": 12000,
+    "hunt": 6000
+  },
+  "episode": {
+    "seed": 11,
+    "survival_steps": 12000,
+    "survived_day": false,
+    "alive": true,
+    "life": 20.0,
+    "food": 20.0
+  },
+  "skills": {
+    "wood": {
+      "score": 75.0,
+      "success": true,
+      "horizon": 2400,
+      "goal": "log3"
+    },
+    "craft": {
+      "score": 100.0,
+      "success": true,
+      "horizon": 3600,
+      "goal": "placed"
+    },
+    "tools": {
+      "score": 100.0,
+      "success": true,
+      "horizon": 6000,
+      "goal": "pickaxe"
+    },
+    "shelter": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "sealed"
+    },
+    "nightfall": {
+      "score": 45.0,
+      "success": false,
+      "horizon": 16000,
+      "goal": "night"
+    },
+    "survive_day": {
+      "score": 45.0,
+      "success": false,
+      "horizon": 24000,
+      "goal": "t24000"
+    },
+    "hunt": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 6000,
+      "goal": "meat1"
+    },
+    "eat": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 7200,
+      "goal": "ate"
+    },
+    "torch": {
+      "score": 40.0,
+      "success": false,
+      "horizon": 12000,
+      "goal": "torch"
+    },
+    "explore": {
+      "score": 70.0,
+      "success": false,
+      "horizon": 1600,
+      "goal": "dist32"
+    }
+  },
+  "mining_handoff": {
+    "tick": 6000,
+    "pickaxe": true,
+    "food": 20.0,
+    "meat_obtained": false,
+    "ate": false,
+    "picks": 1,
+    "sticks": 1
+  },
+  "meals": [],
+  "prey_estimates": [
+    [
+      1136,
+      -115.10535430660076,
+      229.77818504858905
+    ]
+  ],
+  "peak_logs_by_2400": 3,
+  "sprint_ticks": 550,
+  "early_wood": [
+    {
+      "start": 48,
+      "signal": "yolo_trunk",
+      "stop": 208,
+      "logs": 0,
+      "reason": "resume_course"
+    }
+  ],
+  "trunk_sha": "33069f1358c613d2583aa213ef57b6a890e5f3e6f965c6672ecde391d43e3ef9",
+  "trunk_cut": 0.4,
+  "trunk_checks": 52,
+  "trunk_guided": 32,
+  "third_tick": 1294,
+  "grace": 0,
+  "vine_clears": 0,
+  "chain": {
+    "hold_through_cracks": 4,
+    "anchor_pickup": 2,
+    "check_gap": 1,
+    "gap_pickup": 1
+  },
+  "attempts": [
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 0,
+      "automatic_pickup": true,
+      "cut_pitch": 3.0,
+      "position": [
+        -119.62602791449541,
+        66.0,
+        231.91442242558742
+      ],
+      "estimated_horizontal_range": 0.6666666666666666,
+      "attack_ticks": 80,
+      "restarted": false
+    },
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 0,
+      "automatic_pickup": true,
+      "cut_pitch": 57.211967,
+      "position": [
+        -119.62602791449541,
+        66.0,
+        231.91442242558742
+      ],
+      "estimated_horizontal_range": 0.6666666666666666,
+      "attack_ticks": 80,
+      "restarted": false
+    },
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 5,
+      "automatic_pickup": false,
+      "cut_pitch": -55.363197,
+      "position": [
+        -119.62602791449541,
+        66.0,
+        231.91442242558742
+      ],
+      "estimated_horizontal_range": 0.6666666666666666,
+      "attack_ticks": 80,
+      "restarted": false
+    }
+  ],
+  "safe_ticks": {
+    "daylight": 88
+  },
+  "use_trunk": true,
+  "mining": {
+    "start": 6000,
+    "stop": "picks_exhausted",
+    "times": {
+      "cobblestone": 6452
+    },
+    "peak_picks": 1,
+    "peak_stone": 43,
+    "actions": {
+      "equip_pickaxe": 1,
+      "mine_face": 4,
+      "mine_center": 18,
+      "mine_brake": 4,
+      "aim": 82,
+      "chop": 565,
+      "walk": 28,
+      "settle": 57
+    },
+    "weights": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+    "budget": 5200,
+    "deadline": 12000,
+    "alignment": {
+      "actions": {
+        "mine_face": 4,
+        "mine_center": 18,
+        "mine_brake": 4,
+        "aligned": 1
+      },
+      "events": [
+        [
+          6029,
+          "aligned",
+          270,
+          0.46315
+        ]
+      ],
+      "first_cut": {
+        "tick": 6041,
+        "heading": 270,
+        "lateral": 0.46000486166070687,
+        "y": 66.0
+      }
+    }
+  },
+  "night": {
+    "start": 8955,
+    "depth": 3.0,
+    "confirmed": 9463,
+    "stay400": 9862,
+    "longest_stay": 2537,
+    "seal_attempts": 1,
+    "mode": "rules",
+    "weight_sha": null,
+    "placements": [
+      {
+        "requested": 9460,
+        "item": "dirt",
+        "before": 4.0,
+        "consumed": 9463,
+        "after": 3.0,
+        "sky": 0.0
+      }
+    ],
+    "raw_actions": {},
+    "adaptive": true,
+    "lighting": {},
+    "fusion": false,
+    "wall_tries": 0,
+    "light_actions": {},
+    "bc_sha": null,
+    "cases_sha": null,
+    "policy_actions": {},
+    "rule_actions": {
+      "dig_down": 10,
+      "seal_above": 1
+    },
+    "dapg_actions": {},
+    "repairs": [],
+    "guards": {
+      "refuge_center": 8
+    }
+  },
+  "dapg": false,
+  "night_entry": {
+    "x": -72.87132237482996,
+    "y": 58.0,
+    "z": 261.4600048616607,
+    "yaw": 270.0,
+    "pitch": 5.0,
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "hand": "air",
+    "wooden_pickaxe": 0.0,
+    "dirt": 4.0,
+    "cobblestone": 43.0,
+    "meat": 0.0,
+    "sky": 0.0
+  },
+  "diagnostic_version": 2,
+  "reached_day": false,
+  "refuge": {},
+  "footing": {
+    "counts": {
+      "guarded": 1599,
+      "supported_walk": 424,
+      "inspect_floor": 45,
+      "steady": 60,
+      "vertical_probe": 15,
+      "measure_floor": 195,
+      "avoid_drop": 13,
+      "restore_view": 60,
+      "climb": 8,
+      "step_verified": 2,
+      "take_step": 12,
+      "settle_step": 22
+    },
+    "pace": {
+      "creep_ticks": 521,
+      "creep_blocks": 44.2031290948632,
+      "walk_ticks": 391,
+      "walk_blocks": 69.14009822237966
+    },
+    "descent": null,
+    "column": null,
+    "scans": [
+      [
+        30,
+        null,
+        0.24,
+        0.0
+      ],
+      [
+        237,
+        null,
+        0.547,
+        0.0
+      ],
+      [
+        879,
+        null,
+        0.0,
+        0.0
+      ],
+      [
+        1357,
+        null,
+        0.0,
+        0.0
+      ],
+      [
+        1842,
+        null,
+        0.323,
+        0.0
+      ],
+      [
+        2478,
+        1,
+        0.39,
+        0.0
+      ],
+      [
+        2907,
+        null,
+        0.242,
+        0.0
+      ],
+      [
+        3290,
+        0,
+        0.707,
+        0.0
+      ],
+      [
+        3545,
+        1,
+        0.433,
+        0.0
+      ],
+      [
+        4009,
+        null,
+        0.652,
+        0.0
+      ],
+      [
+        4168,
+        null,
+        0.297,
+        0.0
+      ],
+      [
+        4579,
+        null,
+        0.347,
+        0.0
+      ],
+      [
+        4709,
+        null,
+        0.148,
+        0.0
+      ],
+      [
+        4978,
+        null,
+        0.375,
+        0.0
+      ],
+      [
+        5590,
+        null,
+        0.329,
+        0.0
+      ]
+    ],
+    "impacts": []
+  },
+  "log_target": 3,
+  "spawn": [
+    -118.5,
+    66.0,
+    234.5,
+    0.0,
+    0.0
+  ],
+  "near_sha": "3b2e7f7fdaf36d9ac7c2232285f649045d7c41aa5c711c12a96c08101f7d478f",
+  "upgrades": {},
+  "near_actions": {},
+  "hunt_corrections": {
+    "timber": 7,
+    "contact": 6,
+    "collect_item": 1
+  },
+  "actual_sprints": 36,
+  "radius1600": 18.27703964278694,
+  "policy": "three_logs_or_early_refuge",
+  "tree_search": {
+    "check": 2200,
+    "first": {
+      "tick": 48,
+      "source": "clear_trunk",
+      "score": 0.653664231300354
+    },
+    "first_log": 1065,
+    "protected_action": false,
+    "early_shelter": null
+  },
+  "three_logs_tick": 1294,
+  "pick_only_at": null,
+  "shelter_deadline": 12000,
+  "exploration_return": [
+    {
+      "start": 1294,
+      "dist_start": 2.8978840563453323,
+      "previous": "wood",
+      "end": 1600,
+      "dist_end": 18.27703964278694,
+      "reason": "deadline"
+    }
+  ],
+  "visual_counts": {
+    "wood_proposal": 33,
+    "wood_reject_shape": 11,
+    "orange_checks": 15,
+    "hunt_checks": 70,
+    "hunt_support": 36,
+    "hunt_veto_weak": 15,
+    "ore_checks": 185,
+    "ore_candidates": 1
+  },
+  "visual_models": {
+    "wood03": [
+      "33069f1358c613d2583aa213ef57b6a890e5f3e6f965c6672ecde391d43e3ef9",
+      22
+    ],
+    "hunt06": [
+      "0d1b5f7e2df2190bea0d2439e7d7160065c96cbc98f3935f29baaceaa3ceeb53",
+      13
+    ],
+    "close01": [
+      "56e3676e016ffaa28fe1b0e615a22381d97dae1360d8095b04caa62f43e6961b",
+      29
+    ],
+    "close02": [
+      "5470b2d8ca913e28d6b016b8f240a9067b553c0ced4117271b10bffab9649db3",
+      1
+    ]
+  },
+  "course_training_maps": [
+    47,
+    307
+  ],
+  "fixture": "natural",
+  "stop_mode": "vision12000",
+  "revision": "0b280de712210dc3a55192c990e82c27a3a26275d0c799d169fa1068420ffa67",
+  "official": false
+}

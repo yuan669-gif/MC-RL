@@ -1,0 +1,4 @@
+import json,hashlib,sys
+from pathlib import Path
+from collections import Counter
+r=Path(sys.argv[1]);m=json.loads((r/'experiment.json').read_text());assert all(hashlib.sha256(Path(name).read_bytes()).hexdigest()==h for name,h in m['final_hashes'].items());report=json.loads((r/'evaluation/report.json').read_text());rows=report['episodes'];summary=dict(episodes=len(rows),tools_complete=sum(x['tools_complete'] for x in rows),hunting_entered=sum(x['food_stage_entered'] for x in rows),meat_obtained=sum(x['meat_gained']>0 for x in rows),eating_confirmed=sum(x['food_restored']>0 for x in rows),survived_threshold=sum(x['passed_day_threshold'] for x in rows),flow_results=dict(Counter(x['flow_result'] for x in rows)),diagnostic_only=True,final_unchanged=True);(r/'summary.json').write_text(json.dumps(summary,indent=2));(r/'status.txt').write_text('COMPLETE_NATURAL_FLOW_DIAGNOSTICS');print(summary,flush=True)

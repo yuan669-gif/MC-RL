@@ -1,0 +1,170 @@
+[
+  {
+    "scheme": "A",
+    "kind": "water_empty_false",
+    "image": "water_empty_A_0.png",
+    "frame_id": "9871:water_empty:9871:bgw:008:32",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "A",
+    "kind": "water_empty_false",
+    "image": "water_empty_A_1.png",
+    "frame_id": "9870:water_empty:9870:bgw:008:32",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "A",
+    "kind": "water_empty_false",
+    "image": "water_empty_A_2.png",
+    "frame_id": "9869:water_empty:9869:bgw:032:128",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "A",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_A_0.png",
+    "frame_id": "9869:water_prey:9869:water:001:0:0",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "A",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_A_1.png",
+    "frame_id": "9869:water_prey:9869:water:001:1:4",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "A",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_A_2.png",
+    "frame_id": "9869:water_prey:9869:water:001:2:8",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "B",
+    "kind": "water_empty_false",
+    "image": "water_empty_B_0.png",
+    "frame_id": "9871:water_empty:9871:bgw:008:32",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "B",
+    "kind": "water_empty_false",
+    "image": "water_empty_B_1.png",
+    "frame_id": "9870:water_empty:9870:bgw:008:32",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "B",
+    "kind": "water_empty_false",
+    "image": "water_empty_B_2.png",
+    "frame_id": "9869:water_empty:9869:bgw:032:128",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "B",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_B_0.png",
+    "frame_id": "9869:water_prey:9869:water:001:0:0",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "B",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_B_1.png",
+    "frame_id": "9869:water_prey:9869:water:001:1:4",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "B",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_B_2.png",
+    "frame_id": "9869:water_prey:9869:water:001:2:8",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "C",
+    "kind": "water_empty_false",
+    "image": "water_empty_C_0.png",
+    "frame_id": "9870:water_empty:9870:bgw:015:60",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "C",
+    "kind": "water_empty_false",
+    "image": "water_empty_C_1.png",
+    "frame_id": "9870:water_empty:9870:bgw:040:160",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "C",
+    "kind": "water_empty_false",
+    "image": "water_empty_C_2.png",
+    "frame_id": "9870:water_empty:9870:bgw:034:136",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "C",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_C_0.png",
+    "frame_id": "9869:water_prey:9869:water:001:1:4",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "C",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_C_1.png",
+    "frame_id": "9869:water_prey:9869:water:001:2:8",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "C",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_C_2.png",
+    "frame_id": "9869:water_prey:9869:water:004:0:0",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "D",
+    "kind": "water_empty_false",
+    "image": "water_empty_D_0.png",
+    "frame_id": "9870:water_empty:9870:bgw:040:160",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "D",
+    "kind": "water_empty_false",
+    "image": "water_empty_D_1.png",
+    "frame_id": "9870:water_empty:9870:bgw:034:136",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "D",
+    "kind": "water_empty_false",
+    "image": "water_empty_D_2.png",
+    "frame_id": "9871:water_empty:9871:bgw:034:136",
+    "group": "water_empty"
+  },
+  {
+    "scheme": "D",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_D_0.png",
+    "frame_id": "9869:water_prey:9869:water:001:1:4",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "D",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_D_1.png",
+    "frame_id": "9869:water_prey:9869:water:001:2:8",
+    "group": "water_prey"
+  },
+  {
+    "scheme": "D",
+    "kind": "water_prey_miss",
+    "image": "water_prey_miss_D_2.png",
+    "frame_id": "9869:water_prey:9869:water:004:0:0",
+    "group": "water_prey"
+  }
+]

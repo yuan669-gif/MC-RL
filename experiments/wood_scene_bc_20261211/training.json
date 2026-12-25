@@ -1,0 +1,141 @@
+{
+  "arms": [
+    "plain_bc",
+    "scene_weighted_bc"
+  ],
+  "epochs": 25,
+  "batch_size": 128,
+  "learning_rate": 5e-05,
+  "seed": 611,
+  "class_balance": 0.35,
+  "weights": {
+    "obstacle_recovery": 2.0,
+    "continuous_chop": 2.0,
+    "pickup_after_chop": 3.0
+  },
+  "overlap": "maximum of applicable scene multipliers",
+  "split": {
+    "train": {
+      "rows": 6831,
+      "scene_counts": {
+        "obstacle_recovery": 84,
+        "continuous_chop": 399,
+        "pickup_after_chop": 43
+      },
+      "scene_maps": {
+        "obstacle_recovery": [
+          1102,
+          1105,
+          1106,
+          1111,
+          1500,
+          1501,
+          1506,
+          1508,
+          1510,
+          1511,
+          1703,
+          1707,
+          1708,
+          33415
+        ],
+        "continuous_chop": [
+          1100,
+          1101,
+          1103,
+          1105,
+          1107,
+          1108,
+          1110,
+          1111,
+          1503,
+          1504,
+          1505,
+          1508,
+          1509,
+          1510,
+          1511,
+          1701,
+          1702,
+          1703,
+          1704,
+          1706,
+          1709,
+          1711,
+          33401,
+          33410,
+          33412,
+          33413,
+          33414,
+          33420,
+          33421,
+          33422,
+          33423,
+          33424,
+          33425
+        ],
+        "pickup_after_chop": [
+          1100,
+          1101,
+          1103,
+          1105,
+          1107,
+          1108,
+          1110,
+          1111,
+          1503,
+          1504,
+          1505,
+          1508,
+          1509,
+          1510,
+          1511,
+          1701,
+          1703,
+          1709,
+          1711,
+          33422,
+          33423,
+          33425
+        ]
+      }
+    },
+    "development": {
+      "rows": 1966,
+      "scene_counts": {
+        "obstacle_recovery": 10,
+        "continuous_chop": 107,
+        "pickup_after_chop": 9
+      },
+      "scene_maps": {
+        "obstacle_recovery": [
+          1109,
+          1502,
+          33417
+        ],
+        "continuous_chop": [
+          1104,
+          1109,
+          1502,
+          1507,
+          1700,
+          1705,
+          1710,
+          33402,
+          33426
+        ],
+        "pickup_after_chop": [
+          1502,
+          1507,
+          1700,
+          33426
+        ]
+      }
+    }
+  },
+  "selection": "equal weight on validation macro recall and mean accuracy of covered validation scenes",
+  "initial_checkpoint_sha256": "3861aa6c68abe0752d9ef6b37c2719d518bd7cdd086b1011e2cacc7b1ddb0fd8",
+  "shared_input_order": true,
+  "trained_component": "wood actor only",
+  "training": "BC"
+}

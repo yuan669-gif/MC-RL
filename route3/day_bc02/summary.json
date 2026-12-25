@@ -1,0 +1,117 @@
+[
+  {
+    "seed": 11,
+    "ticks": 23999,
+    "reached_day": true,
+    "marks": {
+      "wood": {
+        "log1": 524,
+        "log3": 740
+      },
+      "craft": {
+        "log1": 524,
+        "log3": 740,
+        "planks": 903,
+        "stick": 927,
+        "table": 935,
+        "placed": 951
+      },
+      "tools": {
+        "log3": 740,
+        "table": 935,
+        "placed": 951,
+        "sword": 962,
+        "pickaxe": 978,
+        "wield": 986
+      },
+      "shelter": {},
+      "nightfall": {
+        "log3": 740,
+        "table": 935,
+        "shelter": 4848,
+        "dusk": 13000,
+        "night": 16000
+      },
+      "survive_day": {
+        "log1": 524,
+        "table": 935,
+        "shelter": 4848,
+        "t6000": 6000,
+        "t12000": 12000,
+        "t18000": 18000,
+        "t24000": 23800,
+        "fed": 23999
+      },
+      "hunt": {
+        "meat1": 1571,
+        "healthy": 6000
+      },
+      "eat": {
+        "meat1": 1571
+      },
+      "torch": {
+        "pickaxe": 978,
+        "cobble": 2222
+      },
+      "explore": {
+        "dist8": 27,
+        "dist16": 51,
+        "dist32": 96,
+        "unhurt": 1600
+      }
+    },
+    "night": {
+      "start": 4181,
+      "depth": 2.0,
+      "confirmed": 4848,
+      "stay400": 5247,
+      "longest_stay": 19151,
+      "seal_attempts": 1,
+      "mode": "bc",
+      "weight_sha": "b7109857d6c7a7ba2e304f87a522660ad09a19cf8ef71f0ba449978514b77373",
+      "placements": [
+        {
+          "requested": 4845,
+          "item": "dirt",
+          "before": 27.0,
+          "consumed": 4848,
+          "after": 26.0,
+          "sky": 0.0
+        }
+      ],
+      "policy_actions": {
+        "dig_down": 13,
+        "seal_above": 1
+      },
+      "rule_actions": {},
+      "dapg_actions": {}
+    },
+    "night_entry": {
+      "x": -100.4210779995164,
+      "y": 58.0,
+      "z": 353.9500655635269,
+      "yaw": 359.99997,
+      "pitch": 35.0,
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "hand": "air",
+      "wooden_pickaxe": 0.0,
+      "dirt": 27.0,
+      "cobblestone": 23.0,
+      "meat": 1.0,
+      "sky": 0.0
+    },
+    "dapg": false,
+    "times": {
+      "log1": 524,
+      "log3": 740,
+      "table": 935,
+      "placed": 951,
+      "sword": 962,
+      "pickaxe": 978,
+      "wield": 986,
+      "meat": 1571
+    }
+  }
+]

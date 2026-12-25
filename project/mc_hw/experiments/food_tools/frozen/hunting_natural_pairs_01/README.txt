@@ -1,0 +1,1 @@
+User-retained natural paired visual detector. Static detection only; natural hunting remains unvalidated. Preserve checkpoint, source and results; later experiments compare against this exact baseline.

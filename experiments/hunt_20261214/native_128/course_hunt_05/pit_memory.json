@@ -1,0 +1,77 @@
+{
+  "47": [],
+  "307": [
+    {
+      "tick": 592,
+      "blocked": -4.58,
+      "old": 355.42,
+      "new": 85.42,
+      "repeated": true,
+      "changed": true
+    },
+    {
+      "tick": 656,
+      "blocked": -4.58,
+      "old": 355.42,
+      "new": 85.42,
+      "repeated": true,
+      "changed": true
+    },
+    {
+      "tick": 720,
+      "blocked": -4.58,
+      "old": 355.42,
+      "new": 85.42,
+      "repeated": true,
+      "changed": true
+    },
+    {
+      "tick": 784,
+      "blocked": -4.58,
+      "old": 355.42,
+      "new": 85.42,
+      "repeated": true,
+      "changed": true
+    },
+    {
+      "tick": 848,
+      "blocked": -4.58,
+      "old": 355.42,
+      "new": 85.42,
+      "repeated": true,
+      "changed": true
+    },
+    {
+      "tick": 912,
+      "blocked": -4.58,
+      "old": 355.42,
+      "new": 85.42,
+      "repeated": true,
+      "changed": true
+    },
+    {
+      "tick": 976,
+      "blocked": -4.58,
+      "old": 355.42,
+      "new": 85.42,
+      "repeated": true,
+      "changed": true
+    },
+    {
+      "tick": 1040,
+      "blocked": -4.58,
+      "old": 355.42,
+      "new": 85.42,
+      "repeated": true,
+      "changed": true
+    },
+    {
+      "tick": 1104,
+      "blocked": -4.58,
+      "old": 355.42,
+      "new": 85.42,
+      "repeated": true,
+      "changed": true
+    }
+  ]
+}

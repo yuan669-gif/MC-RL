@@ -1,0 +1,21 @@
+{
+  "seed": 9895,
+  "kind": "Pig",
+  "ticks": 65,
+  "meat": {
+    "porkchop": 2.0
+  },
+  "actions": {
+    "approach": 11,
+    "attempt": 3,
+    "aim": 3
+  },
+  "feedback": {
+    "flash": 3
+  },
+  "attempts": [
+    12,
+    28,
+    52
+  ]
+}

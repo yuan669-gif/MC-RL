@@ -1,0 +1,30 @@
+{
+  "status": "COMPLETE_SAVED",
+  "recorded_date": "2026-12-10",
+  "last_progress": {
+    "status": "RUNNING",
+    "seed": 607,
+    "episode_index": 10,
+    "agent_calls": 17000,
+    "elapsed_seconds": 7286.3
+  },
+  "linux_process_groups": [
+    317,
+    1828,
+    513,
+    775,
+    959,
+    1127,
+    1246,
+    1360,
+    1496,
+    1617,
+    1733,
+    1867
+  ],
+  "main_python_pid": 420,
+  "java_pid": 1833,
+  "persistent_resume_supported": false,
+  "final_report_written": true,
+  "note": "Brief process suspension occurred during seed607, followed by successful completion. No training was performed."
+}

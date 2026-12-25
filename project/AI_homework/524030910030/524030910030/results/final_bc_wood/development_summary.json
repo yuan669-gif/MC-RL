@@ -1,0 +1,25 @@
+{
+  "evaluation_kind": "reused six development seeds, not independent official ten-seed evaluation",
+  "episodes": 6,
+  "seeds": [
+    1012,
+    1013,
+    1014,
+    1410,
+    1411,
+    1412
+  ],
+  "at_least_one_log": 4,
+  "at_least_three_logs": 3,
+  "wooden_sword": 3,
+  "wooden_pickaxe": 3,
+  "survival_at_least_23800": 4,
+  "log_counts": [
+    4.0,
+    0.0,
+    2.0,
+    4.0,
+    0.0,
+    3.0
+  ]
+}

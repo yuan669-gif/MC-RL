@@ -1,0 +1,1084 @@
+{
+  "maps": {
+    "train": [
+      1100,
+      1101,
+      1102,
+      1103,
+      1105,
+      1106,
+      1107,
+      1108,
+      1110,
+      1111,
+      1500,
+      1501,
+      1503,
+      1504,
+      1505,
+      1506,
+      1508,
+      1509,
+      1510,
+      1511,
+      1701,
+      1702,
+      1703,
+      1704,
+      1706,
+      1707,
+      1708,
+      1709,
+      1711,
+      2000,
+      2001,
+      2002,
+      2003,
+      2004,
+      2005,
+      2006,
+      2007,
+      2008,
+      2009,
+      33001,
+      33002,
+      33003,
+      33004,
+      33401,
+      33410,
+      33411,
+      33412,
+      33413,
+      33414,
+      33415,
+      33420,
+      33421,
+      33422,
+      33423,
+      33424,
+      33425
+    ],
+    "development": [
+      1104,
+      1109,
+      1502,
+      1507,
+      1700,
+      1705,
+      1710,
+      2010,
+      2011,
+      33005,
+      33006,
+      33402,
+      33416,
+      33417,
+      33426,
+      33427
+    ]
+  },
+  "coverage": {
+    "train": {
+      "rows": 6831,
+      "scene_counts": {
+        "obstacle_recovery": 84,
+        "continuous_chop": 399,
+        "pickup_after_chop": 43
+      },
+      "scene_maps": {
+        "obstacle_recovery": [
+          1102,
+          1105,
+          1106,
+          1111,
+          1500,
+          1501,
+          1506,
+          1508,
+          1510,
+          1511,
+          1703,
+          1707,
+          1708,
+          33415
+        ],
+        "continuous_chop": [
+          1100,
+          1101,
+          1103,
+          1105,
+          1107,
+          1108,
+          1110,
+          1111,
+          1503,
+          1504,
+          1505,
+          1508,
+          1509,
+          1510,
+          1511,
+          1701,
+          1702,
+          1703,
+          1704,
+          1706,
+          1709,
+          1711,
+          33401,
+          33410,
+          33412,
+          33413,
+          33414,
+          33420,
+          33421,
+          33422,
+          33423,
+          33424,
+          33425
+        ],
+        "pickup_after_chop": [
+          1100,
+          1101,
+          1103,
+          1105,
+          1107,
+          1108,
+          1110,
+          1111,
+          1503,
+          1504,
+          1505,
+          1508,
+          1509,
+          1510,
+          1511,
+          1701,
+          1703,
+          1709,
+          1711,
+          33422,
+          33423,
+          33425
+        ]
+      }
+    },
+    "development": {
+      "rows": 1966,
+      "scene_counts": {
+        "obstacle_recovery": 10,
+        "continuous_chop": 107,
+        "pickup_after_chop": 9
+      },
+      "scene_maps": {
+        "obstacle_recovery": [
+          1109,
+          1502,
+          33417
+        ],
+        "continuous_chop": [
+          1104,
+          1109,
+          1502,
+          1507,
+          1700,
+          1705,
+          1710,
+          33402,
+          33426
+        ],
+        "pickup_after_chop": [
+          1502,
+          1507,
+          1700,
+          33426
+        ]
+      }
+    }
+  },
+  "sources": [
+    {
+      "seed": 1100,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1100.npz",
+      "rows": 36,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1100.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 18,
+        "pickup_after_chop": 2
+      }
+    },
+    {
+      "seed": 1101,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1101.npz",
+      "rows": 36,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1101.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 14,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1102,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1102.npz",
+      "rows": 170,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1102.npz",
+      "scene_counts": {
+        "obstacle_recovery": 6,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1103,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1103.npz",
+      "rows": 43,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1103.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 16,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1105,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1105.npz",
+      "rows": 154,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1105.npz",
+      "scene_counts": {
+        "obstacle_recovery": 1,
+        "continuous_chop": 6,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1106,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1106.npz",
+      "rows": 275,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1106.npz",
+      "scene_counts": {
+        "obstacle_recovery": 15,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1107,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1107.npz",
+      "rows": 52,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1107.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 10,
+        "pickup_after_chop": 2
+      }
+    },
+    {
+      "seed": 1108,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1108.npz",
+      "rows": 97,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1108.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 6,
+        "pickup_after_chop": 2
+      }
+    },
+    {
+      "seed": 1110,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1110.npz",
+      "rows": 37,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1110.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 8,
+        "pickup_after_chop": 4
+      }
+    },
+    {
+      "seed": 1111,
+      "split": "train",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1111.npz",
+      "rows": 128,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1111.npz",
+      "scene_counts": {
+        "obstacle_recovery": 1,
+        "continuous_chop": 13,
+        "pickup_after_chop": 2
+      }
+    },
+    {
+      "seed": 1500,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1500.npz",
+      "rows": 133,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1500.npz",
+      "scene_counts": {
+        "obstacle_recovery": 4,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1501,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1501.npz",
+      "rows": 235,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1501.npz",
+      "scene_counts": {
+        "obstacle_recovery": 14,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1503,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1503.npz",
+      "rows": 59,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1503.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 6,
+        "pickup_after_chop": 3
+      }
+    },
+    {
+      "seed": 1504,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1504.npz",
+      "rows": 63,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1504.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 14,
+        "pickup_after_chop": 4
+      }
+    },
+    {
+      "seed": 1505,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1505.npz",
+      "rows": 58,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1505.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 17,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1506,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1506.npz",
+      "rows": 300,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1506.npz",
+      "scene_counts": {
+        "obstacle_recovery": 9,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1508,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1508.npz",
+      "rows": 163,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1508.npz",
+      "scene_counts": {
+        "obstacle_recovery": 7,
+        "continuous_chop": 17,
+        "pickup_after_chop": 3
+      }
+    },
+    {
+      "seed": 1509,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1509.npz",
+      "rows": 45,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1509.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 20,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1510,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1510.npz",
+      "rows": 175,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1510.npz",
+      "scene_counts": {
+        "obstacle_recovery": 3,
+        "continuous_chop": 8,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1511,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1511.npz",
+      "rows": 142,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1511.npz",
+      "scene_counts": {
+        "obstacle_recovery": 1,
+        "continuous_chop": 20,
+        "pickup_after_chop": 3
+      }
+    },
+    {
+      "seed": 1701,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1701.npz",
+      "rows": 100,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1701.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 14,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1702,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1702.npz",
+      "rows": 55,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1702.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 10,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1703,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1703.npz",
+      "rows": 98,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1703.npz",
+      "scene_counts": {
+        "obstacle_recovery": 2,
+        "continuous_chop": 10,
+        "pickup_after_chop": 3
+      }
+    },
+    {
+      "seed": 1704,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1704.npz",
+      "rows": 107,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1704.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 12,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1706,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1706.npz",
+      "rows": 80,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1706.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 14,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1707,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1707.npz",
+      "rows": 180,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1707.npz",
+      "scene_counts": {
+        "obstacle_recovery": 7,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1708,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1708.npz",
+      "rows": 210,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1708.npz",
+      "scene_counts": {
+        "obstacle_recovery": 12,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1709,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1709.npz",
+      "rows": 110,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1709.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 17,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1711,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1711.npz",
+      "rows": 88,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1711.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 23,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 2000,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2000.npz",
+      "rows": 61,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2001,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2001.npz",
+      "rows": 89,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2002,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2002.npz",
+      "rows": 80,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2003,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2003.npz",
+      "rows": 64,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2004,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2004.npz",
+      "rows": 49,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2005,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2005.npz",
+      "rows": 365,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2006,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2006.npz",
+      "rows": 337,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2007,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2007.npz",
+      "rows": 59,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2008,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2008.npz",
+      "rows": 65,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2009,
+      "split": "train",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2009.npz",
+      "rows": 540,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1104,
+      "split": "development",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1104.npz",
+      "rows": 100,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1104.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 5,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1109,
+      "split": "development",
+      "source": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1109.npz",
+      "rows": 183,
+      "scene_source": "project/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/replays/teacher_wood_seed1109.npz",
+      "scene_counts": {
+        "obstacle_recovery": 8,
+        "continuous_chop": 10,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1502,
+      "split": "development",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1502.npz",
+      "rows": 86,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1502.npz",
+      "scene_counts": {
+        "obstacle_recovery": 1,
+        "continuous_chop": 22,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1507,
+      "split": "development",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1507.npz",
+      "rows": 34,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/replays/teacher_wood_seed1507.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 12,
+        "pickup_after_chop": 1
+      }
+    },
+    {
+      "seed": 1700,
+      "split": "development",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1700.npz",
+      "rows": 58,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1700.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 10,
+        "pickup_after_chop": 2
+      }
+    },
+    {
+      "seed": 1705,
+      "split": "development",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1705.npz",
+      "rows": 145,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1705.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 10,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 1710,
+      "split": "development",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1710.npz",
+      "rows": 65,
+      "scene_source": "project/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/replays/teacher_wood_seed1710.npz",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 22,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2010,
+      "split": "development",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2010.npz",
+      "rows": 63,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 2011,
+      "split": "development",
+      "source": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2011.npz",
+      "rows": 595,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33001,
+      "split": "train",
+      "source": "experiments/wood_feedback_20261210/corrections/wood_33001.npz",
+      "rows": 151,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33002,
+      "split": "train",
+      "source": "experiments/wood_feedback_20261210/corrections/wood_33002.npz",
+      "rows": 166,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33003,
+      "split": "train",
+      "source": "experiments/wood_feedback_20261210/corrections/wood_33003.npz",
+      "rows": 203,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33004,
+      "split": "train",
+      "source": "experiments/wood_feedback_20261210/corrections/wood_33004.npz",
+      "rows": 100,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33005,
+      "split": "development",
+      "source": "experiments/wood_feedback_20261210/corrections/wood_33005.npz",
+      "rows": 48,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33006,
+      "split": "development",
+      "source": "experiments/wood_feedback_20261210/corrections/wood_33006.npz",
+      "rows": 35,
+      "scene_source": null,
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33401,
+      "split": "train",
+      "source": "diagnostics/wood_audited_20261210/33401/student.npz",
+      "rows": 70,
+      "scene_source": "diagnostics/wood_audited_20261210/33401/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 8,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33402,
+      "split": "development",
+      "source": "diagnostics/wood_audited_20261210/33402/student.npz",
+      "rows": 61,
+      "scene_source": "diagnostics/wood_audited_20261210/33402/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 6,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33410,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_data_20261210/33410/student.npz",
+      "rows": 80,
+      "scene_source": "diagnostics/wood_crosshair_data_20261210/33410/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 2,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33411,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_data_20261210/33411/student.npz",
+      "rows": 140,
+      "scene_source": "diagnostics/wood_crosshair_data_20261210/33411/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33412,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_data_20261210/33412/student.npz",
+      "rows": 44,
+      "scene_source": "diagnostics/wood_crosshair_data_20261210/33412/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 7,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33413,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_data_20261210/33413/student.npz",
+      "rows": 88,
+      "scene_source": "diagnostics/wood_crosshair_data_20261210/33413/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 2,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33414,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_data_20261210/33414/student.npz",
+      "rows": 82,
+      "scene_source": "diagnostics/wood_crosshair_data_20261210/33414/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 7,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33415,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_data_20261210/33415/student.npz",
+      "rows": 120,
+      "scene_source": "diagnostics/wood_crosshair_data_20261210/33415/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 2,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33416,
+      "split": "development",
+      "source": "diagnostics/wood_crosshair_data_20261210/33416/student.npz",
+      "rows": 95,
+      "scene_source": "diagnostics/wood_crosshair_data_20261210/33416/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33417,
+      "split": "development",
+      "source": "diagnostics/wood_crosshair_data_20261210/33417/student.npz",
+      "rows": 115,
+      "scene_source": "diagnostics/wood_crosshair_data_20261210/33417/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 1,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33420,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_guided_20261210/33420/student.npz",
+      "rows": 99,
+      "scene_source": "diagnostics/wood_crosshair_guided_20261210/33420/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 17,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33421,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_guided_20261210/33421/student.npz",
+      "rows": 45,
+      "scene_source": "diagnostics/wood_crosshair_guided_20261210/33421/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 8,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33422,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_guided_20261210/33422/student.npz",
+      "rows": 116,
+      "scene_source": "diagnostics/wood_crosshair_guided_20261210/33422/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 12,
+        "pickup_after_chop": 2
+      }
+    },
+    {
+      "seed": 33423,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_guided_20261210/33423/student.npz",
+      "rows": 64,
+      "scene_source": "diagnostics/wood_crosshair_guided_20261210/33423/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 16,
+        "pickup_after_chop": 2
+      }
+    },
+    {
+      "seed": 33424,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_guided_20261210/33424/student.npz",
+      "rows": 55,
+      "scene_source": "diagnostics/wood_crosshair_guided_20261210/33424/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 13,
+        "pickup_after_chop": 0
+      }
+    },
+    {
+      "seed": 33425,
+      "split": "train",
+      "source": "diagnostics/wood_crosshair_guided_20261210/33425/student.npz",
+      "rows": 70,
+      "scene_source": "diagnostics/wood_crosshair_guided_20261210/33425/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 14,
+        "pickup_after_chop": 2
+      }
+    },
+    {
+      "seed": 33426,
+      "split": "development",
+      "source": "diagnostics/wood_crosshair_guided_20261210/33426/student.npz",
+      "rows": 33,
+      "scene_source": "diagnostics/wood_crosshair_guided_20261210/33426/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 10,
+        "pickup_after_chop": 5
+      }
+    },
+    {
+      "seed": 33427,
+      "split": "development",
+      "source": "diagnostics/wood_crosshair_guided_20261210/33427/student.npz",
+      "rows": 250,
+      "scene_source": "diagnostics/wood_crosshair_guided_20261210/33427/records.jsonl",
+      "scene_counts": {
+        "obstacle_recovery": 0,
+        "continuous_chop": 0,
+        "pickup_after_chop": 0
+      }
+    }
+  ],
+  "game_protocol": {
+    "seeds": [
+      32149,
+      32211,
+      33601,
+      33602,
+      33603,
+      33604
+    ],
+    "tick_budget": 2400,
+    "action_repeat": 1,
+    "mode": "argmax",
+    "observations": "standard RGB, standard state and legal-action mask",
+    "first_log": "fraction of maps with at least one log in inventory before the tick budget",
+    "recovery": "after two consecutive issued locomotion macros with under 0.15 blocks each, at least 0.5 blocks of net horizontal advance during the next five macros, with life and air gates intact",
+    "recovery_score": "report rates and denominators for both arms; a missing stall denominator is inconclusive",
+    "advance_to_dapg": "both first-log and obstacle recovery rates exceed plain BC in paired game runs"
+  },
+  "provenance": "Historical labels without audited action/outcome linkage stay ordinary. Scene flags are loss weights only."
+}

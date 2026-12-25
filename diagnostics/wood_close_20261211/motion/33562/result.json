@@ -1,0 +1,24 @@
+{
+  "seed": 33562,
+  "initial_recorded_distance": 4.693762302398682,
+  "final_target_distance": 4.567759978866349,
+  "swing_target_distance": null,
+  "stopped_in_target": false,
+  "would_swing": false,
+  "reason": "no_reliable_parallax",
+  "fit": null,
+  "observation_keys": [
+    "equipped_items",
+    "inventory",
+    "life_stats",
+    "location_stats",
+    "pov"
+  ],
+  "final_pose": {
+    "x": 179.30000001192093,
+    "y": 66.0,
+    "z": 275.48987982731376,
+    "yaw": -9.016163,
+    "pitch": 1.322299
+  }
+}

@@ -1,0 +1,1194 @@
+{
+  "seed": 307,
+  "ticks": 15421,
+  "done": true,
+  "transitions": [
+    {
+      "phase": "explore",
+      "start": 0,
+      "end": 325,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "wood",
+      "start": 325,
+      "end": 3200,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "craft",
+      "start": 3200,
+      "end": 3200,
+      "reason": "insufficient_material",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "tools",
+      "start": 3200,
+      "end": 3200,
+      "reason": "no_table",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "hunt",
+      "start": 3200,
+      "end": 6000,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    }
+  ],
+  "marks": {
+    "wood": {},
+    "craft": {},
+    "tools": {},
+    "shelter": {},
+    "nightfall": {
+      "dusk": 13000
+    },
+    "survive_day": {
+      "t6000": 6000,
+      "t12000": 12000
+    },
+    "hunt": {},
+    "eat": {},
+    "torch": {},
+    "explore": {
+      "dist8": 75,
+      "dist16": 211,
+      "dist32": 325,
+      "unhurt": 1600
+    }
+  },
+  "times": {},
+  "final": {
+    "life": 0.0,
+    "food": 17.0,
+    "air": 300.0,
+    "x": -187.69999998807907,
+    "y": 63.0,
+    "z": 209.30000001192093,
+    "yaw": 54.512665,
+    "pitch": -53.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": -5.0,
+    "hand": "air",
+    "planks": 0.0,
+    "stick": 0.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 0.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 0.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 13.0,
+    "sun": 0.0
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 3200,
+    "craft": 3600,
+    "tools": 4200,
+    "hunt": 6000
+  },
+  "episode": {
+    "seed": 307,
+    "survival_steps": 15421,
+    "survived_day": false,
+    "alive": false,
+    "life": 0.0,
+    "food": 17.0
+  },
+  "skills": {
+    "wood": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "log3"
+    },
+    "craft": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 3600,
+      "goal": "placed"
+    },
+    "tools": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 6000,
+      "goal": "pickaxe"
+    },
+    "shelter": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "sealed"
+    },
+    "nightfall": {
+      "score": 20.0,
+      "success": false,
+      "horizon": 16000,
+      "goal": "night"
+    },
+    "survive_day": {
+      "score": 25.0,
+      "success": false,
+      "horizon": 24000,
+      "goal": "t24000"
+    },
+    "hunt": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 6000,
+      "goal": "meat1"
+    },
+    "eat": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 7200,
+      "goal": "ate"
+    },
+    "torch": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 12000,
+      "goal": "torch"
+    },
+    "explore": {
+      "score": 100.0,
+      "success": true,
+      "horizon": 1600,
+      "goal": "dist32"
+    }
+  },
+  "mining_handoff": {
+    "tick": 6000,
+    "pickaxe": false,
+    "food": 20.0,
+    "meat_obtained": false,
+    "ate": false
+  },
+  "meals": [],
+  "prey_estimates": [
+    [
+      1968,
+      -227.85867281173984,
+      273.8103982988376
+    ]
+  ],
+  "peak_logs_by_2400": 0,
+  "sprint_ticks": 759,
+  "early_wood": [
+    {
+      "start": 56,
+      "signal": "yolo_trunk",
+      "stop": 216,
+      "logs": 0,
+      "reason": "resume_course"
+    }
+  ],
+  "trunk_sha": "cd6f4cdd6ad4718c4271cae95d4cba19389a7c82973ff612e93d1b80d934232f",
+  "trunk_cut": 0.4,
+  "trunk_checks": 672,
+  "trunk_guided": 122,
+  "third_tick": null,
+  "grace": 0,
+  "vine_clears": 0,
+  "chain": {},
+  "attempts": [],
+  "safe_ticks": {
+    "daylight": 88
+  },
+  "use_trunk": true,
+  "mining": {
+    "start": null,
+    "stop": "no_pickaxe",
+    "times": {},
+    "peak_picks": 0,
+    "peak_stone": 0,
+    "actions": {},
+    "weights": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+    "budget": 5200,
+    "deadline": 12000
+  },
+  "night": {
+    "start": 6000,
+    "depth": 3.0,
+    "confirmed": 14895,
+    "stay400": 15317,
+    "longest_stay": 503,
+    "seal_attempts": 126,
+    "mode": "bc",
+    "weight_sha": "b7109857d6c7a7ba2e304f87a522660ad09a19cf8ef71f0ba449978514b77373",
+    "placements": [
+      {
+        "requested": 6198,
+        "item": "dirt",
+        "before": 5.0,
+        "timeout": 6207
+      },
+      {
+        "requested": 6231,
+        "item": "dirt",
+        "before": 5.0,
+        "consumed": 6234,
+        "after": 4.0,
+        "sky": 1.0
+      },
+      {
+        "requested": 6274,
+        "item": "dirt",
+        "before": 4.0,
+        "consumed": 6277,
+        "after": 3.0,
+        "sky": 1.0
+      },
+      {
+        "requested": 6301,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 6310
+      },
+      {
+        "requested": 6334,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 6343
+      },
+      {
+        "requested": 6367,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 6376
+      },
+      {
+        "requested": 6416,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 6425
+      },
+      {
+        "requested": 6449,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 6458
+      },
+      {
+        "requested": 6482,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 6491
+      },
+      {
+        "requested": 6515,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 6524
+      },
+      {
+        "requested": 6564,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 6573
+      },
+      {
+        "requested": 6597,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 6606
+      },
+      {
+        "requested": 7038,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7047
+      },
+      {
+        "requested": 7071,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7080
+      },
+      {
+        "requested": 7120,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7129
+      },
+      {
+        "requested": 7153,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7162
+      },
+      {
+        "requested": 7186,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7195
+      },
+      {
+        "requested": 7219,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7228
+      },
+      {
+        "requested": 7268,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7277
+      },
+      {
+        "requested": 7301,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7310
+      },
+      {
+        "requested": 7334,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7343
+      },
+      {
+        "requested": 7367,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7376
+      },
+      {
+        "requested": 7416,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7425
+      },
+      {
+        "requested": 7449,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7458
+      },
+      {
+        "requested": 7890,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7899
+      },
+      {
+        "requested": 7923,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7932
+      },
+      {
+        "requested": 7972,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 7981
+      },
+      {
+        "requested": 8005,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8014
+      },
+      {
+        "requested": 8038,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8047
+      },
+      {
+        "requested": 8071,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8080
+      },
+      {
+        "requested": 8120,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8129
+      },
+      {
+        "requested": 8153,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8162
+      },
+      {
+        "requested": 8186,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8195
+      },
+      {
+        "requested": 8219,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8228
+      },
+      {
+        "requested": 8268,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8277
+      },
+      {
+        "requested": 8301,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8310
+      },
+      {
+        "requested": 8742,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8751
+      },
+      {
+        "requested": 8775,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8784
+      },
+      {
+        "requested": 8824,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8833
+      },
+      {
+        "requested": 8857,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8866
+      },
+      {
+        "requested": 8890,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8899
+      },
+      {
+        "requested": 8923,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8932
+      },
+      {
+        "requested": 8972,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 8981
+      },
+      {
+        "requested": 9005,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9014
+      },
+      {
+        "requested": 9038,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9047
+      },
+      {
+        "requested": 9071,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9080
+      },
+      {
+        "requested": 9120,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9129
+      },
+      {
+        "requested": 9153,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9162
+      },
+      {
+        "requested": 9594,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9603
+      },
+      {
+        "requested": 9627,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9636
+      },
+      {
+        "requested": 9676,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9685
+      },
+      {
+        "requested": 9709,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9718
+      },
+      {
+        "requested": 9742,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9751
+      },
+      {
+        "requested": 9775,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9784
+      },
+      {
+        "requested": 9824,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9833
+      },
+      {
+        "requested": 9857,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9866
+      },
+      {
+        "requested": 9890,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9899
+      },
+      {
+        "requested": 9923,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9932
+      },
+      {
+        "requested": 9972,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 9981
+      },
+      {
+        "requested": 10005,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10014
+      },
+      {
+        "requested": 10446,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10455
+      },
+      {
+        "requested": 10479,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10488
+      },
+      {
+        "requested": 10528,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10537
+      },
+      {
+        "requested": 10561,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10570
+      },
+      {
+        "requested": 10594,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10603
+      },
+      {
+        "requested": 10627,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10636
+      },
+      {
+        "requested": 10676,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10685
+      },
+      {
+        "requested": 10709,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10718
+      },
+      {
+        "requested": 10742,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10751
+      },
+      {
+        "requested": 10775,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10784
+      },
+      {
+        "requested": 10824,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10833
+      },
+      {
+        "requested": 10857,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 10866
+      },
+      {
+        "requested": 11298,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11307
+      },
+      {
+        "requested": 11331,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11340
+      },
+      {
+        "requested": 11380,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11389
+      },
+      {
+        "requested": 11413,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11422
+      },
+      {
+        "requested": 11446,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11455
+      },
+      {
+        "requested": 11479,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11488
+      },
+      {
+        "requested": 11528,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11537
+      },
+      {
+        "requested": 11561,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11570
+      },
+      {
+        "requested": 11594,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11603
+      },
+      {
+        "requested": 11627,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11636
+      },
+      {
+        "requested": 11676,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11685
+      },
+      {
+        "requested": 11709,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 11718
+      },
+      {
+        "requested": 12150,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12159
+      },
+      {
+        "requested": 12183,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12192
+      },
+      {
+        "requested": 12232,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12241
+      },
+      {
+        "requested": 12265,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12274
+      },
+      {
+        "requested": 12298,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12307
+      },
+      {
+        "requested": 12331,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12340
+      },
+      {
+        "requested": 12380,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12389
+      },
+      {
+        "requested": 12413,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12422
+      },
+      {
+        "requested": 12446,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12455
+      },
+      {
+        "requested": 12479,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12488
+      },
+      {
+        "requested": 12528,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12537
+      },
+      {
+        "requested": 12561,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 12570
+      },
+      {
+        "requested": 13002,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13011
+      },
+      {
+        "requested": 13035,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13044
+      },
+      {
+        "requested": 13084,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13093
+      },
+      {
+        "requested": 13133,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13142
+      },
+      {
+        "requested": 13166,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13175
+      },
+      {
+        "requested": 13199,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13208
+      },
+      {
+        "requested": 13248,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13257
+      },
+      {
+        "requested": 13281,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13290
+      },
+      {
+        "requested": 13314,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13323
+      },
+      {
+        "requested": 13347,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13356
+      },
+      {
+        "requested": 13396,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13405
+      },
+      {
+        "requested": 13429,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13438
+      },
+      {
+        "requested": 13870,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13879
+      },
+      {
+        "requested": 13919,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13928
+      },
+      {
+        "requested": 13952,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 13961
+      },
+      {
+        "requested": 14001,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14010
+      },
+      {
+        "requested": 14034,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14043
+      },
+      {
+        "requested": 14067,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14076
+      },
+      {
+        "requested": 14116,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14125
+      },
+      {
+        "requested": 14149,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14158
+      },
+      {
+        "requested": 14182,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14191
+      },
+      {
+        "requested": 14215,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14224
+      },
+      {
+        "requested": 14264,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14273
+      },
+      {
+        "requested": 14297,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14306
+      },
+      {
+        "requested": 14738,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14747
+      },
+      {
+        "requested": 14787,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14796
+      },
+      {
+        "requested": 14820,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14829
+      },
+      {
+        "requested": 14869,
+        "item": "dirt",
+        "before": 3.0,
+        "timeout": 14878
+      }
+    ],
+    "raw_actions": {
+      "dig_down": 3,
+      "seal_above": 92,
+      "sneak": 69
+    },
+    "adaptive": true,
+    "lighting": {},
+    "fusion": false,
+    "wall_tries": 0,
+    "light_actions": {},
+    "bc_sha": null,
+    "cases_sha": null,
+    "policy_actions": {
+      "dig_down": 3,
+      "seal_above": 92,
+      "sneak": 69
+    },
+    "rule_actions": {
+      "seal_above": 34
+    },
+    "dapg_actions": {}
+  },
+  "dapg": false,
+  "night_entry": {
+    "x": -186.7768650953655,
+    "y": 66.0,
+    "z": 209.70024610324782,
+    "yaw": 212.42911,
+    "pitch": 8.0,
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "hand": "air",
+    "wooden_pickaxe": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "meat": 0.0,
+    "sky": 1.0
+  },
+  "diagnostic_version": 2,
+  "reached_day": false,
+  "refuge": {},
+  "footing": {
+    "counts": {
+      "guarded": 1988,
+      "supported_walk": 768,
+      "climb": 8,
+      "inspect_floor": 27,
+      "steady": 36,
+      "vertical_probe": 9,
+      "measure_floor": 117,
+      "step_verified": 5,
+      "take_step": 30,
+      "settle_step": 55,
+      "restore_view": 36,
+      "avoid_drop": 4
+    },
+    "pace": {
+      "creep_ticks": 720,
+      "creep_blocks": 66.61929772206271,
+      "walk_ticks": 740,
+      "walk_blocks": 131.08147491113604
+    },
+    "descent": null,
+    "column": null,
+    "scans": [
+      [
+        488,
+        1,
+        0.474,
+        0.0
+      ],
+      [
+        3841,
+        null,
+        0.0,
+        0.0
+      ],
+      [
+        3933,
+        null,
+        0.0,
+        0.0
+      ],
+      [
+        4258,
+        1,
+        0.431,
+        0.0
+      ],
+      [
+        4843,
+        null,
+        0.728,
+        0.0
+      ],
+      [
+        5101,
+        null,
+        0.375,
+        0.0
+      ],
+      [
+        5281,
+        1,
+        0.508,
+        0.0
+      ],
+      [
+        5815,
+        1,
+        0.401,
+        0.0
+      ],
+      [
+        5900,
+        1,
+        0.435,
+        0.0
+      ]
+    ],
+    "impacts": []
+  },
+  "log_target": 3,
+  "arm": "bc",
+  "version_sha": "33cfbae2c8010b6800ea14a4bc74c22c6802ab0fce2315ca69610dc487c3c6cd",
+  "spawn": [
+    -240.5,
+    68.0,
+    247.5,
+    0.0,
+    0.0
+  ],
+  "damage": [
+    [
+      14895,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      14915,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      14937,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      14973,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      14999,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      15042,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      15102,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      15162,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      15222,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      15282,
+      "night",
+      3.0,
+      -0.35
+    ],
+    [
+      15342,
+      "night",
+      2.9999999999999996,
+      -0.35
+    ],
+    [
+      15402,
+      "night",
+      2.166668,
+      -0.35
+    ]
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "arm": "ppo",
+  "train": true,
+  "decision_steps": 60,
+  "ticks": 480,
+  "return_sum": -0.07601625236652791,
+  "peak": 6.463739962135559,
+  "logs": 0,
+  "selector_calls": 480,
+  "gradient_steps": 4,
+  "excluded_from_submission": true,
+  "counts": [
+    0,
+    58,
+    2
+  ],
+  "credited_ticks": 480,
+  "bc_coef": 0.0,
+  "metrics": [
+    {
+      "pg_loss": 9.139378676081833e-08,
+      "vf_loss": 0.007804752327501774,
+      "entropy": 0.20024473965168,
+      "approx_kl": -1.502533741870593e-08,
+      "clip_frac": 0.0
+    },
+    {
+      "pg_loss": -0.0020258724689483643,
+      "vf_loss": 0.0044703674502670765,
+      "entropy": 0.19688913226127625,
+      "approx_kl": 1.5100712516868953e-05,
+      "clip_frac": 0.0
+    },
+    {
+      "pg_loss": -0.0038937886711210012,
+      "vf_loss": 0.0027471520006656647,
+      "entropy": 0.19451777637004852,
+      "approx_kl": 4.902370346826501e-05,
+      "clip_frac": 0.0
+    },
+    {
+      "pg_loss": -0.005592244677245617,
+      "vf_loss": 0.0032010956201702356,
+      "entropy": 0.19338686764240265,
+      "approx_kl": 8.566764154238626e-05,
+      "clip_frac": 0.0
+    }
+  ],
+  "weight_change": 0.19318921569827394
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "seed": "149",
+    "old": {
+      "start": [
+        48.5,
+        91.0,
+        197.5,
+        0.0,
+        0.0
+      ],
+      "first": null,
+      "third": null,
+      "peak": 0,
+      "hp": 10.0,
+      "end": 196,
+      "lowest": 72.4886385542065,
+      "explore": null,
+      "scans": 0,
+      "impacts": []
+    },
+    "new": {
+      "start": [
+        48.5,
+        91.0,
+        197.5,
+        0.0,
+        0.0
+      ],
+      "first": 535,
+      "third": 816,
+      "peak": 3,
+      "hp": 20.0,
+      "end": 816,
+      "lowest": 88.0,
+      "explore": null,
+      "scans": 16,
+      "impacts": []
+    }
+  }
+]

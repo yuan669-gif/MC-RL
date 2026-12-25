@@ -1,0 +1,33 @@
+{
+ "raw": {
+  "captures": 10222,
+  "trunk": 17190,
+  "with_trunk": 6022,
+  "lava": 42,
+  "background": 1022,
+  "melon": 56,
+  "pumpkin": 147
+ },
+ "ray_positive": 1225,
+ "unique_captures": 1038,
+ "accepted": {
+  "oak_log": 1117,
+  "acacia_log": 358,
+  "spruce_log": 392,
+  "birch_log": 743,
+  "jungle_log": 42,
+  "dark_oak_log": 15
+ },
+ "special_candidates": {
+  "lava": 42,
+  "melon": 56,
+  "pumpkin": 147
+ },
+ "special_review": 141,
+ "frames": {
+  "train": 1838,
+  "val": 185,
+  "test": 180
+ },
+ "train_boxes": 3403
+}

@@ -1,0 +1,1268 @@
+{
+  "yolo01_labeled": [
+    {
+      "kind": "yolo01_raw_animal",
+      "seed": 9010,
+      "frames": 272,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {
+        "cow": 18,
+        "pig": 18,
+        "sheep": 156,
+        "empty": 80
+      },
+      "groups": {
+        "wall": 44,
+        "open": 36,
+        "near": 47,
+        "far": 27,
+        "red_phase": 32,
+        "moving": 86
+      },
+      "unique_poses": 80,
+      "ticks_max": 48
+    },
+    {
+      "kind": "yolo01_raw_animal",
+      "seed": 9011,
+      "frames": 260,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {
+        "cow": 18,
+        "pig": 18,
+        "sheep": 144,
+        "empty": 80
+      },
+      "groups": {
+        "wall": 44,
+        "open": 36,
+        "near": 47,
+        "far": 27,
+        "red_phase": 32,
+        "moving": 74
+      },
+      "unique_poses": 80,
+      "ticks_max": 48
+    },
+    {
+      "kind": "yolo01_raw_animal",
+      "seed": 9012,
+      "frames": 269,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {
+        "cow": 18,
+        "pig": 18,
+        "sheep": 153,
+        "empty": 80
+      },
+      "groups": {
+        "wall": 44,
+        "open": 36,
+        "near": 47,
+        "far": 27,
+        "red_phase": 32,
+        "moving": 83
+      },
+      "unique_poses": 80,
+      "ticks_max": 48
+    },
+    {
+      "kind": "yolo01_raw_animal",
+      "seed": 9020,
+      "frames": 265,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {
+        "cow": 18,
+        "pig": 17,
+        "sheep": 150,
+        "empty": 80
+      },
+      "groups": {
+        "wall": 44,
+        "open": 36,
+        "near": 47,
+        "far": 26,
+        "red_phase": 32,
+        "moving": 80
+      },
+      "unique_poses": 80,
+      "ticks_max": 48
+    },
+    {
+      "kind": "yolo01_raw_animal",
+      "seed": 9030,
+      "frames": 251,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {
+        "cow": 18,
+        "pig": 18,
+        "sheep": 135,
+        "empty": 80
+      },
+      "groups": {
+        "wall": 44,
+        "open": 36,
+        "near": 47,
+        "far": 27,
+        "red_phase": 32,
+        "moving": 65
+      },
+      "unique_poses": 80,
+      "ticks_max": 48
+    },
+    {
+      "kind": "yolo01_raw_animal",
+      "seed": 9031,
+      "frames": 268,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {
+        "cow": 18,
+        "pig": 18,
+        "sheep": 152,
+        "empty": 80
+      },
+      "groups": {
+        "wall": 44,
+        "open": 36,
+        "near": 47,
+        "far": 27,
+        "red_phase": 32,
+        "moving": 82
+      },
+      "unique_poses": 80,
+      "ticks_max": 48
+    },
+    {
+      "kind": "yolo01_hard_background",
+      "seed": 9210,
+      "frames": 176,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {},
+      "groups": {
+        "drop": 40,
+        "level": 40,
+        "flower": 24,
+        "birch": 24,
+        "stone": 24,
+        "hill": 24
+      },
+      "unique_poses": 176,
+      "ticks_max": null
+    },
+    {
+      "kind": "yolo01_hard_background",
+      "seed": 9211,
+      "frames": 176,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {},
+      "groups": {
+        "drop": 40,
+        "level": 40,
+        "flower": 24,
+        "birch": 24,
+        "stone": 24,
+        "hill": 24
+      },
+      "unique_poses": 176,
+      "ticks_max": null
+    },
+    {
+      "kind": "yolo01_hard_background",
+      "seed": 9212,
+      "frames": 176,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {},
+      "groups": {
+        "drop": 40,
+        "level": 40,
+        "flower": 24,
+        "birch": 24,
+        "stone": 24,
+        "hill": 24
+      },
+      "unique_poses": 176,
+      "ticks_max": null
+    },
+    {
+      "kind": "yolo01_hard_background",
+      "seed": 9220,
+      "frames": 176,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {},
+      "groups": {
+        "drop": 40,
+        "level": 40,
+        "flower": 24,
+        "birch": 24,
+        "stone": 24,
+        "hill": 24
+      },
+      "unique_poses": 176,
+      "ticks_max": null
+    },
+    {
+      "kind": "yolo01_hard_background",
+      "seed": 9230,
+      "frames": 176,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {},
+      "groups": {
+        "drop": 40,
+        "level": 40,
+        "flower": 24,
+        "birch": 24,
+        "stone": 24,
+        "hill": 24
+      },
+      "unique_poses": 176,
+      "ticks_max": null
+    },
+    {
+      "kind": "yolo01_hard_background",
+      "seed": 9231,
+      "frames": 176,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": true,
+      "classes": {},
+      "groups": {
+        "drop": 40,
+        "level": 40,
+        "flower": 24,
+        "birch": 24,
+        "stone": 24,
+        "hill": 24
+      },
+      "unique_poses": 176,
+      "ticks_max": null
+    }
+  ],
+  "other_local": [
+    {
+      "path": "experiments/hunt_20261214/pilot_01/Cow/frames.npz",
+      "species_dir": "Cow",
+      "frames": 56,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 220,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_01/Pig/frames.npz",
+      "species_dir": "Pig",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_02/Chicken/frames.npz",
+      "species_dir": "Chicken",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_02/Cow/frames.npz",
+      "species_dir": "Cow",
+      "frames": 100,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 396,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_02/Pig/frames.npz",
+      "species_dir": "Pig",
+      "frames": 81,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 320,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_02/Rabbit/frames.npz",
+      "species_dir": "Rabbit",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_02/Sheep/frames.npz",
+      "species_dir": "Sheep",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_03/Chicken/frames.npz",
+      "species_dir": "Chicken",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_03/Cow/frames.npz",
+      "species_dir": "Cow",
+      "frames": 87,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 344,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_03/Pig/frames.npz",
+      "species_dir": "Pig",
+      "frames": 64,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 252,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_03/Rabbit/frames.npz",
+      "species_dir": "Rabbit",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_03/Sheep/frames.npz",
+      "species_dir": "Sheep",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_04/Cow/frames.npz",
+      "species_dir": "Cow",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_04/Pig/frames.npz",
+      "species_dir": "Pig",
+      "frames": 104,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 412,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_04/Sheep/frames.npz",
+      "species_dir": "Sheep",
+      "frames": 75,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 296,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_05/Cow/frames.npz",
+      "species_dir": "Cow",
+      "frames": 109,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 432,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_05/Pig/frames.npz",
+      "species_dir": "Pig",
+      "frames": 95,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 376,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_05/Sheep/frames.npz",
+      "species_dir": "Sheep",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_06/Cow/frames.npz",
+      "species_dir": "Cow",
+      "frames": 109,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 432,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_06/Pig/frames.npz",
+      "species_dir": "Pig",
+      "frames": 97,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 384,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_06/Sheep/frames.npz",
+      "species_dir": "Sheep",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_07/Cow/frames.npz",
+      "species_dir": "Cow",
+      "frames": 91,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 360,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_07/Pig/frames.npz",
+      "species_dir": "Pig",
+      "frames": 100,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 396,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_07/Sheep/frames.npz",
+      "species_dir": "Sheep",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_08/Cow/frames.npz",
+      "species_dir": "Cow",
+      "frames": 114,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 452,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_08/Pig/frames.npz",
+      "species_dir": "Pig",
+      "frames": 106,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 420,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_08/Sheep/frames.npz",
+      "species_dir": "Sheep",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_09/Cow/frames.npz",
+      "species_dir": "Cow",
+      "frames": 91,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 360,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_09/Pig/frames.npz",
+      "species_dir": "Pig",
+      "frames": 88,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 348,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_09/Sheep/frames.npz",
+      "species_dir": "Sheep",
+      "frames": 120,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "ticks_max": 476,
+      "note": "MineRL pilot frames only; no masks/boxes"
+    },
+    {
+      "path": "experiments/hunt_20261214/flock/world_8610.npz",
+      "species_dir": "flock",
+      "frames": 261,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": true,
+      "arrays": {
+        "pose": [
+          261
+        ],
+        "tick": [
+          261
+        ],
+        "pov": [
+          261,
+          64,
+          64,
+          3
+        ],
+        "mask": [
+          261,
+          64,
+          64
+        ]
+      },
+      "ticks_max": 52,
+      "note": "legacy 64x64 moving-sheep data"
+    },
+    {
+      "path": "experiments/hunt_20261214/flock/world_8611.npz",
+      "species_dir": "flock",
+      "frames": 260,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": true,
+      "arrays": {
+        "pose": [
+          260
+        ],
+        "tick": [
+          260
+        ],
+        "pov": [
+          260,
+          64,
+          64,
+          3
+        ],
+        "mask": [
+          260,
+          64,
+          64
+        ]
+      },
+      "ticks_max": 52,
+      "note": "legacy 64x64 moving-sheep data"
+    },
+    {
+      "path": "experiments/hunt_20261214/flock/world_8612.npz",
+      "species_dir": "flock",
+      "frames": 278,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": true,
+      "arrays": {
+        "pose": [
+          278
+        ],
+        "tick": [
+          278
+        ],
+        "pov": [
+          278,
+          64,
+          64,
+          3
+        ],
+        "mask": [
+          278,
+          64,
+          64
+        ]
+      },
+      "ticks_max": 52,
+      "note": "legacy 64x64 moving-sheep data"
+    },
+    {
+      "path": "experiments/hunt_20261214/flock/world_8620.npz",
+      "species_dir": "flock",
+      "frames": 286,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": true,
+      "arrays": {
+        "pose": [
+          286
+        ],
+        "tick": [
+          286
+        ],
+        "pov": [
+          286,
+          64,
+          64,
+          3
+        ],
+        "mask": [
+          286,
+          64,
+          64
+        ]
+      },
+      "ticks_max": 52,
+      "note": "legacy 64x64 moving-sheep data"
+    },
+    {
+      "path": "experiments/hunt_20261214/flock/world_8621.npz",
+      "species_dir": "flock",
+      "frames": 210,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": true,
+      "arrays": {
+        "pose": [
+          210
+        ],
+        "tick": [
+          210
+        ],
+        "pov": [
+          210,
+          64,
+          64,
+          3
+        ],
+        "mask": [
+          210,
+          64,
+          64
+        ]
+      },
+      "ticks_max": 52,
+      "note": "legacy 64x64 moving-sheep data"
+    },
+    {
+      "path": "experiments/hunt_20261214/flock/world_8820.npz",
+      "species_dir": "flock",
+      "frames": 237,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": true,
+      "arrays": {
+        "pose": [
+          237
+        ],
+        "tick": [
+          237
+        ],
+        "pov": [
+          237,
+          64,
+          64,
+          3
+        ],
+        "mask": [
+          237,
+          64,
+          64
+        ]
+      },
+      "ticks_max": 52,
+      "note": "legacy 64x64 moving-sheep data"
+    },
+    {
+      "path": "experiments/hunt_20261214/flock/world_8830.npz",
+      "species_dir": "flock",
+      "frames": 278,
+      "resolution": [
+        64,
+        64
+      ],
+      "labels_available": true,
+      "arrays": {
+        "pose": [
+          278
+        ],
+        "tick": [
+          278
+        ],
+        "pov": [
+          278,
+          64,
+          64,
+          3
+        ],
+        "mask": [
+          278,
+          64,
+          64
+        ]
+      },
+      "ticks_max": 52,
+      "note": "legacy 64x64 moving-sheep data"
+    }
+  ],
+  "unlabeled_field": [
+    {
+      "path": "field_01/8520/frames.npz",
+      "seed_dir": "8520",
+      "frames": 182,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_01"
+    },
+    {
+      "path": "field_01/8521/frames.npz",
+      "seed_dir": "8521",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_01"
+    },
+    {
+      "path": "field_01/8522/frames.npz",
+      "seed_dir": "8522",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_01"
+    },
+    {
+      "path": "field_01/9130/frames.npz",
+      "seed_dir": "9130",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_01"
+    },
+    {
+      "path": "field_01/9131/frames.npz",
+      "seed_dir": "9131",
+      "frames": 60,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_01"
+    },
+    {
+      "path": "field_01/9132/frames.npz",
+      "seed_dir": "9132",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_01"
+    },
+    {
+      "path": "field_02/8520/frames.npz",
+      "seed_dir": "8520",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_02"
+    },
+    {
+      "path": "field_02/8521/frames.npz",
+      "seed_dir": "8521",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_02"
+    },
+    {
+      "path": "field_02/8522/frames.npz",
+      "seed_dir": "8522",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_02"
+    },
+    {
+      "path": "field_02/9130/frames.npz",
+      "seed_dir": "9130",
+      "frames": 278,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_02"
+    },
+    {
+      "path": "field_02/9131/frames.npz",
+      "seed_dir": "9131",
+      "frames": 190,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_02"
+    },
+    {
+      "path": "field_02/9132/frames.npz",
+      "seed_dir": "9132",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_02"
+    },
+    {
+      "path": "field_03/8520/frames.npz",
+      "seed_dir": "8520",
+      "frames": 189,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_03"
+    },
+    {
+      "path": "field_03/8521/frames.npz",
+      "seed_dir": "8521",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_03"
+    },
+    {
+      "path": "field_03/8522/frames.npz",
+      "seed_dir": "8522",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_03"
+    },
+    {
+      "path": "field_03/9130/frames.npz",
+      "seed_dir": "9130",
+      "frames": 236,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_03"
+    },
+    {
+      "path": "field_03/9131/frames.npz",
+      "seed_dir": "9131",
+      "frames": 224,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_03"
+    },
+    {
+      "path": "field_03/9132/frames.npz",
+      "seed_dir": "9132",
+      "frames": 300,
+      "resolution": [
+        128,
+        128
+      ],
+      "labels_available": false,
+      "arrays": [
+        "frames",
+        "ticks"
+      ],
+      "group": "field_03"
+    }
+  ],
+  "public": {
+    "pairs": {
+      "path": "native_128/external_mobs/pairs.npz",
+      "species_note": "cow/pig/sheep; masks derived from public instances"
+    },
+    "nonprey": {
+      "path": "native_128/yolo_01/nonprey.npz",
+      "species_note": "wolf/other sprites; 96x96 crops"
+    }
+  },
+  "note": "Only local controlled 9010-9031/9210-9231 datasets carry per-frame class masks. Pilots/chickens are 64x64 and unlabeled; field_01/02/03 are unlabeled diagnostics. No existing local dataset contains chicken or wolf mask labels."
+}

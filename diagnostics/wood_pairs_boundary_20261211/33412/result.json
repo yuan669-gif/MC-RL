@@ -1,0 +1,86 @@
+{
+  "seed": 33412,
+  "ticks": 395,
+  "target_block": [
+    231,
+    72,
+    248
+  ],
+  "selected_samples": 28,
+  "reason": "complete",
+  "coverage": [
+    {
+      "requested_range": 3.65,
+      "reached_geometry": true,
+      "center_hits_same_block": true,
+      "measured_range_accepted": true,
+      "actual_horizontal_range": 4.218361263830161,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.5144493270769,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.7198591232299805
+      }
+    },
+    {
+      "requested_range": 3.9,
+      "reached_geometry": true,
+      "center_hits_same_block": true,
+      "measured_range_accepted": true,
+      "actual_horizontal_range": 4.406839544706543,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.51397221941018,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.908277988433838
+      }
+    },
+    {
+      "requested_range": 4.12,
+      "reached_geometry": true,
+      "center_hits_same_block": true,
+      "measured_range_accepted": true,
+      "actual_horizontal_range": 4.659564055357976,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.51309963689927,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.160937309265137
+      }
+    },
+    {
+      "requested_range": 4.38,
+      "reached_geometry": true,
+      "center_hits_same_block": true,
+      "measured_range_accepted": true,
+      "actual_horizontal_range": 4.912288566009408,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.5125306959453,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.413597106933594
+      }
+    }
+  ],
+  "elapsed": 59.53743100166321
+}

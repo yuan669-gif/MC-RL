@@ -1,0 +1,18 @@
+{
+  "arm": "ppo",
+  "train": false,
+  "decision_steps": 61,
+  "ticks": 480,
+  "return_sum": -0.22615724636380238,
+  "peak": 4.061484058179168,
+  "logs": 0,
+  "selector_calls": 480,
+  "gradient_steps": 0,
+  "excluded_from_submission": true,
+  "counts": [
+    1,
+    59,
+    1
+  ],
+  "credited_ticks": 480
+}

@@ -1,0 +1,80 @@
+{
+  "149": {
+    "previous": [
+      null,
+      null,
+      null
+    ],
+    "current": [
+      null,
+      null,
+      null
+    ]
+  },
+  "23": {
+    "previous": [
+      null,
+      null,
+      null
+    ],
+    "current": [
+      801,
+      null,
+      null
+    ]
+  },
+  "211": {
+    "previous": [
+      876,
+      1235,
+      1418
+    ],
+    "current": [
+      990,
+      1979,
+      2155
+    ]
+  },
+  "401": {
+    "previous": [
+      471,
+      1073,
+      1249
+    ],
+    "current": [
+      123,
+      null,
+      null
+    ]
+  },
+  "11": {
+    "previous": [
+      191,
+      539,
+      760
+    ],
+    "current": [
+      95,
+      1542,
+      1719
+    ]
+  },
+  "76031": {
+    "cobblestone": 536,
+    "coal": 1388,
+    "torch": 1392,
+    "placed": 1400
+  },
+  "76033": {
+    "cobblestone": 1192,
+    "coal": 2024,
+    "torch": 2028,
+    "placed": 2036
+  },
+  "76032": {
+    "cobblestone": 280,
+    "coal": 1124,
+    "torch": 1128,
+    "placed": 1136
+  }
+}

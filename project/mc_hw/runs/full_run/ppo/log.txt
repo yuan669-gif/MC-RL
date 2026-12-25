@@ -1,0 +1,125 @@
+从 /home/nxz/mc_hw/runs/full_run/bc/bc.pt 初始化
+[   1] ticks      2368 eps     0 score   0.0 ent 0.00 kl 0.000 bc nan fps 19 | 
+  回放已保存 /home/nxz/mc_hw/runs/full_run/ppo/replays/u0001_wood_0.npz
+[   2] ticks      6192 eps     2 score   0.0 ent 0.00 kl 0.000 bc nan fps 22 | wood:0/0.00
+[   3] ticks      9872 eps     4 score   0.0 ent 0.00 kl 0.000 bc nan fps 22 | wood:0/0.00
+[   4] ticks     12120 eps     6 score  50.0 ent 0.96 kl 0.034 bc 0.76 fps 21 | explore:100/1.00 wood:0/0.00
+[   5] ticks     15600 eps     8 score  53.3 ent 1.77 kl 0.027 bc 0.31 fps 22 | explore:100/1.00 wood:7/0.00
+[   6] ticks     18704 eps     9 score  52.9 ent 1.58 kl 0.012 bc 0.27 fps 22 | explore:100/1.00 wood:6/0.00
+[   7] ticks     21720 eps    10 score  52.5 ent 1.71 kl 0.019 bc 0.41 fps 23 | explore:100/1.00 wood:5/0.00
+[   8] ticks     25175 eps    13 score  39.7 ent 1.67 kl 0.006 bc 0.39 fps 22 | explore:75/0.75 wood:4/0.00
+[   9] ticks     29327 eps    15 score  42.0 ent 1.56 kl 0.008 bc 0.17 fps 23 | explore:80/0.80 wood:4/0.00
+[  10] ticks     32279 eps    18 score  36.1 ent 1.69 kl 0.005 bc 0.39 fps 22 | explore:68/0.62 wood:4/0.00
+[  11] ticks     35039 eps    19 score  36.2 ent 1.72 kl 0.010 bc 0.30 fps 22 | explore:68/0.56 wood:4/0.00
+  回放已保存 /home/nxz/mc_hw/runs/full_run/ppo/replays/u0011_explore_100.npz
+[  12] ticks     37535 eps    22 score  37.8 ent 1.60 kl 0.005 bc 0.60 fps 22 | explore:72/0.58 wood:4/0.00
+[  13] ticks     40519 eps    24 score  35.9 ent 1.65 kl 0.003 bc 0.12 fps 22 | explore:68/0.50 wood:4/0.00
+[  14] ticks     43094 eps    27 score  36.6 ent 1.61 kl 0.006 bc 0.50 fps 21 | explore:69/0.53 wood:4/0.00
+[  15] ticks     45423 eps    29 score  36.9 ent 1.50 kl 0.002 bc 0.47 fps 21 | explore:70/0.53 wood:4/0.00
+[  16] ticks     48211 eps    31 score  37.1 ent 1.96 kl 0.001 bc 0.31 fps 21 | explore:70/0.52 wood:4/0.00
+[  17] ticks     50907 eps    33 score  37.6 ent 1.67 kl 0.006 bc 0.30 fps 21 | explore:72/0.55 wood:4/0.00
+[  18] ticks     53115 eps    34 score  37.5 ent 1.68 kl 0.005 bc 0.42 fps 21 | explore:72/0.55 wood:3/0.00
+[  19] ticks     55916 eps    36 score  35.8 ent 1.97 kl 0.001 bc 0.33 fps 21 | explore:68/0.52 wood:3/0.00
+[  20] ticks     58860 eps    36 score  35.8 ent 2.02 kl 0.004 bc 0.29 fps 21 | explore:68/0.52 wood:3/0.00
+[  21] ticks     62075 eps    38 score  22.9 ent 1.99 kl 0.005 bc 0.28 fps 21 | explore:66/0.50 wood:3/0.00 craft:0/0.00
+[  22] ticks     64867 eps    40 score  35.9 ent 1.66 kl 0.004 bc 0.40 fps 21 | explore:67/0.52 wood:3/0.00 craft:38/0.50
+[  23] ticks     67939 eps    40 score  35.9 ent 1.85 kl 0.002 bc 0.16 fps 22 | explore:67/0.52 wood:3/0.00 craft:38/0.50
+  回放已保存 /home/nxz/mc_hw/runs/full_run/ppo/replays/u0023_craft_0.npz
+[  24] ticks     70555 eps    41 score  31.7 ent 1.84 kl 0.002 bc 0.39 fps 22 | explore:67/0.52 wood:3/0.00 craft:25/0.33
+[  25] ticks     73203 eps    42 score  29.6 ent 1.92 kl 0.003 bc 0.23 fps 21 | explore:67/0.52 wood:3/0.00 craft:19/0.25
+[  26] ticks     76883 eps    43 score  28.4 ent 1.97 kl 0.003 bc 0.23 fps 22 | explore:67/0.52 wood:3/0.00 craft:15/0.20
+[  27] ticks     80171 eps    44 score  27.5 ent 1.96 kl 0.005 bc 0.24 fps 22 | explore:67/0.52 wood:3/0.00 craft:12/0.17
+[  28] ticks     83147 eps    45 score  26.9 ent 1.98 kl 0.002 bc 0.36 fps 22 | explore:67/0.52 wood:3/0.00 craft:11/0.14
+[  29] ticks     86035 eps    45 score  26.9 ent 1.87 kl 0.005 bc 0.25 fps 22 | explore:67/0.52 wood:3/0.00 craft:11/0.14
+[  30] ticks     89259 eps    46 score  26.5 ent 1.95 kl 0.007 bc 0.25 fps 22 | explore:67/0.52 wood:3/0.00 craft:9/0.12
+[  31] ticks     91923 eps    48 score  26.2 ent 1.93 kl 0.003 bc 0.26 fps 22 | explore:67/0.50 wood:3/0.00 craft:8/0.11
+[  32] ticks     94571 eps    49 score  19.6 ent 1.94 kl 0.016 bc 0.00 fps 22 | explore:67/0.50 wood:3/0.00 craft:8/0.11 shelter:0/0.00
+[  33] ticks     97515 eps    50 score  19.6 ent 2.11 kl 0.016 bc 0.01 fps 22 | explore:67/0.50 wood:3/0.00 craft:8/0.11 shelter:0/0.00
+[  34] ticks    100667 eps    51 score  19.4 ent 2.18 kl 0.010 bc 0.13 fps 22 | explore:67/0.50 wood:3/0.00 craft:8/0.10 shelter:0/0.00
+[  35] ticks    104203 eps    53 score  18.6 ent 2.22 kl 0.005 bc 0.18 fps 22 | explore:64/0.46 wood:3/0.00 craft:8/0.10 shelter:0/0.00
+[  36] ticks    107227 eps    54 score  18.5 ent 1.66 kl 0.019 bc 0.11 fps 22 | explore:64/0.46 wood:3/0.00 craft:7/0.09 shelter:0/0.00
+[  37] ticks    111187 eps    55 score  17.9 ent 2.20 kl 0.005 bc 0.25 fps 22 | explore:62/0.45 wood:3/0.00 craft:7/0.09 shelter:0/0.00
+[  38] ticks    115267 eps    56 score  17.8 ent 2.28 kl 0.005 bc 0.27 fps 23 | explore:62/0.45 wood:3/0.00 craft:6/0.08 shelter:0/0.00
+[  39] ticks    119067 eps    58 score  17.7 ent 2.35 kl 0.004 bc 0.27 fps 23 | explore:62/0.43 wood:3/0.00 craft:6/0.08 shelter:0/0.00
+  回放已保存 /home/nxz/mc_hw/runs/full_run/ppo/replays/u0039_explore_0.npz
+[  40] ticks    123383 eps    61 score  16.6 ent 2.22 kl 0.002 bc 0.18 fps 23 | explore:58/0.41 wood:3/0.00 craft:5/0.07 shelter:0/0.00
+[  41] ticks    127487 eps    62 score  16.6 ent 2.20 kl 0.002 bc 0.09 fps 23 | explore:58/0.41 wood:3/0.00 craft:5/0.07 shelter:0/0.00
+[  42] ticks    131159 eps    63 score  16.5 ent 2.29 kl 0.001 bc 0.09 fps 23 | explore:58/0.41 wood:3/0.00 craft:5/0.06 shelter:0/0.00
+[  43] ticks    134686 eps    64 score  16.0 ent 2.24 kl 0.002 bc 0.15 fps 23 | explore:56/0.39 wood:3/0.00 craft:5/0.06 shelter:0/0.00
+[  44] ticks    137454 eps    66 score  16.0 ent 2.14 kl 0.001 bc 0.02 fps 23 | explore:56/0.39 wood:3/0.00 craft:4/0.06 shelter:0/0.00
+[  45] ticks    139978 eps    68 score  15.9 ent 1.84 kl 0.002 bc 0.31 fps 23 | explore:56/0.40 wood:3/0.00 craft:4/0.06 shelter:0/0.00
+[  46] ticks    142998 eps    70 score  15.8 ent 2.08 kl 0.001 bc 0.18 fps 23 | explore:56/0.40 wood:3/0.00 craft:4/0.05 shelter:0/0.00
+[  47] ticks    146158 eps    71 score  15.9 ent 2.08 kl 0.001 bc 0.31 fps 23 | explore:56/0.39 wood:3/0.00 craft:4/0.05 shelter:0/0.00
+[  48] ticks    150142 eps    73 score  21.6 ent 2.11 kl 0.002 bc 0.07 fps 23 | explore:56/0.39 wood:3/0.00 craft:4/0.05 shelter:23/0.20
+[  49] ticks    154346 eps    75 score  21.2 ent 2.16 kl 0.003 bc 0.17 fps 23 | explore:55/0.38 wood:3/0.00 craft:4/0.05 shelter:23/0.20
+[  50] ticks    158994 eps    77 score  26.7 ent 2.11 kl 0.004 bc 0.12 fps 23 | explore:55/0.38 wood:3/0.00 craft:4/0.05 shelter:45/0.43
+  回放已保存 /home/nxz/mc_hw/runs/full_run/ppo/replays/u0050_craft_0.npz
+[  51] ticks    163813 eps    81 score  27.3 ent 1.97 kl 0.001 bc 0.24 fps 23 | explore:55/0.38 wood:3/0.00 craft:4/0.05 shelter:48/0.44
+[  52] ticks    168205 eps    82 score  27.2 ent 2.21 kl 0.001 bc 0.17 fps 24 | explore:55/0.38 wood:3/0.00 craft:3/0.05 shelter:48/0.44
+[  53] ticks    174145 eps    85 score  27.3 ent 2.05 kl 0.002 bc 0.14 fps 24 | explore:55/0.38 wood:3/0.00 craft:3/0.04 shelter:48/0.45
+[  54] ticks    179540 eps    88 score  29.3 ent 2.08 kl 0.003 bc 0.43 fps 24 | explore:55/0.38 wood:3/0.00 craft:3/0.04 shelter:56/0.54
+[  55] ticks    184898 eps    90 score  27.9 ent 2.15 kl 0.001 bc 0.22 fps 24 | explore:53/0.37 wood:3/0.00 craft:3/0.04 shelter:52/0.50
+[  56] ticks    188634 eps    91 score  27.8 ent 2.20 kl 0.001 bc 0.19 fps 24 | explore:53/0.37 wood:3/0.00 craft:3/0.04 shelter:52/0.50
+[  57] ticks    192994 eps    92 score  22.3 ent 2.18 kl 0.002 bc 0.24 fps 24 | explore:53/0.37 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:52/0.50
+[  58] ticks    198101 eps    95 score  23.4 ent 2.12 kl 0.001 bc 0.34 fps 24 | explore:53/0.36 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:58/0.56
+[  59] ticks    202559 eps    98 score  23.9 ent 2.09 kl 0.001 bc 0.22 fps 24 | explore:53/0.35 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:61/0.59
+[  60] ticks    207047 eps    99 score  23.9 ent 2.08 kl 0.001 bc 0.32 fps 24 | explore:53/0.35 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:61/0.59
+  回放已保存 /home/nxz/mc_hw/runs/full_run/ppo/replays/u0060_shelter_100.npz
+[  61] ticks    212079 eps   102 score  24.4 ent 2.14 kl 0.002 bc 0.26 fps 24 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:63/0.61
+[  62] ticks    217935 eps   104 score  25.1 ent 1.98 kl 0.003 bc 0.06 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:66/0.65
+[  63] ticks    222359 eps   106 score  25.7 ent 1.86 kl 0.008 bc 0.15 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:70/0.68
+[  64] ticks    226823 eps   107 score  26.0 ent 1.83 kl 0.007 bc 0.07 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:71/0.70
+[  65] ticks    230871 eps   108 score  26.0 ent 1.54 kl 0.001 bc 0.20 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:71/0.70
+[  66] ticks    235967 eps   109 score  25.5 ent 1.96 kl 0.003 bc 0.03 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:69/0.67
+[  67] ticks    240711 eps   111 score  25.6 ent 1.89 kl 0.005 bc 0.07 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:69/0.68
+[  68] ticks    244895 eps   111 score  25.6 ent 2.02 kl 0.004 bc 0.27 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 shelter:69/0.68
+[  69] ticks    249053 eps   113 score  21.5 ent 1.94 kl 0.004 bc 0.23 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:70/0.69
+[  70] ticks    253197 eps   113 score  21.5 ent 1.99 kl 0.001 bc 0.43 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:70/0.69
+[  71] ticks    257457 eps   115 score  21.5 ent 1.96 kl 0.001 bc 0.11 fps 25 | explore:53/0.33 wood:3/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:70/0.69
+[  72] ticks    261849 eps   117 score  21.5 ent 2.13 kl 0.002 bc 0.00 fps 25 | explore:53/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:70/0.69
+[  73] ticks    265993 eps   117 score  21.5 ent 2.00 kl 0.004 bc 0.16 fps 25 | explore:53/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:70/0.69
+[  74] ticks    270333 eps   120 score  21.5 ent 2.23 kl 0.003 bc 0.13 fps 25 | explore:53/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:71/0.70
+[  75] ticks    274573 eps   120 score  21.5 ent 2.34 kl 0.001 bc 0.33 fps 26 | explore:53/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:71/0.70
+  回放已保存 /home/nxz/mc_hw/runs/full_run/ppo/replays/u0075_hunt_0.npz
+[  76] ticks    278725 eps   122 score  21.7 ent 2.12 kl 0.003 bc 0.28 fps 26 | explore:53/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:72/0.71
+[  77] ticks    282805 eps   123 score  21.8 ent 2.22 kl 0.002 bc 0.21 fps 26 | explore:53/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:73/0.72
+[  78] ticks    286413 eps   124 score  21.8 ent 2.12 kl 0.002 bc 0.22 fps 26 | explore:53/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:73/0.72
+[  79] ticks    289869 eps   124 score  21.8 ent 2.06 kl 0.005 bc 0.20 fps 26 | explore:53/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:73/0.72
+[  80] ticks    293053 eps   124 score  21.8 ent 1.99 kl 0.005 bc 0.30 fps 26 | explore:53/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:73/0.72
+[  81] ticks    297507 eps   127 score  21.5 ent 1.91 kl 0.004 bc 0.21 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:72/0.70
+[  82] ticks    301387 eps   128 score  21.7 ent 1.87 kl 0.002 bc 0.06 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.04 hunt:0/0.00 eat:0/0.00 shelter:73/0.71
+[  83] ticks    305504 eps   129 score  18.6 ent 1.88 kl 0.002 bc 0.45 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.04 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:73/0.71
+[  84] ticks    309568 eps   131 score  18.5 ent 2.11 kl 0.000 bc 0.07 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:73/0.71
+[  85] ticks    314184 eps   131 score  18.5 ent 2.07 kl 0.006 bc 0.01 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:73/0.71
+[  86] ticks    318312 eps   132 score  18.5 ent 2.16 kl 0.001 bc 0.39 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:73/0.71
+[  87] ticks    322184 eps   133 score  18.5 ent 2.07 kl 0.004 bc 0.42 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:73/0.71
+[  88] ticks    326664 eps   133 score  18.5 ent 2.08 kl 0.003 bc 0.44 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:73/0.71
+[  89] ticks    331368 eps   135 score  18.7 ent 2.10 kl 0.002 bc 0.06 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:74/0.72
+[  90] ticks    336176 eps   137 score  18.7 ent 2.12 kl 0.002 bc 0.21 fps 26 | explore:52/0.33 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:74/0.71
+[  91] ticks    341288 eps   140 score  18.7 ent 2.17 kl 0.002 bc 0.23 fps 26 | explore:52/0.32 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:74/0.71
+[  92] ticks    346520 eps   140 score  18.7 ent 2.09 kl 0.004 bc 0.17 fps 26 | explore:52/0.32 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:74/0.71
+  回放已保存 /home/nxz/mc_hw/runs/full_run/ppo/replays/u0092_tools_0.npz
+[  93] ticks    350976 eps   141 score  18.7 ent 2.09 kl 0.002 bc 0.31 fps 26 | explore:52/0.32 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:74/0.71
+[  94] ticks    355440 eps   142 score  18.7 ent 2.08 kl 0.002 bc 0.33 fps 26 | explore:52/0.32 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:74/0.71
+[  95] ticks    359753 eps   144 score  18.7 ent 1.96 kl 0.003 bc 0.17 fps 26 | explore:52/0.32 wood:2/0.00 craft:3/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:74/0.71
+[  96] ticks    365057 eps   146 score  18.8 ent 2.00 kl 0.001 bc 0.14 fps 26 | explore:52/0.32 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:75/0.72
+[  97] ticks    369497 eps   146 score  18.8 ent 2.12 kl 0.002 bc 0.20 fps 27 | explore:52/0.32 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:75/0.72
+[  98] ticks    375129 eps   148 score  18.9 ent 2.03 kl 0.002 bc 0.21 fps 27 | explore:52/0.32 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:76/0.73
+[  99] ticks    380385 eps   149 score  18.9 ent 2.07 kl 0.005 bc 0.06 fps 27 | explore:52/0.32 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:76/0.73
+[ 100] ticks    386417 eps   150 score  18.9 ent 2.08 kl 0.006 bc 0.14 fps 27 | explore:52/0.32 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:76/0.73
+[ 101] ticks    392697 eps   151 score  18.9 ent 1.92 kl 0.002 bc 0.20 fps 27 | explore:52/0.32 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:76/0.73
+[ 102] ticks    398785 eps   154 score  18.9 ent 2.01 kl 0.001 bc 0.08 fps 27 | explore:51/0.31 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:77/0.74
+[ 103] ticks    404297 eps   154 score  18.9 ent 2.01 kl 0.003 bc 0.06 fps 27 | explore:51/0.31 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:77/0.74
+[ 104] ticks    410097 eps   155 score  18.9 ent 2.03 kl 0.006 bc 0.08 fps 27 | explore:51/0.31 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:77/0.74
+[ 105] ticks    415713 eps   156 score  18.9 ent 2.06 kl 0.003 bc 0.17 fps 27 | explore:51/0.31 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:77/0.74
+[ 106] ticks    421281 eps   159 score  19.0 ent 2.02 kl 0.002 bc 0.09 fps 27 | explore:51/0.31 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:78/0.75
+  回放已保存 /home/nxz/mc_hw/runs/full_run/ppo/replays/u0106_tools_0.npz
+[ 107] ticks    426768 eps   162 score  18.9 ent 1.73 kl 0.003 bc 0.13 fps 27 | explore:50/0.30 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:78/0.76
+[ 108] ticks    432199 eps   164 score  19.0 ent 2.00 kl 0.001 bc 0.17 fps 27 | explore:50/0.30 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:79/0.76
+[ 109] ticks    438775 eps   165 score  19.0 ent 1.90 kl 0.001 bc 0.16 fps 28 | explore:50/0.30 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:79/0.76
+[ 110] ticks    444415 eps   166 score  19.1 ent 1.87 kl 0.000 bc 0.19 fps 28 | explore:50/0.30 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:79/0.77
+[ 111] ticks    450094 eps   168 score  19.1 ent 1.83 kl 0.002 bc 0.10 fps 28 | explore:50/0.30 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:79/0.77
+[ 112] ticks    456470 eps   169 score  19.1 ent 1.86 kl 0.001 bc 0.11 fps 28 | explore:50/0.30 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:80/0.77
+[ 113] ticks    461742 eps   171 score  19.0 ent 1.90 kl 0.002 bc 0.17 fps 28 | explore:49/0.30 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:80/0.77
+[ 114] ticks    468557 eps   172 score  19.0 ent 1.71 kl 0.001 bc 0.04 fps 28 | explore:49/0.30 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:80/0.77
+[ 115] ticks    475117 eps   173 score  19.0 ent 1.79 kl 0.001 bc 0.09 fps 28 | explore:49/0.30 wood:2/0.00 craft:2/0.03 tools:0/0.00 hunt:0/0.00 eat:0/0.00 shelter:80/0.77

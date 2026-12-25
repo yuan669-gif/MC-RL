@@ -1,0 +1,10 @@
+{
+  "decisions": 24,
+  "categories": {
+    "other": 16,
+    "turn_search_hazard_or_memory": 8
+  },
+  "chop_outcomes": {},
+  "alignment": "all saved RGB hashes, labels, timestamps, and post-to-next-pre chains verified",
+  "caveats": "crosshair confirmation is not segmentation; rough view is not visibility; mixed teacher/student episodes are not policy scores"
+}

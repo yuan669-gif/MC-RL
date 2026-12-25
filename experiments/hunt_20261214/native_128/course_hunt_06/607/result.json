@@ -1,0 +1,33 @@
+{
+  "seed": 607,
+  "ticks": 1200,
+  "end": "budget",
+  "life": 20.0,
+  "air": 300.0,
+  "actions": {
+    "level": 17,
+    "survey": 123,
+    "aim": 9,
+    "avoid_wolf": 17,
+    "reacquire": 16,
+    "attempt": 1,
+    "observe": 1,
+    "approach": 7,
+    "turn": 19,
+    "explore": 90
+  },
+  "resolution": 128,
+  "feedback": {
+    "no_flash": 1
+  },
+  "standard_only": true,
+  "supplied_animal": false,
+  "supplied_sword": true,
+  "flat": false,
+  "meat": {},
+  "seen": 20,
+  "confirmed": 7,
+  "attempts": [
+    96
+  ]
+}

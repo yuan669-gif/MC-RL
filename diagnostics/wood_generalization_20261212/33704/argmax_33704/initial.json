@@ -1,0 +1,18 @@
+{
+  "state": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": 195.5,
+    "y": 72.0,
+    "z": 193.5,
+    "yaw": 0.0,
+    "pitch": 0.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 1.0,
+    "dy": 0.0
+  },
+  "pov_sha256": "8d6a82844b61cf5eb1ece5e4957ab01ff0aa4d948e3d113a69369e9acdcb4e56"
+}

@@ -1,0 +1,2333 @@
+{
+  "seed": 11,
+  "ticks": 23987,
+  "done": true,
+  "transitions": [
+    {
+      "phase": "explore",
+      "start": 0,
+      "end": 1213,
+      "reason": "stalled_exploration",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "wood",
+      "start": 1213,
+      "end": 1837,
+      "reason": "success",
+      "logs": 3.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "craft",
+      "start": 1837,
+      "end": 1888,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "tools",
+      "start": 1888,
+      "end": 1923,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "hunt",
+      "start": 1923,
+      "end": 3360,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 2.0,
+      "food": 20.0
+    },
+    {
+      "phase": "mine",
+      "start": 3360,
+      "end": 8356,
+      "reason": "picks_exhausted"
+    }
+  ],
+  "marks": {
+    "wood": {
+      "log1": 1661,
+      "log3": 1837
+    },
+    "craft": {
+      "log1": 1661,
+      "log3": 1837,
+      "planks": 1840,
+      "stick": 1864,
+      "table": 1872,
+      "placed": 1888
+    },
+    "tools": {
+      "log3": 1837,
+      "table": 1872,
+      "placed": 1888,
+      "sword": 1899,
+      "pickaxe": 1915,
+      "wield": 1923
+    },
+    "shelter": {},
+    "nightfall": {
+      "log3": 1837,
+      "table": 1872,
+      "dusk": 13000,
+      "night": 16000
+    },
+    "survive_day": {
+      "log1": 1661,
+      "table": 1872,
+      "t6000": 6000,
+      "t12000": 12000,
+      "t18000": 18000,
+      "t24000": 23800,
+      "fed": 23987
+    },
+    "hunt": {
+      "meat1": 3360,
+      "healthy": 6000
+    },
+    "eat": {
+      "meat1": 3360
+    },
+    "torch": {
+      "pickaxe": 1915
+    },
+    "explore": {
+      "dist8": 55,
+      "dist16": 909,
+      "unhurt": 1600
+    }
+  },
+  "times": {
+    "log1": 1661,
+    "log3": 1837,
+    "table": 1872,
+    "placed": 1888,
+    "sword": 1899,
+    "pickaxe": 1915,
+    "wield": 1923,
+    "meat": 3360
+  },
+  "final": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -113.65876327137272,
+    "y": 55.0,
+    "z": 264.5295427369586,
+    "yaw": 147.98322,
+    "pitch": -69.99999,
+    "log": 0.0,
+    "dirt": 8.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": -10.0,
+    "hand": "air",
+    "planks": 1.0,
+    "stick": 1.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 1.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 2.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 14.0,
+    "sun": 0.93071574
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 3200,
+    "craft": 3600,
+    "tools": 4200,
+    "hunt": 6000
+  },
+  "episode": {
+    "seed": 11,
+    "survival_steps": 23987,
+    "survived_day": true,
+    "alive": true,
+    "life": 20.0,
+    "food": 20.0
+  },
+  "skills": {
+    "wood": {
+      "score": 75.0,
+      "success": true,
+      "horizon": 2400,
+      "goal": "log3"
+    },
+    "craft": {
+      "score": 100.0,
+      "success": true,
+      "horizon": 3600,
+      "goal": "placed"
+    },
+    "tools": {
+      "score": 100.0,
+      "success": true,
+      "horizon": 6000,
+      "goal": "pickaxe"
+    },
+    "shelter": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "sealed"
+    },
+    "nightfall": {
+      "score": 65.0,
+      "success": true,
+      "horizon": 16000,
+      "goal": "night"
+    },
+    "survive_day": {
+      "score": 90.0,
+      "success": true,
+      "horizon": 24000,
+      "goal": "t24000"
+    },
+    "hunt": {
+      "score": 75.0,
+      "success": true,
+      "horizon": 6000,
+      "goal": "meat1"
+    },
+    "eat": {
+      "score": 30.0,
+      "success": false,
+      "horizon": 7200,
+      "goal": "ate"
+    },
+    "torch": {
+      "score": 20.0,
+      "success": false,
+      "horizon": 12000,
+      "goal": "torch"
+    },
+    "explore": {
+      "score": 70.0,
+      "success": false,
+      "horizon": 1600,
+      "goal": "dist32"
+    }
+  },
+  "mining_handoff": {
+    "tick": 3360,
+    "pickaxe": true,
+    "food": 20.0,
+    "meat_obtained": true,
+    "ate": false,
+    "picks": 1,
+    "sticks": 1
+  },
+  "meals": [],
+  "prey_estimates": [
+    [
+      336,
+      -126.0164959938669,
+      251.7922967184045
+    ],
+    [
+      352,
+      -120.15242090332947,
+      255.0522492350761
+    ],
+    [
+      1216,
+      -99.68219832955344,
+      215.60235154049587
+    ]
+  ],
+  "peak_logs_by_2400": 3,
+  "sprint_ticks": 910,
+  "early_wood": [
+    {
+      "start": 152,
+      "signal": "yolo_trunk",
+      "stop": 325,
+      "logs": 0,
+      "reason": "resume_course"
+    }
+  ],
+  "trunk_sha": "cd6f4cdd6ad4718c4271cae95d4cba19389a7c82973ff612e93d1b80d934232f",
+  "trunk_cut": 0.4,
+  "trunk_checks": 64,
+  "trunk_guided": 11,
+  "third_tick": 1837,
+  "grace": 0,
+  "vine_clears": 0,
+  "chain": {
+    "hold_through_cracks": 2,
+    "anchor_pickup": 2
+  },
+  "attempts": [
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 0,
+      "automatic_pickup": true,
+      "cut_pitch": 15.0,
+      "position": [
+        -104.96077605872209,
+        68.0,
+        213.30000001192093
+      ],
+      "estimated_horizontal_range": 0.3888888888888889,
+      "attack_ticks": 80,
+      "restarted": false
+    },
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 0,
+      "automatic_pickup": true,
+      "cut_pitch": 69.31772,
+      "position": [
+        -104.96077605872209,
+        68.0,
+        213.30000001192093
+      ],
+      "estimated_horizontal_range": 0.3888888888888889,
+      "attack_ticks": 80,
+      "restarted": false
+    }
+  ],
+  "safe_ticks": {
+    "daylight": 44
+  },
+  "use_trunk": true,
+  "mining": {
+    "start": 3360,
+    "stop": "picks_exhausted",
+    "times": {},
+    "peak_picks": 1,
+    "peak_stone": 0,
+    "actions": {
+      "return_home": 1320,
+      "to_site": 231,
+      "equip_pickaxe": 1,
+      "settle": 63,
+      "aim": 171,
+      "chop": 596,
+      "walk": 31
+    },
+    "weights": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+    "budget": 5200,
+    "deadline": 12000,
+    "losses": [
+      [
+        8356,
+        0
+      ]
+    ],
+    "reserve_attack_ticks": 0,
+    "first_reserve_attack": null
+  },
+  "night": {
+    "start": 8356,
+    "depth": 9.0,
+    "confirmed": null,
+    "stay400": null,
+    "longest_stay": 0,
+    "seal_attempts": 342,
+    "mode": "dapg",
+    "weight_sha": "3b17397e0aa2359660e8a3372b68ae052ebeb46ab10bbacea974ab1370c44b6c",
+    "placements": [
+      {
+        "requested": 8422,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8431
+      },
+      {
+        "requested": 8471,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8480
+      },
+      {
+        "requested": 8520,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8529
+      },
+      {
+        "requested": 8569,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8578
+      },
+      {
+        "requested": 8618,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8627
+      },
+      {
+        "requested": 8667,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8676
+      },
+      {
+        "requested": 8716,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8725
+      },
+      {
+        "requested": 8765,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8774
+      },
+      {
+        "requested": 8814,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8823
+      },
+      {
+        "requested": 8863,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8872
+      },
+      {
+        "requested": 8912,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8921
+      },
+      {
+        "requested": 8961,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 8970
+      },
+      {
+        "requested": 9018,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9027
+      },
+      {
+        "requested": 9067,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9076
+      },
+      {
+        "requested": 9116,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9125
+      },
+      {
+        "requested": 9165,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9174
+      },
+      {
+        "requested": 9214,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9223
+      },
+      {
+        "requested": 9263,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9272
+      },
+      {
+        "requested": 9312,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9321
+      },
+      {
+        "requested": 9361,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9370
+      },
+      {
+        "requested": 9410,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9419
+      },
+      {
+        "requested": 9459,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9468
+      },
+      {
+        "requested": 9508,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9517
+      },
+      {
+        "requested": 9565,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9574
+      },
+      {
+        "requested": 9614,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9623
+      },
+      {
+        "requested": 9663,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9672
+      },
+      {
+        "requested": 9712,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9721
+      },
+      {
+        "requested": 9761,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9770
+      },
+      {
+        "requested": 9810,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9819
+      },
+      {
+        "requested": 9859,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9868
+      },
+      {
+        "requested": 9908,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9917
+      },
+      {
+        "requested": 9957,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 9966
+      },
+      {
+        "requested": 10006,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10015
+      },
+      {
+        "requested": 10055,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10064
+      },
+      {
+        "requested": 10112,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10121
+      },
+      {
+        "requested": 10161,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10170
+      },
+      {
+        "requested": 10210,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10219
+      },
+      {
+        "requested": 10259,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10268
+      },
+      {
+        "requested": 10308,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10317
+      },
+      {
+        "requested": 10357,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10366
+      },
+      {
+        "requested": 10406,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10415
+      },
+      {
+        "requested": 10455,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10464
+      },
+      {
+        "requested": 10504,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10513
+      },
+      {
+        "requested": 10553,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10562
+      },
+      {
+        "requested": 10602,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10611
+      },
+      {
+        "requested": 10659,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10668
+      },
+      {
+        "requested": 10708,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10717
+      },
+      {
+        "requested": 10757,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10766
+      },
+      {
+        "requested": 10806,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10815
+      },
+      {
+        "requested": 10855,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10864
+      },
+      {
+        "requested": 10904,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10913
+      },
+      {
+        "requested": 10953,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 10962
+      },
+      {
+        "requested": 11002,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11011
+      },
+      {
+        "requested": 11051,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11060
+      },
+      {
+        "requested": 11100,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11109
+      },
+      {
+        "requested": 11149,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11158
+      },
+      {
+        "requested": 11206,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11215
+      },
+      {
+        "requested": 11255,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11264
+      },
+      {
+        "requested": 11304,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11313
+      },
+      {
+        "requested": 11353,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11362
+      },
+      {
+        "requested": 11402,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11411
+      },
+      {
+        "requested": 11451,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11460
+      },
+      {
+        "requested": 11500,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11509
+      },
+      {
+        "requested": 11549,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11558
+      },
+      {
+        "requested": 11598,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11607
+      },
+      {
+        "requested": 11647,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11656
+      },
+      {
+        "requested": 11696,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11705
+      },
+      {
+        "requested": 11753,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11762
+      },
+      {
+        "requested": 11802,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11811
+      },
+      {
+        "requested": 11851,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11860
+      },
+      {
+        "requested": 11900,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11909
+      },
+      {
+        "requested": 11949,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 11958
+      },
+      {
+        "requested": 11998,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12007
+      },
+      {
+        "requested": 12047,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12056
+      },
+      {
+        "requested": 12096,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12105
+      },
+      {
+        "requested": 12145,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12154
+      },
+      {
+        "requested": 12194,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12203
+      },
+      {
+        "requested": 12243,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12252
+      },
+      {
+        "requested": 12300,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12309
+      },
+      {
+        "requested": 12349,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12358
+      },
+      {
+        "requested": 12398,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12407
+      },
+      {
+        "requested": 12447,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12456
+      },
+      {
+        "requested": 12496,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12505
+      },
+      {
+        "requested": 12545,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12554
+      },
+      {
+        "requested": 12594,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12603
+      },
+      {
+        "requested": 12643,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12652
+      },
+      {
+        "requested": 12692,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12701
+      },
+      {
+        "requested": 12741,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12750
+      },
+      {
+        "requested": 12790,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12799
+      },
+      {
+        "requested": 12847,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12856
+      },
+      {
+        "requested": 12896,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12905
+      },
+      {
+        "requested": 12945,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 12954
+      },
+      {
+        "requested": 12994,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13003
+      },
+      {
+        "requested": 13043,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13052
+      },
+      {
+        "requested": 13092,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13101
+      },
+      {
+        "requested": 13141,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13150
+      },
+      {
+        "requested": 13190,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13199
+      },
+      {
+        "requested": 13239,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13248
+      },
+      {
+        "requested": 13288,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13297
+      },
+      {
+        "requested": 13337,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13346
+      },
+      {
+        "requested": 13394,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13403
+      },
+      {
+        "requested": 13443,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13452
+      },
+      {
+        "requested": 13492,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13501
+      },
+      {
+        "requested": 13541,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13550
+      },
+      {
+        "requested": 13590,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13599
+      },
+      {
+        "requested": 13639,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13648
+      },
+      {
+        "requested": 13688,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13697
+      },
+      {
+        "requested": 13737,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13746
+      },
+      {
+        "requested": 13786,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13795
+      },
+      {
+        "requested": 13835,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13844
+      },
+      {
+        "requested": 13884,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13893
+      },
+      {
+        "requested": 13941,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13950
+      },
+      {
+        "requested": 13990,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 13999
+      },
+      {
+        "requested": 14039,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14048
+      },
+      {
+        "requested": 14088,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14097
+      },
+      {
+        "requested": 14137,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14146
+      },
+      {
+        "requested": 14186,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14195
+      },
+      {
+        "requested": 14235,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14244
+      },
+      {
+        "requested": 14284,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14293
+      },
+      {
+        "requested": 14333,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14342
+      },
+      {
+        "requested": 14382,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14391
+      },
+      {
+        "requested": 14431,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14440
+      },
+      {
+        "requested": 14488,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14497
+      },
+      {
+        "requested": 14537,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14546
+      },
+      {
+        "requested": 14586,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14595
+      },
+      {
+        "requested": 14635,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14644
+      },
+      {
+        "requested": 14684,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14693
+      },
+      {
+        "requested": 14733,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14742
+      },
+      {
+        "requested": 14782,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14791
+      },
+      {
+        "requested": 14831,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14840
+      },
+      {
+        "requested": 14880,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14889
+      },
+      {
+        "requested": 14929,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14938
+      },
+      {
+        "requested": 14978,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 14987
+      },
+      {
+        "requested": 15035,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15044
+      },
+      {
+        "requested": 15084,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15093
+      },
+      {
+        "requested": 15133,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15142
+      },
+      {
+        "requested": 15182,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15191
+      },
+      {
+        "requested": 15231,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15240
+      },
+      {
+        "requested": 15280,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15289
+      },
+      {
+        "requested": 15329,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15338
+      },
+      {
+        "requested": 15378,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15387
+      },
+      {
+        "requested": 15427,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15436
+      },
+      {
+        "requested": 15476,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15485
+      },
+      {
+        "requested": 15525,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15534
+      },
+      {
+        "requested": 15582,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15591
+      },
+      {
+        "requested": 15631,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15640
+      },
+      {
+        "requested": 15680,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15689
+      },
+      {
+        "requested": 15729,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15738
+      },
+      {
+        "requested": 15778,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15787
+      },
+      {
+        "requested": 15827,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15836
+      },
+      {
+        "requested": 15876,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15885
+      },
+      {
+        "requested": 15925,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15934
+      },
+      {
+        "requested": 15974,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 15983
+      },
+      {
+        "requested": 16023,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16032
+      },
+      {
+        "requested": 16072,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16081
+      },
+      {
+        "requested": 16129,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16138
+      },
+      {
+        "requested": 16178,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16187
+      },
+      {
+        "requested": 16227,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16236
+      },
+      {
+        "requested": 16276,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16285
+      },
+      {
+        "requested": 16325,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16334
+      },
+      {
+        "requested": 16374,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16383
+      },
+      {
+        "requested": 16423,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16432
+      },
+      {
+        "requested": 16472,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16481
+      },
+      {
+        "requested": 16521,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16530
+      },
+      {
+        "requested": 16570,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16579
+      },
+      {
+        "requested": 16619,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16628
+      },
+      {
+        "requested": 16676,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16685
+      },
+      {
+        "requested": 16725,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16734
+      },
+      {
+        "requested": 16774,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16783
+      },
+      {
+        "requested": 16823,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16832
+      },
+      {
+        "requested": 16872,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16881
+      },
+      {
+        "requested": 16921,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16930
+      },
+      {
+        "requested": 16970,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 16979
+      },
+      {
+        "requested": 17019,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17028
+      },
+      {
+        "requested": 17068,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17077
+      },
+      {
+        "requested": 17117,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17126
+      },
+      {
+        "requested": 17166,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17175
+      },
+      {
+        "requested": 17223,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17232
+      },
+      {
+        "requested": 17272,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17281
+      },
+      {
+        "requested": 17321,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17330
+      },
+      {
+        "requested": 17370,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17379
+      },
+      {
+        "requested": 17419,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17428
+      },
+      {
+        "requested": 17468,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17477
+      },
+      {
+        "requested": 17517,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17526
+      },
+      {
+        "requested": 17566,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17575
+      },
+      {
+        "requested": 17615,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17624
+      },
+      {
+        "requested": 17664,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17673
+      },
+      {
+        "requested": 17713,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17722
+      },
+      {
+        "requested": 17770,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17779
+      },
+      {
+        "requested": 17819,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17828
+      },
+      {
+        "requested": 17868,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17877
+      },
+      {
+        "requested": 17917,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17926
+      },
+      {
+        "requested": 17966,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 17975
+      },
+      {
+        "requested": 18015,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18024
+      },
+      {
+        "requested": 18064,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18073
+      },
+      {
+        "requested": 18113,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18122
+      },
+      {
+        "requested": 18162,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18171
+      },
+      {
+        "requested": 18211,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18220
+      },
+      {
+        "requested": 18260,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18269
+      },
+      {
+        "requested": 18317,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18326
+      },
+      {
+        "requested": 18366,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18375
+      },
+      {
+        "requested": 18415,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18424
+      },
+      {
+        "requested": 18464,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18473
+      },
+      {
+        "requested": 18513,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18522
+      },
+      {
+        "requested": 18562,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18571
+      },
+      {
+        "requested": 18611,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18620
+      },
+      {
+        "requested": 18660,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18669
+      },
+      {
+        "requested": 18709,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18718
+      },
+      {
+        "requested": 18758,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18767
+      },
+      {
+        "requested": 18807,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18816
+      },
+      {
+        "requested": 18864,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18873
+      },
+      {
+        "requested": 18913,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18922
+      },
+      {
+        "requested": 18962,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 18971
+      },
+      {
+        "requested": 19011,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19020
+      },
+      {
+        "requested": 19060,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19069
+      },
+      {
+        "requested": 19109,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19118
+      },
+      {
+        "requested": 19158,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19167
+      },
+      {
+        "requested": 19207,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19216
+      },
+      {
+        "requested": 19256,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19265
+      },
+      {
+        "requested": 19305,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19314
+      },
+      {
+        "requested": 19354,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19363
+      },
+      {
+        "requested": 19411,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19420
+      },
+      {
+        "requested": 19460,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19469
+      },
+      {
+        "requested": 19509,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19518
+      },
+      {
+        "requested": 19558,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19567
+      },
+      {
+        "requested": 19607,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19616
+      },
+      {
+        "requested": 19656,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19665
+      },
+      {
+        "requested": 19705,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19714
+      },
+      {
+        "requested": 19754,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19763
+      },
+      {
+        "requested": 19803,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19812
+      },
+      {
+        "requested": 19852,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19861
+      },
+      {
+        "requested": 19901,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19910
+      },
+      {
+        "requested": 19958,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 19967
+      },
+      {
+        "requested": 20007,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20016
+      },
+      {
+        "requested": 20056,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20065
+      },
+      {
+        "requested": 20105,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20114
+      },
+      {
+        "requested": 20154,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20163
+      },
+      {
+        "requested": 20203,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20212
+      },
+      {
+        "requested": 20252,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20261
+      },
+      {
+        "requested": 20301,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20310
+      },
+      {
+        "requested": 20350,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20359
+      },
+      {
+        "requested": 20399,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20408
+      },
+      {
+        "requested": 20448,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20457
+      },
+      {
+        "requested": 20505,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20514
+      },
+      {
+        "requested": 20554,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20563
+      },
+      {
+        "requested": 20603,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20612
+      },
+      {
+        "requested": 20652,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20661
+      },
+      {
+        "requested": 20701,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20710
+      },
+      {
+        "requested": 20750,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20759
+      },
+      {
+        "requested": 20799,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20808
+      },
+      {
+        "requested": 20848,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20857
+      },
+      {
+        "requested": 20897,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20906
+      },
+      {
+        "requested": 20946,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 20955
+      },
+      {
+        "requested": 20995,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21004
+      },
+      {
+        "requested": 21052,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21061
+      },
+      {
+        "requested": 21101,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21110
+      },
+      {
+        "requested": 21150,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21159
+      },
+      {
+        "requested": 21199,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21208
+      },
+      {
+        "requested": 21248,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21257
+      },
+      {
+        "requested": 21297,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21306
+      },
+      {
+        "requested": 21346,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21355
+      },
+      {
+        "requested": 21395,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21404
+      },
+      {
+        "requested": 21444,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21453
+      },
+      {
+        "requested": 21493,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21502
+      },
+      {
+        "requested": 21542,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21551
+      },
+      {
+        "requested": 21599,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21608
+      },
+      {
+        "requested": 21648,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21657
+      },
+      {
+        "requested": 21697,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21706
+      },
+      {
+        "requested": 21746,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21755
+      },
+      {
+        "requested": 21795,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21804
+      },
+      {
+        "requested": 21844,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21853
+      },
+      {
+        "requested": 21893,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21902
+      },
+      {
+        "requested": 21942,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 21951
+      },
+      {
+        "requested": 21991,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22000
+      },
+      {
+        "requested": 22040,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22049
+      },
+      {
+        "requested": 22089,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22098
+      },
+      {
+        "requested": 22146,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22155
+      },
+      {
+        "requested": 22195,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22204
+      },
+      {
+        "requested": 22244,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22253
+      },
+      {
+        "requested": 22293,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22302
+      },
+      {
+        "requested": 22342,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22351
+      },
+      {
+        "requested": 22391,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22400
+      },
+      {
+        "requested": 22440,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22449
+      },
+      {
+        "requested": 22489,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22498
+      },
+      {
+        "requested": 22538,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22547
+      },
+      {
+        "requested": 22587,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22596
+      },
+      {
+        "requested": 22636,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22645
+      },
+      {
+        "requested": 22693,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22702
+      },
+      {
+        "requested": 22742,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22751
+      },
+      {
+        "requested": 22791,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22800
+      },
+      {
+        "requested": 22840,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22849
+      },
+      {
+        "requested": 22889,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22898
+      },
+      {
+        "requested": 22938,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22947
+      },
+      {
+        "requested": 22987,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 22996
+      },
+      {
+        "requested": 23036,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23045
+      },
+      {
+        "requested": 23085,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23094
+      },
+      {
+        "requested": 23134,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23143
+      },
+      {
+        "requested": 23183,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23192
+      },
+      {
+        "requested": 23240,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23249
+      },
+      {
+        "requested": 23289,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23298
+      },
+      {
+        "requested": 23338,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23347
+      },
+      {
+        "requested": 23387,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23396
+      },
+      {
+        "requested": 23436,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23445
+      },
+      {
+        "requested": 23485,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23494
+      },
+      {
+        "requested": 23534,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23543
+      },
+      {
+        "requested": 23583,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23592
+      },
+      {
+        "requested": 23632,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23641
+      },
+      {
+        "requested": 23681,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23690
+      },
+      {
+        "requested": 23730,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23739
+      },
+      {
+        "requested": 23787,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23796
+      },
+      {
+        "requested": 23836,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23845
+      },
+      {
+        "requested": 23885,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23894
+      },
+      {
+        "requested": 23934,
+        "item": "dirt",
+        "before": 8.0,
+        "timeout": 23943
+      },
+      {
+        "requested": 23983,
+        "item": "dirt",
+        "before": 8.0
+      }
+    ],
+    "policy_actions": {
+      "dig_down": 1,
+      "sneak": 628
+    },
+    "rule_actions": {
+      "seal_above": 314
+    },
+    "dapg_actions": {
+      "dig_down": 1,
+      "sneak": 628
+    }
+  },
+  "dapg": true,
+  "night_entry": {
+    "x": -113.78570267165297,
+    "y": 64.0,
+    "z": 264.04307784362425,
+    "yaw": 0.0,
+    "pitch": 37.551056,
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "hand": "air",
+    "wooden_pickaxe": 0.0,
+    "dirt": 4.0,
+    "cobblestone": 0.0,
+    "meat": 2.0,
+    "sky": 1.0
+  },
+  "diagnostic_version": 2,
+  "reached_day": true,
+  "footing": {
+    "counts": {
+      "guarded": 2743,
+      "supported_walk": 198,
+      "inspect_floor": 15,
+      "steady": 20,
+      "vertical_probe": 5,
+      "measure_floor": 65,
+      "avoid_drop": 5,
+      "restore_view": 20,
+      "climb": 22
+    },
+    "pace": {
+      "creep_ticks": 157,
+      "creep_blocks": 15.23507908871455,
+      "walk_ticks": 191,
+      "walk_blocks": 34.33320148624871
+    },
+    "descent": null,
+    "column": null,
+    "scans": [
+      [
+        106,
+        0,
+        0.521,
+        0.0
+      ],
+      [
+        225,
+        null,
+        0.378,
+        0.0
+      ],
+      [
+        312,
+        null,
+        0.1,
+        0.0
+      ],
+      [
+        376,
+        null,
+        0.202,
+        0.0
+      ],
+      [
+        680,
+        null,
+        0.367,
+        0.0
+      ]
+    ],
+    "impacts": []
+  },
+  "log_target": 3,
+  "route": {
+    "home": [
+      -119.5,
+      236.5
+    ],
+    "target": [
+      -114.5,
+      238.5,
+      59
+    ],
+    "returned": 4680,
+    "error": 2.4418955046876434,
+    "fallback": "travel_timeout",
+    "fallback_tick": 4911
+  }
+}

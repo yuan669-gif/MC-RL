@@ -1,0 +1,371 @@
+{
+  "spawn": "natural",
+  "totals": {
+    "recovered": 23,
+    "stalls": 30,
+    "censored": 0,
+    "confirmed_exits": 7,
+    "automatic": 10,
+    "logs": 11.0,
+    "maps": 6,
+    "first": 4,
+    "third": 3
+  },
+  "cases": [
+    {
+      "ticks": 2400,
+      "first": 337,
+      "third": null,
+      "recovered": 0,
+      "stalls": 0,
+      "savanna_views": 0,
+      "landing_checks": 0,
+      "pickup_sides": 0,
+      "logs": 2.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 15.22,
+      "turn_decisions": 165,
+      "chop_ticks": 200,
+      "water_ticks": {},
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 52,
+      "offline_nav_net": -1.5825,
+      "confirmed_exits": 3,
+      "seed": 33901,
+      "censored": 0,
+      "detours": [
+        {
+          "start": 160,
+          "anchor": [
+            -310.1389326325149,
+            263.5
+          ],
+          "outcome": "exit",
+          "penalty": -0.09,
+          "bonus": 0.0675,
+          "end": 249,
+          "exit_distance": 5.479
+        },
+        {
+          "start": 669,
+          "anchor": [
+            -310.30000001192093,
+            265.2340649832637
+          ],
+          "outcome": "exit",
+          "penalty": -0.7,
+          "bonus": 0.2,
+          "end": 1005,
+          "exit_distance": 7.971
+        },
+        {
+          "start": 1165,
+          "anchor": [
+            -303.6722038651129,
+            263.84521274796157
+          ],
+          "outcome": "exit",
+          "penalty": -0.56,
+          "bonus": 0.2,
+          "end": 1445,
+          "exit_distance": 8.606
+        },
+        {
+          "start": 1669,
+          "anchor": [
+            -318.69999998807907,
+            265.6322002209686
+          ],
+          "outcome": "reset",
+          "penalty": -0.7,
+          "bonus": 0.0,
+          "end": 2037
+        }
+      ],
+      "automatic": 1
+    },
+    {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "recovered": 9,
+      "stalls": 11,
+      "savanna_views": 0,
+      "landing_checks": 0,
+      "pickup_sides": 0,
+      "logs": 0.0,
+      "minimum_life": 20.0,
+      "minimum_air": 276.0,
+      "low_air_ticks_estimate": 16,
+      "max_horizontal_distance": 26.46,
+      "turn_decisions": 132,
+      "chop_ticks": 0,
+      "water_ticks": {
+        "surface": 48,
+        "level": 16,
+        "scan_bank": 304,
+        "face_bank": 88,
+        "swim_bank": 112
+      },
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 18,
+      "offline_nav_net": -1.215,
+      "confirmed_exits": 2,
+      "seed": 33902,
+      "censored": 0,
+      "detours": [
+        {
+          "start": 144,
+          "anchor": [
+            -74.30000001192093,
+            -67.58561622765008
+          ],
+          "outcome": "exit",
+          "penalty": -0.16,
+          "bonus": 0.12,
+          "end": 272,
+          "exit_distance": 8.647
+        },
+        {
+          "start": 976,
+          "anchor": [
+            -60.703550843252934,
+            -82.30000001192093
+          ],
+          "outcome": "exit",
+          "penalty": -0.06,
+          "bonus": 0.045,
+          "end": 1048,
+          "exit_distance": 6.842
+        },
+        {
+          "start": 1304,
+          "anchor": [
+            -55.69999998807907,
+            -81.30000001192093
+          ],
+          "outcome": "reset",
+          "penalty": -0.4,
+          "bonus": 0.0,
+          "end": 1512
+        },
+        {
+          "start": 1592,
+          "anchor": [
+            -54.69999998807907,
+            -82.30000001192093
+          ],
+          "outcome": "reset",
+          "penalty": -0.1,
+          "bonus": 0.0,
+          "end": 1680
+        },
+        {
+          "start": 1920,
+          "anchor": [
+            -61.69999998807907,
+            -82.30000001192093
+          ],
+          "outcome": "reset",
+          "penalty": -0.66,
+          "bonus": 0.0,
+          "end": 2232
+        }
+      ],
+      "automatic": 0
+    },
+    {
+      "ticks": 1205,
+      "first": 440,
+      "third": 1205,
+      "recovered": 0,
+      "stalls": 1,
+      "savanna_views": 0,
+      "landing_checks": 0,
+      "pickup_sides": 0,
+      "logs": 3.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 7.03,
+      "turn_decisions": 62,
+      "chop_ticks": 321,
+      "water_ticks": {},
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 13,
+      "offline_nav_net": -0.27,
+      "confirmed_exits": 1,
+      "seed": 33903,
+      "censored": 0,
+      "detours": [
+        {
+          "start": 264,
+          "anchor": [
+            -93.39327563532991,
+            251.30000001192093
+          ],
+          "outcome": "reset",
+          "penalty": -0.09,
+          "bonus": 0.0,
+          "end": 372
+        },
+        {
+          "start": 740,
+          "anchor": [
+            -99.65578480131283,
+            250.28166210134702
+          ],
+          "outcome": "exit",
+          "penalty": -0.38,
+          "bonus": 0.2,
+          "end": 948,
+          "exit_distance": 6.761
+        }
+      ],
+      "automatic": 3
+    },
+    {
+      "ticks": 495,
+      "first": 316,
+      "third": 495,
+      "recovered": 0,
+      "stalls": 0,
+      "savanna_views": 0,
+      "landing_checks": 0,
+      "pickup_sides": 0,
+      "logs": 3.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 6.32,
+      "turn_decisions": 15,
+      "chop_ticks": 220,
+      "water_ticks": {},
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 3,
+      "offline_nav_net": 0,
+      "confirmed_exits": 0,
+      "seed": 33904,
+      "censored": 0,
+      "detours": [],
+      "automatic": 3
+    },
+    {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "recovered": 14,
+      "stalls": 15,
+      "savanna_views": 0,
+      "landing_checks": 0,
+      "pickup_sides": 0,
+      "logs": 0.0,
+      "minimum_life": 20.0,
+      "minimum_air": 234.0,
+      "low_air_ticks_estimate": 32,
+      "max_horizontal_distance": 12.49,
+      "turn_decisions": 106,
+      "chop_ticks": 64,
+      "water_ticks": {
+        "surface": 32,
+        "scan_bank": 88,
+        "face_bank": 8,
+        "swim_bank": 72
+      },
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 44,
+      "offline_nav_net": -3.92,
+      "confirmed_exits": 1,
+      "seed": 33905,
+      "censored": 0,
+      "detours": [
+        {
+          "start": 248,
+          "anchor": [
+            -128.30000001192093,
+            124.69999998807907
+          ],
+          "outcome": "reset",
+          "penalty": -0.08,
+          "bonus": 0.0,
+          "end": 336
+        },
+        {
+          "start": 616,
+          "anchor": [
+            -127.30000001192093,
+            118.10716833266028
+          ],
+          "outcome": "exit",
+          "penalty": -0.96,
+          "bonus": 0.2,
+          "end": 1064,
+          "exit_distance": 6.322
+        },
+        {
+          "start": 1128,
+          "anchor": [
+            -127.30000001192093,
+            117.69999998807907
+          ],
+          "outcome": "open",
+          "penalty": -3.08,
+          "bonus": 0.0
+        }
+      ],
+      "automatic": 0
+    },
+    {
+      "ticks": 2329,
+      "first": 2145,
+      "third": 2329,
+      "recovered": 0,
+      "stalls": 3,
+      "savanna_views": 0,
+      "landing_checks": 0,
+      "pickup_sides": 0,
+      "logs": 3.0,
+      "minimum_life": 18.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 8.55,
+      "turn_decisions": 207,
+      "chop_ticks": 216,
+      "water_ticks": {},
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 42,
+      "offline_nav_net": -4.36,
+      "confirmed_exits": 0,
+      "seed": 33906,
+      "censored": 0,
+      "detours": [
+        {
+          "start": 160,
+          "anchor": [
+            -179.18512419839163,
+            227.69999998807907
+          ],
+          "outcome": "reset",
+          "penalty": -4.36,
+          "bonus": 0.0,
+          "end": 1960
+        }
+      ],
+      "automatic": 3
+    }
+  ]
+}

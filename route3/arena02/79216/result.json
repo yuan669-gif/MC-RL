@@ -1,0 +1,213 @@
+{
+  "seed": 79216,
+  "ticks": 578,
+  "done": false,
+  "transitions": [],
+  "marks": {
+    "wood": {},
+    "craft": {},
+    "tools": {},
+    "shelter": {},
+    "nightfall": {},
+    "survive_day": {},
+    "hunt": {
+      "meat1": 578
+    },
+    "eat": {
+      "meat1": 578
+    },
+    "torch": {},
+    "explore": {
+      "dist8": 246,
+      "dist16": 506
+    }
+  },
+  "times": {
+    "sword": 1,
+    "wield": 1,
+    "meat": 578
+  },
+  "final": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -17.213344117074264,
+    "y": 64.0,
+    "z": -1.9457359918096677,
+    "yaw": 139.34885,
+    "pitch": 11.85,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 1.0,
+    "dy": 0.0,
+    "hand": "wooden_sword",
+    "planks": 0.0,
+    "stick": 0.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 1.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 1.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 15.0,
+    "sun": 1.0
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 12000,
+    "craft": 12000,
+    "tools": 12000,
+    "hunt": 6000
+  },
+  "episode": {
+    "seed": 79216,
+    "survival_steps": 578,
+    "survived_day": false,
+    "alive": true,
+    "life": 20.0,
+    "food": 20.0
+  },
+  "skills": {
+    "wood": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "log3"
+    },
+    "craft": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 3600,
+      "goal": "placed"
+    },
+    "tools": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 6000,
+      "goal": "pickaxe"
+    },
+    "shelter": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "sealed"
+    },
+    "nightfall": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 16000,
+      "goal": "night"
+    },
+    "survive_day": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 24000,
+      "goal": "t24000"
+    },
+    "hunt": {
+      "score": 50.0,
+      "success": true,
+      "horizon": 6000,
+      "goal": "meat1"
+    },
+    "eat": {
+      "score": 30.0,
+      "success": false,
+      "horizon": 7200,
+      "goal": "ate"
+    },
+    "torch": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 12000,
+      "goal": "torch"
+    },
+    "explore": {
+      "score": 50.0,
+      "success": false,
+      "horizon": 1600,
+      "goal": "dist32"
+    }
+  },
+  "fixture": "corner",
+  "animal": "Sheep",
+  "hunt_line": {
+    "origin": [
+      0.5,
+      64.0,
+      0.5
+    ],
+    "start": 0,
+    "brake_until": 536,
+    "hits": [
+      136,
+      532
+    ],
+    "detours": 1,
+    "mode": "search",
+    "changes": [
+      [
+        48,
+        "pursue",
+        "sheep"
+      ],
+      [
+        228,
+        "search",
+        "lost"
+      ],
+      [
+        268,
+        "pursue",
+        "sheep"
+      ],
+      [
+        304,
+        "search",
+        "lost"
+      ],
+      [
+        320,
+        "pursue",
+        "sheep"
+      ],
+      [
+        356,
+        "search",
+        "lost"
+      ],
+      [
+        360,
+        "pursue",
+        "sheep"
+      ],
+      [
+        384,
+        "search",
+        "lost"
+      ],
+      [
+        388,
+        "pursue",
+        "sheep"
+      ],
+      [
+        564,
+        "search",
+        "lost"
+      ]
+    ],
+    "lost_checks": 6,
+    "target": null
+  },
+  "turns": [
+    [
+      35,
+      "blocked",
+      0.0,
+      90.0
+    ]
+  ],
+  "terrain": {}
+}

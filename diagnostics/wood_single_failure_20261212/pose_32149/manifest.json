@@ -1,0 +1,15 @@
+{
+  "seed": 32149,
+  "source_tick": 2264,
+  "pose": {
+    "x": 185.4196176161581,
+    "y": 64.0,
+    "z": 277.4634891405898,
+    "yaw": 150.0,
+    "pitch": -5.0
+  },
+  "observation": "standard",
+  "budget": 136,
+  "training": false,
+  "reset_velocity": true
+}

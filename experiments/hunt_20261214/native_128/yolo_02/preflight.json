@@ -1,0 +1,76 @@
+{
+  "status": "OK",
+  "seed": 20261217,
+  "aux_seed": 20261218,
+  "epochs": 40,
+  "steps": 120,
+  "batch": 16,
+  "parameter_counts": {
+    "A": 237854,
+    "B": 237960
+  },
+  "common_initial_weights_identical": true,
+  "initial_state_sha": "65ce08a649292c35dc5f7f9763ade9d0df09bff9a3eb45be984cda1e48f69c3f",
+  "first_batch": {
+    "images_sha": "8b1ea691f2a7e70b30e957a38f8a318f2fafb0c85bc27f4c33f0b7b7b7ff7bc5",
+    "labels": [
+      [
+        [
+          83,
+          49,
+          113,
+          73,
+          4
+        ],
+        [
+          11,
+          18,
+          55,
+          61,
+          0
+        ]
+      ],
+      [
+        [
+          4,
+          21,
+          15,
+          41,
+          4
+        ],
+        [
+          43,
+          82,
+          54,
+          102,
+          4
+        ]
+      ]
+    ],
+    "objects": 20
+  },
+  "cal_frames": 1876,
+  "cal_objects": 1075,
+  "cal_backgrounds": 821,
+  "cal_full_score_seconds": 2.895712970999739,
+  "cal_initial_selection": {
+    "threshold": 0.05,
+    "wolf_fp": 0,
+    "bg_fp": 0,
+    "bg_rate": 0.0,
+    "prey_tp": 0,
+    "prey_n": 594,
+    "prey_recall": 0.0,
+    "other_fp": 0,
+    "other_n": 329,
+    "wolf_n": 152,
+    "bg_n": 821,
+    "feasible": true
+  },
+  "constraints": {
+    "wolf_fp_max": 0,
+    "background_fp_rate_max": 0.01
+  },
+  "test_loaded": false,
+  "note": "CAL-only selection; TEST intentionally not evaluated by this script."
+}

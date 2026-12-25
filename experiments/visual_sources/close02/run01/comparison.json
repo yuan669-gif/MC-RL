@@ -1,0 +1,467 @@
+{
+  "01": {
+    "epoch": 29,
+    "sha256": "56e3676e016ffaa28fe1b0e615a22381d97dae1360d8095b04caa62f43e6961b",
+    "stats": {
+      "val_lava": {
+        "n": 98,
+        "hits": 98,
+        "top": {
+          "lava": 98
+        }
+      },
+      "val_pumpkin": {
+        "n": 119,
+        "hits": 119,
+        "top": {
+          "pumpkin": 119
+        }
+      },
+      "val_coal_ore": {
+        "n": 108,
+        "hits": 108,
+        "top": {
+          "coal_ore": 108
+        }
+      },
+      "val_cow": {
+        "n": 48,
+        "hits": 48,
+        "top": {
+          "cow": 48
+        }
+      },
+      "val_pig": {
+        "n": 48,
+        "hits": 48,
+        "top": {
+          "pig": 48
+        }
+      },
+      "val_sheep": {
+        "n": 48,
+        "hits": 48,
+        "top": {
+          "sheep": 48
+        }
+      },
+      "val_chicken": {
+        "n": 48,
+        "hits": 48,
+        "top": {
+          "chicken": 48
+        }
+      },
+      "val_empty": {
+        "n": 192,
+        "hits": 0,
+        "top": {
+          "-": 191,
+          "chicken": 1
+        }
+      },
+      "9913_pig": {
+        "n": 40,
+        "hits": 29,
+        "top": {
+          "pig": 29,
+          "-": 4,
+          "sheep": 7
+        }
+      },
+      "paired_empty": {
+        "n": 120,
+        "hits": 0,
+        "top": {
+          "-": 120
+        }
+      },
+      "9913_cow": {
+        "n": 40,
+        "hits": 39,
+        "top": {
+          "-": 1,
+          "cow": 39
+        }
+      },
+      "9913_sheep": {
+        "n": 40,
+        "hits": 34,
+        "top": {
+          "-": 6,
+          "sheep": 34
+        }
+      },
+      "9913_chicken": {
+        "n": 79,
+        "hits": 56,
+        "top": {
+          "-": 23,
+          "chicken": 56
+        }
+      },
+      "9913_wolf": {
+        "n": 20,
+        "hits": 0,
+        "top": {
+          "-": 13,
+          "pig": 7
+        }
+      },
+      "hard_empty": {
+        "n": 192,
+        "hits": 0,
+        "top": {
+          "-": 191,
+          "pumpkin": 1
+        }
+      },
+      "close_lava": {
+        "n": 203,
+        "hits": 201,
+        "top": {
+          "lava": 201,
+          "-": 2
+        }
+      },
+      "close_pumpkin": {
+        "n": 240,
+        "hits": 239,
+        "top": {
+          "pumpkin": 239,
+          "-": 1
+        }
+      },
+      "close_coal_ore": {
+        "n": 213,
+        "hits": 211,
+        "top": {
+          "coal_ore": 212,
+          "-": 1
+        }
+      },
+      "close_cow": {
+        "n": 96,
+        "hits": 94,
+        "top": {
+          "cow": 94,
+          "sheep": 1,
+          "-": 1
+        }
+      },
+      "close_pig": {
+        "n": 96,
+        "hits": 96,
+        "top": {
+          "pig": 96
+        }
+      },
+      "close_sheep": {
+        "n": 96,
+        "hits": 95,
+        "top": {
+          "sheep": 95,
+          "-": 1
+        }
+      },
+      "close_chicken": {
+        "n": 96,
+        "hits": 95,
+        "top": {
+          "chicken": 95,
+          "-": 1
+        }
+      },
+      "course_pumpkin": {
+        "n": 15,
+        "hits": 5,
+        "top": {
+          "lava": 1,
+          "-": 8,
+          "pumpkin": 5,
+          "cow": 1
+        }
+      },
+      "course_lava": {
+        "n": 8,
+        "hits": 6,
+        "top": {
+          "-": 2,
+          "lava": 6
+        }
+      },
+      "course_pig": {
+        "n": 11,
+        "hits": 2,
+        "top": {
+          "sheep": 1,
+          "cow": 4,
+          "pig": 2,
+          "-": 4
+        }
+      },
+      "course_horse": {
+        "n": 9,
+        "hits": 0,
+        "top": {
+          "cow": 6,
+          "-": 3
+        }
+      },
+      "ray_proxy_pumpkin": {
+        "n": 24,
+        "hits": 5,
+        "top": {
+          "lava": 2,
+          "-": 16,
+          "pumpkin": 5,
+          "coal_ore": 1
+        }
+      },
+      "ray_proxy_lava": {
+        "n": 23,
+        "hits": 5,
+        "top": {
+          "-": 15,
+          "lava": 8
+        }
+      }
+    }
+  },
+  "02": {
+    "epoch": 1,
+    "sha256": "5470b2d8ca913e28d6b016b8f240a9067b553c0ced4117271b10bffab9649db3",
+    "stats": {
+      "val_lava": {
+        "n": 98,
+        "hits": 98,
+        "top": {
+          "lava": 98
+        }
+      },
+      "val_pumpkin": {
+        "n": 119,
+        "hits": 119,
+        "top": {
+          "pumpkin": 119
+        }
+      },
+      "val_coal_ore": {
+        "n": 108,
+        "hits": 108,
+        "top": {
+          "coal_ore": 108
+        }
+      },
+      "val_cow": {
+        "n": 48,
+        "hits": 46,
+        "top": {
+          "cow": 46,
+          "-": 2
+        }
+      },
+      "val_pig": {
+        "n": 48,
+        "hits": 48,
+        "top": {
+          "pig": 48
+        }
+      },
+      "val_sheep": {
+        "n": 48,
+        "hits": 48,
+        "top": {
+          "sheep": 48
+        }
+      },
+      "val_chicken": {
+        "n": 48,
+        "hits": 48,
+        "top": {
+          "chicken": 48
+        }
+      },
+      "val_empty": {
+        "n": 192,
+        "hits": 0,
+        "top": {
+          "-": 190,
+          "chicken": 1,
+          "pumpkin": 1
+        }
+      },
+      "9913_pig": {
+        "n": 40,
+        "hits": 30,
+        "top": {
+          "pig": 30,
+          "chicken": 2,
+          "sheep": 7,
+          "pumpkin": 1
+        }
+      },
+      "paired_empty": {
+        "n": 120,
+        "hits": 0,
+        "top": {
+          "-": 112,
+          "chicken": 1,
+          "pumpkin": 7
+        }
+      },
+      "9913_cow": {
+        "n": 40,
+        "hits": 39,
+        "top": {
+          "cow": 39,
+          "-": 1
+        }
+      },
+      "9913_sheep": {
+        "n": 40,
+        "hits": 33,
+        "top": {
+          "-": 4,
+          "sheep": 33,
+          "pumpkin": 3
+        }
+      },
+      "9913_chicken": {
+        "n": 79,
+        "hits": 59,
+        "top": {
+          "-": 18,
+          "chicken": 59,
+          "pumpkin": 2
+        }
+      },
+      "9913_wolf": {
+        "n": 20,
+        "hits": 0,
+        "top": {
+          "-": 12,
+          "pig": 8
+        }
+      },
+      "hard_empty": {
+        "n": 192,
+        "hits": 0,
+        "top": {
+          "-": 183,
+          "sheep": 1,
+          "pumpkin": 8
+        }
+      },
+      "close_lava": {
+        "n": 203,
+        "hits": 202,
+        "top": {
+          "lava": 202,
+          "pumpkin": 1
+        }
+      },
+      "close_pumpkin": {
+        "n": 240,
+        "hits": 240,
+        "top": {
+          "pumpkin": 240
+        }
+      },
+      "close_coal_ore": {
+        "n": 213,
+        "hits": 210,
+        "top": {
+          "coal_ore": 210,
+          "-": 3
+        }
+      },
+      "close_cow": {
+        "n": 96,
+        "hits": 94,
+        "top": {
+          "cow": 94,
+          "sheep": 1,
+          "-": 1
+        }
+      },
+      "close_pig": {
+        "n": 96,
+        "hits": 96,
+        "top": {
+          "pig": 96
+        }
+      },
+      "close_sheep": {
+        "n": 96,
+        "hits": 96,
+        "top": {
+          "sheep": 96
+        }
+      },
+      "close_chicken": {
+        "n": 96,
+        "hits": 96,
+        "top": {
+          "chicken": 96
+        }
+      },
+      "course_pumpkin": {
+        "n": 15,
+        "hits": 9,
+        "top": {
+          "lava": 1,
+          "pumpkin": 9,
+          "-": 4,
+          "cow": 1
+        }
+      },
+      "course_lava": {
+        "n": 8,
+        "hits": 6,
+        "top": {
+          "-": 2,
+          "lava": 6
+        }
+      },
+      "course_pig": {
+        "n": 11,
+        "hits": 2,
+        "top": {
+          "sheep": 2,
+          "cow": 3,
+          "pig": 2,
+          "-": 4
+        }
+      },
+      "course_horse": {
+        "n": 9,
+        "hits": 0,
+        "top": {
+          "cow": 7,
+          "-": 2
+        }
+      },
+      "ray_proxy_pumpkin": {
+        "n": 24,
+        "hits": 5,
+        "top": {
+          "lava": 3,
+          "-": 12,
+          "pumpkin": 7,
+          "coal_ore": 1,
+          "cow": 1
+        }
+      },
+      "ray_proxy_lava": {
+        "n": 23,
+        "hits": 10,
+        "top": {
+          "-": 9,
+          "lava": 13,
+          "coal_ore": 1
+        }
+      }
+    }
+  }
+}

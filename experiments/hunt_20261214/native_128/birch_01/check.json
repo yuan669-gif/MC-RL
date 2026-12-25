@@ -1,0 +1,180 @@
+{
+  "model": "8ce75b643495e9a8e5bab9375bd3f12f8f45b00669befd08246a748e27551204",
+  "filter": "d95692e1fd66ac80b87c9c8e7fcda1704eac758ee1461655a0f1dd34ff0f48ce",
+  "threshold": 0.45,
+  "labeled": {
+    "9030": {
+      "empty_frames": 80,
+      "empty_fp": 3,
+      "cow_frames": 18,
+      "cow_hit": 18,
+      "cow_correct": 18,
+      "pig_frames": 18,
+      "pig_hit": 18,
+      "pig_correct": 18,
+      "sheep_frames": 135,
+      "sheep_hit": 117,
+      "sheep_correct": 110
+    },
+    "9031": {
+      "empty_frames": 80,
+      "empty_fp": 3,
+      "cow_frames": 18,
+      "cow_hit": 18,
+      "cow_correct": 18,
+      "pig_frames": 18,
+      "pig_hit": 18,
+      "pig_correct": 18,
+      "sheep_frames": 152,
+      "sheep_hit": 133,
+      "sheep_correct": 126
+    },
+    "8910": {
+      "cow_frames": 12,
+      "cow_hit": 12,
+      "cow_correct": 12,
+      "pig_frames": 12,
+      "pig_hit": 12,
+      "pig_correct": 12,
+      "sheep_frames": 12,
+      "sheep_hit": 10,
+      "sheep_correct": 10,
+      "empty_frames": 36,
+      "empty_fp": 2
+    },
+    "8911": {
+      "cow_frames": 12,
+      "cow_hit": 11,
+      "cow_correct": 11,
+      "pig_frames": 12,
+      "pig_hit": 12,
+      "pig_correct": 12,
+      "sheep_frames": 12,
+      "sheep_hit": 11,
+      "sheep_correct": 11,
+      "empty_frames": 36
+    },
+    "9230": {
+      "empty_frames": 176,
+      "empty_fp": 36,
+      "empty_removed": 2
+    },
+    "9231": {
+      "empty_frames": 176,
+      "empty_fp": 49,
+      "empty_removed": 4
+    }
+  },
+  "field": {
+    "field_01/8520": {
+      "seen": 101,
+      "attempts": 2,
+      "blocked": 0
+    },
+    "field_01/8521": {
+      "seen": 274,
+      "birch": 128,
+      "removed": 141,
+      "flower": 13
+    },
+    "field_01/8522": {
+      "seen": 18,
+      "attempts": 2,
+      "blocked": 0
+    },
+    "field_01/9130": {
+      "seen": 226,
+      "attempts": 5,
+      "blocked": 0,
+      "flower": 2,
+      "removed": 2
+    },
+    "field_01/9131": {
+      "seen": 57,
+      "birch": 1,
+      "removed": 1,
+      "attempts": 3,
+      "blocked": 0
+    },
+    "field_01/9132": {
+      "seen": 120,
+      "leaves": 55,
+      "removed": 55
+    },
+    "field_02/8520": {
+      "seen": 49
+    },
+    "field_02/8521": {
+      "seen": 196,
+      "leaves": 13,
+      "removed": 106,
+      "birch": 37,
+      "flower": 56,
+      "attempts": 1,
+      "blocked": 0
+    },
+    "field_02/8522": {
+      "seen": 126,
+      "leaves": 1,
+      "removed": 38,
+      "birch": 37,
+      "attempts": 5,
+      "blocked": 0
+    },
+    "field_02/9130": {
+      "seen": 226,
+      "attempts": 13,
+      "blocked": 0
+    },
+    "field_02/9131": {
+      "seen": 177,
+      "attempts": 6,
+      "blocked": 0,
+      "birch": 1,
+      "removed": 1
+    },
+    "field_02/9132": {
+      "seen": 123,
+      "leaves": 5,
+      "removed": 5
+    },
+    "field_03/8520": {
+      "seen": 118,
+      "attempts": 7,
+      "blocked": 0
+    },
+    "field_03/8521": {
+      "seen": 111,
+      "leaves": 13,
+      "removed": 60,
+      "attempts": 1,
+      "blocked": 1,
+      "birch": 34,
+      "flower": 13
+    },
+    "field_03/8522": {
+      "seen": 116,
+      "leaves": 7,
+      "removed": 58,
+      "birch": 51
+    },
+    "field_03/9130": {
+      "seen": 201,
+      "attempts": 5,
+      "blocked": 0
+    },
+    "field_03/9131": {
+      "seen": 190,
+      "attempts": 9,
+      "blocked": 0
+    },
+    "field_03/9132": {
+      "seen": 164,
+      "leaves": 66,
+      "removed": 89,
+      "attempts": 4,
+      "blocked": 2,
+      "birch": 23
+    }
+  }
+}

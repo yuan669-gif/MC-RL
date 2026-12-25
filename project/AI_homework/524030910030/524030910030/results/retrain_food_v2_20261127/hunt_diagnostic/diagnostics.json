@@ -1,0 +1,35 @@
+[
+  {
+    "seed": 1340,
+    "animal_visible_steps": 22,
+    "attack_steps": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 546,
+    "beta": 0.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 546
+  },
+  {
+    "seed": 1341,
+    "animal_visible_steps": 672,
+    "attack_steps": 58,
+    "drop_visible_steps": 0,
+    "student_steps": 668,
+    "beta": 0.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 668
+  },
+  {
+    "seed": 1342,
+    "animal_visible_steps": 0,
+    "attack_steps": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 510,
+    "beta": 0.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 510
+  }
+]

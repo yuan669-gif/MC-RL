@@ -1,0 +1,42 @@
+{
+  "scope": "Fixed RGB geometric cues only, learned heat disabled. No action execution.",
+  "frames": {
+    "recorded": {
+      "frame_sha256": "6ec29c0d74761494f644acae99adf07df1529e78311778e7949d6fa3d7b6230b",
+      "baseline": null,
+      "variant": {
+        "x": 31.5,
+        "y": 31.5,
+        "width": 17.0,
+        "height": 52,
+        "material": 0.0,
+        "standoff": 0.8235294117647058,
+        "cue": "oak_approach"
+      }
+    },
+    "baseline": {
+      "frame_sha256": "c26d5011217646fadc2f3b1ffdef66a87a3a922da36a82e8f32c598c6d137b68",
+      "baseline": null,
+      "variant": null
+    },
+    "variant": {
+      "frame_sha256": "b478d55eaa748213b772903e1eaa1760b99cc5e751758e62fb64c5a570a3496b",
+      "baseline": {
+        "x": 31.5,
+        "y": 31.5,
+        "width": 21.0,
+        "height": 28,
+        "material": 0.0,
+        "cue": "oak_face"
+      },
+      "variant": {
+        "x": 31.5,
+        "y": 31.5,
+        "width": 21.0,
+        "height": 28,
+        "material": 0.0,
+        "cue": "oak_face"
+      }
+    }
+  }
+}

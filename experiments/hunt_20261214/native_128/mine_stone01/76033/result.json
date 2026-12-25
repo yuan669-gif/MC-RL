@@ -1,0 +1,25 @@
+{
+  "seed": 76033,
+  "ticks": 2312,
+  "marks": {
+    "cobblestone": 1108,
+    "no_pickaxe": 2312
+  },
+  "actions": {
+    "aim": 95,
+    "chop": 417,
+    "walk": 22,
+    "settle": 44
+  },
+  "sha": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+  "start": {
+    "x": 194.5,
+    "y": 68.0,
+    "z": 141.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "policy": "Stone",
+  "life": 20.0,
+  "done": false
+}

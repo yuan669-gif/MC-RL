@@ -1,0 +1,31 @@
+{
+  "accuracy": 0.5152594099694812,
+  "macro_recall": 0.311833664839255,
+  "scene_accuracy": {
+    "obstacle_recovery": {
+      "rows": 10,
+      "accuracy": 0.1
+    },
+    "continuous_chop": {
+      "rows": 107,
+      "accuracy": 0.5794392523364486
+    },
+    "pickup_after_chop": {
+      "rows": 9,
+      "accuracy": 0.2222222222222222
+    }
+  },
+  "per_class_recall": {
+    "forward": 0.9002808988764045,
+    "forward_jump": 0.21138211382113822,
+    "turn_left": 0.18823529411764706,
+    "turn_right": 0.07246376811594203,
+    "turn_left_big": 0.1978021978021978,
+    "turn_right_big": 0.22085889570552147,
+    "look_up": 0.4,
+    "look_down": 0.18604651162790697,
+    "look_level": 0.20588235294117646,
+    "chop": 0.5353846153846153
+  },
+  "selection_score": 0.30619374484607265
+}

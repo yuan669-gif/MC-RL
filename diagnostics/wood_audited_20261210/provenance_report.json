@@ -1,0 +1,1110 @@
+{
+  "episodes": [
+    {
+      "seed": 33401,
+      "decisions": 70,
+      "label_categories": {
+        "turn_target_outside_rough_view": 26,
+        "turn_target_in_rough_view": 7,
+        "chop_close_obstacle": 1,
+        "other": 20,
+        "chop_ray_log": 16
+      },
+      "confirmed_log_chop_labels": 16,
+      "confirmed_log_chop_executed": 11,
+      "confirmed_log_chop_interrupted": 5,
+      "changed_camera_but_identical_rgb_rows": [],
+      "all_chop_executions": [
+        {
+          "row": 9,
+          "ray_log": false,
+          "category": "chop_close_obstacle",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "turn_left_big",
+          "next_macro": "turn_left_big",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 2.369405508041382
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 2.369405508041382
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 3.117633819580078
+            },
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 17,
+          "ray_log": false,
+          "category": "turn_target_outside_rough_view",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "turn_right_big",
+          "next_macro": "turn_left_big",
+          "internal_rays": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 20,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "turn_right",
+          "next_macro": "chop",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.991750955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.991750955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.991750955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.991750955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.991750955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.991750955581665
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 21,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": "forward_jump",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.991750955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.991750955581665
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 23,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "forward_jump",
+          "next_macro": "turn_right_big",
+          "internal_rays": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 31,
+          "ray_log": false,
+          "category": "other",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "turn_right_big",
+          "next_macro": "look_up",
+          "internal_rays": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 33,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_up",
+          "next_macro": "chop",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.8023000955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.8023000955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.8023000955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.8023000955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.8023000955581665
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.8023000955581665
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 34,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 1.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": "look_up",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.8023000955581665
+            },
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 39,
+          "ray_log": false,
+          "category": "other",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_up",
+          "next_macro": "look_down",
+          "internal_rays": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 45,
+          "ray_log": false,
+          "category": "other",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_down",
+          "next_macro": "look_down",
+          "internal_rays": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 47,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_down",
+          "next_macro": "chop",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.396010160446167
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.396010160446167
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.396010160446167
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.396010160446167
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.396010160446167
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.396010160446167
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 48,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": "turn_right_big",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.396010160446167
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.396010160446167
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 53,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "forward",
+          "next_macro": "chop",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8039286732673645
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8039286732673645
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8039286732673645
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8039286732673645
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8039286732673645
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8039286732673645
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 54,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 1.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": "turn_right_big",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8039286732673645
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8039286732673645
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 60,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_down",
+          "next_macro": "forward_jump",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 69,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_down",
+          "next_macro": null,
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.2400171756744385
+            }
+          ],
+          "ticks": 48.0
+        }
+      ],
+      "actual_expert_return_branches": {
+        "chop_toward:201:return turn": 33,
+        "chop_toward:207:return \"chop\"  # \u6811\u53f6\u3001\u6ce5\u571f\u6321\u8def\uff1a\u780d\u5f00": 1,
+        "chop_toward:208:return \"forward_jump\"": 2,
+        "chop_toward:171:return \"chop\"": 16,
+        "chop_toward:216:return look": 18
+      }
+    },
+    {
+      "seed": 33402,
+      "decisions": 61,
+      "label_categories": {
+        "turn_target_outside_rough_view": 15,
+        "turn_target_in_rough_view": 6,
+        "other": 17,
+        "chop_ray_log": 20,
+        "turn_search_hazard_or_memory": 1,
+        "chop_close_obstacle": 2
+      },
+      "confirmed_log_chop_labels": 20,
+      "confirmed_log_chop_executed": 11,
+      "confirmed_log_chop_interrupted": 9,
+      "changed_camera_but_identical_rgb_rows": [],
+      "all_chop_executions": [
+        {
+          "row": 11,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "forward",
+          "next_macro": "forward_jump",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 3.2526912689208984
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 3.2526912689208984
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 3.2526912689208984
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 3.2526912689208984
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 3.2526912689208984
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 3.2526912689208984
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 17,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "turn_left_big",
+          "next_macro": "look_down",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7885751128196716
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7885751128196716
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7885751128196716
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7885751128196716
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7885751128196716
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7885751128196716
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 19,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_down",
+          "next_macro": "chop",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8163804411888123
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8163804411888123
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8163804411888123
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8163804411888123
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8163804411888123
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8163804411888123
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 20,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": "turn_left",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.8163804411888123
+            },
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 25,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "forward",
+          "next_macro": "turn_right_big",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 28,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "turn_left_big",
+          "next_macro": "look_down",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 31,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_up",
+          "next_macro": "turn_right_big",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 2.394361734390259
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 36,
+          "ray_log": false,
+          "category": "turn_target_outside_rough_view",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "turn_right_big",
+          "next_macro": "back",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 3.7249953746795654
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 3.7249953746795654
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 3.7326996326446533
+            },
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 44,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_up",
+          "next_macro": "chop",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7600420713424683
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7600420713424683
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7600420713424683
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7600420713424683
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7600420713424683
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7600420713424683
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 45,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 1.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": "chop",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7600420713424683
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 0.7600420713424683
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 2.760152816772461
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 2.9433577060699463
+            },
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 46,
+          "ray_log": false,
+          "category": "other",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": "chop",
+          "internal_rays": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 47,
+          "ray_log": false,
+          "category": "other",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": "look_up",
+          "internal_rays": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 53,
+          "ray_log": false,
+          "category": "other",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_down",
+          "next_macro": "chop",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 1.9516147375106812
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 3.365828275680542
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 3.367462635040283
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 3.367462635040283
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 3.604928970336914
+            },
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 54,
+          "ray_log": false,
+          "category": "other",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": "look_up",
+          "internal_rays": [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 56,
+          "ray_log": false,
+          "category": "chop_close_obstacle",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "look_up",
+          "next_macro": "turn_right_big",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 0.4388023912906647
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 59,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 0.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "turn_left_big",
+          "next_macro": "chop",
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            }
+          ],
+          "ticks": 48.0
+        },
+        {
+          "row": 60,
+          "ray_log": true,
+          "category": "chop_ray_log",
+          "log_gain": 1.0,
+          "dirt_gain": 0.0,
+          "prior_macro": "chop",
+          "next_macro": null,
+          "internal_rays": [
+            {
+              "hit": "block",
+              "type": "log",
+              "distance": 1.5935455560684204
+            },
+            {
+              "hit": "block",
+              "type": "leaves",
+              "distance": 3.903031826019287
+            },
+            null,
+            null,
+            null,
+            null
+          ],
+          "ticks": 48.0
+        }
+      ],
+      "actual_expert_return_branches": {
+        "chop_toward:201:return turn": 21,
+        "chop_toward:208:return \"forward_jump\"": 2,
+        "chop_toward:213:return \"forward\"": 4,
+        "chop_toward:171:return \"chop\"": 20,
+        "chop_toward:216:return look": 11,
+        "chop_toward:170:return \"turn_right_big\"": 1,
+        "chop_toward:219:return \"chop\"": 2
+      }
+    }
+  ],
+  "note": "target_index contains privileged supervision metadata, never student input. No automatic policy-label deletion. Same-frame checks cannot prove engine sensor synchronization."
+}

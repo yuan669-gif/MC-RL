@@ -1,0 +1,43 @@
+Minecraft大作业运行环境（已验证）
+
+1. 进入Linux
+Windows PowerShell执行：
+  wsl -d Ubuntu-22.04
+
+2. 启用项目环境（每个新Ubuntu终端执行）
+  cd ~/mc_hw
+  source activate_mc.sh
+  python --version
+  java -version
+
+环境前缀：/home/nxz/.local/share/mamba/envs/mc
+开发工程：/home/nxz/mc_hw
+当前提交：/home/nxz/AI_homework/524030910030/524030910030
+未改动官方v1.2.0：/home/nxz/mc_upstream
+Windows project目录保留交接原件；后续运行以Linux目录为准，二者不会自动同步。
+
+3. 离线测试
+  cd ~/mc_hw
+  python -m pip check
+  python -m unittest discover -s tests -v
+  cd ~/mc_hw/experiments/food_tools
+  python -m unittest discover -s tests -p test_close_factor.py -v
+  python -m unittest discover -s tests -p 'test_*sampling.py' -v
+
+4. 当前提交在最新版官方接口下的短测
+  cd ~/mc_hw
+  source activate_mc.sh
+  xvfb-run -a python /mnt/d/2027-1/AI/Assignment2/verify_submission.py --upstream /home/nxz/mc_upstream --submission /home/nxz/AI_homework/524030910030/524030910030 --real
+
+已实际验证输出：REAL_ENV_RESET_OK、REAL_SUBMISSION_STEPS_OK 8。
+该脚本只做两个mock环境与一次真实8步短测，不等同正式评测。
+基础测试46通过、1可选跳过，狩猎测试8通过，pip check无冲突。
+
+5. 使用注意
+不要直接运行旧run_all.sh：它是旧的一键训练流程，不是最新狩猎实验入口。
+当前提交没有新版正式十种子成绩，旧report/PPT/policy.json对应旧权重。
+后续先评测当前冻结提交，再针对狩猎03做诊断；新实验用04目录，不覆盖03。
+WSL当前约7.6GiB内存，建议先使用一个Minecraft实例。
+改用户名可以，但若同时改/home/nxz路径，需要迁移脚本、JSON和部分.pt内部路径；不要只改目录名。
+NumPy旧别名和torch.load警告目前不阻断运行；依赖升级前需重新验证。
+首次PyPI下载超时，改用清华镜像安装成功；没有修改全局pip源。

@@ -1,0 +1,22 @@
+示范样本 10000
+  BC epoch   1 loss 2.491 val_acc 0.900 rare_acc 0.158
+  BC epoch   2 loss 1.673 val_acc 0.902 rare_acc 0.158
+  BC epoch   3 loss 1.442 val_acc 0.877 rare_acc 0.105
+  BC epoch   4 loss 1.321 val_acc 0.895 rare_acc 0.105
+  BC epoch   5 loss 1.239 val_acc 0.865 rare_acc 0.316
+  BC epoch   6 loss 1.182 val_acc 0.875 rare_acc 0.421
+  BC epoch   7 loss 1.111 val_acc 0.906 rare_acc 0.368
+  BC epoch   8 loss 1.055 val_acc 0.893 rare_acc 0.368
+  BC epoch   9 loss 1.040 val_acc 0.902 rare_acc 0.263
+  BC epoch  10 loss 0.980 val_acc 0.885 rare_acc 0.263
+  BC epoch  11 loss 0.946 val_acc 0.867 rare_acc 0.316
+  BC epoch  12 loss 0.891 val_acc 0.900 rare_acc 0.316
+  BC epoch  13 loss 0.846 val_acc 0.898 rare_acc 0.211
+  BC epoch  14 loss 0.826 val_acc 0.863 rare_acc 0.316
+  BC epoch  15 loss 0.782 val_acc 0.906 rare_acc 0.368
+  BC epoch  16 loss 0.758 val_acc 0.916 rare_acc 0.421
+  BC epoch  17 loss 0.712 val_acc 0.900 rare_acc 0.316
+  BC epoch  18 loss 0.718 val_acc 0.881 rare_acc 0.263
+  BC epoch  19 loss 0.650 val_acc 0.879 rare_acc 0.316
+  BC epoch  20 loss 0.626 val_acc 0.885 rare_acc 0.316
+  BC 选用第 16 轮（val_acc 0.916 rare_acc 0.421）

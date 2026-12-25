@@ -1,0 +1,80 @@
+[
+  {
+    "seed": "83",
+    "old": {
+      "start": [
+        -246.5,
+        69.0,
+        178.5,
+        0.0,
+        0.0
+      ],
+      "first": null,
+      "third": null,
+      "peak": 0,
+      "hp": 9.0,
+      "end": 2369,
+      "lowest": 68.0,
+      "explore": 998,
+      "scans": 0,
+      "impacts": []
+    },
+    "new": {
+      "start": [
+        -246.5,
+        69.0,
+        178.5,
+        0.0,
+        0.0
+      ],
+      "first": 1203,
+      "third": 1404,
+      "peak": 3,
+      "hp": 20.0,
+      "end": 1404,
+      "lowest": 69.0,
+      "explore": null,
+      "scans": 0,
+      "impacts": []
+    }
+  },
+  {
+    "seed": "149",
+    "old": {
+      "start": [
+        48.5,
+        91.0,
+        197.5,
+        0.0,
+        0.0
+      ],
+      "first": null,
+      "third": null,
+      "peak": 0,
+      "hp": 10.0,
+      "end": 196,
+      "lowest": 72.4886385542065,
+      "explore": null,
+      "scans": 0,
+      "impacts": []
+    },
+    "new": {
+      "start": [
+        48.5,
+        91.0,
+        197.5,
+        0.0,
+        0.0
+      ],
+      "first": 271,
+      "third": null,
+      "peak": 2,
+      "hp": 20.0,
+      "end": 3200,
+      "lowest": 89.0,
+      "explore": null,
+      "scans": 31,
+      "impacts": []
+    }
+  }
+]

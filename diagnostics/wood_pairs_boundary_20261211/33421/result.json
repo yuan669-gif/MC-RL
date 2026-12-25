@@ -1,0 +1,86 @@
+{
+  "seed": 33421,
+  "ticks": 186,
+  "target_block": [
+    1,
+    71,
+    246
+  ],
+  "selected_samples": 0,
+  "reason": "complete",
+  "coverage": [
+    {
+      "requested_range": 3.65,
+      "reached_geometry": false,
+      "center_hits_same_block": true,
+      "measured_range_accepted": false,
+      "actual_horizontal_range": 3.8832975512126247,
+      "full_ray": {
+        "hitType": "block",
+        "x": 1.8437823087527243,
+        "y": 71.51881710062284,
+        "z": 246.0,
+        "type": "log",
+        "variant": "spruce",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.278075933456421
+      }
+    },
+    {
+      "requested_range": 3.9,
+      "reached_geometry": false,
+      "center_hits_same_block": true,
+      "measured_range_accepted": false,
+      "actual_horizontal_range": 3.8832975512126247,
+      "full_ray": {
+        "hitType": "block",
+        "x": 1.8437823087527243,
+        "y": 71.51881710062284,
+        "z": 246.0,
+        "type": "log",
+        "variant": "spruce",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.278075933456421
+      }
+    },
+    {
+      "requested_range": 4.12,
+      "reached_geometry": false,
+      "center_hits_same_block": true,
+      "measured_range_accepted": false,
+      "actual_horizontal_range": 3.8832975512126247,
+      "full_ray": {
+        "hitType": "block",
+        "x": 1.8437823087527243,
+        "y": 71.51881710062284,
+        "z": 246.0,
+        "type": "log",
+        "variant": "spruce",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.278075933456421
+      }
+    },
+    {
+      "requested_range": 4.38,
+      "reached_geometry": false,
+      "center_hits_same_block": true,
+      "measured_range_accepted": false,
+      "actual_horizontal_range": 3.8832975512126247,
+      "full_ray": {
+        "hitType": "block",
+        "x": 1.8437823087527243,
+        "y": 71.51881710062284,
+        "z": 246.0,
+        "type": "log",
+        "variant": "spruce",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.278075933456421
+      }
+    }
+  ],
+  "elapsed": 57.420654296875
+}

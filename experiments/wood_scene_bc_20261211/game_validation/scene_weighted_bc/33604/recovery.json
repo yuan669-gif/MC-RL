@@ -1,0 +1,14 @@
+{
+  "seed": 33604,
+  "first_log_tick": null,
+  "logs": 0.0,
+  "start_frame": "a976b5971fb76a48f87af3f7a7218f8edc634c013658d6259d2584fd27657744",
+  "start_position": [
+    -51.5,
+    14.5
+  ],
+  "recovery_attempts": 0,
+  "recovered": 0,
+  "censored": 0,
+  "recovery_events": []
+}

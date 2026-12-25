@@ -1,0 +1,9 @@
+{
+  "seeds": {
+    "Cow": 8510,
+    "Pig": 8511,
+    "Sheep": 8512
+  },
+  "sha256": "0e6b6e41cfb8fcadbac3d26135dfda63be1a244914e4e1205bc133db3c458c68",
+  "budget": 480
+}

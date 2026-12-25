@@ -1,0 +1,78 @@
+{
+  "field_01/8520": {
+    "approaches": 32,
+    "delayed": 3,
+    "attempts": 2,
+    "kept": 2
+  },
+  "field_01/8521": {
+    "approaches": 19,
+    "delayed": 2,
+    "oscillation_frames": 227
+  },
+  "field_01/8522": {
+    "approaches": 13,
+    "delayed": 1,
+    "attempts": 5,
+    "kept": 5,
+    "oscillation_frames": 223
+  },
+  "field_01/9130": {
+    "approaches": 51,
+    "delayed": 2,
+    "oscillation_frames": 88,
+    "attempts": 5,
+    "kept": 5
+  },
+  "field_01/9131": {
+    "approaches": 20,
+    "delayed": 0,
+    "attempts": 3,
+    "kept": 3
+  },
+  "field_01/9132": {
+    "approaches": 8,
+    "delayed": 1,
+    "oscillation_frames": 79
+  },
+  "field_02/8520": {
+    "approaches": 3,
+    "delayed": 0,
+    "attempts": 1,
+    "kept": 1,
+    "oscillation_frames": 15
+  },
+  "field_02/8521": {
+    "approaches": 59,
+    "delayed": 4,
+    "oscillation_frames": 47,
+    "attempts": 1,
+    "kept": 1
+  },
+  "field_02/8522": {
+    "approaches": 31,
+    "delayed": 10,
+    "oscillation_frames": 58,
+    "attempts": 7,
+    "kept": 7
+  },
+  "field_02/9130": {
+    "approaches": 47,
+    "delayed": 4,
+    "oscillation_frames": 7,
+    "attempts": 13,
+    "kept": 13
+  },
+  "field_02/9131": {
+    "approaches": 41,
+    "delayed": 5,
+    "attempts": 6,
+    "kept": 6,
+    "oscillation_frames": 18
+  },
+  "field_02/9132": {
+    "approaches": 17,
+    "delayed": 1,
+    "oscillation_frames": 33
+  }
+}

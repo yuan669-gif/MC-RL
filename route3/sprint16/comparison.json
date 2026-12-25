@@ -1,0 +1,119 @@
+[
+  {
+    "new": {
+      "seed": 47,
+      "spawn": [
+        -149.5,
+        71.0,
+        249.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 2400,
+      "life": 20.0,
+      "explore": null,
+      "first": 473,
+      "wood": 1562,
+      "eventual": 1562,
+      "table": 1651,
+      "pick": 1678,
+      "meat": null,
+      "ate": null,
+      "mine": null,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": null,
+      "day": false,
+      "scores": {
+        "wood": 75.0,
+        "craft": 100.0,
+        "tools": 100.0,
+        "shelter": 0.0,
+        "nightfall": 10.0,
+        "survive_day": 10.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 20.0,
+        "explore": 0.0
+      },
+      "early": [],
+      "near": {
+        "near_model_cut": 2,
+        "blocked_repeat_jump": 3,
+        "escape_scan": 4,
+        "escape_walk": 74,
+        "kept_approach": 1
+      },
+      "corrections": {
+        "timber": 12
+      },
+      "sprint": 5,
+      "first_near": 68,
+      "attempts": {
+        "visible_stump": 2,
+        "pickup_timeout": 1,
+        "log_collected": 1
+      }
+    }
+  },
+  {
+    "new": {
+      "seed": 83,
+      "spawn": [
+        -247.5,
+        69.0,
+        178.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 2400,
+      "life": 20.0,
+      "explore": null,
+      "first": 218,
+      "wood": null,
+      "eventual": null,
+      "table": null,
+      "pick": null,
+      "meat": null,
+      "ate": null,
+      "mine": null,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": null,
+      "day": false,
+      "scores": {
+        "wood": 40.0,
+        "craft": 10.0,
+        "tools": 0.0,
+        "shelter": 0.0,
+        "nightfall": 0.0,
+        "survive_day": 5.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 0.0,
+        "explore": 0.0
+      },
+      "early": [],
+      "near": {
+        "near_model_cut": 2,
+        "escape_scan": 14,
+        "escape_walk": 272,
+        "blocked_repeat_jump": 3
+      },
+      "corrections": {},
+      "sprint": 0,
+      "first_near": 78,
+      "attempts": {
+        "visible_stump": 1,
+        "pickup_timeout": 1,
+        "block_break_not_confirmed": 1
+      }
+    }
+  }
+]

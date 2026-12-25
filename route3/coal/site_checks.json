@@ -1,0 +1,244 @@
+{
+  "11": [
+    {
+      "group": "probe01",
+      "fixture": false,
+      "site": [
+        -114.5,
+        238.5,
+        59
+      ],
+      "times": {
+        "coal": 2977,
+        "torch": 2980,
+        "placed": 2988
+      },
+      "stop": "placed",
+      "end": 2988,
+      "coal_verified": true
+    }
+  ],
+  "47": [
+    {
+      "group": "probe02",
+      "fixture": false,
+      "site": [
+        -135.5,
+        251.5,
+        67
+      ],
+      "times": {
+        "coal": 7085,
+        "torch": 7088,
+        "placed": 7096
+      },
+      "stop": "placed",
+      "end": 7096,
+      "coal_verified": true
+    }
+  ],
+  "83": [
+    {
+      "group": "probe02",
+      "fixture": false,
+      "site": null,
+      "times": {},
+      "stop": "no_pickaxe",
+      "end": 6000,
+      "coal_verified": false
+    },
+    {
+      "group": "sites02",
+      "fixture": true,
+      "site": [
+        -249.5,
+        174.5,
+        54
+      ],
+      "times": {
+        "cobblestone": 482,
+        "coal": 812,
+        "torch": 815,
+        "placed": 823
+      },
+      "stop": "placed",
+      "end": 823,
+      "coal_verified": true
+    }
+  ],
+  "149": [
+    {
+      "group": "probe02",
+      "fixture": false,
+      "site": null,
+      "times": {},
+      "stop": "no_pickaxe",
+      "end": 6000,
+      "coal_verified": false
+    },
+    {
+      "group": "sites02",
+      "fixture": true,
+      "site": null,
+      "times": {},
+      "stop": "low_health",
+      "end": 46,
+      "coal_verified": false
+    },
+    {
+      "group": "sites03",
+      "fixture": true,
+      "site": [
+        35.5,
+        202.5,
+        68
+      ],
+      "times": {
+        "coal": 197,
+        "torch": 200,
+        "placed": 212
+      },
+      "stop": "placed",
+      "end": 212,
+      "coal_verified": true
+    }
+  ],
+  "211": [
+    {
+      "group": "probe02",
+      "fixture": false,
+      "site": [
+        -102.5,
+        241.5,
+        77
+      ],
+      "times": {
+        "coal": 1140,
+        "torch": 1143,
+        "placed": 1151
+      },
+      "stop": "placed",
+      "end": 1151,
+      "coal_verified": true
+    }
+  ],
+  "307": [
+    {
+      "group": "probe02",
+      "fixture": false,
+      "site": null,
+      "times": {},
+      "stop": "no_pickaxe",
+      "end": 6000,
+      "coal_verified": false
+    },
+    {
+      "group": "sites02",
+      "fixture": true,
+      "site": [
+        -245.5,
+        240.5,
+        59
+      ],
+      "times": {
+        "cobblestone": 179,
+        "coal": 285,
+        "torch": 288,
+        "placed": 300
+      },
+      "stop": "placed",
+      "end": 300,
+      "coal_verified": true
+    }
+  ],
+  "401": [
+    {
+      "group": "probe02",
+      "fixture": false,
+      "site": [
+        224.5,
+        254.5,
+        59
+      ],
+      "times": {},
+      "stop": "shelter_deadline",
+      "end": 11000,
+      "coal_verified": false
+    },
+    {
+      "group": "sites02",
+      "fixture": true,
+      "site": [
+        224.5,
+        254.5,
+        59
+      ],
+      "times": {
+        "cobblestone": 405,
+        "coal": 455,
+        "torch": 458,
+        "placed": 466
+      },
+      "stop": "placed",
+      "end": 466,
+      "coal_verified": true
+    },
+    {
+      "group": "recheck01",
+      "fixture": false,
+      "site": null,
+      "times": {},
+      "stop": "no_pickaxe",
+      "end": 6000,
+      "coal_verified": false
+    }
+  ],
+  "503": [
+    {
+      "group": "probe02",
+      "fixture": false,
+      "site": null,
+      "times": {},
+      "stop": "no_pickaxe",
+      "end": 6000,
+      "coal_verified": false
+    },
+    {
+      "group": "sites02",
+      "fixture": true,
+      "site": [
+        -7.5,
+        211.5,
+        65
+      ],
+      "times": {
+        "cobblestone": 230,
+        "coal": 280,
+        "torch": 283,
+        "placed": 291
+      },
+      "stop": "placed",
+      "end": 291,
+      "coal_verified": true
+    }
+  ],
+  "607": [
+    {
+      "group": "probe02",
+      "fixture": false,
+      "site": [
+        -215.5,
+        198.5,
+        67
+      ],
+      "times": {
+        "coal": 5173,
+        "torch": 5176,
+        "placed": 5188
+      },
+      "stop": "placed",
+      "end": 5188,
+      "coal_verified": true
+    }
+  ]
+}

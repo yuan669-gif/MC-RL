@@ -1,0 +1,1 @@
+Adopted hunting_detection_01 remains frozen. Fine-tune only the detector from selected epoch 31 for 20 additional epochs, reset Adam at lr 1e-4. Same data/splits and controller. Compare against selected detector on 8 reused single-animal, 4 reused multi-animal and 4 fresh diagnostic seeds. No automatic model replacement and no final submission changes.

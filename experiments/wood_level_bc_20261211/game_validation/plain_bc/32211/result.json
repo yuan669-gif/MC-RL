@@ -1,0 +1,172 @@
+{
+  "seed": 32211,
+  "mode": "argmax",
+  "policy_seed": 0,
+  "budget_ticks": 2400,
+  "ticks": 419,
+  "done": false,
+  "success": true,
+  "first_log_tick": 412,
+  "third_log_tick": 419,
+  "final_state": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -166.21810014662546,
+    "y": 71.0,
+    "z": 192.5391203854667,
+    "yaw": 15.0,
+    "pitch": -9.536743e-07,
+    "log": 3.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": 0.0
+  },
+  "decisions": 39,
+  "action_ticks": {
+    "aim_right": 24,
+    "chop": 288,
+    "noop": 64,
+    "tree_aim": 16,
+    "look_level": 8,
+    "tree_step": 19
+  },
+  "action_decisions": {
+    "aim_right": 3,
+    "chop": 6,
+    "noop": 8,
+    "tree_aim": 2,
+    "look_level": 1,
+    "tree_step": 19
+  },
+  "max_consecutive_swing_ticks_without_log": 96,
+  "initial": {
+    "state": {
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "x": -166.5,
+      "y": 71.0,
+      "z": 189.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0,
+      "dirt": 0.0,
+      "cobblestone": 0.0,
+      "sky": 0.0,
+      "dy": 0.0
+    },
+    "pov_sha256": "a384eac23630b3f8d0e80c4b79980d6aa19bf19af237408fe509adb526b28a04"
+  },
+  "elapsed": 56.46466898918152,
+  "big_yaw": 30.0,
+  "cut_order": [
+    "initial",
+    "below",
+    "above"
+  ],
+  "batch_attempts": [
+    {
+      "confirmed_breaks": 3,
+      "pickup_started": true,
+      "logs_gained": 3,
+      "reason": "batch_collected",
+      "breaks": [
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_second",
+          "patch_change": 82.05555555555553,
+          "changed_fraction": 0.6666666666666666,
+          "core_change": 121.83333333333333,
+          "core_changed_fraction": 1.0,
+          "removed": true
+        },
+        {
+          "target": "below",
+          "pitch": 21.037512,
+          "phase": "verify_second",
+          "patch_change": 54.99074074074073,
+          "changed_fraction": 0.8055555555555556,
+          "core_change": 56.9375,
+          "core_changed_fraction": 0.9375,
+          "removed": true
+        },
+        {
+          "target": "above",
+          "pitch": -21.037514,
+          "phase": "verify_second",
+          "patch_change": 57.31481481481482,
+          "changed_fraction": 0.6388888888888888,
+          "core_change": 65.0,
+          "core_changed_fraction": 0.875,
+          "removed": true
+        }
+      ],
+      "checks": [
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_first",
+          "patch_change": 83.13888888888887,
+          "changed_fraction": 0.6944444444444444,
+          "core_change": 121.83333333333333,
+          "core_changed_fraction": 1.0,
+          "removed": true
+        },
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_second",
+          "patch_change": 82.05555555555553,
+          "changed_fraction": 0.6666666666666666,
+          "core_change": 121.83333333333333,
+          "core_changed_fraction": 1.0,
+          "removed": true
+        },
+        {
+          "target": "below",
+          "pitch": 21.037512,
+          "phase": "verify_first",
+          "patch_change": 57.71296296296296,
+          "changed_fraction": 0.8055555555555556,
+          "core_change": 56.9375,
+          "core_changed_fraction": 0.9375,
+          "removed": true
+        },
+        {
+          "target": "below",
+          "pitch": 21.037512,
+          "phase": "verify_second",
+          "patch_change": 54.99074074074073,
+          "changed_fraction": 0.8055555555555556,
+          "core_change": 56.9375,
+          "core_changed_fraction": 0.9375,
+          "removed": true
+        },
+        {
+          "target": "above",
+          "pitch": -21.037514,
+          "phase": "verify_first",
+          "patch_change": 57.31481481481482,
+          "changed_fraction": 0.6388888888888888,
+          "core_change": 65.0,
+          "core_changed_fraction": 0.875,
+          "removed": true
+        },
+        {
+          "target": "above",
+          "pitch": -21.037514,
+          "phase": "verify_second",
+          "patch_change": 57.31481481481482,
+          "changed_fraction": 0.6388888888888888,
+          "core_change": 65.0,
+          "core_changed_fraction": 0.875,
+          "removed": true
+        }
+      ],
+      "pickup_moves": 19
+    }
+  ]
+}

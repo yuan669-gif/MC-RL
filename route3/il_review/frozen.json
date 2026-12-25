@@ -1,0 +1,162 @@
+{
+  "original": {
+    "dapg": {
+      "1260": {
+        "dig_down": {
+          "dig_down": 1,
+          "look_level": 1,
+          "chop": 1
+        },
+        "seal_above": {
+          "chop": 1
+        }
+      },
+      "1299": {
+        "dig_down": {
+          "dig_down": 2,
+          "chop": 2,
+          "sneak": 11
+        },
+        "seal_above": {
+          "dig_down": 1,
+          "chop": 62,
+          "sneak": 42
+        }
+      },
+      "1850": {
+        "dig_down": {
+          "dig_down": 2
+        },
+        "seal_above": {
+          "dig_down": 1
+        }
+      },
+      "1856": {
+        "dig_down": {
+          "dig_down": 2
+        },
+        "seal_above": {
+          "dig_down": 1
+        }
+      }
+    },
+    "bc": {
+      "1260": {
+        "dig_down": {
+          "chop": 1,
+          "dig_down": 1,
+          "seal_above": 1
+        },
+        "seal_above": {
+          "seal_above": 1
+        }
+      },
+      "1299": {
+        "dig_down": {
+          "forward_jump": 1,
+          "seal_above": 14
+        },
+        "seal_above": {
+          "seal_above": 105
+        }
+      },
+      "1850": {
+        "dig_down": {
+          "forward_jump": 1,
+          "dig_down": 1
+        },
+        "seal_above": {
+          "seal_above": 1
+        }
+      },
+      "1856": {
+        "dig_down": {
+          "forward_jump": 1,
+          "dig_down": 1
+        },
+        "seal_above": {
+          "seal_above": 1
+        }
+      }
+    }
+  },
+  "bounded": {
+    "dapg": {
+      "1260": {
+        "dig_down": {
+          "dig_down": 1,
+          "look_level": 1,
+          "chop": 1
+        },
+        "seal_above": {
+          "chop": 1
+        }
+      },
+      "1299": {
+        "dig_down": {
+          "dig_down": 2,
+          "chop": 13
+        },
+        "seal_above": {
+          "dig_down": 1,
+          "chop": 104
+        }
+      },
+      "1850": {
+        "dig_down": {
+          "dig_down": 2
+        },
+        "seal_above": {
+          "dig_down": 1
+        }
+      },
+      "1856": {
+        "dig_down": {
+          "dig_down": 2
+        },
+        "seal_above": {
+          "dig_down": 1
+        }
+      }
+    },
+    "bc": {
+      "1260": {
+        "dig_down": {
+          "chop": 1,
+          "dig_down": 1,
+          "seal_above": 1
+        },
+        "seal_above": {
+          "seal_above": 1
+        }
+      },
+      "1299": {
+        "dig_down": {
+          "forward_jump": 1,
+          "seal_above": 14
+        },
+        "seal_above": {
+          "seal_above": 105
+        }
+      },
+      "1850": {
+        "dig_down": {
+          "forward_jump": 1,
+          "dig_down": 1
+        },
+        "seal_above": {
+          "seal_above": 1
+        }
+      },
+      "1856": {
+        "dig_down": {
+          "forward_jump": 1,
+          "dig_down": 1
+        },
+        "seal_above": {
+          "seal_above": 1
+        }
+      }
+    }
+  }
+}

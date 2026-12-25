@@ -1,0 +1,70 @@
+  局    1 shelter      分 100.0 成功 True 存活 2400 死因 None
+  局    2 explore      分 100.0 成功 True 存活 432 死因 None
+  局    3 shelter      分 100.0 成功 True 存活 2400 死因 None
+  局    4 explore      分 100.0 成功 True 存活 184 死因 None
+  采样 1000/10000 步，260s，3.8 步/s
+  局    5 survive_day  分  55.0 成功 False 存活 19566 死因 fall
+  采样 2000/10000 步，608s，3.3 步/s
+  局    6 wood         分 100.0 成功 True 存活 1136 死因 None
+  局    7 shelter      分 100.0 成功 True 存活 2400 死因 None
+  局    8 hunt         分   0.0 成功 False 存活 6008 死因 None
+  采样 3000/10000 步，1516s，2.0 步/s
+  局    9 survive_day  分  35.0 成功 False 存活 16182 死因 night_monster
+  局   10 hunt         分 100.0 成功 True 存活 1936 死因 None
+  局   11 tools        分 100.0 成功 True 存活 1120 死因 None
+  采样 4000/10000 步，1899s，2.1 步/s
+  局   12 wood         分   0.0 成功 False 存活 2432 死因 None
+  局   13 shelter      分  50.0 成功 False 存活 2400 死因 None
+  采样 5000/10000 步，2157s，2.3 步/s
+  采样 6000/10000 步，2273s，2.6 步/s
+  采样 7000/10000 步，2389s，2.9 步/s
+  局   14 survive_day  分  90.0 成功 True 存活 23986 死因 None
+  采样 8000/10000 步，2612s，3.1 步/s
+  采样 9000/10000 步，2808s，3.2 步/s
+  局   15 survive_day  分  65.0 成功 False 存活 18859 死因 night_monster
+  局   16 craft        分 100.0 成功 True 存活 912 死因 None
+  采样 10000/10000 步，3027s，3.3 步/s
+{
+ "shelter": {
+  "n": 4,
+  "score": 87.5,
+  "success": 0.75,
+  "survival": 2400.0
+ },
+ "explore": {
+  "n": 2,
+  "score": 100.0,
+  "success": 1.0,
+  "survival": 308.0
+ },
+ "survive_day": {
+  "n": 4,
+  "score": 61.25,
+  "success": 0.25,
+  "survival": 19648.25
+ },
+ "wood": {
+  "n": 2,
+  "score": 50.0,
+  "success": 0.5,
+  "survival": 1784.0
+ },
+ "hunt": {
+  "n": 2,
+  "score": 50.0,
+  "success": 0.5,
+  "survival": 3972.0
+ },
+ "tools": {
+  "n": 1,
+  "score": 100.0,
+  "success": 1.0,
+  "survival": 1120.0
+ },
+ "craft": {
+  "n": 1,
+  "score": 100.0,
+  "success": 1.0,
+  "survival": 912.0
+ }
+}

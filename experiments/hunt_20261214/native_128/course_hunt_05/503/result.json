@@ -1,0 +1,32 @@
+{
+  "seed": 503,
+  "ticks": 1200,
+  "end": "budget",
+  "life": 20.0,
+  "air": 300.0,
+  "actions": {
+    "level": 7,
+    "survey": 58,
+    "aim": 56,
+    "reacquire": 45,
+    "follow": 53,
+    "approach": 39,
+    "close_gap": 20,
+    "avoid": 2,
+    "turn": 5,
+    "explore": 7,
+    "align_body": 7,
+    "track_patch": 1
+  },
+  "resolution": 128,
+  "threshold": 0.45,
+  "alpha": 0.18,
+  "standard_only": true,
+  "supplied_animal": false,
+  "supplied_sword": true,
+  "flat": false,
+  "meat": {},
+  "seen": 103,
+  "confirmed": 0,
+  "attempts": []
+}

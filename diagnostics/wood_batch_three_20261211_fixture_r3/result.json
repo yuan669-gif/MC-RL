@@ -1,0 +1,36 @@
+{
+  "yaw_verified": 30.0,
+  "first_log_confirmation": {
+    "confirmed": true,
+    "logit": 0.03270342946052551,
+    "mode": "raw_rgb"
+  },
+  "batches": [
+    {
+      "confirmed_breaks": 3,
+      "pickup_started": true,
+      "logs_gained": 3,
+      "reason": "batch_collected",
+      "breaks": [
+        {
+          "pitch": 0.0,
+          "patch_change": 106.82407407407408,
+          "changed_fraction": 0.8333333333333334
+        },
+        {
+          "pitch": -21.037512,
+          "patch_change": 89.55555555555556,
+          "changed_fraction": 0.6111111111111112
+        },
+        {
+          "pitch": -37.56859,
+          "patch_change": 70.40740740740742,
+          "changed_fraction": 0.5
+        }
+      ],
+      "pickup_moves": 2
+    }
+  ],
+  "final_logs": 3.0,
+  "training": false
+}

@@ -1,0 +1,51 @@
+{
+  "diagnostic_only": true,
+  "initial_inventory_supplied": true,
+  "initial_food": 10.0,
+  "initial_beef": 3.0,
+  "passed": true,
+  "history": [
+    {
+      "food": 10.0,
+      "beef": 3.0,
+      "hand": "beef",
+      "macro": "equip_meat"
+    },
+    {
+      "food": 10.0,
+      "beef": 3.0,
+      "hand": "beef",
+      "macro": "equip_meat"
+    },
+    {
+      "food": 10.0,
+      "beef": 3.0,
+      "hand": "beef",
+      "macro": "eat"
+    },
+    {
+      "food": 10.0,
+      "beef": 3.0,
+      "hand": "beef",
+      "macro": "eat"
+    },
+    {
+      "food": 10.0,
+      "beef": 3.0,
+      "hand": "beef",
+      "macro": "eat"
+    },
+    {
+      "food": 10.0,
+      "beef": 3.0,
+      "hand": "beef",
+      "macro": "eat"
+    },
+    {
+      "food": 13.0,
+      "beef": 2.0,
+      "hand": "beef",
+      "macro": "eat"
+    }
+  ]
+}

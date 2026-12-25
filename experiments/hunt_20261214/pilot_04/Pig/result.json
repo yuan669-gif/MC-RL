@@ -1,0 +1,22 @@
+{
+  "species": "Pig",
+  "seed": 8511,
+  "ticks": 413,
+  "actions": {
+    "aim": 43,
+    "approach": 20,
+    "wait": 17,
+    "attempt": 9,
+    "reacquire": 4,
+    "follow": 4,
+    "search": 4,
+    "reposition": 3
+  },
+  "meat": {
+    "porkchop": 2.0
+  },
+  "standard_only": true,
+  "supplied_animal": true,
+  "supplied_sword": true,
+  "flat": true
+}

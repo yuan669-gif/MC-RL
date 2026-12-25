@@ -1,0 +1,78 @@
+第二次大作业接手检查（2026-12-09）
+
+2026-12-10追加：当前冻结模型已完成官方v1.2.0十种子评测，4/10完成日夜，中位23659步。完整报告在evaluation/frozen_bc_wood_v120_20261209/policy.json，详情见同目录SUMMARY.txt。下面“尚未正式评测”描述为此前历史状态。
+
+最新状态：环境配置已完成，下面第六节和文末的安装阻塞记录为历史过程，已解除。
+Ubuntu-22.04 / WSL2，用户nxz；Python3.8.20、OpenJDK1.8.0_514、torch2.4.1+cpu、numpy1.24.4、gym0.17.3、minerl0.4.4、opencv4.10.0.84。
+pip check无依赖冲突。基础47项测试46通过1可选跳过；狩猎网络4项、采样4项全部通过。
+当前提交权重成功加载；官方v1.2.0受限接口下两个mock环境通过；真实Minecraft reset成功、模型8步合法动作通过，进程正常退出。
+wheel与当前模型的Linux副本SHA256均和交接原件一致。
+没有启动长时间训练或正式十种子评测。原冻结成果没有修改。
+运行说明见RUN_ENVIRONMENT.txt；安装日志environment-install-retry.log；真实验证real-smoke.log；依赖版本environment-installed.txt。
+
+一、目录与完整性
+原始 PPT 和外层 ZIP 保留。
+handoff/MC_homework_handoff_20261209：外层交接资料及内层 ZIP。
+project/mc_hw：队友开发工程，最新实验在 experiments/food_tools。
+project/AI_homework/524030910030/524030910030：队友当前提交目录。
+upstream：课程原始仓库，当前提交 3add573，v1.2.0。
+inspection：从作业 PPT 提取的图片，正文主要以图片嵌入，已查看。
+内层 ZIP SHA256 与交接清单一致：4bbc885d6701ee6e1ed0f8e416c14b0b0625129971266503cb4c86f7708fae06。
+MineRL wheel SHA256 与课程发布值一致：23cc9124b72fcb6641a8666174aabac4b98f73ece37645e16193f272770c205d。
+
+二、作业要求
+自然出生、真实 Minecraft 生存一个日夜；四条路线任选，当前提交属于自定义混合策略。
+必须证明学习组件的贡献，不能只靠挖坑蹲守。
+评分参考：生存40、技能40、展示20；三基线、十固定种子、消融与失败分析需齐全。
+提交入口为 submission.agent(observation, env)，权重相对路径，标准观测，无训练副作用。
+PPT 写每位同学提交；最新版仓库写每组一个压缩包。最后提交安排需向课程确认，当前不影响环境和开发。
+
+三、已经完成的工作
+当前入口：submission.py -> code/final_bc_wood -> weights/best.pt。
+采木：冻结的 BC + 安全层；合成配方、脱困与调度仍有显式规则。
+当前权重 SHA256：3861aa6c68abe0752d9ef6b37c2719d518bd7cdd086b1011e2cacc7b1ddb0fd8。
+当前采木模型六个复用开发种子：至少1原木4/6、至少3原木3/6、木剑3/6、木镐3/6、生存>=23800刻4/6。
+这些是已有交接数据，不是本机复跑，也不是独立正式测试。
+report.pdf、pre.pptx、dashboard、results/policy.json 对应旧策略。
+旧 policy.json 权重哈希为327ca90c8d606bea79d2117925f04d659d3e1222a5bc7ba1c1026ce1b5784477，与当前不符。
+旧策略十种子达到23800刻9/10；noop 1/10、daytime 1/10、random_macro 5/10。
+不要把旧策略的9/10成绩写成当前模型成绩。
+
+四、狩猎状态
+冻结对照：frozen/hunting_close_factor_02。
+最新：runs/hunting_close_factor_03，训练结束但门槛未通过，未执行条件动态追击，未接入最终提交。
+验证集可攻击标签precision=0.8775、recall=0.6229。
+独立留出集precision=0.8696、recall=0.3915，未用于选模。
+这是离线标签识别效果，不是攻击命中率或完整生存表现。
+动态试验配置会提供木剑和动物，不能冒充自然出生成绩。
+
+五、版本与迁移
+队友的 survive_day/*.py 和 mc_rl/tasks.py 与官方 v1.0.0 cc5a7ba 文本完全一致。
+与最新版本的差异来自官方升级，不能误判为队友修改评分。
+v1.2.0增加羊/鸡/兔肉支持、统一23800刻完成口径、限制agent可见env接口并记录画面尺寸。
+正式评测应以最新官方环境另建兼容验证副本；不要覆盖原项目或改评分代码。
+大量开发脚本、JSON以及部分.pt嵌套元数据写死/home/nxz路径。
+建议Ubuntu用户名nxz，并恢复~/mc_hw、~/AI_homework及原环境前缀；其他路径方案需要专门迁移和加载验证。
+
+六、本机环境和实际检查
+当前可用Windows Python为3.14.6，Java为21；不适用于此项目真实游戏运行。
+用户随后安装了WSL程序；复查默认版本为2，但尚无Linux发行版。
+WSL报告虚拟化未启用，需处理Windows功能/重启/固件虚拟化后才能启动Ubuntu。
+尚未完成Python3.8 + Java8 + MineRL0.4.4环境，不宣称环境已配置成功。
+利用现有Windows解释器做有限离线检查：test_survival.py 14/14通过；狩猎采样测试4/4通过。
+开发核心16个、food_tools核心44个、提交code目录46个Python文件通过AST语法检查。
+没有执行依赖PyTorch的网络测试，没有加载当前模型，没有启动Minecraft或重新训练。
+
+七、下一步顺序
+1. 管理员PowerShell：wsl --install -d Ubuntu-22.04；若提示重启，保存工作后重启。首次Ubuntu创建nxz用户。
+2. 已准备setup_linux.sh，可在Ubuntu执行：bash /mnt/d/2027-1/AI/Assignment2/setup_linux.sh。
+   此脚本已通过bash -n语法检查，尚未在Linux执行验证；会建立原路径环境、安装依赖、运行离线测试，不训练。
+   OpenCV选择Python3.8兼容版本4.10.0.84；其余核心版本对齐交接环境。
+3. 验证真实Minecraft reset与短步进，然后验证当前submission的加载、动作空间、跨种子重置和v1.2接口兼容。
+4. 保存当前权重哈希并补正式十种子评测；结果与旧报告分开存放。
+5. 狩猎04先做03误报/漏报、距离边界和瞄准标签诊断，再设计新采样；不直接覆盖03/run.sh，不用holdout选模。
+6. 通过离线门槛后做动态追击，再集成和完整评测，最后同步报告/PPT/回放/消融。
+
+资料来源：本地作业PPT、README_HANDOFF.md、提交README、active_strategy.json、03/training/result.json、development_summary.json、官方CHANGELOG与Homework2-Minecraft.md。
+
+后续环境检查：Ubuntu-22.04已注册并显示Running、WSL版本2；执行命令明确提示等待OOBE（首次用户初始化）完成。需在Ubuntu窗口完成用户名与密码设置。已准备verify_submission.py，待Linux依赖就绪后检查新版受限接口、mock动作和可选真实8步运行；脚本仅通过语法检查，尚未执行。

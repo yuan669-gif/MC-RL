@@ -1,0 +1,122 @@
+[
+  {
+    "seed": 307,
+    "ticks": 2400,
+    "spawn": [
+      -237.5,
+      69.0,
+      249.5,
+      0.0,
+      0.0
+    ],
+    "logs": 3,
+    "first": 737,
+    "third": 1146,
+    "distance": 1399,
+    "radius": 32.62,
+    "table": 1434,
+    "placed": 1450,
+    "pick": 1477,
+    "meat": null,
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 100.0
+    },
+    "tasks": {
+      "wood": true,
+      "craft": true,
+      "tools": true,
+      "shelter": false,
+      "nightfall": false,
+      "survive_day": false,
+      "hunt": false,
+      "eat": false,
+      "torch": false,
+      "explore": true
+    },
+    "cuts": {
+      "visible_stump": 1,
+      "block_break_not_confirmed": 1,
+      "log_collected": 2
+    },
+    "opening": [
+      {
+        "tick": 0,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 0
+      },
+      {
+        "tick": 1000,
+        "event": "wood",
+        "reason": "finish_action",
+        "turns": 0
+      },
+      {
+        "tick": 1146,
+        "event": "explore",
+        "reason": "three_logs",
+        "turns": 0
+      }
+    ],
+    "visual": {
+      "wood_proposal": 276,
+      "multiple_trunks": 249,
+      "hunt_checks": 42,
+      "hunt_support": 10,
+      "hunt_veto_weak": 29,
+      "hunt_veto_other": 8
+    },
+    "hunt": {
+      "start": 1485,
+      "end": 2400,
+      "duration": 915,
+      "observed": 229,
+      "radius": 0.8,
+      "displacement": 0.03,
+      "actions": {
+        "hunt_out": 163,
+        "attempt": 2,
+        "observe": 2,
+        "reacquire": 1,
+        "approach": 1,
+        "leave_miss_zone": 1,
+        "survey": 41,
+        "turn": 15,
+        "explore": 3
+      },
+      "targets": {
+        "cow": 4
+      },
+      "attacks": [
+        {
+          "tick": 1497,
+          "kind": "cow",
+          "displacement": 0.18
+        },
+        {
+          "tick": 1513,
+          "kind": "cow",
+          "displacement": 0.25
+        }
+      ],
+      "feedback": {
+        "no_flash": 2
+      },
+      "alerts": 59,
+      "turns": 56,
+      "wolf_turns": 56,
+      "detours": 9,
+      "hits": []
+    }
+  }
+]

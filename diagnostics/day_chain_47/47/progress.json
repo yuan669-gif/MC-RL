@@ -1,0 +1,52 @@
+{
+  "seed": 47,
+  "ticks": 23999,
+  "phase": "survival",
+  "life": 20.0,
+  "food": 20.0,
+  "logs": 0.0,
+  "elapsed": 854.7,
+  "milestones": {
+    "wood": {
+      "log1": 480,
+      "log3": 1646
+    },
+    "craft": {
+      "log1": 480,
+      "log3": 1646,
+      "planks": 1656,
+      "stick": 1680,
+      "table": 1688,
+      "placed": 1704
+    },
+    "tools": {
+      "log3": 1646,
+      "table": 1688,
+      "placed": 1704,
+      "sword": 1720,
+      "wield": 1720,
+      "pickaxe": 1736
+    },
+    "shelter": {},
+    "nightfall": {
+      "log3": 1646,
+      "table": 1688,
+      "dusk": 13000,
+      "night": 16000
+    },
+    "survive_day": {
+      "log1": 480,
+      "table": 1688,
+      "t6000": 6000,
+      "t12000": 12000,
+      "t18000": 18000,
+      "t24000": 23800,
+      "fed": 23999
+    },
+    "hunt": {},
+    "eat": {},
+    "torch": {
+      "pickaxe": 1736
+    }
+  }
+}

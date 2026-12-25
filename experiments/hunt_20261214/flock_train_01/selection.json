@@ -1,0 +1,155 @@
+{
+  "epoch": 15,
+  "loss": 0.08639051889379819,
+  "validation": {
+    "empty": {
+      "n": 104,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 16,
+      "high_wrong": 1
+    },
+    "8620/empty": {
+      "n": 12,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 7,
+      "high_wrong": 1
+    },
+    "near": {
+      "n": 20,
+      "covered": 20,
+      "localized": 19,
+      "wrong": 1,
+      "high_wrong": 1
+    },
+    "8620/near": {
+      "n": 11,
+      "covered": 11,
+      "localized": 10,
+      "wrong": 1,
+      "high_wrong": 1
+    },
+    "early": {
+      "n": 120,
+      "covered": 120,
+      "localized": 103,
+      "wrong": 12,
+      "high_wrong": 5
+    },
+    "8620/early": {
+      "n": 66,
+      "covered": 66,
+      "localized": 54,
+      "wrong": 8,
+      "high_wrong": 5
+    },
+    "small": {
+      "n": 237,
+      "covered": 233,
+      "localized": 162,
+      "wrong": 48,
+      "high_wrong": 23
+    },
+    "8620/small": {
+      "n": 135,
+      "covered": 133,
+      "localized": 83,
+      "wrong": 40,
+      "high_wrong": 23
+    },
+    "later": {
+      "n": 80,
+      "covered": 79,
+      "localized": 71,
+      "wrong": 8,
+      "high_wrong": 1
+    },
+    "8620/later": {
+      "n": 56,
+      "covered": 55,
+      "localized": 50,
+      "wrong": 5,
+      "high_wrong": 1
+    },
+    "8621/empty": {
+      "n": 12,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 5,
+      "high_wrong": 0
+    },
+    "8621/near": {
+      "n": 9,
+      "covered": 9,
+      "localized": 9,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8621/early": {
+      "n": 54,
+      "covered": 54,
+      "localized": 49,
+      "wrong": 4,
+      "high_wrong": 0
+    },
+    "8621/small": {
+      "n": 102,
+      "covered": 100,
+      "localized": 79,
+      "wrong": 8,
+      "high_wrong": 0
+    },
+    "8621/later": {
+      "n": 24,
+      "covered": 24,
+      "localized": 21,
+      "wrong": 3,
+      "high_wrong": 0
+    },
+    "7030/empty": {
+      "n": 40,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 4,
+      "high_wrong": 0
+    },
+    "cow": {
+      "n": 20,
+      "covered": 18,
+      "localized": 15,
+      "wrong": 3,
+      "high_wrong": 0
+    },
+    "7030/cow": {
+      "n": 20,
+      "covered": 18,
+      "localized": 15,
+      "wrong": 3,
+      "high_wrong": 0
+    },
+    "pig": {
+      "n": 17,
+      "covered": 17,
+      "localized": 17,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "7030/pig": {
+      "n": 17,
+      "covered": 17,
+      "localized": 17,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "7031/empty": {
+      "n": 40,
+      "covered": 0,
+      "localized": 0,
+      "wrong": 0,
+      "high_wrong": 0
+    }
+  },
+  "selection_score": 7.076273937033431,
+  "eligible": false
+}

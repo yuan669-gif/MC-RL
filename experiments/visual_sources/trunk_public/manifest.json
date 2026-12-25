@@ -1,0 +1,1982 @@
+[
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 910,
+  "biome": "forest",
+  "spot_id": 75,
+  "time": "day",
+  "id": "public_000",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 156,
+  "seed": -76,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "2fc41a5db35986b019ede15f562e0203697a0dd4bbd927b6a61dfc82d474f01d",
+  "boxes": []
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 199,
+  "biome": "forest",
+  "spot_id": 16,
+  "time": "day",
+  "id": "public_001",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 31,
+  "seed": -17,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "0d5b360bd04a1fa83d46a030cecf1e92a397fa07fe95ff5a7132e63fb9a0ab7f",
+  "boxes": [
+   [
+    84,
+    74,
+    100,
+    106
+   ]
+  ]
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 190,
+  "biome": "forest",
+  "spot_id": 15,
+  "time": "day",
+  "id": "public_003",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 27,
+  "seed": -16,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "5ed55191ac0aef778efec3e3dd3b77282bd2a02b94a12f6695c97d76cc37d980",
+  "boxes": []
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 101,
+  "biome": "forest",
+  "spot_id": 8,
+  "time": "day",
+  "id": "public_008",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 6,
+  "seed": -9,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "2ec5bf425ca97d84204e723fb407f9011de26114ca43c0829eeab1a217d6fba8",
+  "boxes": [
+   [
+    27,
+    61,
+    32,
+    73
+   ],
+   [
+    33,
+    61,
+    41,
+    73
+   ],
+   [
+    85,
+    59,
+    103,
+    95
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1558,
+  "biome": "birch_forest",
+  "spot_id": 129,
+  "time": "day",
+  "id": "public_013",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 590,
+  "seed": -130,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "c8fe67e46e79620648567a5e56a0bf7b44e6f3d6d507ee1860d3fdfc8927c985",
+  "boxes": [
+   [
+    0,
+    87,
+    14,
+    123
+   ],
+   [
+    20,
+    96,
+    25,
+    112
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1554,
+  "biome": "birch_forest",
+  "spot_id": 129,
+  "time": "day",
+  "id": "public_014",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 588,
+  "seed": -130,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "9936789c59ee5d57e10aad4ab3e34c755f943be1478660eda9ae102524d0ce42",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1791,
+  "biome": "birch_forest",
+  "spot_id": 148,
+  "time": "day",
+  "id": "public_015",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 643,
+  "seed": -149,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "8ae3b0bd3c8818b8b6c54000bb8c64a13f6a3a939b9a79f83c80591cc6d785e7",
+  "boxes": [
+   [
+    4,
+    101,
+    22,
+    125
+   ],
+   [
+    35,
+    97,
+    47,
+    111
+   ],
+   [
+    65,
+    76,
+    74,
+    93
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1922,
+  "biome": "dark_forest",
+  "spot_id": 159,
+  "time": "day",
+  "id": "public_018",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 662,
+  "seed": -160,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "0f073410ee4e47b2f25dec94380f1dc8db3128c3131f4d81ef7a3b63a0e61ba7",
+  "boxes": [
+   [
+    36,
+    30,
+    42,
+    57
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1850,
+  "biome": "dark_forest",
+  "spot_id": 153,
+  "time": "day",
+  "id": "public_021",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 651,
+  "seed": -154,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "06ea33410daecad25c829a453c61181433fc002fa88f1c5942fc3ba68b890bf5",
+  "boxes": [
+   [
+    20,
+    57,
+    41,
+    97
+   ],
+   [
+    58,
+    41,
+    72,
+    83
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1848,
+  "biome": "dark_forest",
+  "spot_id": 153,
+  "time": "day",
+  "id": "public_022",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 649,
+  "seed": -154,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "58cd367253365efe0c4251c0bdaac1ae043364a5f6874d61a8b996ade9982f6b",
+  "boxes": [
+   [
+    0,
+    9,
+    32,
+    109
+   ],
+   [
+    114,
+    75,
+    122,
+    90
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1760,
+  "biome": "dark_forest",
+  "spot_id": 146,
+  "time": "day",
+  "id": "public_023",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 635,
+  "seed": -147,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "678a0dd6488d53ee10a071b4ccfec650e230284a3d6f192908150da3bc1436f7",
+  "boxes": [
+   [
+    0,
+    0,
+    41,
+    128
+   ],
+   [
+    83,
+    51,
+    100,
+    87
+   ],
+   [
+    100,
+    47,
+    128,
+    117
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1851,
+  "biome": "dark_forest",
+  "spot_id": 153,
+  "time": "day",
+  "id": "public_027",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 652,
+  "seed": -154,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "d16370c142f8df938ebaf731b4124e68064dc4f54e7e15c171dc10b6feb1690c",
+  "boxes": [
+   [
+    0,
+    0,
+    16,
+    115
+   ],
+   [
+    27,
+    52,
+    48,
+    106
+   ],
+   [
+    85,
+    61,
+    128,
+    128
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 2062,
+  "biome": "dark_forest",
+  "spot_id": 171,
+  "time": "day",
+  "id": "public_029",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 683,
+  "seed": -172,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "dc3bc6f1f4f62d45ebe654b0ecd46d0bccebfe96bae03d14084d4b80cc88f1ae",
+  "boxes": [
+   [
+    0,
+    0,
+    72,
+    128
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1845,
+  "biome": "dark_forest",
+  "spot_id": 153,
+  "time": "day",
+  "id": "public_031",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 648,
+  "seed": -154,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "ed41178b23134206aed9b91a38ce774ed4297e035625520ffdeb00dfd2021b34",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13553,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1131,
+  "time": "day",
+  "id": "public_033",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 510,
+  "seed": -1132,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "5ccf67fe39475c49c986d1b094dfb6a0d6b3ebb027408f488962f3f3e0317c28",
+  "boxes": [
+   [
+    77,
+    0,
+    121,
+    128
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13189,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1100,
+  "time": "day",
+  "id": "public_034",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 452,
+  "seed": -1101,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "7872a752ef2865b96693fa20d2b622f72327ca15c641c5b2deaeeacb3e5b7fa3",
+  "boxes": [
+   [
+    78,
+    80,
+    98,
+    118
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13249,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1105,
+  "time": "day",
+  "id": "public_035",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 469,
+  "seed": -1106,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "5e08937135fcfaae8718086fcc6e21a73ec583f0bbece85755767e24e269f277",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13591,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1134,
+  "time": "day",
+  "id": "public_038",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 513,
+  "seed": -1135,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "4be57ca44db673b87260d0bc34486f1532c19bf1c3c7e8ce742c05d6bcdfa23f",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13247,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1105,
+  "time": "day",
+  "id": "public_039",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 468,
+  "seed": -1106,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "a13a4b91049fca72aab2e7d1686a1d012feaf203e0296ccc67f21c7ed79ef29e",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13188,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1100,
+  "time": "day",
+  "id": "public_041",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 451,
+  "seed": -1101,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "0578da6427eb35f9693e7c833f67128400989cd10f41c20868566ad98fc12552",
+  "boxes": [
+   [
+    32,
+    62,
+    46,
+    103
+   ],
+   [
+    79,
+    55,
+    92,
+    82
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13164,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1098,
+  "time": "day",
+  "id": "public_042",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 445,
+  "seed": -1099,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "aa8945456ad980f24060c1b91bbf7478dffee3fecacaaf6a5a59064e26e01b11",
+  "boxes": [
+   [
+    0,
+    43,
+    9,
+    96
+   ],
+   [
+    27,
+    58,
+    35,
+    98
+   ],
+   [
+    72,
+    68,
+    81,
+    90
+   ],
+   [
+    88,
+    70,
+    102,
+    107
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13190,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1100,
+  "time": "day",
+  "id": "public_044",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 453,
+  "seed": -1101,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "cd0cc3b575d1a81aaaa0f7190faef0e707ab9fd88fc97cec113afba32ebadd95",
+  "boxes": [
+   [
+    57,
+    78,
+    69,
+    128
+   ],
+   [
+    114,
+    64,
+    128,
+    112
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13486,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1125,
+  "time": "day",
+  "id": "public_047",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 499,
+  "seed": -1126,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "6fe8ceee2843d13e6dd5f53fa16e29f356b4ae1a78a75b66a7baff0eaeefa1c9",
+  "boxes": [
+   [
+    13,
+    0,
+    57,
+    122
+   ],
+   [
+    86,
+    40,
+    98,
+    77
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13239,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1104,
+  "time": "day",
+  "id": "public_048",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 462,
+  "seed": -1105,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "43dc19dbe528e7341e7067c3ce3f1208ec3ae654125d9403f528aad8da45b410",
+  "boxes": [
+   [
+    0,
+    34,
+    59,
+    81
+   ],
+   [
+    67,
+    24,
+    75,
+    63
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13491,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1125,
+  "time": "day",
+  "id": "public_049",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 502,
+  "seed": -1126,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "d9629424a3cd56d7806455061979e93976c79451a518015054903391a96c5cb1",
+  "boxes": [
+   [
+    46,
+    24,
+    61,
+    102
+   ],
+   [
+    109,
+    55,
+    118,
+    85
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13154,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1097,
+  "time": "day",
+  "id": "public_051",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 441,
+  "seed": -1098,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "5b1dc3be70283f3b144374f1440c2ffab43fefe0e6fb75a2501578b3fe075542",
+  "boxes": [
+   [
+    19,
+    0,
+    35,
+    40
+   ],
+   [
+    112,
+    48,
+    118,
+    65
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 2178,
+  "biome": "windswept_savanna",
+  "spot_id": 181,
+  "time": "day",
+  "id": "public_053",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 714,
+  "seed": -182,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "70216867b80738af8b52c6ba78cef759e15080f1cbd345d08ce9d4d8179df673",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 2287,
+  "biome": "windswept_savanna",
+  "spot_id": 190,
+  "time": "day",
+  "id": "public_055",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 739,
+  "seed": -191,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "ff06fe8403fd4818ce5dad564b85ccacce70eca466fe3a83684bb0c3191e05f2",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 2220,
+  "biome": "windswept_savanna",
+  "spot_id": 184,
+  "time": "day",
+  "id": "public_057",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 733,
+  "seed": -185,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "31c99c02286ed75e64cd73711504c2aa4babb56f310a57321fae506398daaf35",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 2184,
+  "biome": "windswept_savanna",
+  "spot_id": 181,
+  "time": "day",
+  "id": "public_059",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 720,
+  "seed": -182,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "a46f326c94920a5eb5ee021fae325b0a2f447a818d02e6b432fac706a1901764",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 2215,
+  "biome": "windswept_savanna",
+  "spot_id": 184,
+  "time": "day",
+  "id": "public_060",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 729,
+  "seed": -185,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "c6ec2939bdd9b8b46dbefea7f383534b4ca56e9c5deaa7d4586f30df8ac6b906",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 2187,
+  "biome": "windswept_savanna",
+  "spot_id": 181,
+  "time": "day",
+  "id": "public_063",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 721,
+  "seed": -182,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "18b54de44003550b94671639ea1557d3befc1bd96fa8ac46fb15586036d92eaa",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1371,
+  "biome": "grove",
+  "spot_id": 114,
+  "time": "day",
+  "id": "public_064",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 540,
+  "seed": -115,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "b06c7379a25c8a4515a692e7d0131bcb1b6cc69fdc412852a3590a599769d294",
+  "boxes": [
+   [
+    105,
+    93,
+    121,
+    122
+   ]
+  ]
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 848,
+  "biome": "grove",
+  "spot_id": 70,
+  "time": "day",
+  "id": "public_066",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 142,
+  "seed": -71,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "ed89bff2967d9092a56abffc73fa916a34d3124da572a619348d88f31dff6cd0",
+  "boxes": [
+   [
+    15,
+    69,
+    26,
+    84
+   ],
+   [
+    52,
+    15,
+    81,
+    128
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1569,
+  "biome": "grove",
+  "spot_id": 130,
+  "time": "day",
+  "id": "public_067",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 594,
+  "seed": -131,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "12c251c2f62c4549f8489c36bd219d9a9ef637981fe46ce3519487af9fcb305f",
+  "boxes": []
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 1040,
+  "biome": "grove",
+  "spot_id": 86,
+  "time": "day",
+  "id": "public_068",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 193,
+  "seed": -87,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "074fefa7f43c1b7ae76fadb1d87f967c1e1143fc9508bbd0625334dcf4ce7316",
+  "boxes": [
+   [
+    0,
+    0,
+    15,
+    47
+   ]
+  ]
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 1257,
+  "biome": "grove",
+  "spot_id": 104,
+  "time": "day",
+  "id": "public_069",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 230,
+  "seed": -105,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "80b90c3e4d660acd1550f5b6483b6e089b9309b8b9efb7527a0eed3880397bb1",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13444,
+  "biome": "taiga",
+  "spot_id": 1121,
+  "time": "day",
+  "id": "public_072",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 489,
+  "seed": -1122,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "3a7324e8edb45823d3bf7eb4a043f7a4605ddec7deff82bbb58bb5ee19f69bf7",
+  "boxes": [
+   [
+    108,
+    0,
+    125,
+    66
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13449,
+  "biome": "taiga",
+  "spot_id": 1122,
+  "time": "day",
+  "id": "public_073",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 491,
+  "seed": -1123,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "241cf8e96afa6c2f9184c1f90fa835a63670534552c8165cee2730dba7a07549",
+  "boxes": [
+   [
+    49,
+    90,
+    62,
+    128
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13451,
+  "biome": "taiga",
+  "spot_id": 1122,
+  "time": "day",
+  "id": "public_077",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 493,
+  "seed": -1123,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "3f36cae84b2eddc8ea1a7dacc03ddb9bd6ee190cfbf24190d4c3c80d656da414",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 2284,
+  "biome": "swamp",
+  "spot_id": 190,
+  "time": "day",
+  "id": "public_079",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 738,
+  "seed": -191,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "0e5adab608ae0a3087f504f62c070a8a1eed8036820bfc1a4f42516fce0c2918",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12513,
+  "biome": "sunflower_plains",
+  "spot_id": 1044,
+  "time": "day",
+  "id": "public_080",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 302,
+  "seed": -1045,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "b409376b153357a1bfcdbdd71ef50718aee2e34d20fa955e231311abee995f6c",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12920,
+  "biome": "sunflower_plains",
+  "spot_id": 1078,
+  "time": "day",
+  "id": "public_081",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 405,
+  "seed": -1079,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "23808cf1a4f7c0b2a184cc419d5cedef22ed29007c9de770bde8033cdefc5ed9",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12575,
+  "biome": "sunflower_plains",
+  "spot_id": 1049,
+  "time": "day",
+  "id": "public_082",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 335,
+  "seed": -1050,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "7851ed5a90c411e3bc5c4c6737c07876e8173f4dc6e1a1b5feb32eaf5a3224b3",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12790,
+  "biome": "sunflower_plains",
+  "spot_id": 1067,
+  "time": "day",
+  "id": "public_083",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 392,
+  "seed": -1068,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "e23a66aff61d793dbef3d84c1c578771c7fe20208b9c3f77999f953463b59aab",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12635,
+  "biome": "sunflower_plains",
+  "spot_id": 1054,
+  "time": "day",
+  "id": "public_084",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 345,
+  "seed": -1055,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "3f16e406ad5af02fb6bdfdfabc9a49dc5c773da4f9719724669f4c977c18465c",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12551,
+  "biome": "sunflower_plains",
+  "spot_id": 1047,
+  "time": "day",
+  "id": "public_086",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 321,
+  "seed": -1048,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "d7682c6a83c352b99db9bc2f3f98c34788ee6ab6cd01d094f85c89fc23184da6",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12750,
+  "biome": "beach",
+  "spot_id": 1064,
+  "time": "day",
+  "id": "public_089",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 373,
+  "seed": -1065,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "0a6e96aa9b11c5cf6338516b37b8036729c05b52b01ed4060d5b663b4afb6ecd",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12735,
+  "biome": "beach",
+  "spot_id": 1062,
+  "time": "day",
+  "id": "public_090",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 372,
+  "seed": -1063,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "0120262efed281e0589c39d4225e6dbedd3bc7056c230c98a7573fc342c1f28b",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12729,
+  "biome": "beach",
+  "spot_id": 1062,
+  "time": "day",
+  "id": "public_091",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 370,
+  "seed": -1063,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "ec91e84b287b9a94131b3e3f37a859f7ccffac068ac1ce84206168c9b74a66bb",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12390,
+  "biome": "river",
+  "spot_id": 1034,
+  "time": "day",
+  "id": "public_093",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 264,
+  "seed": -1035,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "97132260d90dbea2e4626437a1c81fe0ded52748b5af3f92548c8518c09884c3",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13004,
+  "biome": "river",
+  "spot_id": 1085,
+  "time": "day",
+  "id": "public_094",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 418,
+  "seed": -1086,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "ed21e6d7ec4955a638c6125121b27c146fdf3663798a235cef0a8d05d4914b4c",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12647,
+  "biome": "river",
+  "spot_id": 1055,
+  "time": "day",
+  "id": "public_095",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 352,
+  "seed": -1056,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "e5457ae2030a70638317ded5de16712b2f3ea0933ebaa9d74a98f79ff8393b79",
+  "boxes": []
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 747,
+  "biome": "grove",
+  "spot_id": 62,
+  "time": "day",
+  "id": "public_097",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 128,
+  "seed": -63,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "63b94ecfa320b9e783fe8a030ab055c1d4f5bd87d45b0c2a5711b3bf57a5703e",
+  "boxes": []
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 852,
+  "biome": "grove",
+  "spot_id": 70,
+  "time": "day",
+  "id": "public_101",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 146,
+  "seed": -71,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "eef3f0ec2b2376ef76bfd369e1664c7bd48ddc1510300fc189cfc74ba74fef03",
+  "boxes": []
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 941,
+  "biome": "grove",
+  "spot_id": 78,
+  "time": "day",
+  "id": "public_103",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 168,
+  "seed": -79,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "f23663557dcb5aad27c6014f9b5daefdc4bc37d7a385ae560ec52a5963aea51a",
+  "boxes": []
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 946,
+  "biome": "grove",
+  "spot_id": 78,
+  "time": "day",
+  "id": "public_104",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 173,
+  "seed": -79,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "7b9c4dcca301535e08c423c5d17e76aa4177053f700c946cd6e7b9f4f3d3a86c",
+  "boxes": []
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 1035,
+  "biome": "grove",
+  "spot_id": 86,
+  "time": "day",
+  "id": "public_108",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 188,
+  "seed": -87,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "8ae137db35ad81a206c9a25a60f7253eadc76463e8bc34cac6881f874ed502c6",
+  "boxes": []
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 1037,
+  "biome": "grove",
+  "spot_id": 86,
+  "time": "day",
+  "id": "public_109",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 190,
+  "seed": -87,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "a90f34260f1cb504b63626f7b7251577e09e4a6a6c4bb686c25a30d5e42a4bb4",
+  "boxes": [
+   [
+    37,
+    74,
+    46,
+    108
+   ],
+   [
+    111,
+    34,
+    128,
+    69
+   ],
+   [
+    99,
+    40,
+    110,
+    55
+   ]
+  ]
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 1042,
+  "biome": "grove",
+  "spot_id": 86,
+  "time": "day",
+  "id": "public_110",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 194,
+  "seed": -87,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "11c364f787d5e9fcfa9b47eea522bb946ab894382a9fc908ff2f6724550b7f6b",
+  "boxes": [
+   [
+    81,
+    16,
+    92,
+    44
+   ],
+   [
+    106,
+    16,
+    116,
+    47
+   ]
+  ]
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 1090,
+  "biome": "grove",
+  "spot_id": 90,
+  "time": "day",
+  "id": "public_112",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 205,
+  "seed": -91,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "2aef07ee8cb3ae790cd2fd02bc0063d47f5f4d17e4ab6304ce45934ad8354942",
+  "boxes": [
+   [
+    31,
+    0,
+    53,
+    80
+   ]
+  ]
+ },
+ {
+  "file": "train-00000-of-00035.parquet",
+  "image_id": 1140,
+  "biome": "grove",
+  "spot_id": 94,
+  "time": "day",
+  "id": "public_114",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 211,
+  "seed": -95,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "b84f453c893bed13615a7011ff0df3411d88cced5f570c03f28bf3e2aac4fc1b",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 12782,
+  "biome": "flower_forest",
+  "spot_id": 1066,
+  "time": "day",
+  "id": "public_118",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 388,
+  "seed": -1067,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "a1ec731c6550d9195227e62ee428c6368ec2b21cbe09f4a4f6a1331f751c5ad5",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13162,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1098,
+  "time": "day",
+  "id": "public_122",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 443,
+  "seed": -1099,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "82184ae8a49ddace919d6f68f188ab9123576aeacdf81d1a9caac130caa0d12e",
+  "boxes": [
+   [
+    37,
+    20,
+    52,
+    76
+   ],
+   [
+    52,
+    29,
+    62,
+    61
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13163,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1098,
+  "time": "day",
+  "id": "public_123",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 444,
+  "seed": -1099,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "ad2674aa99f52a7b9ab32f26994c308efbcea8163cea7178c6e09f89c4968605",
+  "boxes": [
+   [
+    62,
+    34,
+    74,
+    68
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13168,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1098,
+  "time": "day",
+  "id": "public_125",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 448,
+  "seed": -1099,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "c0542a5fb36eeefff739913f14664d7e2cc4b8d44bf20f5f63ed08ab597a0d67",
+  "boxes": [
+   [
+    43,
+    70,
+    53,
+    90
+   ],
+   [
+    51,
+    70,
+    72,
+    104
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13169,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1098,
+  "time": "day",
+  "id": "public_126",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 449,
+  "seed": -1099,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "77577979f02c2d93a90015875573c8cd8768c404afc715759baa0774dc53f00c",
+  "boxes": [
+   [
+    26,
+    31,
+    34,
+    69
+   ],
+   [
+    65,
+    65,
+    92,
+    79
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13171,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1098,
+  "time": "day",
+  "id": "public_127",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 450,
+  "seed": -1099,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "77de78885c29194f3456d4221b64dfde2d09cc23079e2e8cdb1698c05377a8d9",
+  "boxes": [
+   [
+    49,
+    28,
+    56,
+    50
+   ],
+   [
+    91,
+    11,
+    111,
+    73
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13193,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1100,
+  "time": "day",
+  "id": "public_129",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 455,
+  "seed": -1101,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "da614ef993f3da1e3a149d27a810784a33754f4ef025c1ef2ec10cdcebcb1792",
+  "boxes": [
+   [
+    96,
+    25,
+    119,
+    58
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13233,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1104,
+  "time": "day",
+  "id": "public_131",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 458,
+  "seed": -1105,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "c2a125164f7220dc425d7a905ebc49e92c6880b2fbd9430c0d45714432a88e72",
+  "boxes": [
+   [
+    108,
+    50,
+    119,
+    98
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13238,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1104,
+  "time": "day",
+  "id": "public_134",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 461,
+  "seed": -1105,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "117021528e0d35d159aa434adfa08fc55935913428194c0635741dc7907a2009",
+  "boxes": [
+   [
+    36,
+    93,
+    48,
+    123
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13250,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1105,
+  "time": "day",
+  "id": "public_139",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 470,
+  "seed": -1106,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "00ba84cff8ff710be1ef1077b850e2ac8990a306398e308bd6df244cf716783d",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13252,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1105,
+  "time": "day",
+  "id": "public_140",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 472,
+  "seed": -1106,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "36e4391f914fec39cd5a0e729c07c91701b8e1120d00f35af5ef00528892873d",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13282,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1108,
+  "time": "day",
+  "id": "public_141",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 473,
+  "seed": -1109,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "a246c95e0c771ae0675a8deb91a236e3187602551f2c5d88290affe7e5e31a75",
+  "boxes": [
+   [
+    55,
+    0,
+    93,
+    122
+   ],
+   [
+    13,
+    29,
+    28,
+    50
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13407,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1118,
+  "time": "day",
+  "id": "public_146",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 482,
+  "seed": -1119,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "a2c0b78731bf6d004f8e2fbc3321123a202abea13aaf39274d102005f57a7b50",
+  "boxes": [
+   [
+    23,
+    39,
+    51,
+    59
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13437,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1121,
+  "time": "day",
+  "id": "public_149",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 486,
+  "seed": -1122,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "5cbcdf774addd6747d592abc88bd7bbdd6136736a51ac3acc3b608724e53938a",
+  "boxes": [
+   [
+    96,
+    0,
+    128,
+    117
+   ],
+   [
+    83,
+    56,
+    91,
+    65
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13441,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1121,
+  "time": "day",
+  "id": "public_150",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 488,
+  "seed": -1122,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "d343bedf528f5a6b8a61de1099e53d104b5828798989f96b7e6f2b0490fc89c5",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13452,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1122,
+  "time": "day",
+  "id": "public_152",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 494,
+  "seed": -1123,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "872c13241cee257602852ffb44be430f2e9f5bc3b6b72114238ed3994f11b361",
+  "boxes": []
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13455,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1122,
+  "time": "day",
+  "id": "public_154",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 496,
+  "seed": -1123,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "ea0529bbdbdd56e98c501d98aec86b47962bf8ec14559252cf4849bd472098b3",
+  "boxes": [
+   [
+    0,
+    2,
+    16,
+    128
+   ],
+   [
+    68,
+    22,
+    83,
+    113
+   ],
+   [
+    119,
+    47,
+    128,
+    113
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13485,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1125,
+  "time": "day",
+  "id": "public_156",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 498,
+  "seed": -1126,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "83fad9225cf6bba0a99b1c071d736185c22bb21acdc41bd9ec1e32a642b794e0",
+  "boxes": [
+   [
+    0,
+    44,
+    29,
+    108
+   ],
+   [
+    46,
+    42,
+    59,
+    84
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13487,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1125,
+  "time": "day",
+  "id": "public_157",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 500,
+  "seed": -1126,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "c0a07aa5a645615bfb6acf2ac06ea5bda4f0e068f94e1022929cef3467cf1d81",
+  "boxes": [
+   [
+    73,
+    54,
+    81,
+    81
+   ],
+   [
+    88,
+    72,
+    99,
+    91
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13493,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1125,
+  "time": "day",
+  "id": "public_160",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 504,
+  "seed": -1126,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "e38f5b58ebfda25271bb4435a7bedbf180a3f208009e6cda15b74edfb20aece3",
+  "boxes": [
+   [
+    37,
+    51,
+    61,
+    124
+   ],
+   [
+    103,
+    44,
+    114,
+    74
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13496,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1126,
+  "time": "day",
+  "id": "public_161",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 505,
+  "seed": -1127,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "84826a2a29b0da529efabec609a2be6b8c1041c000bb01eb3d65b4b035c4d280",
+  "boxes": [
+   [
+    70,
+    107,
+    91,
+    128
+   ],
+   [
+    96,
+    102,
+    112,
+    128
+   ],
+   [
+    100,
+    44,
+    114,
+    63
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13502,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1126,
+  "time": "day",
+  "id": "public_164",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 508,
+  "seed": -1127,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "55c7f456ccc7c79dcf8debdb6bfda20a238f639f475a721dec07d2113f28d6c0",
+  "boxes": [
+   [
+    15,
+    0,
+    36,
+    71
+   ]
+  ]
+ },
+ {
+  "file": "train-00010-of-00035.parquet",
+  "image_id": 13557,
+  "biome": "old_growth_spruce_taiga",
+  "spot_id": 1131,
+  "time": "day",
+  "id": "public_166",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 511,
+  "seed": -1132,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "aba6d894ed38b483186099d729633650872079aeb18a977d302af41d25442ad3",
+  "boxes": [
+   [
+    46,
+    13,
+    61,
+    98
+   ],
+   [
+    36,
+    43,
+    45,
+    61
+   ],
+   [
+    75,
+    44,
+    93,
+    57
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1552,
+  "biome": "grove",
+  "spot_id": 129,
+  "time": "day",
+  "id": "public_170",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 587,
+  "seed": -130,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "c66acab5704250c518b1f20342aeb040c7f09359b30c0f79514a9037cc942147",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1571,
+  "biome": "grove",
+  "spot_id": 130,
+  "time": "day",
+  "id": "public_172",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 596,
+  "seed": -131,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "71bfcab88ccf2da2120b305e321d2e2252a225c15c303e93669bba90083466c6",
+  "boxes": []
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 1789,
+  "biome": "dark_forest",
+  "spot_id": 148,
+  "time": "day",
+  "id": "public_173",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 641,
+  "seed": -149,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "6df4150b364d096014344b0065b608c67aaf13df24c1a85b081b8e4b80692c3a",
+  "boxes": [
+   [
+    11,
+    26,
+    33,
+    71
+   ]
+  ]
+ },
+ {
+  "file": "train-00001-of-00035.parquet",
+  "image_id": 2310,
+  "biome": "old_growth_birch_forest",
+  "spot_id": 192,
+  "time": "day",
+  "id": "public_174",
+  "source": "OlleOltorp/minecraft-mobs",
+  "frame": 743,
+  "seed": -193,
+  "group": "public",
+  "width": 128,
+  "split": "train",
+  "sha256": "a581fc6588e63957eb8c1ab9d924ee1d73ef510f03788f8ba36c6cafc81eb939",
+  "boxes": []
+ }
+]

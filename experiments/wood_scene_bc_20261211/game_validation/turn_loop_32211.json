@@ -1,0 +1,98 @@
+{
+  "decisions": 300,
+  "positions": 1,
+  "proposed_equals_executed": 300,
+  "feedback_interventions": 0,
+  "yaw_counts": {
+    "0.0": 150,
+    "-60.0": 150
+  },
+  "stuck_vector": {
+    "initial": 0.0,
+    "peak": 4.0,
+    "last": 4.0
+  },
+  "typical_probs": {
+    "-60.0": {
+      "left_big": 0.1399995982646942,
+      "right_big": 0.36062926054000854,
+      "total_locomotion": 0.19396084547042847
+    },
+    "0.0": {
+      "left_big": 0.5210297107696533,
+      "right_big": 0.06744686514139175,
+      "total_locomotion": 0.31722772121429443
+    }
+  },
+  "same_observation_replay": {
+    "plain_bc": {
+      "recorded": {
+        "-60.0": {
+          "turn_right_big": 150
+        },
+        "0.0": {
+          "turn_left_big": 150
+        }
+      },
+      "swap_rgb_only": {
+        "-60.0": {
+          "turn_left_big": 150
+        },
+        "0.0": {
+          "turn_right": 1,
+          "turn_right_big": 149
+        }
+      },
+      "swap_yaw_only": {
+        "-60.0": {
+          "turn_right_big": 150
+        },
+        "0.0": {
+          "turn_left_big": 150
+        }
+      },
+      "zero_stuck": {
+        "-60.0": {
+          "turn_right": 150
+        },
+        "0.0": {
+          "turn_left_big": 150
+        }
+      }
+    },
+    "scene_weighted_bc": {
+      "recorded": {
+        "-60.0": {
+          "turn_right_big": 150
+        },
+        "0.0": {
+          "turn_left_big": 150
+        }
+      },
+      "swap_rgb_only": {
+        "-60.0": {
+          "turn_left_big": 150
+        },
+        "0.0": {
+          "turn_right_big": 150
+        }
+      },
+      "swap_yaw_only": {
+        "-60.0": {
+          "turn_right_big": 150
+        },
+        "0.0": {
+          "turn_left_big": 150
+        }
+      },
+      "zero_stuck": {
+        "-60.0": {
+          "turn_right_big": 150
+        },
+        "0.0": {
+          "turn_left_big": 150
+        }
+      }
+    }
+  }
+}

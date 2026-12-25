@@ -1,0 +1,44 @@
+{
+  "seed": 11,
+  "ticks": 973,
+  "end": "meat",
+  "life": 20.0,
+  "air": 300.0,
+  "actions": {
+    "level": 1,
+    "survey": 1,
+    "aim": 73,
+    "reacquire": 4,
+    "follow": 10,
+    "approach": 75,
+    "wait": 23,
+    "attempt": 9,
+    "track_target": 42,
+    "reposition": 2,
+    "close_gap": 2,
+    "flash_check": 2
+  },
+  "resolution": 128,
+  "threshold": 0.45,
+  "alpha": 0.18,
+  "standard_only": true,
+  "supplied_animal": false,
+  "supplied_sword": true,
+  "flat": false,
+  "meat": {
+    "porkchop": 2.0
+  },
+  "seen": 225,
+  "confirmed": 45,
+  "attempts": [
+    132,
+    252,
+    376,
+    392,
+    536,
+    692,
+    788,
+    944,
+    960
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "rows": [
+    {
+      "seed": 11,
+      "paired": true,
+      "off": {
+        "start": {
+          "x": -117.5,
+          "y": 65.0,
+          "z": 235.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 3,
+        "first": 627,
+        "third": 1526,
+        "calls": 0,
+        "guided": 0
+      },
+      "on": {
+        "start": {
+          "x": -117.5,
+          "y": 65.0,
+          "z": 235.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 3,
+        "first": 539,
+        "third": 760,
+        "calls": 79,
+        "guided": 32
+      }
+    },
+    {
+      "seed": 149,
+      "paired": true,
+      "off": {
+        "start": {
+          "x": 50.5,
+          "y": 82.0,
+          "z": 199.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 0,
+        "first": null,
+        "third": null,
+        "calls": 0,
+        "guided": 0
+      },
+      "on": {
+        "start": {
+          "x": 50.5,
+          "y": 82.0,
+          "z": 199.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 0,
+        "first": null,
+        "third": null,
+        "calls": 120,
+        "guided": 33
+      }
+    },
+    {
+      "seed": 211,
+      "paired": true,
+      "off": {
+        "start": {
+          "x": -98.5,
+          "y": 81.0,
+          "z": 248.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 2,
+        "first": 1744,
+        "third": null,
+        "calls": 0,
+        "guided": 0
+      },
+      "on": {
+        "start": {
+          "x": -98.5,
+          "y": 81.0,
+          "z": 248.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 3,
+        "first": 1235,
+        "third": 1418,
+        "calls": 92,
+        "guided": 73
+      }
+    },
+    {
+      "seed": 401,
+      "paired": true,
+      "off": {
+        "start": {
+          "x": 232.5,
+          "y": 69.0,
+          "z": 248.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 2,
+        "first": 1580,
+        "third": null,
+        "calls": 0,
+        "guided": 0
+      },
+      "on": {
+        "start": {
+          "x": 232.5,
+          "y": 69.0,
+          "z": 248.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 3,
+        "first": 1073,
+        "third": 1249,
+        "calls": 100,
+        "guided": 15
+      }
+    },
+    {
+      "seed": 23,
+      "paired": true,
+      "off": {
+        "start": {
+          "x": 176.5,
+          "y": 73.0,
+          "z": 248.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 0,
+        "first": null,
+        "third": null,
+        "calls": 0,
+        "guided": 0
+      },
+      "on": {
+        "start": {
+          "x": 176.5,
+          "y": 73.0,
+          "z": 248.5,
+          "yaw": 0.0,
+          "pitch": 0.0
+        },
+        "logs": 0,
+        "first": null,
+        "third": null,
+        "calls": 73,
+        "guided": 2
+      }
+    }
+  ],
+  "three": {
+    "off": 1,
+    "on": 3
+  },
+  "recommend": "on"
+}

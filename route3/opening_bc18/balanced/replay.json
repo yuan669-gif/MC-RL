@@ -1,0 +1,104 @@
+{
+  "78105": {
+    "labels": [
+      [
+        0,
+        "wood"
+      ]
+    ],
+    "single_errors": [],
+    "recursive_errors": 0,
+    "student": [
+      [
+        0,
+        "wood"
+      ]
+    ],
+    "repeat_errors": 1
+  },
+  "78106": {
+    "labels": [
+      [
+        0,
+        "scan"
+      ],
+      [
+        12,
+        "wood"
+      ]
+    ],
+    "single_errors": [],
+    "recursive_errors": 0,
+    "student": [
+      [
+        0,
+        "scan"
+      ],
+      [
+        12,
+        "wood"
+      ]
+    ],
+    "repeat_errors": 0
+  },
+  "78111": {
+    "labels": [
+      [
+        0,
+        "scan"
+      ],
+      [
+        12,
+        "wood"
+      ]
+    ],
+    "single_errors": [],
+    "recursive_errors": 0,
+    "student": [
+      [
+        0,
+        "scan"
+      ],
+      [
+        12,
+        "wood"
+      ]
+    ],
+    "repeat_errors": 0
+  },
+  "78112": {
+    "labels": [
+      [
+        0,
+        "scan"
+      ],
+      [
+        12,
+        "wood"
+      ],
+      [
+        1000,
+        "explore"
+      ]
+    ],
+    "single_errors": [
+      1000
+    ],
+    "recursive_errors": 221,
+    "student": [
+      [
+        0,
+        "scan"
+      ],
+      [
+        12,
+        "wood"
+      ],
+      [
+        1331,
+        "explore"
+      ]
+    ],
+    "repeat_errors": 1
+  }
+}

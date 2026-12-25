@@ -1,0 +1,59 @@
+{
+  "c_free_gib": 10.17,
+  "d_free_gib": 29.3,
+  "guard_ok": true,
+  "running_processes": [],
+  "python": "3.8.20 | packaged by conda-forge | (default, Sep 30 2024, 17:52:49) \n[GCC 13.3.0]",
+  "torch": "2.4.1+cpu",
+  "numpy": "1.24.4",
+  "opencv": "4.10.0",
+  "torch_threads": 8,
+  "weights": {
+    "B_final": {
+      "path": "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_02/B/B_final.pt",
+      "sha256": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830"
+    },
+    "crop_best": {
+      "path": "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/hunt_crop_01/crop_best.pt",
+      "sha256": "2721bf5b74141bbd65b93de830b9c99a2098af2a3c9a6d971d52f9ae07dcade4"
+    }
+  },
+  "expected_weights": {
+    "B_final": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830",
+    "crop_best": "2721bf5b74141bbd65b93de830b9c99a2098af2a3c9a6d971d52f9ae07dcade4"
+  },
+  "course_seeds": [
+    11,
+    23,
+    47,
+    83,
+    149,
+    211,
+    307,
+    401,
+    503,
+    607
+  ],
+  "new_maps": {
+    "train": [
+      9860,
+      9861,
+      9862,
+      9863,
+      9864,
+      9865,
+      9866
+    ],
+    "cal": [
+      9867,
+      9868
+    ],
+    "test": [
+      9869,
+      9870,
+      9871
+    ]
+  },
+  "note": "new maps checked against existing YOLO/crop manifests; course seeds are diagnostic only",
+  "weights_match": true
+}

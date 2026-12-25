@@ -1,0 +1,54 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "rows": 2000,
+  "maps": {
+    "9860": "train",
+    "9861": "train",
+    "9862": "train",
+    "9863": "train",
+    "9864": "train",
+    "9865": "train",
+    "9866": "train",
+    "9867": "cal",
+    "9868": "cal",
+    "9869": "test",
+    "9870": "test",
+    "9871": "test"
+  },
+  "split_counts": {
+    "train": {
+      "water_empty": 480,
+      "other_empty": 240,
+      "water_prey": 240,
+      "land_prey": 150,
+      "wolf_other": 90
+    },
+    "cal": {
+      "water_empty": 160,
+      "other_empty": 80,
+      "water_prey": 80,
+      "land_prey": 50,
+      "wolf_other": 30
+    },
+    "test": {
+      "water_empty": 160,
+      "other_empty": 80,
+      "water_prey": 80,
+      "land_prey": 50,
+      "wolf_other": 30
+    }
+  },
+  "classes": [
+    "cow",
+    "pig",
+    "sheep",
+    "chicken",
+    "wolf",
+    "other"
+  ],
+  "duplicate_hashes": false,
+  "source": "controlled_water_arena",
+  "note": "pure backgrounds captured before any summon with mob spawning disabled; animal boxes from before/after RGB difference; no detector proposals"
+}

@@ -1,0 +1,18 @@
+{
+  "1850": {
+    "0": "dig_down",
+    "1": "dig_down",
+    "3": "seal_above"
+  },
+  "1856": {
+    "0": "dig_down",
+    "1": "dig_down",
+    "3": "seal_above"
+  },
+  "1260": {
+    "0": "dig_down",
+    "1": "dig_down",
+    "2": "dig_down",
+    "3": "seal_above"
+  }
+}

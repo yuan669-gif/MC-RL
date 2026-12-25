@@ -1,0 +1,209 @@
+[
+  {
+    "seed": 149,
+    "ticks": 6000,
+    "pose": "replay",
+    "spawn": [
+      47.5,
+      73.0,
+      196.5,
+      0.0,
+      0.0
+    ],
+    "log1": 1381,
+    "log3": 3363,
+    "logs2400": 1,
+    "dist32": null,
+    "pick": 3441,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "escape_scan": 14,
+      "escape_walk": 292,
+      "near_model_cut": 2,
+      "blocked_repeat_jump": 6
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 40.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 45.0
+    },
+    "visual": {
+      "wood_proposal": 254,
+      "multiple_trunks": 133,
+      "orange_checks": 255
+    },
+    "done": false
+  },
+  {
+    "seed": 47,
+    "ticks": 6000,
+    "pose": "replay",
+    "spawn": [
+      -149.5,
+      72.0,
+      246.5,
+      0.0,
+      0.0
+    ],
+    "log1": 294,
+    "log3": 2661,
+    "logs2400": 2,
+    "dist32": null,
+    "pick": 2739,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "near_model_cut": 2,
+      "escape_scan": 8,
+      "escape_walk": 189,
+      "blocked_repeat_jump": 3,
+      "kept_approach": 2
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 40.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 70.0
+    },
+    "visual": {
+      "wood_proposal": 459,
+      "multiple_trunks": 412,
+      "orange_checks": 652,
+      "confirmed_pumpkin": 9,
+      "confirmed_lava": 10,
+      "additional_heat": 11,
+      "hunt_checks": 317,
+      "hunt_support": 219,
+      "hunt_veto_weak": 52,
+      "hunt_veto_other": 29
+    },
+    "done": false
+  },
+  {
+    "seed": 11,
+    "ticks": 6000,
+    "pose": "replay",
+    "spawn": [
+      -117.5,
+      65.0,
+      235.5,
+      0.0,
+      0.0
+    ],
+    "log1": 219,
+    "log3": 2233,
+    "logs2400": 4,
+    "dist32": null,
+    "pick": 2367,
+    "meat": 3538,
+    "ate": null,
+    "mine": 3538,
+    "cobblestone": 3954,
+    "stop": "stop_four_arms",
+    "night": 5516,
+    "day": false,
+    "near": {
+      "escape_scan": 2,
+      "escape_walk": 55,
+      "near_model_cut": 3
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 45.0,
+      "survive_day": 30.0,
+      "hunt": 100.0,
+      "eat": 30.0,
+      "torch": 40.0,
+      "explore": 45.0
+    },
+    "visual": {
+      "wood_proposal": 262,
+      "multiple_trunks": 208,
+      "orange_checks": 148,
+      "hunt_checks": 34,
+      "hunt_veto_weak": 4,
+      "hunt_support": 28,
+      "ore_checks": 116,
+      "ore_candidates": 6
+    },
+    "done": false
+  },
+  {
+    "seed": 83,
+    "ticks": 6000,
+    "pose": "replay",
+    "spawn": [
+      -246.5,
+      68.0,
+      176.5,
+      0.0,
+      0.0
+    ],
+    "log1": 485,
+    "log3": 566,
+    "logs2400": 3,
+    "dist32": null,
+    "pick": 1734,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "near_model_cut": 1,
+      "blocked_repeat_jump": 6
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 45.0
+    },
+    "visual": {
+      "wood_proposal": 42,
+      "multiple_trunks": 28,
+      "orange_checks": 70,
+      "hunt_checks": 67,
+      "hunt_veto_weak": 14,
+      "hunt_support": 47,
+      "hunt_veto_other": 2
+    },
+    "done": false
+  }
+]

@@ -1,0 +1,102 @@
+{
+  "focal": 14.0,
+  "focal_quartiles": [
+    13.5,
+    14.0
+  ],
+  "patch": [
+    10,
+    12
+  ],
+  "method": "local_expansion",
+  "map_seeds": [
+    33401,
+    33412,
+    33422
+  ],
+  "pairs": 15,
+  "reach": 4.5,
+  "patch_comparison": [
+    {
+      "method": "plane_match",
+      "patch": [
+        3,
+        5
+      ],
+      "mae": 2.428020296096802,
+      "unknown": 13,
+      "selection_cost": 7.257069372812907
+    },
+    {
+      "method": "plane_match",
+      "patch": [
+        5,
+        7
+      ],
+      "mae": 2.81596399307251,
+      "unknown": 13,
+      "selection_cost": 7.308795199076334
+    },
+    {
+      "method": "plane_match",
+      "patch": [
+        7,
+        9
+      ],
+      "mae": 1.9809355697631836,
+      "unknown": 10,
+      "selection_cost": 5.993645189921062
+    },
+    {
+      "method": "plane_match",
+      "patch": [
+        10,
+        12
+      ],
+      "mae": 2.3044151221381295,
+      "unknown": 6,
+      "selection_cost": 4.5826490732828775
+    },
+    {
+      "method": "local_expansion",
+      "patch": [
+        3,
+        5
+      ],
+      "mae": 0.8281451197284605,
+      "unknown": 12,
+      "selection_cost": 6.565629023945692
+    },
+    {
+      "method": "local_expansion",
+      "patch": [
+        5,
+        7
+      ],
+      "mae": 1.573649148042679,
+      "unknown": 14,
+      "selection_cost": 7.571576609869512
+    },
+    {
+      "method": "local_expansion",
+      "patch": [
+        7,
+        9
+      ],
+      "mae": 0.9846400795381207,
+      "unknown": 12,
+      "selection_cost": 6.596928015907624
+    },
+    {
+      "method": "local_expansion",
+      "patch": [
+        10,
+        12
+      ],
+      "mae": 1.3084102693295516,
+      "unknown": 5,
+      "selection_cost": 3.538940179553035
+    }
+  ],
+  "estimator_sha256": "dc811ce8d322152a5ada05cb7079d266b95a4a56d1828612d23e8af5091679e7"
+}

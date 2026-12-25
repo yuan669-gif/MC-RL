@@ -1,0 +1,182 @@
+{
+  "epoch": 14,
+  "loss": 0.10939571311076482,
+  "score": 0.7398148148148147,
+  "thresholds": {
+    "cow": 0.28,
+    "pig": 0.28,
+    "sheep": 0.28
+  },
+  "calibration": {
+    "cow": {
+      "n": 19,
+      "localized": 18,
+      "typed": 18,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "empty": {
+      "n": 180,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 8,
+      "high_wrong": 0
+    },
+    "pig": {
+      "n": 18,
+      "localized": 17,
+      "typed": 16,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "sheep": {
+      "n": 18,
+      "localized": 12,
+      "typed": 10,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "8720/cow": {
+      "n": 10,
+      "localized": 9,
+      "typed": 9,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8720/empty": {
+      "n": 90,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 3,
+      "high_wrong": 0
+    },
+    "8720/pig": {
+      "n": 10,
+      "localized": 9,
+      "typed": 8,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8720/sheep": {
+      "n": 9,
+      "localized": 6,
+      "typed": 6,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "8721/cow": {
+      "n": 9,
+      "localized": 9,
+      "typed": 9,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8721/empty": {
+      "n": 90,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 5,
+      "high_wrong": 0
+    },
+    "8721/pig": {
+      "n": 8,
+      "localized": 8,
+      "typed": 8,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8721/sheep": {
+      "n": 9,
+      "localized": 6,
+      "typed": 4,
+      "wrong": 0,
+      "high_wrong": 0
+    }
+  },
+  "uniform": {
+    "cow": {
+      "n": 19,
+      "localized": 18,
+      "typed": 18,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "empty": {
+      "n": 180,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 27,
+      "high_wrong": 0
+    },
+    "pig": {
+      "n": 18,
+      "localized": 17,
+      "typed": 16,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "sheep": {
+      "n": 18,
+      "localized": 14,
+      "typed": 10,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "8720/cow": {
+      "n": 10,
+      "localized": 9,
+      "typed": 9,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "8720/empty": {
+      "n": 90,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 11,
+      "high_wrong": 0
+    },
+    "8720/pig": {
+      "n": 10,
+      "localized": 9,
+      "typed": 8,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8720/sheep": {
+      "n": 9,
+      "localized": 7,
+      "typed": 6,
+      "wrong": 1,
+      "high_wrong": 0
+    },
+    "8721/cow": {
+      "n": 9,
+      "localized": 9,
+      "typed": 9,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8721/empty": {
+      "n": 90,
+      "localized": 0,
+      "typed": 0,
+      "wrong": 16,
+      "high_wrong": 0
+    },
+    "8721/pig": {
+      "n": 8,
+      "localized": 8,
+      "typed": 8,
+      "wrong": 0,
+      "high_wrong": 0
+    },
+    "8721/sheep": {
+      "n": 9,
+      "localized": 7,
+      "typed": 4,
+      "wrong": 0,
+      "high_wrong": 0
+    }
+  }
+}

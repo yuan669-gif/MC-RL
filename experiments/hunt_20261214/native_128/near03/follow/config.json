@@ -1,0 +1,15 @@
+{
+  "pilot_follow04.py": "3827d92d44add6b2dfd89667fcda2e4d5061b7bebcb15d55ed53a4c41cdcd99e",
+  "pursuit04.py": "92b3563f9d66404f3b5008ad1e24ad21954fd73fa03a8314c89d60777073405d",
+  "refined03.py": "5e76d6c5076e824936857f1ae549e5ad36819b75655cfad5c8cfcb20eca81f01",
+  "active_hunt.py": "ef21f72fef1aa56cf5d6248c6a468caa203c49896d41e08d57230fd36cd6432b",
+  "chase_hunt.py": "57e9ad9e911751f081639bf1cf7b2205bc3b1006c5223eff8e2c1fa271738923",
+  "feedback_hunt.py": "69d7cd5f7f6ad5c4510a344b05874582f65231e7969ba04a86aebeb764081c53",
+  "close_hunt.py": "c86e6fdc0a074d9409b855efbfc4e670e0619e805462640c7ddbfc0939550f3c",
+  "tight_hunt.py": "d80de503fd4f697c71218b3783c5be4079ea88cd8b0b88f6a899ef5b563a640e",
+  "native_128/hunt_crop_01/crop_best.pt": "2721bf5b74141bbd65b93de830b9c99a2098af2a3c9a6d971d52f9ae07dcade4",
+  "native_128/yolo_02/B/B_final.pt": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830",
+  "native_128/yolo_03_hunt/20261218_01/weights/yolo03.pt": "86559dcee1e6e838b5397b857294a72756d6c0e1a9f029f44d1ae8ebd1b6fc84",
+  "native_128/yolo_03_hunt/20261218_01/src/yolo03_adapter.py": "6b16397bef684c7193d7f9ca4b23a8032ceee4438f90e1ce70ba402e5a71e5ae",
+  "native_128/yolo_03_hunt/20261218_01/src/water_filter.py": "e1d0a60c0c8ab2b2e86348f74879611cb14f6296ad7e3f16a79d0fd01f8935c2"
+}

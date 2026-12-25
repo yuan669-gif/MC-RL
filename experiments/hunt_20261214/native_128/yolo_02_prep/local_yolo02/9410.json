@@ -1,0 +1,1067 @@
+{
+  "seed": 9410,
+  "split": "train",
+  "frames": 392,
+  "objects": 402,
+  "sequences": 115,
+  "groups": {
+    "normal_near": 20,
+    "normal_far": 20,
+    "close": 20,
+    "hit": 90,
+    "black_sheep": 4,
+    "black_sheep_hit": 12,
+    "group_wolf": 6,
+    "other": 16,
+    "moving": 204
+  },
+  "species": {
+    "cow": 64,
+    "pig": 64,
+    "sheep": 114,
+    "chicken": 64,
+    "wolf": 80,
+    "other": 16
+  },
+  "failures": {},
+  "other_species": [
+    "horse",
+    "donkey",
+    "llama",
+    "rabbit",
+    "creeper",
+    "spider",
+    "enderman",
+    "slime"
+  ],
+  "schedule": [
+    {
+      "seq": 0,
+      "group": "normal_near",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 2.196342971353429,
+      "color": 0
+    },
+    {
+      "seq": 1,
+      "group": "normal_far",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 6.241663985498002,
+      "color": 0
+    },
+    {
+      "seq": 2,
+      "group": "normal_near",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 3.275199438221769,
+      "color": 0
+    },
+    {
+      "seq": 3,
+      "group": "normal_far",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 5.5517266177221165,
+      "color": 0
+    },
+    {
+      "seq": 4,
+      "group": "normal_near",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 3.501560359146713,
+      "color": 0
+    },
+    {
+      "seq": 5,
+      "group": "normal_far",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 7.949386043371398,
+      "color": 0
+    },
+    {
+      "seq": 6,
+      "group": "normal_near",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 2.592651614002432,
+      "color": 0
+    },
+    {
+      "seq": 7,
+      "group": "normal_far",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 6.384984751286983,
+      "color": 0
+    },
+    {
+      "seq": 8,
+      "group": "close",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 1.5216555864101313,
+      "color": 0
+    },
+    {
+      "seq": 9,
+      "group": "close",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 1.3522217668200776,
+      "color": 0
+    },
+    {
+      "seq": 10,
+      "group": "close",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 1.6574314689215102,
+      "color": 0
+    },
+    {
+      "seq": 11,
+      "group": "close",
+      "species": "cow",
+      "source": "cow",
+      "labels": 1,
+      "distance": 1.3269369948787102,
+      "color": 0
+    },
+    {
+      "seq": 12,
+      "group": "hit",
+      "species": "cow",
+      "source": "cow",
+      "labels": 6,
+      "distance": 2.1084515603645397,
+      "color": 0
+    },
+    {
+      "seq": 13,
+      "group": "hit",
+      "species": "cow",
+      "source": "cow",
+      "labels": 6,
+      "distance": 2.234218321210243,
+      "color": 0
+    },
+    {
+      "seq": 14,
+      "group": "hit",
+      "species": "cow",
+      "source": "cow",
+      "labels": 6,
+      "distance": 2.5029069286994696,
+      "color": 0
+    },
+    {
+      "seq": 15,
+      "group": "normal_near",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 3.6454554574803675,
+      "color": 0
+    },
+    {
+      "seq": 16,
+      "group": "normal_far",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 6.42791865120486,
+      "color": 0
+    },
+    {
+      "seq": 17,
+      "group": "normal_near",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 3.3197462523517927,
+      "color": 0
+    },
+    {
+      "seq": 18,
+      "group": "normal_far",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 7.846204191503162,
+      "color": 0
+    },
+    {
+      "seq": 19,
+      "group": "normal_near",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 3.530707892909979,
+      "color": 0
+    },
+    {
+      "seq": 20,
+      "group": "normal_far",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 5.914447641748275,
+      "color": 0
+    },
+    {
+      "seq": 21,
+      "group": "normal_near",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 3.74783462426243,
+      "color": 0
+    },
+    {
+      "seq": 22,
+      "group": "normal_far",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 6.163365852849356,
+      "color": 0
+    },
+    {
+      "seq": 23,
+      "group": "close",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 1.3038373597631419,
+      "color": 0
+    },
+    {
+      "seq": 24,
+      "group": "close",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 1.6558816002114196,
+      "color": 0
+    },
+    {
+      "seq": 25,
+      "group": "close",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 1.7140372070474035,
+      "color": 0
+    },
+    {
+      "seq": 26,
+      "group": "close",
+      "species": "pig",
+      "source": "pig",
+      "labels": 1,
+      "distance": 1.2941775513484588,
+      "color": 0
+    },
+    {
+      "seq": 27,
+      "group": "hit",
+      "species": "pig",
+      "source": "pig",
+      "labels": 6,
+      "distance": 2.32740544079274,
+      "color": 0
+    },
+    {
+      "seq": 28,
+      "group": "hit",
+      "species": "pig",
+      "source": "pig",
+      "labels": 6,
+      "distance": 2.4136489990208463,
+      "color": 0
+    },
+    {
+      "seq": 29,
+      "group": "hit",
+      "species": "pig",
+      "source": "pig",
+      "labels": 6,
+      "distance": 2.200865353522323,
+      "color": 0
+    },
+    {
+      "seq": 30,
+      "group": "normal_near",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 3.0763884371858228,
+      "color": 0
+    },
+    {
+      "seq": 31,
+      "group": "normal_far",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 7.974493730426627,
+      "color": 0
+    },
+    {
+      "seq": 32,
+      "group": "normal_near",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 2.0090062135290814,
+      "color": 0
+    },
+    {
+      "seq": 33,
+      "group": "normal_far",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 6.2274343708214674,
+      "color": 0
+    },
+    {
+      "seq": 34,
+      "group": "normal_near",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 3.356343276257838,
+      "color": 0
+    },
+    {
+      "seq": 35,
+      "group": "normal_far",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 5.406233622106144,
+      "color": 0
+    },
+    {
+      "seq": 36,
+      "group": "normal_near",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 3.6064735495376032,
+      "color": 0
+    },
+    {
+      "seq": 37,
+      "group": "normal_far",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 7.258910153951138,
+      "color": 0
+    },
+    {
+      "seq": 38,
+      "group": "close",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 1.7216260772915042,
+      "color": 0
+    },
+    {
+      "seq": 39,
+      "group": "close",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 1.751904945310646,
+      "color": 0
+    },
+    {
+      "seq": 40,
+      "group": "close",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 1.5892776343697959,
+      "color": 0
+    },
+    {
+      "seq": 41,
+      "group": "close",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 1.326683564089904,
+      "color": 0
+    },
+    {
+      "seq": 42,
+      "group": "hit",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 6,
+      "distance": 2.4086099512323087,
+      "color": 0
+    },
+    {
+      "seq": 43,
+      "group": "hit",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 6,
+      "distance": 2.0942622633249663,
+      "color": 0
+    },
+    {
+      "seq": 44,
+      "group": "hit",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 6,
+      "distance": 2.0448639595449856,
+      "color": 0
+    },
+    {
+      "seq": 45,
+      "group": "normal_near",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 2.024967537434465,
+      "color": 0
+    },
+    {
+      "seq": 46,
+      "group": "normal_far",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 5.3557566285823865,
+      "color": 0
+    },
+    {
+      "seq": 47,
+      "group": "normal_near",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 2.558904579055176,
+      "color": 0
+    },
+    {
+      "seq": 48,
+      "group": "normal_far",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 4.754783323771235,
+      "color": 0
+    },
+    {
+      "seq": 49,
+      "group": "normal_near",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 1.8017695240393374,
+      "color": 0
+    },
+    {
+      "seq": 50,
+      "group": "normal_far",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 5.32265340175999,
+      "color": 0
+    },
+    {
+      "seq": 51,
+      "group": "normal_near",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 1.6783778203712587,
+      "color": 0
+    },
+    {
+      "seq": 52,
+      "group": "normal_far",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 3.5052329393654995,
+      "color": 0
+    },
+    {
+      "seq": 53,
+      "group": "close",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 1.1690700433788903,
+      "color": 0
+    },
+    {
+      "seq": 54,
+      "group": "close",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 1.1754767060917635,
+      "color": 0
+    },
+    {
+      "seq": 55,
+      "group": "close",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 1.3054498826559606,
+      "color": 0
+    },
+    {
+      "seq": 56,
+      "group": "close",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 1,
+      "distance": 1.0726063780630801,
+      "color": 0
+    },
+    {
+      "seq": 57,
+      "group": "hit",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 6,
+      "distance": 2.287233943737051,
+      "color": 0
+    },
+    {
+      "seq": 58,
+      "group": "hit",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 6,
+      "distance": 2.567441592805399,
+      "color": 0
+    },
+    {
+      "seq": 59,
+      "group": "hit",
+      "species": "chicken",
+      "source": "chicken",
+      "labels": 6,
+      "distance": 2.344273817492254,
+      "color": 0
+    },
+    {
+      "seq": 60,
+      "group": "normal_near",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 3.085501268792296,
+      "color": 0
+    },
+    {
+      "seq": 61,
+      "group": "normal_far",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 5.929850643067394,
+      "color": 0
+    },
+    {
+      "seq": 62,
+      "group": "normal_near",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 2.413694584785074,
+      "color": 0
+    },
+    {
+      "seq": 63,
+      "group": "normal_far",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 6.9375966241563205,
+      "color": 0
+    },
+    {
+      "seq": 64,
+      "group": "normal_near",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 3.34829158137164,
+      "color": 0
+    },
+    {
+      "seq": 65,
+      "group": "normal_far",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 7.467383021009374,
+      "color": 0
+    },
+    {
+      "seq": 66,
+      "group": "normal_near",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 2.3262182688597712,
+      "color": 0
+    },
+    {
+      "seq": 67,
+      "group": "normal_far",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 6.268776179614153,
+      "color": 0
+    },
+    {
+      "seq": 68,
+      "group": "close",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 1.26210237419151,
+      "color": 0
+    },
+    {
+      "seq": 69,
+      "group": "close",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 1.509085977955535,
+      "color": 0
+    },
+    {
+      "seq": 70,
+      "group": "close",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 1.7681279021495784,
+      "color": 0
+    },
+    {
+      "seq": 71,
+      "group": "close",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 1,
+      "distance": 1.6743661842339206,
+      "color": 0
+    },
+    {
+      "seq": 72,
+      "group": "hit",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 6,
+      "distance": 2.0961212951970247,
+      "color": 0
+    },
+    {
+      "seq": 73,
+      "group": "hit",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 6,
+      "distance": 2.114654963035161,
+      "color": 0
+    },
+    {
+      "seq": 74,
+      "group": "hit",
+      "species": "wolf",
+      "source": "wolf",
+      "labels": 6,
+      "distance": 2.5220688849792268,
+      "color": 0
+    },
+    {
+      "seq": 75,
+      "group": "black_sheep",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 2.577460650031794,
+      "color": 15
+    },
+    {
+      "seq": 76,
+      "group": "black_sheep",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 4.751977316106767,
+      "color": 15
+    },
+    {
+      "seq": 77,
+      "group": "black_sheep",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 2.849765168357072,
+      "color": 15
+    },
+    {
+      "seq": 78,
+      "group": "black_sheep",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 1,
+      "distance": 5.493525187834836,
+      "color": 15
+    },
+    {
+      "seq": 79,
+      "group": "black_sheep_hit",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 6,
+      "distance": 2.0038945225484617,
+      "color": 15
+    },
+    {
+      "seq": 80,
+      "group": "black_sheep_hit",
+      "species": "sheep",
+      "source": "sheep",
+      "labels": 6,
+      "distance": 2.5133169238970354,
+      "color": 15
+    },
+    {
+      "seq": 81,
+      "group": "group_wolf",
+      "species": "wolf",
+      "labels": 2,
+      "components": 2
+    },
+    {
+      "seq": 82,
+      "group": "group_wolf",
+      "species": "wolf",
+      "labels": 2,
+      "components": 2
+    },
+    {
+      "seq": 83,
+      "group": "group_wolf",
+      "species": "wolf",
+      "labels": 3,
+      "components": 3
+    },
+    {
+      "seq": 84,
+      "group": "group_wolf",
+      "species": "wolf",
+      "labels": 3,
+      "components": 3
+    },
+    {
+      "seq": 85,
+      "group": "group_wolf",
+      "species": "wolf",
+      "labels": 4,
+      "components": 4
+    },
+    {
+      "seq": 86,
+      "group": "group_wolf",
+      "species": "wolf",
+      "labels": 2,
+      "components": 2
+    },
+    {
+      "seq": 87,
+      "group": "other",
+      "species": "other",
+      "source": "horse",
+      "labels": 1,
+      "distance": 2.2924868229702984,
+      "color": 0
+    },
+    {
+      "seq": 88,
+      "group": "other",
+      "species": "other",
+      "source": "horse",
+      "labels": 1,
+      "distance": 5.414602439599328,
+      "color": 0
+    },
+    {
+      "seq": 89,
+      "group": "other",
+      "species": "other",
+      "source": "donkey",
+      "labels": 1,
+      "distance": 2.1689253400668855,
+      "color": 0
+    },
+    {
+      "seq": 90,
+      "group": "other",
+      "species": "other",
+      "source": "donkey",
+      "labels": 1,
+      "distance": 5.250183254164979,
+      "color": 0
+    },
+    {
+      "seq": 91,
+      "group": "other",
+      "species": "other",
+      "source": "llama",
+      "labels": 1,
+      "distance": 2.63639748092819,
+      "color": 0
+    },
+    {
+      "seq": 92,
+      "group": "other",
+      "species": "other",
+      "source": "llama",
+      "labels": 1,
+      "distance": 6.506353041031264,
+      "color": 0
+    },
+    {
+      "seq": 93,
+      "group": "other",
+      "species": "other",
+      "source": "rabbit",
+      "labels": 1,
+      "distance": 2.1382902119776883,
+      "color": 0
+    },
+    {
+      "seq": 94,
+      "group": "other",
+      "species": "other",
+      "source": "rabbit",
+      "labels": 1,
+      "distance": 3.813073880045515,
+      "color": 0
+    },
+    {
+      "seq": 95,
+      "group": "other",
+      "species": "other",
+      "source": "creeper",
+      "labels": 1,
+      "distance": 2.7004789377227616,
+      "color": 0
+    },
+    {
+      "seq": 96,
+      "group": "other",
+      "species": "other",
+      "source": "creeper",
+      "labels": 1,
+      "distance": 6.714457953323754,
+      "color": 0
+    },
+    {
+      "seq": 97,
+      "group": "other",
+      "species": "other",
+      "source": "spider",
+      "labels": 1,
+      "distance": 2.4424267246178446,
+      "color": 0
+    },
+    {
+      "seq": 98,
+      "group": "other",
+      "species": "other",
+      "source": "spider",
+      "labels": 1,
+      "distance": 3.6429181966304163,
+      "color": 0
+    },
+    {
+      "seq": 99,
+      "group": "other",
+      "species": "other",
+      "source": "enderman",
+      "labels": 1,
+      "distance": 3.1810434675478234,
+      "color": 0
+    },
+    {
+      "seq": 100,
+      "group": "other",
+      "species": "other",
+      "source": "enderman",
+      "labels": 1,
+      "distance": 6.978378469367631,
+      "color": 0
+    },
+    {
+      "seq": 101,
+      "group": "other",
+      "species": "other",
+      "source": "slime",
+      "labels": 1,
+      "distance": 2.2972305229220664,
+      "color": 0
+    },
+    {
+      "seq": 102,
+      "group": "other",
+      "species": "other",
+      "source": "slime",
+      "labels": 1,
+      "distance": 3.8912552094564328,
+      "color": 0
+    },
+    {
+      "seq": 103,
+      "group": "moving",
+      "species": "cow",
+      "labels": 17,
+      "distance": 2.6635335916446015,
+      "color": 0,
+      "source": "cow"
+    },
+    {
+      "seq": 104,
+      "group": "moving",
+      "species": "cow",
+      "labels": 17,
+      "distance": 2.636597042850478,
+      "color": 0,
+      "source": "cow"
+    },
+    {
+      "seq": 105,
+      "group": "moving",
+      "species": "pig",
+      "labels": 17,
+      "distance": 3.116232563199794,
+      "color": 0,
+      "source": "pig"
+    },
+    {
+      "seq": 106,
+      "group": "moving",
+      "species": "pig",
+      "labels": 17,
+      "distance": 3.3545161774610976,
+      "color": 0,
+      "source": "pig"
+    },
+    {
+      "seq": 107,
+      "group": "moving",
+      "species": "sheep",
+      "labels": 17,
+      "distance": 3.828626568249099,
+      "color": 0,
+      "source": "sheep"
+    },
+    {
+      "seq": 108,
+      "group": "moving",
+      "species": "sheep",
+      "labels": 17,
+      "distance": 3.315600044218735,
+      "color": 0,
+      "source": "sheep"
+    },
+    {
+      "seq": 109,
+      "group": "moving",
+      "species": "chicken",
+      "labels": 17,
+      "distance": 1.8249271634898916,
+      "color": 0,
+      "source": "chicken"
+    },
+    {
+      "seq": 110,
+      "group": "moving",
+      "species": "chicken",
+      "labels": 17,
+      "distance": 2.5993370707725076,
+      "color": 0,
+      "source": "chicken"
+    },
+    {
+      "seq": 111,
+      "group": "moving",
+      "species": "wolf",
+      "labels": 17,
+      "distance": 3.1294864010989203,
+      "color": 0,
+      "source": "wolf"
+    },
+    {
+      "seq": 112,
+      "group": "moving",
+      "species": "wolf",
+      "labels": 17,
+      "distance": 2.83847160005472,
+      "color": 0,
+      "source": "wolf"
+    },
+    {
+      "seq": 113,
+      "group": "moving",
+      "species": "sheep",
+      "labels": 17,
+      "distance": 2.5915138746387307,
+      "color": 15,
+      "source": "sheep"
+    },
+    {
+      "seq": 114,
+      "group": "moving",
+      "species": "sheep",
+      "labels": 17,
+      "distance": 3.568479063326694,
+      "color": 15,
+      "source": "sheep"
+    }
+  ],
+  "note": "non-course controlled map; masks from before/after RGB difference; no detector labels",
+  "moving": {
+    "frames": 204,
+    "sequences": 12
+  }
+}

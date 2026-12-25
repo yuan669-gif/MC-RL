@@ -1,0 +1,17 @@
+{
+  "source": "experiments/wood_scene_bc_20261211/game_validation/plain_bc/33601/initial.json",
+  "seed": 33601,
+  "budget": 2400,
+  "placement": {
+    "x": 512.5,
+    "y": 71.0,
+    "z": 497.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "checkpoint": "experiments/wood_scene_bc_20261211/plain_bc/best.pt",
+  "sha256": "422cc9c99d1f9414a075d7b93c8f7963457daeb4c4736a25adb7df2d248334fd",
+  "training": false,
+  "standard_observations": true,
+  "controller": "fully automatic"
+}

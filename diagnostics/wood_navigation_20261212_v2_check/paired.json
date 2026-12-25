@@ -1,0 +1,49 @@
+[
+  {
+    "seed": 33702,
+    "initial_difference": {},
+    "matching_pixels": false,
+    "before": {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "logs": 0.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 0.93,
+      "turn_decisions": 295,
+      "chop_ticks": 0,
+      "water_ticks": {},
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 53,
+      "offline_nav_net": -5.84,
+      "confirmed_exits": 0
+    },
+    "after": {
+      "ticks": 1191,
+      "first": 561,
+      "third": 1191,
+      "logs": 3.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 29.21,
+      "turn_decisions": 47,
+      "chop_ticks": 200,
+      "water_ticks": {
+        "scan_bank": 88,
+        "face_bank": 40,
+        "swim_bank": 192
+      },
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 9,
+      "offline_nav_net": -0.15,
+      "confirmed_exits": 0
+    }
+  }
+]

@@ -1,0 +1,24 @@
+﻿{
+    "source":  "fine-tuned from yolo_02/B/B_final.pt",
+    "classes":  [
+                    "cow",
+                    "pig",
+                    "sheep",
+                    "chicken",
+                    "wolf",
+                    "other"
+                ],
+    "input_size":  [
+                       128,
+                       128
+                   ],
+    "adapter":  "src/yolo03_adapter.py (Yolo03Vision)",
+    "water_filter_penalty":  0.3,
+    "normalization":  "RGB, uint8 [H,W,C], x/127.5-1",
+    "base_weight_sha256":  "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830",
+    "weight_sha256":  "86559dcee1e6e838b5397b857294a72756d6c0e1a9f029f44d1ae8ebd1b6fc84",
+    "selected_epoch":  2,
+    "model":  "TinyYolo02Aux",
+    "target_threshold_cal":  0.52,
+    "target_threshold_fixed_old":  0.76
+}

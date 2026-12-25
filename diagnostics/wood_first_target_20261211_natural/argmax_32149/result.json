@@ -1,0 +1,164 @@
+{
+  "seed": 32149,
+  "mode": "argmax",
+  "policy_seed": 0,
+  "budget_ticks": 850,
+  "ticks": 850,
+  "done": false,
+  "success": false,
+  "first_log_tick": null,
+  "third_log_tick": null,
+  "final_state": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": 228.28733108914346,
+    "y": 64.0,
+    "z": 262.30000001192093,
+    "yaw": 255.0,
+    "pitch": 0.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 1.0,
+    "dy": -4.0
+  },
+  "decisions": 58,
+  "action_ticks": {
+    "forward": 160,
+    "turn_right": 64,
+    "turn_left_big": 8,
+    "forward_jump": 24,
+    "turn_right_big": 40,
+    "aim_right": 24,
+    "chop": 466,
+    "noop": 64
+  },
+  "action_decisions": {
+    "forward": 20,
+    "turn_right": 8,
+    "turn_left_big": 1,
+    "forward_jump": 3,
+    "turn_right_big": 5,
+    "aim_right": 3,
+    "chop": 10,
+    "noop": 8
+  },
+  "max_consecutive_swing_ticks_without_log": 96,
+  "initial": {
+    "state": {
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "x": 226.5,
+      "y": 68.0,
+      "z": 249.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0,
+      "dirt": 0.0,
+      "cobblestone": 0.0,
+      "sky": 1.0,
+      "dy": 0.0
+    },
+    "pov_sha256": "3014301a4be78b0945e8d7898c32f9e3908922e23cbd06fab7aa7446368bf3e4"
+  },
+  "elapsed": 61.58622407913208,
+  "big_yaw": 30.0,
+  "cut_order": [
+    "initial",
+    "below",
+    "above"
+  ],
+  "batch_attempts": [
+    {
+      "confirmed_breaks": 0,
+      "pickup_started": false,
+      "logs_gained": 0,
+      "reason": "block_break_not_confirmed",
+      "breaks": [],
+      "checks": [
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_first",
+          "patch_change": 0.6388888888888888,
+          "changed_fraction": 0.0,
+          "core_change": 0.0,
+          "core_changed_fraction": 0.0,
+          "removed": false
+        }
+      ],
+      "pickup_moves": 0
+    },
+    {
+      "confirmed_breaks": 0,
+      "pickup_started": false,
+      "logs_gained": 0,
+      "reason": "block_break_not_confirmed",
+      "breaks": [],
+      "checks": [
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_first",
+          "patch_change": 0.48148148148148157,
+          "changed_fraction": 0.0,
+          "core_change": 0.0,
+          "core_changed_fraction": 0.0,
+          "removed": false
+        }
+      ],
+      "pickup_moves": 0
+    },
+    {
+      "confirmed_breaks": 0,
+      "pickup_started": false,
+      "logs_gained": 0,
+      "reason": "block_break_not_confirmed",
+      "breaks": [],
+      "checks": [
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_first",
+          "patch_change": 0.3796296296296296,
+          "changed_fraction": 0.0,
+          "core_change": 0.0,
+          "core_changed_fraction": 0.0,
+          "removed": false
+        }
+      ],
+      "pickup_moves": 0
+    },
+    {
+      "confirmed_breaks": 0,
+      "pickup_started": false,
+      "logs_gained": 0,
+      "reason": "block_break_not_confirmed",
+      "breaks": [],
+      "checks": [
+        {
+          "target": "initial",
+          "pitch": 0.0,
+          "phase": "verify_first",
+          "patch_change": 0.35185185185185186,
+          "changed_fraction": 0.0,
+          "core_change": 0.3125,
+          "core_changed_fraction": 0.0,
+          "removed": false
+        }
+      ],
+      "pickup_moves": 0
+    },
+    {
+      "confirmed_breaks": 0,
+      "pickup_started": false,
+      "logs_gained": 0,
+      "reason": "episode_ended",
+      "breaks": [],
+      "checks": [],
+      "pickup_moves": 0
+    }
+  ]
+}

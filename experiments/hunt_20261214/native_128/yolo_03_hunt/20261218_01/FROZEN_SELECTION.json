@@ -1,0 +1,597 @@
+{
+  "created": "2026-12-18 20:37:29",
+  "used_test_for_selection": false,
+  "data": {
+    "manifest_sha256": "f9f834783e19736017913a48423dbd32a8e5a0dcc8d7c306c4ddbbf0e6e162ae",
+    "annotations": "561abefe8d37b4b9ab4543d53e48a9c30fc6648b01858aa71c9ff011ab6c9c19"
+  },
+  "code": {
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/audit_baseline.py": "ba2462fc42d6754273499a464d2e1a3446713c80c7e7b8b24851d86aa9c74153",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/audit_existing.py": "90f464008a4455b2e7f479b48dfb7353c1742d95dd75c22a198e4c499f665337",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/build_data_manifest.py": "190c873c4aecb925103df851d68f8917757165f61e51251d69a03abe9b3f1734",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/collect_new_data.py": "5867488fad965b0783b99dc7b699cd67ae37995d151c537b84e271ba3375b0d2",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/debug_animals.py": "ad2a757531cbc59b5bb97d51ee4e8400ef060a2a29c832687884c449d4eb3fad",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/finalize_yolo03.py": "05ebde34328fdd15c7527c29829ae28de6a029bb2255285aa6502ef2d76fd35a",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/make_error_maps.py": "b11f497e64330017b77b54929d8f2517c5b25b691d1acdf2680bd84ac1756764",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/preflight.py": "31a0bc040e8c3c17dae32f4e277b30955a13c4ccd05c5eeafa1c0a413483a6b3",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/train_yolo03.py": "2bc3ed79f2edcfe8ada99d8b4ed0a2f3022347a90f7dd02cabee36e17d15d5a5",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/water_filter.py": "e1d0a60c0c8ab2b2e86348f74879611cb14f6296ad7e3f16a79d0fd01f8935c2",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/yolo03_adapter.py": "6b16397bef684c7193d7f9ca4b23a8032ceee4438f90e1ce70ba402e5a71e5ae",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/yolo03_data.py": "0f0c03ae213e4eb17cc34ee639f13f0dce450aacd5cec093907bccff552f9cbc",
+    "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/yolo03_eval.py": "e9e76fb0fe3cbacc70a147412603ed56cbc9686100287b68abe91ea1958f8f21"
+  },
+  "weights": {
+    "B_final": {
+      "path": "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_02/B/B_final.pt",
+      "sha256": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830"
+    },
+    "yolo03": {
+      "path": "/mnt/d/2027-1/AI/Assignment2/experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/weights/best.pt",
+      "sha256": "86559dcee1e6e838b5397b857294a72756d6c0e1a9f029f44d1ae8ebd1b6fc84",
+      "epoch": 2
+    }
+  },
+  "target_thresholds": {
+    "B_final": {
+      "fixed_old": 0.76,
+      "cal_selected": 0.76,
+      "cal_selection": {
+        "threshold": 0.76,
+        "wolf_fp": 0,
+        "bg_fp": 0,
+        "bg_rate": 0.0,
+        "prey_tp": 234,
+        "prey_n": 724,
+        "prey_recall": 0.32320441988950277,
+        "other_fp": 8,
+        "other_n": 347,
+        "wolf_n": 164,
+        "bg_n": 1061,
+        "feasible": true
+      }
+    },
+    "yolo03": {
+      "cal_selected": 0.52,
+      "cal_selection": {
+        "threshold": 0.52,
+        "wolf_fp": 0,
+        "bg_fp": 2,
+        "bg_rate": 0.001885014137606032,
+        "prey_tp": 500,
+        "prey_n": 724,
+        "prey_recall": 0.6906077348066298,
+        "other_fp": 39,
+        "other_n": 347,
+        "wolf_n": 164,
+        "bg_n": 1061,
+        "feasible": true
+      }
+    }
+  },
+  "water_filter": {
+    "selection": "CAL new water scenes; candidate-level; no TEST",
+    "B_final": {
+      "penalty": 0.3,
+      "scan": {
+        "chosen": 0.3,
+        "why": "selected by CAL water-empty reduction with prey/other guards",
+        "scans": {
+          "0.0": {
+            "frames": 400,
+            "background": 240,
+            "bg_fp": 105,
+            "objects": 130,
+            "released": 32,
+            "background_fp_rate": 0.4375,
+            "release_rate": 0.24615384615384617
+          },
+          "0.1": {
+            "frames": 400,
+            "background": 240,
+            "bg_fp": 92,
+            "objects": 130,
+            "released": 32,
+            "background_fp_rate": 0.38333333333333336,
+            "release_rate": 0.24615384615384617
+          },
+          "0.2": {
+            "frames": 400,
+            "background": 240,
+            "bg_fp": 60,
+            "objects": 130,
+            "released": 32,
+            "background_fp_rate": 0.25,
+            "release_rate": 0.24615384615384617
+          },
+          "0.3": {
+            "frames": 400,
+            "background": 240,
+            "bg_fp": 43,
+            "objects": 130,
+            "released": 32,
+            "background_fp_rate": 0.17916666666666667,
+            "release_rate": 0.24615384615384617
+          }
+        },
+        "groups": {
+          "0.0": {
+            "water_empty": {
+              "frames": 160,
+              "background": 160,
+              "bg_fp": 87,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.54375,
+              "release_rate": null
+            },
+            "other_empty": {
+              "frames": 80,
+              "background": 80,
+              "bg_fp": 18,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.225,
+              "release_rate": null
+            },
+            "water_prey": {
+              "frames": 80,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 80,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.0
+            },
+            "land_prey": {
+              "frames": 50,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 50,
+              "released": 32,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.64
+            },
+            "wolf_other": {
+              "frames": 30,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": null
+            }
+          },
+          "0.1": {
+            "water_empty": {
+              "frames": 160,
+              "background": 160,
+              "bg_fp": 74,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.4625,
+              "release_rate": null
+            },
+            "other_empty": {
+              "frames": 80,
+              "background": 80,
+              "bg_fp": 18,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.225,
+              "release_rate": null
+            },
+            "water_prey": {
+              "frames": 80,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 80,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.0
+            },
+            "land_prey": {
+              "frames": 50,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 50,
+              "released": 32,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.64
+            },
+            "wolf_other": {
+              "frames": 30,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": null
+            }
+          },
+          "0.2": {
+            "water_empty": {
+              "frames": 160,
+              "background": 160,
+              "bg_fp": 42,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.2625,
+              "release_rate": null
+            },
+            "other_empty": {
+              "frames": 80,
+              "background": 80,
+              "bg_fp": 18,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.225,
+              "release_rate": null
+            },
+            "water_prey": {
+              "frames": 80,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 80,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.0
+            },
+            "land_prey": {
+              "frames": 50,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 50,
+              "released": 32,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.64
+            },
+            "wolf_other": {
+              "frames": 30,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": null
+            }
+          },
+          "0.3": {
+            "water_empty": {
+              "frames": 160,
+              "background": 160,
+              "bg_fp": 25,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.15625,
+              "release_rate": null
+            },
+            "other_empty": {
+              "frames": 80,
+              "background": 80,
+              "bg_fp": 18,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.225,
+              "release_rate": null
+            },
+            "water_prey": {
+              "frames": 80,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 80,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.0
+            },
+            "land_prey": {
+              "frames": 50,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 50,
+              "released": 32,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.64
+            },
+            "wolf_other": {
+              "frames": 30,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": null
+            }
+          }
+        }
+      }
+    },
+    "yolo03": {
+      "penalty": 0.3,
+      "scan": {
+        "chosen": 0.3,
+        "why": "selected by CAL water-empty reduction with prey/other guards",
+        "scans": {
+          "0.0": {
+            "frames": 400,
+            "background": 240,
+            "bg_fp": 27,
+            "objects": 130,
+            "released": 101,
+            "background_fp_rate": 0.1125,
+            "release_rate": 0.7769230769230769
+          },
+          "0.1": {
+            "frames": 400,
+            "background": 240,
+            "bg_fp": 25,
+            "objects": 130,
+            "released": 101,
+            "background_fp_rate": 0.10416666666666667,
+            "release_rate": 0.7769230769230769
+          },
+          "0.2": {
+            "frames": 400,
+            "background": 240,
+            "bg_fp": 23,
+            "objects": 130,
+            "released": 101,
+            "background_fp_rate": 0.09583333333333334,
+            "release_rate": 0.7769230769230769
+          },
+          "0.3": {
+            "frames": 400,
+            "background": 240,
+            "bg_fp": 21,
+            "objects": 130,
+            "released": 101,
+            "background_fp_rate": 0.0875,
+            "release_rate": 0.7769230769230769
+          }
+        },
+        "groups": {
+          "0.0": {
+            "water_empty": {
+              "frames": 160,
+              "background": 160,
+              "bg_fp": 27,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.16875,
+              "release_rate": null
+            },
+            "other_empty": {
+              "frames": 80,
+              "background": 80,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.0,
+              "release_rate": null
+            },
+            "water_prey": {
+              "frames": 80,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 80,
+              "released": 63,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.7875
+            },
+            "land_prey": {
+              "frames": 50,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 50,
+              "released": 38,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.76
+            },
+            "wolf_other": {
+              "frames": 30,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": null
+            }
+          },
+          "0.1": {
+            "water_empty": {
+              "frames": 160,
+              "background": 160,
+              "bg_fp": 25,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.15625,
+              "release_rate": null
+            },
+            "other_empty": {
+              "frames": 80,
+              "background": 80,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.0,
+              "release_rate": null
+            },
+            "water_prey": {
+              "frames": 80,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 80,
+              "released": 63,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.7875
+            },
+            "land_prey": {
+              "frames": 50,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 50,
+              "released": 38,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.76
+            },
+            "wolf_other": {
+              "frames": 30,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": null
+            }
+          },
+          "0.2": {
+            "water_empty": {
+              "frames": 160,
+              "background": 160,
+              "bg_fp": 23,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.14375,
+              "release_rate": null
+            },
+            "other_empty": {
+              "frames": 80,
+              "background": 80,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.0,
+              "release_rate": null
+            },
+            "water_prey": {
+              "frames": 80,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 80,
+              "released": 63,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.7875
+            },
+            "land_prey": {
+              "frames": 50,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 50,
+              "released": 38,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.76
+            },
+            "wolf_other": {
+              "frames": 30,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": null
+            }
+          },
+          "0.3": {
+            "water_empty": {
+              "frames": 160,
+              "background": 160,
+              "bg_fp": 21,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.13125,
+              "release_rate": null
+            },
+            "other_empty": {
+              "frames": 80,
+              "background": 80,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": 0.0,
+              "release_rate": null
+            },
+            "water_prey": {
+              "frames": 80,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 80,
+              "released": 63,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.7875
+            },
+            "land_prey": {
+              "frames": 50,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 50,
+              "released": 38,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": 0.76
+            },
+            "wolf_other": {
+              "frames": 30,
+              "background": 0,
+              "bg_fp": 0,
+              "objects": 0,
+              "released": 0,
+              "by_class": {},
+              "background_fp_rate": null,
+              "release_rate": null
+            }
+          }
+        }
+      }
+    }
+  },
+  "controller_thresholds": {
+    "new": 0.55,
+    "linked": 0.47
+  },
+  "classes": [
+    "cow",
+    "pig",
+    "sheep",
+    "chicken",
+    "wolf",
+    "other"
+  ],
+  "test_evaluated": false
+}

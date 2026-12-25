@@ -1,0 +1,132 @@
+{
+  "course": {
+    "11": {
+      "frames": 300,
+      "alarms": [
+        {
+          "tick": 552,
+          "red": 22,
+          "orange": 0,
+          "action": "retreat",
+          "check_again": true
+        }
+      ]
+    },
+    "23": {
+      "frames": 300,
+      "alarms": []
+    },
+    "47": {
+      "frames": 300,
+      "alarms": []
+    },
+    "83": {
+      "frames": 300,
+      "alarms": []
+    },
+    "149": {
+      "frames": 300,
+      "alarms": []
+    },
+    "211": {
+      "frames": 300,
+      "alarms": [
+        {
+          "tick": 608,
+          "red": 12,
+          "orange": 0,
+          "action": "retreat",
+          "check_again": true
+        }
+      ]
+    },
+    "307": {
+      "frames": 300,
+      "alarms": []
+    },
+    "401": {
+      "frames": 300,
+      "alarms": []
+    },
+    "503": {
+      "frames": 300,
+      "alarms": []
+    },
+    "607": {
+      "frames": 239,
+      "alarms": []
+    }
+  },
+  "controls": {
+    "wood_eval_seeds_10/307": {
+      "frames": 170,
+      "alarms": [
+        {
+          "tick": 1258,
+          "red": 12,
+          "orange": 12
+        },
+        {
+          "tick": 1266,
+          "red": 19,
+          "orange": 19
+        },
+        {
+          "tick": 1274,
+          "red": 30,
+          "orange": 30
+        },
+        {
+          "tick": 1282,
+          "red": 28,
+          "orange": 28
+        },
+        {
+          "tick": 1290,
+          "red": 233,
+          "orange": 233
+        },
+        {
+          "tick": 1298,
+          "red": 662,
+          "orange": 662
+        },
+        {
+          "tick": 1306,
+          "red": 778,
+          "orange": 778
+        },
+        {
+          "tick": 1314,
+          "red": 856,
+          "orange": 856
+        },
+        {
+          "tick": 1322,
+          "red": 865,
+          "orange": 865
+        },
+        {
+          "tick": 1330,
+          "red": 855,
+          "orange": 855
+        },
+        {
+          "tick": 1333,
+          "red": 843,
+          "orange": 843
+        }
+      ]
+    },
+    "wood_safe_explore_1/307": {
+      "frames": 303,
+      "alarms": [
+        {
+          "tick": 890,
+          "red": 11,
+          "orange": 11
+        }
+      ]
+    }
+  }
+}

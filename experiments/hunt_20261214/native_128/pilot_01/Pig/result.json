@@ -1,0 +1,29 @@
+{
+  "species": "Pig",
+  "seed": 8511,
+  "resolution": 128,
+  "ticks": 330,
+  "standard_only": true,
+  "flat": true,
+  "supplied_animal": true,
+  "supplied_sword": true,
+  "actions": {
+    "aim": 25,
+    "approach": 37,
+    "attempt": 4,
+    "wait": 10,
+    "follow": 2,
+    "close_gap": 4,
+    "reacquire": 1
+  },
+  "seen": 76,
+  "attempts": [
+    32,
+    68,
+    148,
+    300
+  ],
+  "meat": {
+    "porkchop": 2.0
+  }
+}

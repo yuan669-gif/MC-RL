@@ -1,0 +1,122 @@
+{
+  "seed": 401,
+  "ticks": 4467,
+  "done": true,
+  "transitions": [
+    {
+      "phase": "explore",
+      "start": 0,
+      "end": 123,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "wood",
+      "start": 123,
+      "end": 3200,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "craft",
+      "start": 3200,
+      "end": 3200,
+      "reason": "insufficient_material",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "tools",
+      "start": 3200,
+      "end": 3200,
+      "reason": "no_table",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    }
+  ],
+  "marks": {
+    "wood": {},
+    "craft": {},
+    "tools": {},
+    "shelter": {},
+    "nightfall": {},
+    "survive_day": {},
+    "hunt": {},
+    "eat": {},
+    "torch": {},
+    "explore": {
+      "dist8": 27,
+      "dist16": 70,
+      "dist32": 123,
+      "unhurt": 1600
+    }
+  },
+  "times": {},
+  "final": {
+    "life": 0.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": 253.60354602503227,
+    "y": 47.0,
+    "z": 280.8409684834896,
+    "yaw": 29.734375,
+    "pitch": 8.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": -22.0,
+    "hand": "air",
+    "planks": 0.0,
+    "stick": 0.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 0.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 0.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 15.0,
+    "sun": 1.0
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 3200,
+    "craft": 3600,
+    "tools": 4200,
+    "hunt": 6000
+  },
+  "mining_handoff": null,
+  "meals": [],
+  "prey_estimates": [
+    [
+      736,
+      262.21647572659595,
+      247.99284050543417
+    ]
+  ],
+  "peak_logs_by_2400": 0,
+  "sprint_ticks": 902,
+  "early_wood": [
+    {
+      "start": 48,
+      "signal": "yolo_trunk",
+      "stop": 123,
+      "logs": 0
+    }
+  ],
+  "trunk_sha": "cd6f4cdd6ad4718c4271cae95d4cba19389a7c82973ff612e93d1b80d934232f",
+  "trunk_cut": 0.4,
+  "trunk_checks": 278,
+  "trunk_guided": 5,
+  "third_tick": null,
+  "grace": 160,
+  "vine_clears": 0,
+  "chain": {},
+  "attempts": []
+}

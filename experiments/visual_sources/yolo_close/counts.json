@@ -1,0 +1,41 @@
+{
+ "train": {
+  "lava": 696,
+  "pumpkin": 840,
+  "coal_ore": 760,
+  "cow": 168,
+  "cow_flash": 168,
+  "pig": 168,
+  "pig_flash": 168,
+  "sheep": 168,
+  "sheep_flash": 168,
+  "chicken": 168,
+  "chicken_flash": 168
+ },
+ "val": {
+  "lava": 98,
+  "pumpkin": 119,
+  "coal_ore": 108,
+  "cow": 24,
+  "cow_flash": 24,
+  "pig": 24,
+  "pig_flash": 24,
+  "sheep": 24,
+  "sheep_flash": 24,
+  "chicken": 24,
+  "chicken_flash": 24
+ },
+ "test": {
+  "lava": 203,
+  "pumpkin": 240,
+  "coal_ore": 213,
+  "cow": 48,
+  "cow_flash": 48,
+  "pig": 48,
+  "pig_flash": 48,
+  "sheep": 48,
+  "sheep_flash": 48,
+  "chicken": 48,
+  "chicken_flash": 48
+ }
+}

@@ -1,0 +1,34 @@
+{
+  "seeds": [
+    33560,
+    33561
+  ],
+  "budget_ticks": 1800,
+  "navigation_budget": 800,
+  "requested_horizontal_ranges": [
+    2.5,
+    3.8,
+    5.5
+  ],
+  "yaw_offsets": [
+    -12,
+    -6,
+    0,
+    6,
+    12
+  ],
+  "pitch_offsets": [
+    -6,
+    0,
+    6
+  ],
+  "action_repeat": 1,
+  "resolution": [
+    64,
+    64
+  ],
+  "training": false,
+  "kind": "minerl",
+  "notes": "Guided natural-map sensor diagnostic; no teleportation, no task-success claim; keep all samples from a map/target in one split.",
+  "source_sha256": "0d7b9375a807274487061351af462502888993ad7a81eea1709ae4fb93e78f56"
+}

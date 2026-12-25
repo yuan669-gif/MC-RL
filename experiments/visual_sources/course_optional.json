@@ -1,0 +1,529 @@
+[
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1266,
+  "index": 160,
+  "seed": 307,
+  "width": 64,
+  "id": 1,
+  "sha256": "8363dd5ce3c9aa4e374e66683b8c5516de426cd0100abdf8cfe81e81d9eb7abb",
+  "kind": "lava",
+  "box": [
+   48,
+   65,
+   70,
+   73
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1274,
+  "index": 161,
+  "seed": 307,
+  "width": 64,
+  "id": 2,
+  "sha256": "7fcb38a80d8582744a50db14d1bdfb5bd5296b3e91571bcd143bbd414b1c2e6a",
+  "kind": "lava",
+  "box": [
+   31,
+   65,
+   57,
+   76
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1290,
+  "index": 163,
+  "seed": 307,
+  "width": 64,
+  "id": 4,
+  "sha256": "d7cc11ea2792dda68eaf25ecd6add711bd39c2495bc7518609d3417dcb4aa260",
+  "kind": "lava",
+  "box": [
+   6,
+   69,
+   84,
+   102
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1298,
+  "index": 164,
+  "seed": 307,
+  "width": 64,
+  "id": 5,
+  "sha256": "20d5eca1446b2530bdcea1cca8049b3cfe72e5b62f41d71c797a4f6549c9feb8",
+  "kind": "lava",
+  "box": [
+   0,
+   70,
+   106,
+   128
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1306,
+  "index": 165,
+  "seed": 307,
+  "width": 64,
+  "id": 6,
+  "sha256": "d22e9b80a660bbac97d6dff352bcbe577d8a1c3814a85fb0416975402dfdc07d",
+  "kind": "lava",
+  "box": [
+   0,
+   68,
+   128,
+   128
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1314,
+  "index": 166,
+  "seed": 307,
+  "width": 64,
+  "id": 7,
+  "sha256": "10818ab52451cdf438e6e3a0f5afa07cd9f3c66e9723b735b1ec7ab661714184",
+  "kind": "lava",
+  "box": [
+   0,
+   54,
+   128,
+   128
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+  "tick": 1330,
+  "index": 168,
+  "seed": 307,
+  "width": 64,
+  "id": 9,
+  "sha256": "d5c646d23d534909082ea3d4b6309e97dddd6d3ec17d903e564a58d5695ebada",
+  "kind": "lava",
+  "box": [
+   0,
+   66,
+   128,
+   128
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1588,
+  "index": 407,
+  "seed": 47,
+  "width": 128,
+  "id": 12,
+  "sha256": "222fb5eb3e7683d9805b5d5e1b63e5efe1e155a49af259b558d995bf8d98ad0b",
+  "kind": "pumpkin",
+  "box": [
+   76,
+   69,
+   103,
+   97
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1596,
+  "index": 409,
+  "seed": 47,
+  "width": 128,
+  "id": 13,
+  "sha256": "69eec0460afb21589ad648661eda36edc765624a783203eb6734a3eb25967cbb",
+  "kind": "pumpkin",
+  "box": [
+   44,
+   71,
+   61,
+   86
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 1648,
+  "index": 421,
+  "seed": 47,
+  "width": 128,
+  "id": 17,
+  "sha256": "4fa3e45990d6d0ca9bff8a848de2035b2d74e48620ee7295397634ac1c2c705d",
+  "kind": "pumpkin",
+  "box": [
+   60,
+   68,
+   77,
+   85
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/bc/47/frames.npz",
+  "tick": 3000,
+  "index": 735,
+  "seed": 47,
+  "width": 128,
+  "id": 24,
+  "sha256": "f221f072a53538221c73946816900c6f84814def125e29a4d459c9aeec3b568d",
+  "kind": "pumpkin",
+  "box": [
+   3,
+   69,
+   43,
+   99
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3168,
+  "index": 689,
+  "seed": 211,
+  "width": 128,
+  "id": 29,
+  "sha256": "89411b798f755d088c5718dcdf7934868fff34d2fdbf8b5d734779ece17aa539",
+  "kind": "pig_flash",
+  "box": [
+   35,
+   55,
+   89,
+   90
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3172,
+  "index": 690,
+  "seed": 211,
+  "width": 128,
+  "id": 30,
+  "sha256": "bc0bb20982f8b06f52d22af898079fdec8414600986be54073920a356e93b075",
+  "kind": "pig_flash",
+  "box": [
+   12,
+   76,
+   97,
+   128
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3704,
+  "index": 823,
+  "seed": 211,
+  "width": 128,
+  "id": 31,
+  "sha256": "f02250ffe389e4558db2d4f3457a773ffd33dbaa6ec52e1c6ee6d95da834de7c",
+  "kind": "pig_flash",
+  "box": [
+   17,
+   53,
+   67,
+   89
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3916,
+  "index": 906,
+  "seed": 211,
+  "width": 128,
+  "id": 32,
+  "sha256": "f2b06d0456ae0b6fec3ca23a889d97f34f9fe910d3545952343159266a7965eb",
+  "kind": "pig_flash",
+  "box": [
+   53,
+   51,
+   75,
+   81
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/bc/211/frames.npz",
+  "tick": 3956,
+  "index": 916,
+  "seed": 211,
+  "width": 128,
+  "id": 33,
+  "sha256": "48a36aa2f74b2fcb2f1299c15972d36d84eb0f79073a53b2c514b0e137eee980",
+  "kind": "pig_flash",
+  "box": [
+   60,
+   38,
+   128,
+   81
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/dapg/211/frames.npz",
+  "tick": 3930,
+  "index": 1080,
+  "seed": 211,
+  "width": 128,
+  "id": 34,
+  "sha256": "200db5c691f7a7cc9aeb89e7810797eb2677134296fd039fe5905f7206f0ad96",
+  "kind": "pig_flash",
+  "box": [
+   56,
+   54,
+   78,
+   69
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/dapg/211/frames.npz",
+  "tick": 4050,
+  "index": 1110,
+  "seed": 211,
+  "width": 128,
+  "id": 35,
+  "sha256": "7b785923ed818dc25c7a682ea3b152cc8e5e053944f949e33a6ce1f48e42a279",
+  "kind": "pig_flash",
+  "box": [
+   33,
+   0,
+   128,
+   59
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/dapg/211/frames.npz",
+  "tick": 4084,
+  "index": 1118,
+  "seed": 211,
+  "width": 128,
+  "id": 36,
+  "sha256": "7fb91d0d555214732abdd7786550b7e686815ef28b257c631757207cbd64e6e6",
+  "kind": "pig_flash",
+  "box": [
+   0,
+   24,
+   25,
+   81
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/dapg/211/frames.npz",
+  "tick": 5238,
+  "index": 1406,
+  "seed": 211,
+  "width": 128,
+  "id": 37,
+  "sha256": "d20bc10a41fe4686e733f6626799d639fec041edfd1c6852587cf7e32100f0bc",
+  "kind": "pig_flash",
+  "box": [
+   23,
+   54,
+   70,
+   102
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 3272,
+  "index": 932,
+  "seed": 401,
+  "width": 128,
+  "id": 39,
+  "sha256": "5b44e999dd686f269f7868e857399e61ede7d24ff242c401da21dbe5d2564ffd",
+  "kind": "horse_flash",
+  "box": [
+   58,
+   39,
+   90,
+   82
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 3308,
+  "index": 941,
+  "seed": 401,
+  "width": 128,
+  "id": 40,
+  "sha256": "e934f5a35739670d0c969f660da6b92a5c1382281b503b42f062bcf125a56487",
+  "kind": "horse_flash",
+  "box": [
+   42,
+   48,
+   69,
+   80
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 3380,
+  "index": 959,
+  "seed": 401,
+  "width": 128,
+  "id": 41,
+  "sha256": "d4b8d400c5d611191d1336eb9f2a49c11daf029fa08f0be447b180ea05e29112",
+  "kind": "horse_normal",
+  "box": [
+   64,
+   64,
+   128,
+   121
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 4476,
+  "index": 1233,
+  "seed": 401,
+  "width": 128,
+  "id": 42,
+  "sha256": "473f36b4f2e0ffb13bf1f94a8c274cb5f3f9e05bb1bc8ebcc0274334256d8c4e",
+  "kind": "horse_flash",
+  "box": [
+   62,
+   46,
+   99,
+   79
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 4544,
+  "index": 1250,
+  "seed": 401,
+  "width": 128,
+  "id": 43,
+  "sha256": "58239cf7646f75361af9cf8290e9445380769851b5942a7600396ddf324fea57",
+  "kind": "horse_flash",
+  "box": [
+   53,
+   47,
+   79,
+   76
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 4568,
+  "index": 1256,
+  "seed": 401,
+  "width": 128,
+  "id": 44,
+  "sha256": "205ce1059d61bd0a9c907f3f72b149e654e7edb8f94b7e8c759ff2aafa058669",
+  "kind": "horse_flash",
+  "box": [
+   43,
+   40,
+   76,
+   66
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 4768,
+  "index": 1306,
+  "seed": 401,
+  "width": 128,
+  "id": 45,
+  "sha256": "ac67b13f3031fc7ca18438319d2226a289d39d346606dea46a3296ef3c4db77e",
+  "kind": "horse_flash",
+  "box": [
+   36,
+   44,
+   78,
+   81
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 5104,
+  "index": 1390,
+  "seed": 401,
+  "width": 128,
+  "id": 46,
+  "sha256": "84d9a2acc415b0f1493d96e006e810d245a37d46e4b38adc3678b51881a61dfa",
+  "kind": "horse_flash",
+  "box": [
+   51,
+   0,
+   128,
+   87
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/rules/401/frames.npz",
+  "tick": 5368,
+  "index": 1456,
+  "seed": 401,
+  "width": 128,
+  "id": 47,
+  "sha256": "681b31de4889c76647ac673c8ba2c387b3bf3230a388497630e30dc53bad93a3",
+  "kind": "horse_flash",
+  "box": [
+   40,
+   36,
+   77,
+   66
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "experiments/hunt_20261214/native_128/course_hunt_01/11/frames.npz",
+  "tick": 552,
+  "index": 138,
+  "seed": 11,
+  "width": 128,
+  "id": 48,
+  "sha256": "02c15ba32861661ab1ddc199534142afcd046b9344d8f61e19cb20e4379754fe",
+  "kind": "pig_flash",
+  "box": [
+   47,
+   51,
+   80,
+   73
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "experiments/hunt_20261214/native_128/course_hunt_01/211/frames.npz",
+  "tick": 608,
+  "index": 152,
+  "seed": 211,
+  "width": 128,
+  "id": 49,
+  "sha256": "0f7197414e8391dd56653b877acee01285477b16666fe386a5837b346e421ca3",
+  "kind": "pig_flash",
+  "box": [
+   42,
+   58,
+   70,
+   88
+  ],
+  "split": "optional_train"
+ }
+]

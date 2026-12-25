@@ -1,0 +1,18 @@
+{
+  "arm": "bc",
+  "train": false,
+  "decision_steps": 61,
+  "ticks": 480,
+  "return_sum": -0.2980864669321645,
+  "peak": 2.910616529085374,
+  "logs": 0,
+  "selector_calls": 480,
+  "gradient_steps": 0,
+  "excluded_from_submission": true,
+  "counts": [
+    1,
+    54,
+    6
+  ],
+  "credited_ticks": 480
+}

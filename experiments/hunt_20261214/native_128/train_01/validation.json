@@ -1,0 +1,1384 @@
+{
+  "resolution": 128,
+  "threshold": 0.55,
+  "alpha": 0.18,
+  "deployed": false,
+  "results": {
+    "9030": {
+      "original": {
+        "empty": {
+          "n": 80,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 8,
+          "high_wrong": 3
+        },
+        "cow": {
+          "n": 18,
+          "localized": 16,
+          "typed": 16,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 18,
+          "localized": 17,
+          "typed": 17,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 135,
+          "localized": 42,
+          "typed": 14,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 44,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 7,
+          "high_wrong": 3
+        },
+        "open": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 47,
+          "localized": 30,
+          "typed": 21,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 27,
+          "localized": 16,
+          "typed": 16,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 65,
+          "localized": 5,
+          "typed": 5,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 32,
+          "localized": 24,
+          "typed": 5,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 29,
+          "localized": 12,
+          "typed": 3,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 9,
+          "localized": 7,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 9,
+          "localized": 8,
+          "typed": 8,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 9,
+          "localized": 1,
+          "typed": 1,
+          "wrong": 0,
+          "high_wrong": 0
+        }
+      },
+      "fixed": {
+        "empty": {
+          "n": 80,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "cow": {
+          "n": 18,
+          "localized": 16,
+          "typed": 16,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 18,
+          "localized": 17,
+          "typed": 17,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 135,
+          "localized": 57,
+          "typed": 53,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 44,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "open": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 47,
+          "localized": 38,
+          "typed": 37,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 27,
+          "localized": 20,
+          "typed": 20,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 65,
+          "localized": 7,
+          "typed": 7,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 32,
+          "localized": 25,
+          "typed": 22,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 29,
+          "localized": 20,
+          "typed": 19,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 9,
+          "localized": 7,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 9,
+          "localized": 8,
+          "typed": 8,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 9,
+          "localized": 5,
+          "typed": 5,
+          "wrong": 0,
+          "high_wrong": 0
+        }
+      },
+      "selected": {
+        "empty": {
+          "n": 80,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 4,
+          "high_wrong": 0
+        },
+        "cow": {
+          "n": 18,
+          "localized": 18,
+          "typed": 18,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 18,
+          "localized": 18,
+          "typed": 18,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 135,
+          "localized": 104,
+          "typed": 100,
+          "wrong": 4,
+          "high_wrong": 2
+        },
+        "wall": {
+          "n": 44,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "open": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 3,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 47,
+          "localized": 47,
+          "typed": 46,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 27,
+          "localized": 27,
+          "typed": 27,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 65,
+          "localized": 40,
+          "typed": 40,
+          "wrong": 4,
+          "high_wrong": 2
+        },
+        "red_phase": {
+          "n": 32,
+          "localized": 26,
+          "typed": 23,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 29,
+          "localized": 29,
+          "typed": 28,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        }
+      }
+    },
+    "9031": {
+      "original": {
+        "empty": {
+          "n": 80,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 9,
+          "high_wrong": 1
+        },
+        "cow": {
+          "n": 18,
+          "localized": 15,
+          "typed": 15,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 18,
+          "localized": 16,
+          "typed": 16,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 152,
+          "localized": 52,
+          "typed": 19,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 44,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 9,
+          "high_wrong": 1
+        },
+        "open": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 47,
+          "localized": 33,
+          "typed": 25,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 27,
+          "localized": 14,
+          "typed": 14,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 82,
+          "localized": 12,
+          "typed": 5,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 32,
+          "localized": 24,
+          "typed": 6,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 29,
+          "localized": 15,
+          "typed": 7,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 9,
+          "localized": 6,
+          "typed": 6,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 9,
+          "localized": 7,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 9,
+          "localized": 1,
+          "typed": 1,
+          "wrong": 0,
+          "high_wrong": 0
+        }
+      },
+      "fixed": {
+        "empty": {
+          "n": 80,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 6,
+          "high_wrong": 0
+        },
+        "cow": {
+          "n": 18,
+          "localized": 15,
+          "typed": 15,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 18,
+          "localized": 16,
+          "typed": 16,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 152,
+          "localized": 67,
+          "typed": 65,
+          "wrong": 3,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 44,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 3,
+          "high_wrong": 0
+        },
+        "open": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 3,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 47,
+          "localized": 37,
+          "typed": 37,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 27,
+          "localized": 15,
+          "typed": 15,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 82,
+          "localized": 21,
+          "typed": 21,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 32,
+          "localized": 25,
+          "typed": 23,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 29,
+          "localized": 19,
+          "typed": 19,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 9,
+          "localized": 6,
+          "typed": 6,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 9,
+          "localized": 7,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 9,
+          "localized": 2,
+          "typed": 2,
+          "wrong": 1,
+          "high_wrong": 0
+        }
+      },
+      "selected": {
+        "empty": {
+          "n": 80,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 10,
+          "high_wrong": 4
+        },
+        "cow": {
+          "n": 18,
+          "localized": 18,
+          "typed": 18,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 18,
+          "localized": 18,
+          "typed": 18,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 152,
+          "localized": 123,
+          "typed": 119,
+          "wrong": 6,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 44,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 3,
+          "high_wrong": 2
+        },
+        "open": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 7,
+          "high_wrong": 2
+        },
+        "near": {
+          "n": 47,
+          "localized": 45,
+          "typed": 45,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 27,
+          "localized": 23,
+          "typed": 23,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 82,
+          "localized": 66,
+          "typed": 64,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 32,
+          "localized": 25,
+          "typed": 23,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 29,
+          "localized": 27,
+          "typed": 27,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 9,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 9,
+          "localized": 5,
+          "typed": 5,
+          "wrong": 2,
+          "high_wrong": 0
+        }
+      }
+    },
+    "8910": {
+      "original": {
+        "empty": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "cow": {
+          "n": 12,
+          "localized": 11,
+          "typed": 10,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 12,
+          "localized": 12,
+          "typed": 12,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 12,
+          "localized": 5,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 12,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "open": {
+          "n": 24,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 12,
+          "localized": 11,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 24,
+          "localized": 17,
+          "typed": 17,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 4,
+          "localized": 4,
+          "typed": 3,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 4,
+          "localized": 3,
+          "typed": 2,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 8,
+          "localized": 7,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 8,
+          "localized": 8,
+          "typed": 8,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 8,
+          "localized": 2,
+          "typed": 2,
+          "wrong": 0,
+          "high_wrong": 0
+        }
+      },
+      "fixed": {
+        "empty": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "cow": {
+          "n": 12,
+          "localized": 11,
+          "typed": 10,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 12,
+          "localized": 12,
+          "typed": 11,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 12,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 12,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "open": {
+          "n": 24,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 12,
+          "localized": 11,
+          "typed": 10,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 24,
+          "localized": 16,
+          "typed": 15,
+          "wrong": 1,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 4,
+          "localized": 4,
+          "typed": 3,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 4,
+          "localized": 3,
+          "typed": 3,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 8,
+          "localized": 7,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 8,
+          "localized": 8,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 8,
+          "localized": 1,
+          "typed": 1,
+          "wrong": 1,
+          "high_wrong": 0
+        }
+      },
+      "selected": {
+        "empty": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 4,
+          "high_wrong": 1
+        },
+        "cow": {
+          "n": 12,
+          "localized": 12,
+          "typed": 11,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 12,
+          "localized": 12,
+          "typed": 11,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 12,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 1,
+          "high_wrong": 1
+        },
+        "wall": {
+          "n": 12,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "open": {
+          "n": 24,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 4,
+          "high_wrong": 1
+        },
+        "near": {
+          "n": 12,
+          "localized": 12,
+          "typed": 11,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 24,
+          "localized": 21,
+          "typed": 20,
+          "wrong": 1,
+          "high_wrong": 1
+        },
+        "moving": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 4,
+          "localized": 4,
+          "typed": 3,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 8,
+          "localized": 8,
+          "typed": 8,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 8,
+          "localized": 8,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 8,
+          "localized": 5,
+          "typed": 5,
+          "wrong": 1,
+          "high_wrong": 1
+        }
+      }
+    },
+    "8911": {
+      "original": {
+        "empty": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "cow": {
+          "n": 12,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 12,
+          "localized": 10,
+          "typed": 10,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 12,
+          "localized": 2,
+          "typed": 2,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 12,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 2,
+          "high_wrong": 0
+        },
+        "open": {
+          "n": 24,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 12,
+          "localized": 8,
+          "typed": 8,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 24,
+          "localized": 13,
+          "typed": 13,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 4,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 8,
+          "localized": 5,
+          "typed": 5,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 8,
+          "localized": 6,
+          "typed": 6,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 8,
+          "localized": 2,
+          "typed": 2,
+          "wrong": 0,
+          "high_wrong": 0
+        }
+      },
+      "fixed": {
+        "empty": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "cow": {
+          "n": 12,
+          "localized": 9,
+          "typed": 9,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 12,
+          "localized": 10,
+          "typed": 10,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 12,
+          "localized": 5,
+          "typed": 5,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 12,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "open": {
+          "n": 24,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 12,
+          "localized": 10,
+          "typed": 10,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 24,
+          "localized": 14,
+          "typed": 14,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 4,
+          "localized": 2,
+          "typed": 2,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 8,
+          "localized": 5,
+          "typed": 5,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 8,
+          "localized": 6,
+          "typed": 6,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 8,
+          "localized": 3,
+          "typed": 3,
+          "wrong": 0,
+          "high_wrong": 0
+        }
+      },
+      "selected": {
+        "empty": {
+          "n": 36,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "cow": {
+          "n": 12,
+          "localized": 11,
+          "typed": 11,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "pig": {
+          "n": 12,
+          "localized": 12,
+          "typed": 12,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "sheep": {
+          "n": 12,
+          "localized": 11,
+          "typed": 11,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "wall": {
+          "n": 12,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "open": {
+          "n": 24,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near": {
+          "n": 12,
+          "localized": 12,
+          "typed": 12,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far": {
+          "n": 24,
+          "localized": 22,
+          "typed": 22,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "moving": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "red_phase": {
+          "n": 0,
+          "localized": 0,
+          "typed": 0,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_cow": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_pig": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "near_sheep": {
+          "n": 4,
+          "localized": 4,
+          "typed": 4,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_cow": {
+          "n": 8,
+          "localized": 7,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_pig": {
+          "n": 8,
+          "localized": 8,
+          "typed": 8,
+          "wrong": 0,
+          "high_wrong": 0
+        },
+        "far_sheep": {
+          "n": 8,
+          "localized": 7,
+          "typed": 7,
+          "wrong": 0,
+          "high_wrong": 0
+        }
+      }
+    }
+  }
+}

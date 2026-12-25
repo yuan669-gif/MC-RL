@@ -1,0 +1,12 @@
+{
+  "detector": {
+    "epoch": 6,
+    "score": 0.864736116406375,
+    "threshold": 0.45,
+    "alpha": 0.18
+  },
+  "species": {
+    "epoch": 3,
+    "score": 0.9863945578231292
+  }
+}

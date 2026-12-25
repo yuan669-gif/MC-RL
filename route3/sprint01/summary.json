@@ -1,0 +1,118 @@
+[
+  {
+    "seed": 307,
+    "ticks": 1502,
+    "pose": "bc",
+    "spawn": [
+      -240.5,
+      68.0,
+      247.5,
+      0.0,
+      0.0
+    ],
+    "log1": 850,
+    "log3": 1416,
+    "logs2400": 3,
+    "dist32": 401,
+    "pick": 1494,
+    "meat": null,
+    "ate": null,
+    "mine": null,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "kept_approach": 2,
+      "near_model_cut": 2
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 80.0
+    }
+  },
+  {
+    "seed": 149,
+    "ticks": 3262,
+    "pose": "bc",
+    "spawn": [
+      48.5,
+      72.0,
+      196.5,
+      0.0,
+      0.0
+    ],
+    "log1": 406,
+    "log3": null,
+    "logs2400": 2,
+    "dist32": null,
+    "pick": null,
+    "meat": null,
+    "ate": null,
+    "mine": null,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {},
+    "life": 20.0,
+    "scores": {
+      "wood": 40.0,
+      "craft": 90.0,
+      "tools": 0.0,
+      "shelter": 0.0,
+      "nightfall": 0.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 0.0,
+      "explore": 70.0
+    }
+  },
+  {
+    "seed": 211,
+    "ticks": 1926,
+    "pose": "bc",
+    "spawn": [
+      -98.5,
+      81.0,
+      250.5,
+      0.0,
+      0.0
+    ],
+    "log1": 1380,
+    "log3": 1840,
+    "logs2400": 3,
+    "dist32": null,
+    "pick": 1918,
+    "meat": null,
+    "ate": null,
+    "mine": null,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "near_model_cut": 1
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 70.0
+    }
+  }
+]

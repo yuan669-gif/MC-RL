@@ -1,0 +1,31 @@
+{
+  "source": "https://huggingface.co/datasets/OlleOltorp/minecraft-mobs",
+  "revision": "be74c8480a9c67adcedf44facd58d556e34c08d3",
+  "author": "OlleOltorp",
+  "license": "CC BY-NC 4.0",
+  "terms": "https://creativecommons.org/licenses/by-nc/4.0/",
+  "split": "train",
+  "files": {
+    "train-00000-of-00035.parquet": "5f7897791ce4c00592038dd3d8808683820048cffd954212bee313258100f012",
+    "train-00010-of-00035.parquet": "08f0cb09aaa3fe4e3a315816c2c404b5d3e4926ec8eb122b14d71f2e3673befa",
+    "train-00001-of-00035.parquet": "7c57e534bc9dda80513af9983c21e48dac7e3b9f649deda26d25934a4920ffb0",
+    "train-00002-of-00035.parquet": "dc9ed9c85dbbaa2fc9d1b599a59f797d14e6b3a8c73ba3ebae0d8110d40c733f",
+    "train-00004-of-00035.parquet": "2a607129d9cbd2dc52be7e4cf14d38ccf5848e012d415552508d1660e84a6953",
+    "train-00007-of-00035.parquet": "83bf17e544bcf0a5f7435d35acec6f0cbc92e518b2740e1603dcc7110208ec7a",
+    "train-00013-of-00035.parquet": "8ef1e77f4cb2b4df32b5a258d3340d971eb424625293821b36960dd8d5a14fee",
+    "train-00019-of-00035.parquet": "7eebb3bad6243dda913a14775067c301401a8881763ebba157b64673c7e860e9",
+    "train-00026-of-00035.parquet": "c5337f4ec3a0a86a7a3be784140b6f939177da7911a4dc6fb44aac9df00b05e1",
+    "train-00031-of-00035.parquet": "e0cf31b867bc99a181596036f799ff46d13177543ff343d532495cd6cde385fb"
+  },
+  "changes": "Square crop, resize and mask-derived xyxy coordinates at 128 px",
+  "counts": {
+    "frames": 10527,
+    "flash_all": 1738,
+    "flash_wolf": 9,
+    "flash_pig": 39,
+    "flash_sheep": 57,
+    "flash_cow": 41,
+    "flash_horse": 15,
+    "flash_chicken": 27
+  }
+}

@@ -1,0 +1,578 @@
+{
+  "budget": {
+    "after_selection": {
+      "n": 9,
+      "median": 127,
+      "minimum": 75,
+      "maximum": 181,
+      "at_2200": 9,
+      "at_2300": 2
+    },
+    "total": {
+      "n": 9,
+      "median": 215,
+      "minimum": 96,
+      "maximum": 367,
+      "at_2200": 3,
+      "at_2300": 1
+    }
+  },
+  "budget_sources": [
+    {
+      "path": "coal/arms01/bc/23",
+      "search": 1760,
+      "handoff": 1781,
+      "confirmed": 1856,
+      "after_selection": 75,
+      "total": 96
+    },
+    {
+      "path": "coal/arms01/dapg/23",
+      "search": 1640,
+      "handoff": 1688,
+      "confirmed": 1848,
+      "after_selection": 160,
+      "total": 208
+    },
+    {
+      "path": "coal/arms01/rules/23",
+      "search": 1640,
+      "handoff": 1798,
+      "confirmed": 1892,
+      "after_selection": 94,
+      "total": 252
+    },
+    {
+      "path": "coal/handoff01/23",
+      "search": 1760,
+      "handoff": 1863,
+      "confirmed": 2044,
+      "after_selection": 181,
+      "total": 284
+    },
+    {
+      "path": "coal/handoff02/23",
+      "search": 1640,
+      "handoff": 1675,
+      "confirmed": 1855,
+      "after_selection": 180,
+      "total": 215
+    },
+    {
+      "path": "coal/handoff03/23",
+      "search": 1640,
+      "handoff": 1685,
+      "confirmed": 1812,
+      "after_selection": 127,
+      "total": 172
+    },
+    {
+      "path": "coal/refuge02/23",
+      "search": 1760,
+      "handoff": 1800,
+      "confirmed": 1979,
+      "after_selection": 179,
+      "total": 219
+    },
+    {
+      "path": "coal/refuge03/23",
+      "search": 1640,
+      "handoff": 1880,
+      "confirmed": 2007,
+      "after_selection": 127,
+      "total": 367
+    },
+    {
+      "path": "coal/refuge04/23",
+      "search": 1760,
+      "handoff": 1789,
+      "confirmed": 1916,
+      "after_selection": 127,
+      "total": 156
+    }
+  ],
+  "arms": {
+    "n": 30,
+    "late_first": 5,
+    "protected": 5,
+    "late_then_three": 4,
+    "early_candidates": [
+      "coal/arms01/bc/23",
+      "coal/arms01/dapg/23",
+      "coal/arms01/rules/23"
+    ]
+  },
+  "arms_rows": [
+    {
+      "path": "coal/arms01/bc/11",
+      "seed": 11,
+      "first_log": 1319,
+      "third": 1431,
+      "seen": {
+        "tick": 574,
+        "source": "repeated_trunk",
+        "first_view": 566
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/bc/149",
+      "seed": 149,
+      "first_log": null,
+      "third": null,
+      "seen": {
+        "tick": 8,
+        "source": "repeated_trunk",
+        "first_view": 0
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/bc/211",
+      "seed": 211,
+      "first_log": 1921,
+      "third": 3078,
+      "seen": {
+        "tick": 8,
+        "source": "repeated_trunk",
+        "first_view": 0
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/bc/23",
+      "seed": 23,
+      "first_log": null,
+      "third": null,
+      "seen": null,
+      "earlier_shelter": 1781
+    },
+    {
+      "path": "coal/arms01/bc/307",
+      "seed": 307,
+      "first_log": null,
+      "third": null,
+      "seen": {
+        "tick": 437,
+        "source": "repeated_trunk",
+        "first_view": 429
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/bc/401",
+      "seed": 401,
+      "first_log": 2244,
+      "third": null,
+      "seen": {
+        "tick": 2079,
+        "source": "repeated_trunk",
+        "first_view": 2071
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/bc/47",
+      "seed": 47,
+      "first_log": 150,
+      "third": 503,
+      "seen": {
+        "tick": 0,
+        "source": "clear_trunk",
+        "score": 0.7519847750663757
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/bc/503",
+      "seed": 503,
+      "first_log": 1777,
+      "third": 2024,
+      "seen": {
+        "tick": 40,
+        "source": "clear_trunk",
+        "score": 0.6598243117332458
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/bc/607",
+      "seed": 607,
+      "first_log": 1244,
+      "third": 1420,
+      "seen": {
+        "tick": 8,
+        "source": "clear_trunk",
+        "score": 0.80711430311203
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/bc/83",
+      "seed": 83,
+      "first_log": 875,
+      "third": 1065,
+      "seen": {
+        "tick": 16,
+        "source": "repeated_trunk",
+        "first_view": 8
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/dapg/11",
+      "seed": 11,
+      "first_log": 1920,
+      "third": 2098,
+      "seen": {
+        "tick": 1294,
+        "source": "repeated_trunk",
+        "first_view": 1262
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/dapg/149",
+      "seed": 149,
+      "first_log": 236,
+      "third": 415,
+      "seen": {
+        "tick": 64,
+        "source": "repeated_trunk",
+        "first_view": 32
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/dapg/211",
+      "seed": 211,
+      "first_log": 2937,
+      "third": 3112,
+      "seen": {
+        "tick": 8,
+        "source": "repeated_trunk",
+        "first_view": 0
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/dapg/23",
+      "seed": 23,
+      "first_log": null,
+      "third": null,
+      "seen": null,
+      "earlier_shelter": 1688
+    },
+    {
+      "path": "coal/arms01/dapg/307",
+      "seed": 307,
+      "first_log": null,
+      "third": null,
+      "seen": {
+        "tick": 200,
+        "source": "repeated_trunk",
+        "first_view": 160
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/dapg/401",
+      "seed": 401,
+      "first_log": 1379,
+      "third": 1566,
+      "seen": {
+        "tick": 1228,
+        "source": "clear_trunk",
+        "score": 0.6996056437492371
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/dapg/47",
+      "seed": 47,
+      "first_log": 843,
+      "third": 2766,
+      "seen": {
+        "tick": 0,
+        "source": "clear_trunk",
+        "score": 0.713317334651947
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/dapg/503",
+      "seed": 503,
+      "first_log": 1872,
+      "third": 2048,
+      "seen": {
+        "tick": 72,
+        "source": "clear_trunk",
+        "score": 0.6599971055984497
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/dapg/607",
+      "seed": 607,
+      "first_log": 2141,
+      "third": null,
+      "seen": {
+        "tick": 0,
+        "source": "clear_trunk",
+        "score": 0.8072753548622131
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/dapg/83",
+      "seed": 83,
+      "first_log": 667,
+      "third": 840,
+      "seen": {
+        "tick": 16,
+        "source": "repeated_trunk",
+        "first_view": 8
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/rules/11",
+      "seed": 11,
+      "first_log": 952,
+      "third": 1139,
+      "seen": {
+        "tick": 80,
+        "source": "clear_trunk",
+        "score": 0.674789309501648
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/rules/149",
+      "seed": 149,
+      "first_log": null,
+      "third": null,
+      "seen": {
+        "tick": 1882,
+        "source": "repeated_trunk",
+        "first_view": 1608
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/rules/211",
+      "seed": 211,
+      "first_log": 157,
+      "third": 344,
+      "seen": {
+        "tick": 0,
+        "source": "clear_trunk",
+        "score": 0.7335901260375977
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/rules/23",
+      "seed": 23,
+      "first_log": null,
+      "third": null,
+      "seen": null,
+      "earlier_shelter": 1798
+    },
+    {
+      "path": "coal/arms01/rules/307",
+      "seed": 307,
+      "first_log": 883,
+      "third": 1099,
+      "seen": {
+        "tick": 401,
+        "source": "clear_trunk",
+        "score": 0.6606447100639343
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/rules/401",
+      "seed": 401,
+      "first_log": 2401,
+      "third": 2630,
+      "seen": {
+        "tick": 1855,
+        "source": "repeated_trunk",
+        "first_view": 1711
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/rules/47",
+      "seed": 47,
+      "first_log": 2570,
+      "third": 2801,
+      "seen": {
+        "tick": 0,
+        "source": "clear_trunk",
+        "score": 0.792783260345459
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/rules/503",
+      "seed": 503,
+      "first_log": 2194,
+      "third": 2370,
+      "seen": {
+        "tick": 16,
+        "source": "clear_trunk",
+        "score": 0.7737703323364258
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/rules/607",
+      "seed": 607,
+      "first_log": 907,
+      "third": 1083,
+      "seen": {
+        "tick": 0,
+        "source": "clear_trunk",
+        "score": 0.7004825472831726
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "coal/arms01/rules/83",
+      "seed": 83,
+      "first_log": 2382,
+      "third": 2638,
+      "seen": {
+        "tick": 24,
+        "source": "repeated_trunk",
+        "first_view": 16
+      },
+      "earlier_shelter": null
+    }
+  ],
+  "sprint03": {
+    "n": 10,
+    "late_first": 1,
+    "protected": 1,
+    "late_then_three": 1,
+    "early_candidates": [
+      "sprint03/23",
+      "sprint03/401"
+    ]
+  },
+  "sprint03_rows": [
+    {
+      "path": "sprint03/11",
+      "seed": 11,
+      "first_log": 728,
+      "third": 915,
+      "seen": {
+        "tick": 647,
+        "source": "near_material"
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "sprint03/149",
+      "seed": 149,
+      "first_log": null,
+      "third": null,
+      "seen": {
+        "tick": 56,
+        "source": "repeated_trunk",
+        "first_view": 40
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "sprint03/211",
+      "seed": 211,
+      "first_log": 1114,
+      "third": 1933,
+      "seen": {
+        "tick": 8,
+        "source": "repeated_trunk",
+        "first_view": 0
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "sprint03/23",
+      "seed": 23,
+      "first_log": null,
+      "third": null,
+      "seen": null,
+      "earlier_shelter": 1781
+    },
+    {
+      "path": "sprint03/307",
+      "seed": 307,
+      "first_log": 896,
+      "third": 1114,
+      "seen": {
+        "tick": 430,
+        "source": "clear_trunk",
+        "score": 0.7033489346504211
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "sprint03/401",
+      "seed": 401,
+      "first_log": null,
+      "third": null,
+      "seen": null,
+      "earlier_shelter": null
+    },
+    {
+      "path": "sprint03/47",
+      "seed": 47,
+      "first_log": 2457,
+      "third": 2700,
+      "seen": {
+        "tick": 0,
+        "source": "clear_trunk",
+        "score": 0.8071364760398865
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "sprint03/503",
+      "seed": 503,
+      "first_log": null,
+      "third": null,
+      "seen": {
+        "tick": 344,
+        "source": "clear_trunk",
+        "score": 0.7166652083396912
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "sprint03/607",
+      "seed": 607,
+      "first_log": 2123,
+      "third": 2347,
+      "seen": {
+        "tick": 0,
+        "source": "clear_trunk",
+        "score": 0.7017077207565308
+      },
+      "earlier_shelter": null
+    },
+    {
+      "path": "sprint03/83",
+      "seed": 83,
+      "first_log": 424,
+      "third": 511,
+      "seen": {
+        "tick": 16,
+        "source": "repeated_trunk",
+        "first_view": 8
+      },
+      "earlier_shelter": null
+    }
+  ]
+}

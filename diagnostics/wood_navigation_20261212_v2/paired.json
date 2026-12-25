@@ -1,0 +1,99 @@
+[
+  {
+    "seed": 33706,
+    "initial_difference": {},
+    "matching_pixels": false,
+    "before": {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "logs": 0.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 16.69,
+      "turn_decisions": 99,
+      "chop_ticks": 0,
+      "water_ticks": {},
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 23,
+      "offline_nav_net": -2.87,
+      "confirmed_exits": 3
+    },
+    "after": {
+      "ticks": 1364,
+      "first": 1188,
+      "third": 1364,
+      "logs": 3.0,
+      "minimum_life": 20.0,
+      "minimum_air": 300.0,
+      "low_air_ticks_estimate": 0,
+      "max_horizontal_distance": 15.91,
+      "turn_decisions": 52,
+      "chop_ticks": 209,
+      "water_ticks": {},
+      "gray_detections": 26,
+      "first_gray_tick": 1016,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 16,
+      "offline_nav_net": -1.0,
+      "confirmed_exits": 2
+    }
+  },
+  {
+    "seed": 33705,
+    "initial_difference": {
+      "air": -16.0
+    },
+    "matching_pixels": false,
+    "before": {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "logs": 0.0,
+      "minimum_life": 18.0,
+      "minimum_air": -18.0,
+      "low_air_ticks_estimate": 2000,
+      "max_horizontal_distance": 10.45,
+      "turn_decisions": 147,
+      "chop_ticks": 0,
+      "water_ticks": {},
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [],
+      "rejected_blind_chops": 0,
+      "offline_nav_net": 0,
+      "confirmed_exits": 0
+    },
+    "after": {
+      "ticks": 2400,
+      "first": null,
+      "third": null,
+      "logs": 0.0,
+      "minimum_life": 20.0,
+      "minimum_air": 134.0,
+      "low_air_ticks_estimate": 112,
+      "max_horizontal_distance": 47.73,
+      "turn_decisions": 120,
+      "chop_ticks": 24,
+      "water_ticks": {
+        "surface": 112,
+        "scan_bank": 264,
+        "face_bank": 80,
+        "swim_bank": 912
+      },
+      "gray_detections": 0,
+      "first_gray_tick": null,
+      "leaf_clear_ticks": [
+        1464,
+        1672,
+        1808
+      ],
+      "rejected_blind_chops": 13,
+      "offline_nav_net": -1.48,
+      "confirmed_exits": 1
+    }
+  }
+]

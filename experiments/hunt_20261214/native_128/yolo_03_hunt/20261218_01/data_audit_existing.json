@@ -1,0 +1,133 @@
+{
+  "fixed_manifest_checks": {
+    "public6_fixed/backgrounds.npz": {
+      "ok": true,
+      "expected": "f2fa6bb63fd14471162ae16dc939d6b40624216857794e300855e91c50a1fb0b",
+      "got": "f2fa6bb63fd14471162ae16dc939d6b40624216857794e300855e91c50a1fb0b"
+    },
+    "public6_fixed/sprites.npz": {
+      "ok": true,
+      "expected": "080a9765a43f8ebe203963cfcb2a4fbadda5e347cf9fc4b5aa06ed3faa734298",
+      "got": "080a9765a43f8ebe203963cfcb2a4fbadda5e347cf9fc4b5aa06ed3faa734298"
+    },
+    "local_yolo02_fixed/9410.npz": {
+      "ok": true,
+      "expected": "d0d35d9bc73d7138f3d0acd09174c4779b07987c232296432020010cd978e3ee",
+      "got": "d0d35d9bc73d7138f3d0acd09174c4779b07987c232296432020010cd978e3ee"
+    },
+    "local_yolo02_fixed/9411.npz": {
+      "ok": true,
+      "expected": "740341304eb9c5fcb42d98c2234b063eca38c0b71b1c1817028a6589e8636608",
+      "got": "740341304eb9c5fcb42d98c2234b063eca38c0b71b1c1817028a6589e8636608"
+    },
+    "local_yolo02_fixed/9412.npz": {
+      "ok": true,
+      "expected": "be351c8009d05a23bf2e506605d12233cf71824b8cd67b306ac226fe43e9866a",
+      "got": "be351c8009d05a23bf2e506605d12233cf71824b8cd67b306ac226fe43e9866a"
+    },
+    "local_yolo02_fixed/9413.npz": {
+      "ok": true,
+      "expected": "cfc7254045d2bae7a4edb4f8922b55fcbb860dc890dee3711253b16b2b1ff0d8",
+      "got": "cfc7254045d2bae7a4edb4f8922b55fcbb860dc890dee3711253b16b2b1ff0d8"
+    },
+    "local_yolo02_fixed/9414.npz": {
+      "ok": true,
+      "expected": "33686fdcaffcbd01c01de8e0ba0a561c923a4c23e56950cedf6184645374f314",
+      "got": "33686fdcaffcbd01c01de8e0ba0a561c923a4c23e56950cedf6184645374f314"
+    },
+    "local_yolo02_fixed/9415.npz": {
+      "ok": true,
+      "expected": "54f582f62277d66db460726b913e6e7c7106e5300881a45b368aa1fa64816f45",
+      "got": "54f582f62277d66db460726b913e6e7c7106e5300881a45b368aa1fa64816f45"
+    },
+    "local_yolo02_bg/9420.npz": {
+      "ok": true,
+      "expected": "8b0f616a3c43328d8bbed45765770f22203f5a92333f784cc0bbff2786ad1e01",
+      "got": "8b0f616a3c43328d8bbed45765770f22203f5a92333f784cc0bbff2786ad1e01"
+    },
+    "local_yolo02_bg/9421.npz": {
+      "ok": true,
+      "expected": "a2ca05c91e0018bebb7b6756ffa88d777048dcb1bb0432ca2f4c32f03bc9eb4d",
+      "got": "a2ca05c91e0018bebb7b6756ffa88d777048dcb1bb0432ca2f4c32f03bc9eb4d"
+    },
+    "local_yolo02_bg/9422.npz": {
+      "ok": true,
+      "expected": "d3941ebdefb1354fcc4fc70997b269ac40fe03bdff535041dd8c2093a6765ef3",
+      "got": "d3941ebdefb1354fcc4fc70997b269ac40fe03bdff535041dd8c2093a6765ef3"
+    },
+    "local_yolo02_bg/9423.npz": {
+      "ok": true,
+      "expected": "abd0240ee10c37690b2dc39c06d7a01fdbae670502fb06a5eef86fa30f51b171",
+      "got": "abd0240ee10c37690b2dc39c06d7a01fdbae670502fb06a5eef86fa30f51b171"
+    },
+    "local_yolo02_bg/9424.npz": {
+      "ok": true,
+      "expected": "1cac074abdbf9a49ec7ef7c5244be497e6576b640e4abb77a1c7ff498cb0f0f7",
+      "got": "1cac074abdbf9a49ec7ef7c5244be497e6576b640e4abb77a1c7ff498cb0f0f7"
+    }
+  },
+  "all_hashes_ok": true,
+  "box_mask_mismatches": [],
+  "manifest_verdict": "PASS: all stored boxes match masks; no cross-split duplicate images; rabbit excluded; mooshroom->cow",
+  "old_manifest_map_ids": [
+    9010,
+    9011,
+    9012,
+    9020,
+    9030,
+    9031,
+    9210,
+    9211,
+    9212,
+    9220,
+    9230,
+    9231,
+    9410,
+    9411,
+    9412,
+    9413,
+    9414,
+    9415
+  ],
+  "old_public_scene_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "course_seeds_in_old_map_ids": [],
+  "old_maps": [
+    9410,
+    9411,
+    9412,
+    9413,
+    9414,
+    9415,
+    9420,
+    9421,
+    9422,
+    9423,
+    9424
+  ],
+  "new_maps": [
+    9860,
+    9861,
+    9862,
+    9863,
+    9864,
+    9865,
+    9866,
+    9867,
+    9868,
+    9869,
+    9870,
+    9871
+  ],
+  "note": "old pools unchanged; new maps disjoint; fixed manifest is the source for old counts"
+}

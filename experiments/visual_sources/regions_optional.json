@@ -1,0 +1,182 @@
+[
+ {
+  "source": "route3/coal/arms01/dapg/47/frames.npz",
+  "index": 775,
+  "seed": 47,
+  "tick": 3888,
+  "sha256": "99407fb3930269bb8fa07b210099d794963e335abe5302dc7bd4bfe32c170410",
+  "kind": "pumpkin",
+  "box": [
+   4,
+   63,
+   35,
+   82
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/arms01/dapg/47/frames.npz",
+  "index": 818,
+  "seed": 47,
+  "tick": 4060,
+  "sha256": "e80cfbedc9f50e794e47b934fd2defd729b40ab7b479e53a6ca38a46767c3240",
+  "kind": "pumpkin",
+  "box": [
+   0,
+   72,
+   31,
+   86
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/full01/47/frames.npz",
+  "index": 422,
+  "seed": 47,
+  "tick": 1712,
+  "sha256": "0f0736f0b83a20261b9c225f2ee10bf4ee9d34802d69bfb3a9bb0a58dbfeb4c3",
+  "kind": "pumpkin",
+  "box": [
+   104,
+   69,
+   128,
+   82
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/wood01/47/frames.npz",
+  "index": 679,
+  "seed": 47,
+  "tick": 3034,
+  "sha256": "526d207fd7ccf90371f82f904d3fedf331467d3494811f5fbaffd0d60f7c5eba",
+  "kind": "pumpkin",
+  "box": [
+   98,
+   66,
+   128,
+   97
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/wood01/47/frames.npz",
+  "index": 697,
+  "seed": 47,
+  "tick": 3106,
+  "sha256": "dedce8b1218ad2740938108bc11414ef3dade0cca04ab4f6320b5a02035ea838",
+  "kind": "pumpkin",
+  "box": [
+   0,
+   71,
+   25,
+   85
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/coal/wood01/47/frames.npz",
+  "index": 490,
+  "seed": 47,
+  "tick": 2278,
+  "sha256": "f3f491c9406013ee78eecabd6a3d8ba996dfa4d1945744895b804d7131930079",
+  "kind": "pumpkin",
+  "box": [
+   116,
+   60,
+   128,
+   78
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/sprint03/47/frames.npz",
+  "index": 1139,
+  "seed": 47,
+  "tick": 5250,
+  "sha256": "da193032a51ad03f6f5680d8f49ffd2b2bedf144da157856ad226a9b591f5f10",
+  "kind": "pumpkin",
+  "box": [
+   0,
+   65,
+   34,
+   90
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/sprint03/47/frames.npz",
+  "index": 726,
+  "seed": 47,
+  "tick": 3598,
+  "sha256": "32575471c0321f53ea51543f96914f2d991c42439dda4cfeda5c3900241028b5",
+  "kind": "pumpkin",
+  "box": [
+   0,
+   63,
+   33,
+   86
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/sprint03/47/frames.npz",
+  "index": 1074,
+  "seed": 47,
+  "tick": 4988,
+  "sha256": "b0c9892b562efdbbcb934d9449b7c516630d00f3595adba661202ad82584462e",
+  "kind": "pumpkin",
+  "box": [
+   0,
+   67,
+   21,
+   78
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/sprint03/47/frames.npz",
+  "index": 712,
+  "seed": 47,
+  "tick": 3542,
+  "sha256": "c634fb317717e31422efc0338dc25a62b4198509672734e3c1e7d53e4e6326c2",
+  "kind": "pumpkin",
+  "box": [
+   5,
+   64,
+   34,
+   82
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/sprint03/47/frames.npz",
+  "index": 1060,
+  "seed": 47,
+  "tick": 4934,
+  "sha256": "51dcc49df731714cdbd2db5c2be79dc2dd89387f47bad69f12465369d4fce282",
+  "kind": "pumpkin",
+  "box": [
+   105,
+   64,
+   128,
+   77
+  ],
+  "split": "optional_train"
+ },
+ {
+  "source": "route3/sprint03/307/frames.npz",
+  "index": 1161,
+  "seed": 307,
+  "tick": 4548,
+  "sha256": "2cab2de0ce5dca6b9ec12b7fa0761564adb06cdc93ca8702defb9203a493c1e9",
+  "kind": "lava",
+  "box": [
+   0,
+   100,
+   40,
+   128
+  ],
+  "split": "optional_train"
+ }
+]

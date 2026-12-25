@@ -1,0 +1,1456 @@
+{
+  "source": {
+    "source": "https://huggingface.co/datasets/OlleOltorp/minecraft-mobs",
+    "revision": "be74c8480a9c67adcedf44facd58d556e34c08d3",
+    "author": "OlleOltorp",
+    "license": "CC BY-NC 4.0",
+    "terms": "https://creativecommons.org/licenses/by-nc/4.0/",
+    "files": {
+      "train-00000-of-00035.parquet": "5f7897791ce4c00592038dd3d8808683820048cffd954212bee313258100f012",
+      "train-00010-of-00035.parquet": "08f0cb09aaa3fe4e3a315816c2c404b5d3e4926ec8eb122b14d71f2e3673befa"
+    }
+  },
+  "use": "train only; decoded visible mask, cropped and reduced for compositing",
+  "counts": {
+    "creeper": 18,
+    "zombie": 18,
+    "skeleton": 18,
+    "wolf": 46,
+    "spider": 18,
+    "donkey": 14,
+    "llama": 18,
+    "goat": 18,
+    "horse": 18,
+    "fox": 18
+  },
+  "records": [
+    {
+      "image": 2,
+      "spot": 0,
+      "obj": 6,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 3,
+      "spot": 0,
+      "obj": 7,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 5,
+      "spot": 0,
+      "obj": 16,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 5,
+      "spot": 0,
+      "obj": 18,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 8,
+      "spot": 0,
+      "obj": 25,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 9,
+      "spot": 0,
+      "obj": 31,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 10,
+      "spot": 0,
+      "obj": 33,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 10,
+      "spot": 0,
+      "obj": 34,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 37,
+      "spot": 3,
+      "obj": 119,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 37,
+      "spot": 3,
+      "obj": 121,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 38,
+      "spot": 3,
+      "obj": 123,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 39,
+      "spot": 3,
+      "obj": 127,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 40,
+      "spot": 3,
+      "obj": 131,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 40,
+      "spot": 3,
+      "obj": 132,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 41,
+      "spot": 3,
+      "obj": 138,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 41,
+      "spot": 3,
+      "obj": 139,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 41,
+      "spot": 3,
+      "obj": 142,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 42,
+      "spot": 3,
+      "obj": 144,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 42,
+      "spot": 3,
+      "obj": 145,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 43,
+      "spot": 3,
+      "obj": 149,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 46,
+      "spot": 3,
+      "obj": 167,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 46,
+      "spot": 3,
+      "obj": 173,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 46,
+      "spot": 3,
+      "obj": 174,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 46,
+      "spot": 3,
+      "obj": 177,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 75,
+      "spot": 6,
+      "obj": 278,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 76,
+      "spot": 6,
+      "obj": 280,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 76,
+      "spot": 6,
+      "obj": 281,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 76,
+      "spot": 6,
+      "obj": 283,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 76,
+      "spot": 6,
+      "obj": 284,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 76,
+      "spot": 6,
+      "obj": 285,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 77,
+      "spot": 6,
+      "obj": 291,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 80,
+      "spot": 6,
+      "obj": 305,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 80,
+      "spot": 6,
+      "obj": 306,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 83,
+      "spot": 6,
+      "obj": 325,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 83,
+      "spot": 6,
+      "obj": 327,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 83,
+      "spot": 6,
+      "obj": 330,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 88,
+      "spot": 7,
+      "obj": 344,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 89,
+      "spot": 7,
+      "obj": 345,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 90,
+      "spot": 7,
+      "obj": 351,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 90,
+      "spot": 7,
+      "obj": 352,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 90,
+      "spot": 7,
+      "obj": 353,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 91,
+      "spot": 7,
+      "obj": 355,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 92,
+      "spot": 7,
+      "obj": 359,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 93,
+      "spot": 7,
+      "obj": 360,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 101,
+      "spot": 8,
+      "obj": 381,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 104,
+      "spot": 8,
+      "obj": 397,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 104,
+      "spot": 8,
+      "obj": 398,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 113,
+      "spot": 9,
+      "obj": 430,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 113,
+      "spot": 9,
+      "obj": 432,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 115,
+      "spot": 9,
+      "obj": 434,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 115,
+      "spot": 9,
+      "obj": 436,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 118,
+      "spot": 9,
+      "obj": 441,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 119,
+      "spot": 9,
+      "obj": 446,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 122,
+      "spot": 10,
+      "obj": 454,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 122,
+      "spot": 10,
+      "obj": 455,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 124,
+      "spot": 10,
+      "obj": 456,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 124,
+      "spot": 10,
+      "obj": 458,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 124,
+      "spot": 10,
+      "obj": 459,
+      "kind": "creeper",
+      "label": "other"
+    },
+    {
+      "image": 125,
+      "spot": 10,
+      "obj": 462,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 125,
+      "spot": 10,
+      "obj": 464,
+      "kind": "skeleton",
+      "label": "other"
+    },
+    {
+      "image": 125,
+      "spot": 10,
+      "obj": 470,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 129,
+      "spot": 10,
+      "obj": 479,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 129,
+      "spot": 10,
+      "obj": 480,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 137,
+      "spot": 11,
+      "obj": 505,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 138,
+      "spot": 11,
+      "obj": 517,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 138,
+      "spot": 11,
+      "obj": 520,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 151,
+      "spot": 12,
+      "obj": 555,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 172,
+      "spot": 14,
+      "obj": 633,
+      "kind": "zombie",
+      "label": "other"
+    },
+    {
+      "image": 190,
+      "spot": 15,
+      "obj": 686,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 197,
+      "spot": 16,
+      "obj": 720,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 197,
+      "spot": 16,
+      "obj": 721,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 203,
+      "spot": 16,
+      "obj": 733,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 209,
+      "spot": 17,
+      "obj": 764,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 231,
+      "spot": 19,
+      "obj": 846,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 234,
+      "spot": 19,
+      "obj": 848,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 235,
+      "spot": 19,
+      "obj": 859,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 243,
+      "spot": 20,
+      "obj": 892,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 244,
+      "spot": 20,
+      "obj": 900,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 246,
+      "spot": 20,
+      "obj": 923,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 246,
+      "spot": 20,
+      "obj": 924,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 250,
+      "spot": 20,
+      "obj": 940,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 281,
+      "spot": 23,
+      "obj": 1073,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 287,
+      "spot": 23,
+      "obj": 1095,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 287,
+      "spot": 23,
+      "obj": 1098,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 300,
+      "spot": 25,
+      "obj": 1146,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 301,
+      "spot": 25,
+      "obj": 1154,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 304,
+      "spot": 25,
+      "obj": 1163,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 307,
+      "spot": 25,
+      "obj": 1174,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 316,
+      "spot": 26,
+      "obj": 1196,
+      "kind": "spider",
+      "label": "other"
+    },
+    {
+      "image": 336,
+      "spot": 28,
+      "obj": 1275,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 336,
+      "spot": 28,
+      "obj": 1279,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 341,
+      "spot": 28,
+      "obj": 1288,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 345,
+      "spot": 28,
+      "obj": 1307,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 348,
+      "spot": 29,
+      "obj": 1317,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 349,
+      "spot": 29,
+      "obj": 1319,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 349,
+      "spot": 29,
+      "obj": 1320,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 349,
+      "spot": 29,
+      "obj": 1321,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 357,
+      "spot": 29,
+      "obj": 1339,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 423,
+      "spot": 35,
+      "obj": 1601,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 424,
+      "spot": 35,
+      "obj": 1606,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 459,
+      "spot": 38,
+      "obj": 1719,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 460,
+      "spot": 38,
+      "obj": 1723,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 460,
+      "spot": 38,
+      "obj": 1724,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 460,
+      "spot": 38,
+      "obj": 1725,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 461,
+      "spot": 38,
+      "obj": 1728,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 468,
+      "spot": 38,
+      "obj": 1740,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 472,
+      "spot": 39,
+      "obj": 1771,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 472,
+      "spot": 39,
+      "obj": 1772,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 472,
+      "spot": 39,
+      "obj": 1773,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 472,
+      "spot": 39,
+      "obj": 1774,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 472,
+      "spot": 39,
+      "obj": 1777,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 472,
+      "spot": 39,
+      "obj": 1778,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 474,
+      "spot": 39,
+      "obj": 1783,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 485,
+      "spot": 40,
+      "obj": 1830,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 507,
+      "spot": 42,
+      "obj": 1891,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 508,
+      "spot": 42,
+      "obj": 1895,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 509,
+      "spot": 42,
+      "obj": 1904,
+      "kind": "goat",
+      "label": "other"
+    },
+    {
+      "image": 524,
+      "spot": 43,
+      "obj": 1960,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 561,
+      "spot": 46,
+      "obj": 2093,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 576,
+      "spot": 47,
+      "obj": 2138,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 654,
+      "spot": 54,
+      "obj": 2474,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 658,
+      "spot": 54,
+      "obj": 2497,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 685,
+      "spot": 57,
+      "obj": 2617,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 688,
+      "spot": 57,
+      "obj": 2629,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 702,
+      "spot": 58,
+      "obj": 2675,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 733,
+      "spot": 61,
+      "obj": 2789,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 754,
+      "spot": 62,
+      "obj": 2856,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 786,
+      "spot": 65,
+      "obj": 2977,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 846,
+      "spot": 70,
+      "obj": 3196,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 857,
+      "spot": 71,
+      "obj": 3235,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 859,
+      "spot": 71,
+      "obj": 3248,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 950,
+      "spot": 79,
+      "obj": 3645,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 954,
+      "spot": 79,
+      "obj": 3659,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 957,
+      "spot": 79,
+      "obj": 3676,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 970,
+      "spot": 80,
+      "obj": 3716,
+      "kind": "llama",
+      "label": "other"
+    },
+    {
+      "image": 973,
+      "spot": 81,
+      "obj": 3723,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 974,
+      "spot": 81,
+      "obj": 3734,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 980,
+      "spot": 81,
+      "obj": 3756,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 981,
+      "spot": 81,
+      "obj": 3760,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 1018,
+      "spot": 84,
+      "obj": 3888,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 1034,
+      "spot": 86,
+      "obj": 3966,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 1042,
+      "spot": 86,
+      "obj": 3995,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 1042,
+      "spot": 86,
+      "obj": 3996,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 1048,
+      "spot": 87,
+      "obj": 4034,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 1084,
+      "spot": 90,
+      "obj": 4254,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 1089,
+      "spot": 90,
+      "obj": 4268,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 1095,
+      "spot": 91,
+      "obj": 4286,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 1095,
+      "spot": 91,
+      "obj": 4290,
+      "kind": "fox",
+      "label": "other"
+    },
+    {
+      "image": 1182,
+      "spot": 98,
+      "obj": 4668,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 1255,
+      "spot": 104,
+      "obj": 4952,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 12212,
+      "spot": 1019,
+      "obj": 48184,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 12213,
+      "spot": 1019,
+      "obj": 48186,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12344,
+      "spot": 1030,
+      "obj": 48754,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 12346,
+      "spot": 1030,
+      "obj": 48771,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12372,
+      "spot": 1032,
+      "obj": 48866,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 12443,
+      "spot": 1038,
+      "obj": 49109,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12446,
+      "spot": 1038,
+      "obj": 49123,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12449,
+      "spot": 1039,
+      "obj": 49130,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 12455,
+      "spot": 1039,
+      "obj": 49148,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12512,
+      "spot": 1044,
+      "obj": 49412,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12517,
+      "spot": 1044,
+      "obj": 49428,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12517,
+      "spot": 1044,
+      "obj": 49429,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 12533,
+      "spot": 1046,
+      "obj": 49517,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12542,
+      "spot": 1047,
+      "obj": 49558,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12549,
+      "spot": 1047,
+      "obj": 49591,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12549,
+      "spot": 1047,
+      "obj": 49592,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12562,
+      "spot": 1048,
+      "obj": 49644,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12568,
+      "spot": 1049,
+      "obj": 49661,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 12584,
+      "spot": 1050,
+      "obj": 49704,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12585,
+      "spot": 1050,
+      "obj": 49707,
+      "kind": "horse",
+      "label": "other"
+    },
+    {
+      "image": 12632,
+      "spot": 1054,
+      "obj": 49922,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 12635,
+      "spot": 1054,
+      "obj": 49928,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 12674,
+      "spot": 1057,
+      "obj": 50082,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 12793,
+      "spot": 1067,
+      "obj": 50518,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 12957,
+      "spot": 1081,
+      "obj": 51138,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 13041,
+      "spot": 1088,
+      "obj": 51487,
+      "kind": "donkey",
+      "label": "other"
+    },
+    {
+      "image": 13049,
+      "spot": 1089,
+      "obj": 51531,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13178,
+      "spot": 1099,
+      "obj": 52023,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13196,
+      "spot": 1100,
+      "obj": 52099,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13199,
+      "spot": 1101,
+      "obj": 52108,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13199,
+      "spot": 1101,
+      "obj": 52109,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13202,
+      "spot": 1101,
+      "obj": 52125,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13205,
+      "spot": 1101,
+      "obj": 52146,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13219,
+      "spot": 1102,
+      "obj": 52218,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13257,
+      "spot": 1106,
+      "obj": 52358,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13257,
+      "spot": 1106,
+      "obj": 52364,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13289,
+      "spot": 1108,
+      "obj": 52452,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13289,
+      "spot": 1108,
+      "obj": 52453,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13304,
+      "spot": 1110,
+      "obj": 52506,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13309,
+      "spot": 1110,
+      "obj": 52522,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13312,
+      "spot": 1110,
+      "obj": 52537,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13324,
+      "spot": 1111,
+      "obj": 52576,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13405,
+      "spot": 1118,
+      "obj": 52875,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13436,
+      "spot": 1121,
+      "obj": 52997,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13442,
+      "spot": 1121,
+      "obj": 53013,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13443,
+      "spot": 1121,
+      "obj": 53025,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13449,
+      "spot": 1122,
+      "obj": 53063,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13493,
+      "spot": 1125,
+      "obj": 53223,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13496,
+      "spot": 1126,
+      "obj": 53231,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13501,
+      "spot": 1126,
+      "obj": 53252,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13501,
+      "spot": 1126,
+      "obj": 53254,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13524,
+      "spot": 1128,
+      "obj": 53370,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13562,
+      "spot": 1131,
+      "obj": 53532,
+      "kind": "wolf",
+      "label": "wolf"
+    },
+    {
+      "image": 13586,
+      "spot": 1133,
+      "obj": 53639,
+      "kind": "wolf",
+      "label": "wolf"
+    }
+  ]
+}

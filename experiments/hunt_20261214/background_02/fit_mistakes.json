@@ -1,0 +1,2302 @@
+[
+  {
+    "seed": 8710,
+    "frame": 10,
+    "candidate": 161,
+    "x": 25,
+    "y": 31,
+    "i": 10,
+    "score": 0.7980209798500657,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 9,
+    "candidate": 144,
+    "x": 47,
+    "y": 33,
+    "i": 9,
+    "score": 0.7647395834398747,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 39,
+    "candidate": 613,
+    "x": 57,
+    "y": 35,
+    "i": 39,
+    "score": 0.7322780113740294,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 19,
+    "candidate": 304,
+    "x": 27,
+    "y": 33,
+    "i": 19,
+    "score": 0.7213024193688977,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 44,
+    "candidate": 692,
+    "x": 31,
+    "y": 29,
+    "i": 44,
+    "score": 0.7121016298443394,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 63,
+    "candidate": 985,
+    "x": 43,
+    "y": 29,
+    "i": 63,
+    "score": 0.7094510322711084,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 74,
+    "candidate": 1163,
+    "x": 31,
+    "y": 31,
+    "i": 74,
+    "score": 0.698403984600268,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 69,
+    "candidate": 1082,
+    "x": 25,
+    "y": 27,
+    "i": 69,
+    "score": 0.6815602288762382,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 68,
+    "candidate": 1065,
+    "x": 33,
+    "y": 31,
+    "i": 68,
+    "score": 0.6788710394755939,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 11,
+    "candidate": 177,
+    "x": 19,
+    "y": 29,
+    "i": 11,
+    "score": 0.6653858546903507,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 6,
+    "candidate": 97,
+    "x": 25,
+    "y": 31,
+    "i": 6,
+    "score": 0.6442387785950175,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 46,
+    "candidate": 726,
+    "x": 19,
+    "y": 31,
+    "i": 46,
+    "score": 0.6326440951019167,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 13,
+    "candidate": 208,
+    "x": 49,
+    "y": 29,
+    "i": 13,
+    "score": 0.631928284980071,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 8,
+    "candidate": 129,
+    "x": 61,
+    "y": 31,
+    "i": 8,
+    "score": 0.6197620447374379,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 64,
+    "candidate": 1003,
+    "x": 43,
+    "y": 27,
+    "i": 64,
+    "score": 0.6180541934371694,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 78,
+    "candidate": 1225,
+    "x": 21,
+    "y": 33,
+    "i": 78,
+    "score": 0.6161232484068725,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 65,
+    "candidate": 1018,
+    "x": 29,
+    "y": 31,
+    "i": 65,
+    "score": 0.6099415105706625,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 12,
+    "candidate": 196,
+    "x": 63,
+    "y": 35,
+    "i": 12,
+    "score": 0.6084903363357874,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 17,
+    "candidate": 272,
+    "x": 17,
+    "y": 35,
+    "i": 17,
+    "score": 0.6027897994453901,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 18,
+    "candidate": 289,
+    "x": 45,
+    "y": 25,
+    "i": 18,
+    "score": 0.5984465207756117,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 23,
+    "candidate": 368,
+    "x": 49,
+    "y": 33,
+    "i": 23,
+    "score": 0.5975065751830297,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 22,
+    "candidate": 352,
+    "x": 9,
+    "y": 31,
+    "i": 22,
+    "score": 0.5964775385898924,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 38,
+    "candidate": 596,
+    "x": 19,
+    "y": 25,
+    "i": 38,
+    "score": 0.5933691072690251,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 4,
+    "candidate": 65,
+    "x": 45,
+    "y": 29,
+    "i": 4,
+    "score": 0.5843437235989644,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 5,
+    "candidate": 81,
+    "x": 45,
+    "y": 29,
+    "i": 5,
+    "score": 0.556585005584786,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 49,
+    "candidate": 773,
+    "x": 43,
+    "y": 29,
+    "i": 49,
+    "score": 0.551682938675038,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 21,
+    "candidate": 337,
+    "x": 49,
+    "y": 33,
+    "i": 21,
+    "score": 0.5502433197373084,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 71,
+    "candidate": 1113,
+    "x": 49,
+    "y": 29,
+    "i": 71,
+    "score": 0.5498050402779472,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 82,
+    "candidate": 1289,
+    "x": 9,
+    "y": 33,
+    "i": 82,
+    "score": 0.542179169732534,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 83,
+    "candidate": 1309,
+    "x": 31,
+    "y": 31,
+    "i": 83,
+    "score": 0.5392895474569704,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 14,
+    "candidate": 225,
+    "x": 43,
+    "y": 31,
+    "i": 14,
+    "score": 0.529111147136066,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 54,
+    "candidate": 854,
+    "x": 51,
+    "y": 29,
+    "i": 54,
+    "score": 0.5225673965086202,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 43,
+    "candidate": 678,
+    "x": 29,
+    "y": 29,
+    "i": 43,
+    "score": 0.5190811692344904,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 37,
+    "candidate": 581,
+    "x": 21,
+    "y": 25,
+    "i": 37,
+    "score": 0.5155131878851211,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 80,
+    "candidate": 1262,
+    "x": 55,
+    "y": 21,
+    "i": 80,
+    "score": 0.5110195377869732,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 70,
+    "candidate": 1099,
+    "x": 61,
+    "y": 33,
+    "i": 70,
+    "score": 0.4985037404537281,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 3,
+    "candidate": 48,
+    "x": 39,
+    "y": 25,
+    "i": 3,
+    "score": 0.49818469647387564,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 20,
+    "candidate": 321,
+    "x": 41,
+    "y": 27,
+    "i": 20,
+    "score": 0.4938075728878549,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 53,
+    "candidate": 841,
+    "x": 53,
+    "y": 29,
+    "i": 53,
+    "score": 0.4864804273825219,
+    "predicted": "pig"
+  },
+  {
+    "seed": 8710,
+    "frame": 77,
+    "candidate": 1210,
+    "x": 37,
+    "y": 33,
+    "i": 77,
+    "score": 0.48508358648534683,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 34,
+    "candidate": 533,
+    "x": 45,
+    "y": 27,
+    "i": 34,
+    "score": 0.4800362599946033,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 35,
+    "candidate": 551,
+    "x": 45,
+    "y": 27,
+    "i": 35,
+    "score": 0.47887347206216163,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 16,
+    "candidate": 256,
+    "x": 23,
+    "y": 31,
+    "i": 16,
+    "score": 0.4651840752388703,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 24,
+    "candidate": 386,
+    "x": 33,
+    "y": 27,
+    "i": 24,
+    "score": 0.46210236103232033,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 51,
+    "candidate": 804,
+    "x": 3,
+    "y": 39,
+    "i": 51,
+    "score": 0.4369067904277163,
+    "predicted": "pig"
+  },
+  {
+    "seed": 8710,
+    "frame": 52,
+    "candidate": 820,
+    "x": 33,
+    "y": 29,
+    "i": 52,
+    "score": 0.4314257249432855,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 36,
+    "candidate": 564,
+    "x": 23,
+    "y": 27,
+    "i": 36,
+    "score": 0.430528796068083,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 56,
+    "candidate": 885,
+    "x": 39,
+    "y": 31,
+    "i": 56,
+    "score": 0.4141858734249791,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 60,
+    "candidate": 939,
+    "x": 61,
+    "y": 31,
+    "i": 60,
+    "score": 0.4097188083504083,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 81,
+    "candidate": 1274,
+    "x": 33,
+    "y": 31,
+    "i": 81,
+    "score": 0.4068340387526383,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 28,
+    "candidate": 437,
+    "x": 3,
+    "y": 29,
+    "i": 28,
+    "score": 0.4034921483018879,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 86,
+    "candidate": 1353,
+    "x": 37,
+    "y": 29,
+    "i": 86,
+    "score": 0.4010497311322629,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 61,
+    "candidate": 953,
+    "x": 43,
+    "y": 39,
+    "i": 61,
+    "score": 0.39377647757041406,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 48,
+    "candidate": 758,
+    "x": 53,
+    "y": 29,
+    "i": 48,
+    "score": 0.37888335800217887,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 84,
+    "candidate": 1323,
+    "x": 45,
+    "y": 29,
+    "i": 84,
+    "score": 0.3730811084848161,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 66,
+    "candidate": 1033,
+    "x": 23,
+    "y": 35,
+    "i": 66,
+    "score": 0.37093498392804797,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 73,
+    "candidate": 1147,
+    "x": 27,
+    "y": 31,
+    "i": 73,
+    "score": 0.36471534268004924,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8710,
+    "frame": 62,
+    "candidate": 969,
+    "x": 39,
+    "y": 33,
+    "i": 62,
+    "score": 0.3559795941149362,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 85,
+    "candidate": 1337,
+    "x": 45,
+    "y": 27,
+    "i": 85,
+    "score": 0.3415705851668048,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 41,
+    "candidate": 651,
+    "x": 39,
+    "y": 33,
+    "i": 41,
+    "score": 0.3411469259029838,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 30,
+    "candidate": 470,
+    "x": 7,
+    "y": 31,
+    "i": 30,
+    "score": 0.3335532125524002,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 40,
+    "candidate": 631,
+    "x": 3,
+    "y": 25,
+    "i": 40,
+    "score": 0.33041056959010967,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 33,
+    "candidate": 521,
+    "x": 63,
+    "y": 21,
+    "i": 33,
+    "score": 0.3291405488111167,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 45,
+    "candidate": 711,
+    "x": 47,
+    "y": 37,
+    "i": 45,
+    "score": 0.3279800948821877,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 31,
+    "candidate": 485,
+    "x": 39,
+    "y": 37,
+    "i": 31,
+    "score": 0.3274464994183247,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 72,
+    "candidate": 1133,
+    "x": 7,
+    "y": 27,
+    "i": 72,
+    "score": 0.3273955299335037,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 76,
+    "candidate": 1196,
+    "x": 37,
+    "y": 39,
+    "i": 76,
+    "score": 0.32489200511474353,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 15,
+    "candidate": 240,
+    "x": 33,
+    "y": 33,
+    "i": 15,
+    "score": 0.3209960179484273,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 29,
+    "candidate": 452,
+    "x": 49,
+    "y": 35,
+    "i": 29,
+    "score": 0.31465224611437104,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 7,
+    "candidate": 112,
+    "x": 35,
+    "y": 29,
+    "i": 7,
+    "score": 0.28715699759442065,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 27,
+    "candidate": 429,
+    "x": 25,
+    "y": 31,
+    "i": 27,
+    "score": 0.2803621384447704,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 25,
+    "candidate": 403,
+    "x": 13,
+    "y": 31,
+    "i": 25,
+    "score": 0.27511679020212465,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 79,
+    "candidate": 1251,
+    "x": 35,
+    "y": 31,
+    "i": 79,
+    "score": 0.2749037441333641,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 59,
+    "candidate": 923,
+    "x": 27,
+    "y": 29,
+    "i": 59,
+    "score": 0.2646887710046551,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 26,
+    "candidate": 416,
+    "x": 19,
+    "y": 33,
+    "i": 26,
+    "score": 0.26430179165344625,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 58,
+    "candidate": 914,
+    "x": 31,
+    "y": 29,
+    "i": 58,
+    "score": 0.25041880980147646,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 1,
+    "candidate": 19,
+    "x": 47,
+    "y": 25,
+    "i": 1,
+    "score": 0.23404024116796474,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 55,
+    "candidate": 870,
+    "x": 43,
+    "y": 31,
+    "i": 55,
+    "score": 0.2271984434811073,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 57,
+    "candidate": 901,
+    "x": 21,
+    "y": 29,
+    "i": 57,
+    "score": 0.20955863867923327,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8710,
+    "frame": 2,
+    "candidate": 35,
+    "x": 59,
+    "y": 27,
+    "i": 2,
+    "score": 0.20519259270770998,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8710,
+    "frame": 47,
+    "candidate": 740,
+    "x": 29,
+    "y": 33,
+    "i": 47,
+    "score": 0.1858621418118574,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8710,
+    "frame": 32,
+    "candidate": 506,
+    "x": 7,
+    "y": 27,
+    "i": 32,
+    "score": 0.17715782526854684,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8710,
+    "frame": 50,
+    "candidate": 789,
+    "x": 55,
+    "y": 19,
+    "i": 50,
+    "score": 0.17432072938954038,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 23,
+    "candidate": 1917,
+    "x": 21,
+    "y": 35,
+    "i": 123,
+    "score": 0.7103867948331541,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 65,
+    "candidate": 2590,
+    "x": 55,
+    "y": 55,
+    "i": 165,
+    "score": 0.7025108741644324,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 64,
+    "candidate": 2571,
+    "x": 49,
+    "y": 47,
+    "i": 164,
+    "score": 0.6830707835990983,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 24,
+    "candidate": 1933,
+    "x": 39,
+    "y": 27,
+    "i": 124,
+    "score": 0.6825255155839569,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 39,
+    "candidate": 2173,
+    "x": 39,
+    "y": 31,
+    "i": 139,
+    "score": 0.6814846639553592,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 83,
+    "candidate": 2874,
+    "x": 45,
+    "y": 31,
+    "i": 183,
+    "score": 0.6534350386584868,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 71,
+    "candidate": 2683,
+    "x": 17,
+    "y": 33,
+    "i": 171,
+    "score": 0.6039154739145809,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 9,
+    "candidate": 1700,
+    "x": 35,
+    "y": 23,
+    "i": 109,
+    "score": 0.5746944567573022,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 3,
+    "candidate": 1606,
+    "x": 61,
+    "y": 31,
+    "i": 103,
+    "score": 0.5220715599367071,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 21,
+    "candidate": 1884,
+    "x": 21,
+    "y": 33,
+    "i": 121,
+    "score": 0.5020321011974012,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 66,
+    "candidate": 2604,
+    "x": 37,
+    "y": 39,
+    "i": 166,
+    "score": 0.49161681162794335,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 7,
+    "candidate": 1668,
+    "x": 29,
+    "y": 31,
+    "i": 107,
+    "score": 0.4848275257551389,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 59,
+    "candidate": 2491,
+    "x": 39,
+    "y": 33,
+    "i": 159,
+    "score": 0.4815612559737288,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 85,
+    "candidate": 2908,
+    "x": 7,
+    "y": 31,
+    "i": 185,
+    "score": 0.4572114480550759,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 81,
+    "candidate": 2843,
+    "x": 63,
+    "y": 27,
+    "i": 181,
+    "score": 0.45649973707078717,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 8,
+    "candidate": 1685,
+    "x": 27,
+    "y": 29,
+    "i": 108,
+    "score": 0.4522606460295903,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 89,
+    "candidate": 2972,
+    "x": 37,
+    "y": 37,
+    "i": 189,
+    "score": 0.43179916552773173,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 28,
+    "candidate": 1998,
+    "x": 23,
+    "y": 29,
+    "i": 128,
+    "score": 0.4307587149283882,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 36,
+    "candidate": 2128,
+    "x": 53,
+    "y": 27,
+    "i": 136,
+    "score": 0.42868983566696933,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 31,
+    "candidate": 2047,
+    "x": 51,
+    "y": 35,
+    "i": 131,
+    "score": 0.4223461326155115,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 42,
+    "candidate": 2220,
+    "x": 23,
+    "y": 29,
+    "i": 142,
+    "score": 0.41495425809206865,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 75,
+    "candidate": 2746,
+    "x": 39,
+    "y": 33,
+    "i": 175,
+    "score": 0.3927013310861225,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 79,
+    "candidate": 2809,
+    "x": 21,
+    "y": 31,
+    "i": 179,
+    "score": 0.3813384520985148,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 34,
+    "candidate": 2092,
+    "x": 25,
+    "y": 33,
+    "i": 134,
+    "score": 0.3801595424985578,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 30,
+    "candidate": 2030,
+    "x": 15,
+    "y": 33,
+    "i": 130,
+    "score": 0.37873510324766363,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 57,
+    "candidate": 2461,
+    "x": 23,
+    "y": 39,
+    "i": 157,
+    "score": 0.3780476926077207,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 14,
+    "candidate": 1776,
+    "x": 17,
+    "y": 29,
+    "i": 114,
+    "score": 0.37207235937416266,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 38,
+    "candidate": 2156,
+    "x": 39,
+    "y": 25,
+    "i": 138,
+    "score": 0.3718854096962956,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 73,
+    "candidate": 2716,
+    "x": 11,
+    "y": 33,
+    "i": 173,
+    "score": 0.3647234674950116,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 6,
+    "candidate": 1652,
+    "x": 33,
+    "y": 27,
+    "i": 106,
+    "score": 0.3567150346646938,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 72,
+    "candidate": 2699,
+    "x": 1,
+    "y": 45,
+    "i": 172,
+    "score": 0.3564402466082639,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 62,
+    "candidate": 2542,
+    "x": 29,
+    "y": 39,
+    "i": 162,
+    "score": 0.3530179061988942,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 55,
+    "candidate": 2427,
+    "x": 17,
+    "y": 35,
+    "i": 155,
+    "score": 0.3460974246501242,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 58,
+    "candidate": 2479,
+    "x": 53,
+    "y": 33,
+    "i": 158,
+    "score": 0.33655421804550745,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 40,
+    "candidate": 2189,
+    "x": 31,
+    "y": 25,
+    "i": 140,
+    "score": 0.3342407295503636,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 12,
+    "candidate": 1748,
+    "x": 25,
+    "y": 23,
+    "i": 112,
+    "score": 0.3294116124246362,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 4,
+    "candidate": 1621,
+    "x": 39,
+    "y": 29,
+    "i": 104,
+    "score": 0.32760456224004364,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 35,
+    "candidate": 2111,
+    "x": 51,
+    "y": 35,
+    "i": 135,
+    "score": 0.32081482709271303,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 43,
+    "candidate": 2240,
+    "x": 29,
+    "y": 29,
+    "i": 143,
+    "score": 0.31613038593952153,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 69,
+    "candidate": 2651,
+    "x": 25,
+    "y": 33,
+    "i": 169,
+    "score": 0.31389398169530197,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 51,
+    "candidate": 2370,
+    "x": 55,
+    "y": 27,
+    "i": 151,
+    "score": 0.3049617037158056,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 68,
+    "candidate": 2637,
+    "x": 41,
+    "y": 29,
+    "i": 168,
+    "score": 0.303052160322944,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 87,
+    "candidate": 2939,
+    "x": 23,
+    "y": 31,
+    "i": 187,
+    "score": 0.3022629564662561,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 1,
+    "candidate": 1574,
+    "x": 9,
+    "y": 25,
+    "i": 101,
+    "score": 0.30116017041914744,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 84,
+    "candidate": 2889,
+    "x": 17,
+    "y": 37,
+    "i": 184,
+    "score": 0.2957153198645042,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 41,
+    "candidate": 2207,
+    "x": 25,
+    "y": 29,
+    "i": 141,
+    "score": 0.2934994480752169,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 80,
+    "candidate": 2824,
+    "x": 23,
+    "y": 33,
+    "i": 180,
+    "score": 0.27655395440725633,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 11,
+    "candidate": 1733,
+    "x": 27,
+    "y": 23,
+    "i": 111,
+    "score": 0.2758992578302276,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 20,
+    "candidate": 1868,
+    "x": 61,
+    "y": 19,
+    "i": 120,
+    "score": 0.27577876692001896,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 27,
+    "candidate": 1981,
+    "x": 27,
+    "y": 25,
+    "i": 127,
+    "score": 0.2728270040637204,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 33,
+    "candidate": 2076,
+    "x": 27,
+    "y": 31,
+    "i": 133,
+    "score": 0.262976780287856,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 19,
+    "candidate": 1854,
+    "x": 47,
+    "y": 35,
+    "i": 119,
+    "score": 0.2572268711503693,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 5,
+    "candidate": 1642,
+    "x": 59,
+    "y": 23,
+    "i": 105,
+    "score": 0.25619362507296,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 49,
+    "candidate": 2333,
+    "x": 57,
+    "y": 37,
+    "i": 149,
+    "score": 0.25106116375350385,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 45,
+    "candidate": 2268,
+    "x": 47,
+    "y": 33,
+    "i": 145,
+    "score": 0.2464589353625922,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 70,
+    "candidate": 2667,
+    "x": 21,
+    "y": 25,
+    "i": 170,
+    "score": 0.2461996094602482,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 10,
+    "candidate": 1717,
+    "x": 31,
+    "y": 31,
+    "i": 110,
+    "score": 0.24555734962509426,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 88,
+    "candidate": 2958,
+    "x": 45,
+    "y": 35,
+    "i": 188,
+    "score": 0.23226734708253471,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 52,
+    "candidate": 2381,
+    "x": 15,
+    "y": 31,
+    "i": 152,
+    "score": 0.2273150767100201,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 50,
+    "candidate": 2348,
+    "x": 39,
+    "y": 37,
+    "i": 150,
+    "score": 0.22013755593958226,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 15,
+    "candidate": 1793,
+    "x": 45,
+    "y": 31,
+    "i": 115,
+    "score": 0.21869936604864287,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 13,
+    "candidate": 1762,
+    "x": 19,
+    "y": 31,
+    "i": 113,
+    "score": 0.20940164810937378,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 16,
+    "candidate": 1810,
+    "x": 19,
+    "y": 31,
+    "i": 116,
+    "score": 0.2084156676318963,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 26,
+    "candidate": 1969,
+    "x": 29,
+    "y": 21,
+    "i": 126,
+    "score": 0.20091769036676493,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8711,
+    "frame": 37,
+    "candidate": 2146,
+    "x": 49,
+    "y": 29,
+    "i": 137,
+    "score": 0.1992170838432707,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 56,
+    "candidate": 2450,
+    "x": 63,
+    "y": 39,
+    "i": 156,
+    "score": 0.1961898976358748,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 77,
+    "candidate": 2778,
+    "x": 37,
+    "y": 29,
+    "i": 177,
+    "score": 0.1932631396859046,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 18,
+    "candidate": 1840,
+    "x": 3,
+    "y": 35,
+    "i": 118,
+    "score": 0.19087207037131376,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 67,
+    "candidate": 2622,
+    "x": 41,
+    "y": 25,
+    "i": 167,
+    "score": 0.1829930807312915,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8711,
+    "frame": 47,
+    "candidate": 2300,
+    "x": 3,
+    "y": 33,
+    "i": 147,
+    "score": 0.1823669951517812,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8711,
+    "frame": 61,
+    "candidate": 2526,
+    "x": 37,
+    "y": 29,
+    "i": 161,
+    "score": 0.17627106704668632,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 21,
+    "candidate": 3479,
+    "x": 3,
+    "y": 35,
+    "i": 221,
+    "score": 0.7841612214624024,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 79,
+    "candidate": 4375,
+    "x": 3,
+    "y": 37,
+    "i": 279,
+    "score": 0.7750836619773731,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 74,
+    "candidate": 4295,
+    "x": 37,
+    "y": 31,
+    "i": 274,
+    "score": 0.7424499494189511,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 47,
+    "candidate": 3869,
+    "x": 25,
+    "y": 35,
+    "i": 247,
+    "score": 0.7251687489153216,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 50,
+    "candidate": 3917,
+    "x": 3,
+    "y": 37,
+    "i": 250,
+    "score": 0.7233367087419607,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 23,
+    "candidate": 3511,
+    "x": 31,
+    "y": 25,
+    "i": 223,
+    "score": 0.7167702309967805,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 77,
+    "candidate": 4344,
+    "x": 21,
+    "y": 29,
+    "i": 277,
+    "score": 0.6907485990537174,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 24,
+    "candidate": 3527,
+    "x": 25,
+    "y": 25,
+    "i": 224,
+    "score": 0.6892952376273221,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 80,
+    "candidate": 4392,
+    "x": 47,
+    "y": 29,
+    "i": 280,
+    "score": 0.6751499984293583,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 45,
+    "candidate": 3838,
+    "x": 37,
+    "y": 29,
+    "i": 245,
+    "score": 0.6453942891759137,
+    "predicted": "pig"
+  },
+  {
+    "seed": 8712,
+    "frame": 42,
+    "candidate": 3789,
+    "x": 59,
+    "y": 35,
+    "i": 242,
+    "score": 0.6410493143307546,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 73,
+    "candidate": 4280,
+    "x": 61,
+    "y": 33,
+    "i": 273,
+    "score": 0.6318783464272464,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 75,
+    "candidate": 4311,
+    "x": 47,
+    "y": 33,
+    "i": 275,
+    "score": 0.6236972162876694,
+    "predicted": "pig"
+  },
+  {
+    "seed": 8712,
+    "frame": 16,
+    "candidate": 3399,
+    "x": 31,
+    "y": 33,
+    "i": 216,
+    "score": 0.622996330376777,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 19,
+    "candidate": 3448,
+    "x": 21,
+    "y": 29,
+    "i": 219,
+    "score": 0.6217423241169399,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 48,
+    "candidate": 3886,
+    "x": 25,
+    "y": 31,
+    "i": 248,
+    "score": 0.6080220925587203,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 27,
+    "candidate": 3574,
+    "x": 3,
+    "y": 33,
+    "i": 227,
+    "score": 0.5814359670486217,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 17,
+    "candidate": 3416,
+    "x": 27,
+    "y": 33,
+    "i": 217,
+    "score": 0.5747673513891272,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 20,
+    "candidate": 3463,
+    "x": 13,
+    "y": 29,
+    "i": 220,
+    "score": 0.5722220962294522,
+    "predicted": "pig"
+  },
+  {
+    "seed": 8712,
+    "frame": 54,
+    "candidate": 3982,
+    "x": 23,
+    "y": 21,
+    "i": 254,
+    "score": 0.5541959902946803,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 43,
+    "candidate": 3805,
+    "x": 43,
+    "y": 31,
+    "i": 243,
+    "score": 0.5531532860760223,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 9,
+    "candidate": 3287,
+    "x": 19,
+    "y": 29,
+    "i": 209,
+    "score": 0.5419743988756414,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 49,
+    "candidate": 3901,
+    "x": 25,
+    "y": 31,
+    "i": 249,
+    "score": 0.5245961060355872,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 81,
+    "candidate": 4407,
+    "x": 35,
+    "y": 25,
+    "i": 281,
+    "score": 0.521374127815519,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 78,
+    "candidate": 4363,
+    "x": 17,
+    "y": 33,
+    "i": 278,
+    "score": 0.5134195263364184,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 84,
+    "candidate": 4455,
+    "x": 25,
+    "y": 31,
+    "i": 284,
+    "score": 0.512276702295632,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 18,
+    "candidate": 3433,
+    "x": 29,
+    "y": 27,
+    "i": 218,
+    "score": 0.5093296205224697,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 12,
+    "candidate": 3335,
+    "x": 47,
+    "y": 35,
+    "i": 212,
+    "score": 0.5018934869939112,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 10,
+    "candidate": 3305,
+    "x": 33,
+    "y": 23,
+    "i": 210,
+    "score": 0.47047088611607185,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 58,
+    "candidate": 4045,
+    "x": 43,
+    "y": 31,
+    "i": 258,
+    "score": 0.4662345645475027,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 71,
+    "candidate": 4248,
+    "x": 35,
+    "y": 29,
+    "i": 271,
+    "score": 0.45474451282980943,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 56,
+    "candidate": 4014,
+    "x": 21,
+    "y": 31,
+    "i": 256,
+    "score": 0.42226813955986986,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 26,
+    "candidate": 3558,
+    "x": 25,
+    "y": 29,
+    "i": 226,
+    "score": 0.4133912860317233,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 44,
+    "candidate": 3822,
+    "x": 41,
+    "y": 33,
+    "i": 244,
+    "score": 0.40887706753289554,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 83,
+    "candidate": 4440,
+    "x": 27,
+    "y": 25,
+    "i": 283,
+    "score": 0.4085568230994918,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 15,
+    "candidate": 3383,
+    "x": 37,
+    "y": 31,
+    "i": 215,
+    "score": 0.4059240992803102,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 4,
+    "candidate": 3207,
+    "x": 41,
+    "y": 29,
+    "i": 204,
+    "score": 0.40256260514508757,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 11,
+    "candidate": 3321,
+    "x": 59,
+    "y": 33,
+    "i": 211,
+    "score": 0.3973063912971977,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 30,
+    "candidate": 3608,
+    "x": 35,
+    "y": 33,
+    "i": 230,
+    "score": 0.3835983688302227,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 6,
+    "candidate": 3241,
+    "x": 13,
+    "y": 27,
+    "i": 206,
+    "score": 0.36914050878408183,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 87,
+    "candidate": 4503,
+    "x": 1,
+    "y": 29,
+    "i": 287,
+    "score": 0.3679758344201852,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 7,
+    "candidate": 3255,
+    "x": 27,
+    "y": 29,
+    "i": 207,
+    "score": 0.3625895800237573,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 46,
+    "candidate": 3855,
+    "x": 39,
+    "y": 33,
+    "i": 246,
+    "score": 0.34722609846733554,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 70,
+    "candidate": 4234,
+    "x": 43,
+    "y": 33,
+    "i": 270,
+    "score": 0.3454261979479106,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 36,
+    "candidate": 3693,
+    "x": 29,
+    "y": 31,
+    "i": 236,
+    "score": 0.3413158127606836,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 64,
+    "candidate": 4136,
+    "x": 31,
+    "y": 31,
+    "i": 264,
+    "score": 0.3303876986970552,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 68,
+    "candidate": 4199,
+    "x": 19,
+    "y": 33,
+    "i": 268,
+    "score": 0.3298297021882946,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 85,
+    "candidate": 4472,
+    "x": 35,
+    "y": 25,
+    "i": 285,
+    "score": 0.3243090285757226,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 5,
+    "candidate": 3223,
+    "x": 35,
+    "y": 31,
+    "i": 205,
+    "score": 0.3203106188731397,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 55,
+    "candidate": 3999,
+    "x": 49,
+    "y": 33,
+    "i": 255,
+    "score": 0.31541436941275647,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 62,
+    "candidate": 4103,
+    "x": 43,
+    "y": 33,
+    "i": 262,
+    "score": 0.31413150962879766,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 38,
+    "candidate": 3726,
+    "x": 49,
+    "y": 27,
+    "i": 238,
+    "score": 0.311563176321175,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 61,
+    "candidate": 4089,
+    "x": 7,
+    "y": 33,
+    "i": 261,
+    "score": 0.30987589830545714,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 76,
+    "candidate": 4329,
+    "x": 45,
+    "y": 31,
+    "i": 276,
+    "score": 0.30654350986452955,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 22,
+    "candidate": 3496,
+    "x": 47,
+    "y": 25,
+    "i": 222,
+    "score": 0.28868416577907624,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 86,
+    "candidate": 4487,
+    "x": 43,
+    "y": 33,
+    "i": 286,
+    "score": 0.2874323231041459,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 69,
+    "candidate": 4222,
+    "x": 35,
+    "y": 31,
+    "i": 269,
+    "score": 0.2839641737353619,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 8,
+    "candidate": 3272,
+    "x": 23,
+    "y": 31,
+    "i": 208,
+    "score": 0.28341668605566184,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 72,
+    "candidate": 4270,
+    "x": 21,
+    "y": 27,
+    "i": 272,
+    "score": 0.26035771175229905,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 37,
+    "candidate": 3715,
+    "x": 23,
+    "y": 29,
+    "i": 237,
+    "score": 0.2596273849896571,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 53,
+    "candidate": 3965,
+    "x": 43,
+    "y": 27,
+    "i": 253,
+    "score": 0.2591849859451714,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 60,
+    "candidate": 4074,
+    "x": 9,
+    "y": 29,
+    "i": 260,
+    "score": 0.25671116442352665,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 89,
+    "candidate": 4536,
+    "x": 33,
+    "y": 29,
+    "i": 289,
+    "score": 0.24897266854187725,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 52,
+    "candidate": 3950,
+    "x": 31,
+    "y": 29,
+    "i": 252,
+    "score": 0.246458721926911,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 29,
+    "candidate": 3598,
+    "x": 23,
+    "y": 31,
+    "i": 229,
+    "score": 0.24109777618810088,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 0,
+    "candidate": 3144,
+    "x": 53,
+    "y": 33,
+    "i": 200,
+    "score": 0.24070401960819016,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 35,
+    "candidate": 3678,
+    "x": 15,
+    "y": 35,
+    "i": 235,
+    "score": 0.22973466949334043,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8712,
+    "frame": 25,
+    "candidate": 3545,
+    "x": 29,
+    "y": 29,
+    "i": 225,
+    "score": 0.22493653029923494,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 67,
+    "candidate": 4187,
+    "x": 63,
+    "y": 37,
+    "i": 267,
+    "score": 0.22349695532605962,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 88,
+    "candidate": 4520,
+    "x": 19,
+    "y": 29,
+    "i": 288,
+    "score": 0.22156428161771743,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 33,
+    "candidate": 3649,
+    "x": 13,
+    "y": 29,
+    "i": 233,
+    "score": 0.21376321254633732,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 39,
+    "candidate": 3747,
+    "x": 29,
+    "y": 27,
+    "i": 239,
+    "score": 0.212582307998166,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 3,
+    "candidate": 3191,
+    "x": 37,
+    "y": 29,
+    "i": 203,
+    "score": 0.19176404730298763,
+    "predicted": "cow"
+  },
+  {
+    "seed": 8712,
+    "frame": 14,
+    "candidate": 3368,
+    "x": 37,
+    "y": 31,
+    "i": 214,
+    "score": 0.17946555069347403,
+    "predicted": "empty"
+  },
+  {
+    "seed": 8712,
+    "frame": 34,
+    "candidate": 3664,
+    "x": 21,
+    "y": 27,
+    "i": 234,
+    "score": 0.17787622971657013,
+    "predicted": "sheep"
+  },
+  {
+    "seed": 8712,
+    "frame": 57,
+    "candidate": 4032,
+    "x": 9,
+    "y": 23,
+    "i": 257,
+    "score": 0.17234568943056153,
+    "predicted": "cow"
+  }
+]

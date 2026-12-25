@@ -1,0 +1,110 @@
+{
+  "baseline": {
+    "first_log_tick": 81,
+    "logs": 1.0,
+    "attempts": [
+      {
+        "reason": "log_collected",
+        "logs_gained": 1,
+        "confirmed_break": true,
+        "pickup_moves": 0,
+        "automatic_pickup": true,
+        "cut_pitch": -5.0,
+        "position": [
+          184.68487559079253,
+          64.0,
+          277.30000001192093
+        ],
+        "estimated_horizontal_range": 0.4827586206896552,
+        "attack_ticks": 72
+      },
+      {
+        "reason": "episode_ended",
+        "logs_gained": 0,
+        "confirmed_break": false,
+        "pickup_moves": 0,
+        "automatic_pickup": false,
+        "cut_pitch": 63.249725,
+        "position": [
+          184.56233531112565,
+          64.0,
+          277.30000001192093
+        ],
+        "estimated_horizontal_range": 0.4827586206896552,
+        "attack_ticks": 40
+      }
+    ],
+    "initial": {
+      "state": {
+        "life": 20.0,
+        "food": 20.0,
+        "air": 300.0,
+        "x": 185.4196176161581,
+        "y": 64.0,
+        "z": 277.4634891405898,
+        "yaw": 150.0,
+        "pitch": -5.0,
+        "log": 0.0,
+        "dirt": 0.0,
+        "cobblestone": 0.0,
+        "sky": 0.0,
+        "dy": 0.0
+      },
+      "pov_sha256": "c26d5011217646fadc2f3b1ffdef66a87a3a922da36a82e8f32c598c6d137b68"
+    }
+  },
+  "variant": {
+    "first_log_tick": 73,
+    "logs": 1.0,
+    "attempts": [
+      {
+        "reason": "log_collected",
+        "logs_gained": 1,
+        "confirmed_break": true,
+        "pickup_moves": 0,
+        "automatic_pickup": true,
+        "cut_pitch": -5.0,
+        "position": [
+          185.4196176161581,
+          64.0,
+          277.4634891405898
+        ],
+        "estimated_horizontal_range": 0.6666666666666666,
+        "attack_ticks": 80
+      },
+      {
+        "reason": "episode_ended",
+        "logs_gained": 0,
+        "confirmed_break": false,
+        "pickup_moves": 0,
+        "automatic_pickup": false,
+        "cut_pitch": 54.70307,
+        "position": [
+          185.4196176161581,
+          64.0,
+          277.4634891405898
+        ],
+        "estimated_horizontal_range": 0.6666666666666666,
+        "attack_ticks": 48
+      }
+    ],
+    "initial": {
+      "state": {
+        "life": 20.0,
+        "food": 20.0,
+        "air": 300.0,
+        "x": 185.4196176161581,
+        "y": 64.0,
+        "z": 277.4634891405898,
+        "yaw": 150.0,
+        "pitch": -5.0,
+        "log": 0.0,
+        "dirt": 0.0,
+        "cobblestone": 0.0,
+        "sky": 0.0,
+        "dy": 0.0
+      },
+      "pov_sha256": "b478d55eaa748213b772903e1eaa1760b99cc5e751758e62fb64c5a570a3496b"
+    }
+  }
+}

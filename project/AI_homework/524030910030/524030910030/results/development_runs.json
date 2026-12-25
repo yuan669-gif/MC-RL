@@ -1,0 +1,44 @@
+[
+  {
+    "name": "/var/tmp/codex-mc2-runs/skills_v2/validation",
+    "episodes": 3,
+    "decisions": 1085,
+    "game_ticks": 18000,
+    "horizon": 6000
+  },
+  {
+    "name": "/var/tmp/codex-mc2-runs/skills_v2/validation_reach",
+    "episodes": 3,
+    "decisions": 2905,
+    "game_ticks": 24000,
+    "horizon": 8000
+  },
+  {
+    "name": "/var/tmp/codex-mc2-runs/skills_v2/validation_visual",
+    "episodes": 3,
+    "decisions": 1089,
+    "game_ticks": 18000,
+    "horizon": 6000
+  },
+  {
+    "name": "/var/tmp/codex-mc2-runs/skills_v3/validation",
+    "episodes": 3,
+    "decisions": 3200,
+    "game_ticks": 27000,
+    "horizon": 9000
+  },
+  {
+    "name": "/var/tmp/codex-mc2-runs/skills_v3/validation_commit",
+    "episodes": 3,
+    "decisions": 978,
+    "game_ticks": 18000,
+    "horizon": 6000
+  },
+  {
+    "name": "/var/tmp/codex-mc2-runs/skills_v3/validation_geometry",
+    "episodes": 3,
+    "decisions": 1804,
+    "game_ticks": 15000,
+    "horizon": 5000
+  }
+]

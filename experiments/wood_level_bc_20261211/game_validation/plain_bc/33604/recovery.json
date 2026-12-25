@@ -1,0 +1,21 @@
+{
+  "seed": 33604,
+  "first_log_tick": null,
+  "logs": 0.0,
+  "start_frame": "ef9f9a9aeb5c830a5fea72085a94bc45dca0cb1b20147c274c70215ed28a2f95",
+  "start_position": [
+    -53.5,
+    17.5
+  ],
+  "recovery_attempts": 0,
+  "recovered": 0,
+  "censored": 0,
+  "recovery_events": [],
+  "start_pose": {
+    "x": -53.5,
+    "y": 65.0,
+    "z": 17.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  }
+}

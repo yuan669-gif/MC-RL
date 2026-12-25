@@ -1,0 +1,665 @@
+[
+ {
+  "id": "58420_0000",
+  "seed": 58420,
+  "split": "train",
+  "seq": 3,
+  "kind": "lava",
+  "red": false,
+  "tick": 131,
+  "box": [
+   47,
+   62,
+   64,
+   73
+  ],
+  "sha256": "c6d8e683e048f35c8eaa74ca3ce36454fb8bf9a39cef2a9ce08cffc6bb26b12c",
+  "planned_horizontal_distance": 1.519478920844845
+ },
+ {
+  "id": "58420_0001",
+  "seed": 58420,
+  "split": "train",
+  "seq": 4,
+  "kind": "lava",
+  "red": false,
+  "tick": 137,
+  "box": [
+   49,
+   51,
+   67,
+   65
+  ],
+  "sha256": "577d7ee03e78f74802ba768ada8ef5c6de91c6abae0802e7fc2b3ebbaf5df8b8",
+  "planned_horizontal_distance": 1.5982202072820342
+ },
+ {
+  "id": "58420_0002",
+  "seed": 58420,
+  "split": "train",
+  "seq": 5,
+  "kind": "lava",
+  "red": false,
+  "tick": 143,
+  "box": [
+   49,
+   61,
+   63,
+   70
+  ],
+  "sha256": "64e85e70f05e8b8861d4bfb2c19985d16b3229b7901ebd14c6fc05385a9e89e5",
+  "planned_horizontal_distance": 2.32442366013482
+ },
+ {
+  "id": "58420_0003",
+  "seed": 58420,
+  "split": "train",
+  "seq": 0,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 250,
+  "box": [
+   50,
+   59,
+   72,
+   82
+  ],
+  "sha256": "515018ed8346a58f4fdac0175daf3095d86ff6bb8789f7b985c4a308508fd009",
+  "planned_horizontal_distance": 1.851054919929705
+ },
+ {
+  "id": "58420_0004",
+  "seed": 58420,
+  "split": "train",
+  "seq": 1,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 256,
+  "box": [
+   61,
+   52,
+   82,
+   73
+  ],
+  "sha256": "6f6acc3543911b74fa19dc13a5d436a72011530f778956920d3943e2161690b9",
+  "planned_horizontal_distance": 2.061195359460985
+ },
+ {
+  "id": "58420_0005",
+  "seed": 58420,
+  "split": "train",
+  "seq": 2,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 262,
+  "box": [
+   61,
+   48,
+   86,
+   74
+  ],
+  "sha256": "dc0978057adf012a26093e1b2b94ae9856a30199e8e916ca5139c9de08822d0c",
+  "planned_horizontal_distance": 1.6735904961518162
+ },
+ {
+  "id": "58420_0006",
+  "seed": 58420,
+  "split": "train",
+  "seq": 3,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 268,
+  "box": [
+   46,
+   48,
+   72,
+   74
+  ],
+  "sha256": "ef57e7a347d7f34597bbb963d4501a31db6ee8017ac6e41a01b3cedd38e90c1f",
+  "planned_horizontal_distance": 1.5998924295044203
+ },
+ {
+  "id": "58420_0007",
+  "seed": 58420,
+  "split": "train",
+  "seq": 4,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 274,
+  "box": [
+   38,
+   58,
+   65,
+   86
+  ],
+  "sha256": "fa4fd331578a57cb71ceb099471ec7ef6da1ad9927073c9c49c7c637a5056ff3",
+  "planned_horizontal_distance": 1.6963219439588018
+ },
+ {
+  "id": "58420_0008",
+  "seed": 58420,
+  "split": "train",
+  "seq": 5,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 280,
+  "box": [
+   49,
+   56,
+   63,
+   68
+  ],
+  "sha256": "b07912d24b0f21581267013125bd459eb8bb8f75dfec3f3efe982b1d8f55a04d",
+  "planned_horizontal_distance": 3.2725392185042073
+ },
+ {
+  "id": "58420_0009",
+  "seed": 58420,
+  "split": "train",
+  "seq": 6,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 286,
+  "box": [
+   53,
+   54,
+   67,
+   68
+  ],
+  "sha256": "8e1e627a0e74f816cd7c64b5d9bec371563b19fde3d356993a74b5b3a30f46fb",
+  "planned_horizontal_distance": 2.9738539518132927
+ },
+ {
+  "id": "58420_0010",
+  "seed": 58420,
+  "split": "train",
+  "seq": 7,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 292,
+  "box": [
+   66,
+   55,
+   78,
+   65
+  ],
+  "sha256": "04a7e0ed7b15772f86e8b18df6f9456edebb8f6ac517da2fc9e86cd04d6bcefb",
+  "planned_horizontal_distance": 3.9904352486104644
+ },
+ {
+  "id": "58420_0011",
+  "seed": 58420,
+  "split": "train",
+  "seq": 8,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 298,
+  "box": [
+   51,
+   59,
+   68,
+   77
+  ],
+  "sha256": "98148a432b6a04d54107a0d6b2f75d6a0f4a2fec35d992d0f1c2ce7245a7ee57",
+  "planned_horizontal_distance": 2.4636136538004436
+ },
+ {
+  "id": "58420_0012",
+  "seed": 58420,
+  "split": "train",
+  "seq": 9,
+  "kind": "pumpkin",
+  "red": false,
+  "tick": 304,
+  "box": [
+   44,
+   65,
+   58,
+   78
+  ],
+  "sha256": "9bdfdaca22a15e4429ec85d5b737d27e3f24fb51f19c0610cde9d4c1a57451c5",
+  "planned_horizontal_distance": 3.5729160970421896
+ },
+ {
+  "id": "58420_0013",
+  "seed": 58420,
+  "split": "train",
+  "seq": 0,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 387,
+  "box": [
+   58,
+   58,
+   87,
+   87
+  ],
+  "sha256": "09af203e01d998c7e0ff00da5f33e22c8f48d6131ea21fb1195bc4e948adc7c5",
+  "planned_horizontal_distance": 1.6894883514923984
+ },
+ {
+  "id": "58420_0014",
+  "seed": 58420,
+  "split": "train",
+  "seq": 1,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 393,
+  "box": [
+   51,
+   32,
+   69,
+   92
+  ],
+  "sha256": "9a137833f3f5f0c1c844856286aaed402b699f94631c4abf351bccde3c0e53e3",
+  "planned_horizontal_distance": 1.2628256966967408
+ },
+ {
+  "id": "58420_0015",
+  "seed": 58420,
+  "split": "train",
+  "seq": 2,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 399,
+  "box": [
+   31,
+   29,
+   62,
+   80
+  ],
+  "sha256": "c6abc5cd464808f6549232e1c0c0e217047e5d1377231cf0a3a9fc725ea455ab",
+  "planned_horizontal_distance": 1.3484156146281012
+ },
+ {
+  "id": "58420_0016",
+  "seed": 58420,
+  "split": "train",
+  "seq": 3,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 405,
+  "box": [
+   60,
+   48,
+   99,
+   115
+  ],
+  "sha256": "52e5fe5fab43f16246aea561a379f17998b84032bd80b49c7bb703cd8bf1c06c",
+  "planned_horizontal_distance": 1.3694881747702143
+ },
+ {
+  "id": "58420_0017",
+  "seed": 58420,
+  "split": "train",
+  "seq": 4,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 411,
+  "box": [
+   44,
+   46,
+   60,
+   78
+  ],
+  "sha256": "702fbeb192e1aafb35f266e7037dc174e77fc5119aa42b692223f1cbc82e92ac",
+  "planned_horizontal_distance": 1.6952051149416232
+ },
+ {
+  "id": "58420_0018",
+  "seed": 58420,
+  "split": "train",
+  "seq": 5,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 417,
+  "box": [
+   61,
+   59,
+   70,
+   70
+  ],
+  "sha256": "816beca7a13532956e53cc9e12e0380a93c67f9f14cb00bfa0071fc2cb22bdab",
+  "planned_horizontal_distance": 3.601905793912735
+ },
+ {
+  "id": "58420_0019",
+  "seed": 58420,
+  "split": "train",
+  "seq": 6,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 423,
+  "box": [
+   73,
+   62,
+   81,
+   75
+  ],
+  "sha256": "3fd74d0a13db13368f238475af268069f6f744ad44b154dd59872d3eb7f45a40",
+  "planned_horizontal_distance": 3.0467294473774387
+ },
+ {
+  "id": "58420_0020",
+  "seed": 58420,
+  "split": "train",
+  "seq": 7,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 429,
+  "box": [
+   65,
+   64,
+   72,
+   72
+  ],
+  "sha256": "17077dd25e4f4b1e9a471d04e33d0e0690dabbb99d1e2a9137357031a641843d",
+  "planned_horizontal_distance": 4.4306034330112105
+ },
+ {
+  "id": "58420_0021",
+  "seed": 58420,
+  "split": "train",
+  "seq": 8,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 435,
+  "box": [
+   68,
+   55,
+   85,
+   73
+  ],
+  "sha256": "94c5ff9b9e659da1bd17c82ff09fa0332143d22fe3905c61af0221bd43a3421a",
+  "planned_horizontal_distance": 2.323581674017673
+ },
+ {
+  "id": "58420_0022",
+  "seed": 58420,
+  "split": "train",
+  "seq": 9,
+  "kind": "coal_ore",
+  "red": false,
+  "tick": 441,
+  "box": [
+   69,
+   59,
+   76,
+   67
+  ],
+  "sha256": "c11a7cb801363547778eeda10fbbaa9f063ac29de980760961d1d692ecd93d73",
+  "planned_horizontal_distance": 4.208126910933704
+ },
+ {
+  "id": "58420_0023",
+  "seed": 58420,
+  "split": "train",
+  "seq": 50,
+  "kind": "cow",
+  "red": false,
+  "tick": 468,
+  "box": [
+   54,
+   48,
+   81,
+   84
+  ],
+  "sha256": "415a080be71d2e760758be5e5b2521cc9aa5d8d05840cd614d9cac1b88571670",
+  "planned_horizontal_distance": 1.4884247599082328
+ },
+ {
+  "id": "58420_0024",
+  "seed": 58420,
+  "split": "train",
+  "seq": 50,
+  "kind": "cow",
+  "red": true,
+  "tick": 468,
+  "box": [
+   54,
+   48,
+   81,
+   88
+  ],
+  "sha256": "31d3b1eefd09417e8dee9d651ee119828e655e926a85901b88a59f09d5ee6419",
+  "planned_horizontal_distance": 1.4884247599082328
+ },
+ {
+  "id": "58420_0025",
+  "seed": 58420,
+  "split": "train",
+  "seq": 51,
+  "kind": "pig",
+  "red": false,
+  "tick": 491,
+  "box": [
+   49,
+   55,
+   74,
+   77
+  ],
+  "sha256": "b3ed516aa2de5ecd225baaefd06450c1cd2f319dd4b0f4b6d4faee56cbc93927",
+  "planned_horizontal_distance": 1.7128175728554873
+ },
+ {
+  "id": "58420_0026",
+  "seed": 58420,
+  "split": "train",
+  "seq": 51,
+  "kind": "pig",
+  "red": true,
+  "tick": 491,
+  "box": [
+   49,
+   55,
+   74,
+   77
+  ],
+  "sha256": "699c5e004607da12aa47487e3a7754ea5ae1865c40dae1af045beb295673ec41",
+  "planned_horizontal_distance": 1.7128175728554873
+ },
+ {
+  "id": "58420_0027",
+  "seed": 58420,
+  "split": "train",
+  "seq": 52,
+  "kind": "sheep",
+  "red": false,
+  "tick": 514,
+  "box": [
+   51,
+   50,
+   80,
+   84
+  ],
+  "sha256": "09119cda2439110c0e91cce67104350b94e5fd5bef051c5caa661d3a74557103",
+  "planned_horizontal_distance": 1.328934241731477
+ },
+ {
+  "id": "58420_0028",
+  "seed": 58420,
+  "split": "train",
+  "seq": 52,
+  "kind": "sheep",
+  "red": true,
+  "tick": 514,
+  "box": [
+   51,
+   50,
+   80,
+   86
+  ],
+  "sha256": "348a56cc764406ec361e99934655620fdd698ff6952d619e54ae78932a4e1ab7",
+  "planned_horizontal_distance": 1.328934241731477
+ },
+ {
+  "id": "58420_0029",
+  "seed": 58420,
+  "split": "train",
+  "seq": 53,
+  "kind": "chicken",
+  "red": false,
+  "tick": 537,
+  "box": [
+   59,
+   54,
+   68,
+   69
+  ],
+  "sha256": "706c090ad6dff5cd466c267e51d0aca86fdca18cbfa10495ee7fdf12a9d50339",
+  "planned_horizontal_distance": 1.9023253164090255
+ },
+ {
+  "id": "58420_0030",
+  "seed": 58420,
+  "split": "train",
+  "seq": 53,
+  "kind": "chicken",
+  "red": true,
+  "tick": 537,
+  "box": [
+   55,
+   54,
+   69,
+   69
+  ],
+  "sha256": "c4fb934c7be9066491f7f7bfad24cbbd43771ecab25073441cefe0102caab1ed",
+  "planned_horizontal_distance": 1.9023253164090255
+ },
+ {
+  "id": "58420_0031",
+  "seed": 58420,
+  "split": "train",
+  "seq": 54,
+  "kind": "cow",
+  "red": false,
+  "tick": 560,
+  "box": [
+   37,
+   41,
+   81,
+   88
+  ],
+  "sha256": "48c42638c20998b83e76a748cdc54008c1fef59acd58d9277440d52c805a488d",
+  "planned_horizontal_distance": 1.1014940076973214
+ },
+ {
+  "id": "58420_0032",
+  "seed": 58420,
+  "split": "train",
+  "seq": 54,
+  "kind": "cow",
+  "red": true,
+  "tick": 560,
+  "box": [
+   37,
+   41,
+   81,
+   95
+  ],
+  "sha256": "93b487165292a957afb88095fa8fbc5676430beceb8a43e1fe06959c89317429",
+  "planned_horizontal_distance": 1.1014940076973214
+ },
+ {
+  "id": "58420_0033",
+  "seed": 58420,
+  "split": "train",
+  "seq": 55,
+  "kind": "pig",
+  "red": false,
+  "tick": 583,
+  "box": [
+   55,
+   53,
+   87,
+   77
+  ],
+  "sha256": "ac36dc6a39086c3bd984a45cf6badfc9bbb120247d1dfe8e6c264622bf7ce031",
+  "planned_horizontal_distance": 1.4705845029139626
+ },
+ {
+  "id": "58420_0034",
+  "seed": 58420,
+  "split": "train",
+  "seq": 55,
+  "kind": "pig",
+  "red": true,
+  "tick": 583,
+  "box": [
+   55,
+   53,
+   87,
+   77
+  ],
+  "sha256": "49733dccaec53eaf034627e1b0e06d8e29f39aa2ac5c7f66b739131850cf042c",
+  "planned_horizontal_distance": 1.4705845029139626
+ },
+ {
+  "id": "58420_0035",
+  "seed": 58420,
+  "split": "train",
+  "seq": 56,
+  "kind": "sheep",
+  "red": false,
+  "tick": 606,
+  "box": [
+   37,
+   41,
+   118,
+   86
+  ],
+  "sha256": "610ce5b78dcbc249090e5f07251b224e052361c614cef833382fee020b2283ea",
+  "planned_horizontal_distance": 0.9057734642377799
+ },
+ {
+  "id": "58420_0036",
+  "seed": 58420,
+  "split": "train",
+  "seq": 56,
+  "kind": "sheep",
+  "red": true,
+  "tick": 606,
+  "box": [
+   42,
+   40,
+   112,
+   82
+  ],
+  "sha256": "febf4a8e906efa283f6a02a8863521e6a9d96efea76ba561d19b5304a89b1d2e",
+  "planned_horizontal_distance": 0.9057734642377799
+ },
+ {
+  "id": "58420_0037",
+  "seed": 58420,
+  "split": "train",
+  "seq": 57,
+  "kind": "chicken",
+  "red": false,
+  "tick": 629,
+  "box": [
+   57,
+   54,
+   72,
+   72
+  ],
+  "sha256": "631440c0f8c92e08b8cc72130944bba771577ecfb47e78819002eaa30ece36b0",
+  "planned_horizontal_distance": 1.3757019633344911
+ },
+ {
+  "id": "58420_0038",
+  "seed": 58420,
+  "split": "train",
+  "seq": 57,
+  "kind": "chicken",
+  "red": true,
+  "tick": 629,
+  "box": [
+   57,
+   54,
+   72,
+   72
+  ],
+  "sha256": "c866d4a3ed399b47f42d6ce721f2ee7a3a8912b63d1a4a264ddccc7d6d8fc495",
+  "planned_horizontal_distance": 1.3757019633344911
+ }
+]

@@ -1,0 +1,28 @@
+{
+  "seed": 9870,
+  "split": "test",
+  "frames": 134,
+  "objects": 54,
+  "quotas": {
+    "water_empty": 53,
+    "other_empty": 27,
+    "water_prey": 27,
+    "land_prey": 17,
+    "wolf_other": 10
+  },
+  "groups": {
+    "water_empty": 53,
+    "other_empty": 27,
+    "water_prey": 27,
+    "land_prey": 17,
+    "wolf_other": 10
+  },
+  "sources": {
+    "controlled_water_arena": 134
+  },
+  "review": {
+    "controlled_empty": 80,
+    "difference_mask": 54
+  },
+  "note": "controlled water arena; pure backgrounds captured before any summon; animal boxes from before/after RGB difference at three poses; no detector labels"
+}

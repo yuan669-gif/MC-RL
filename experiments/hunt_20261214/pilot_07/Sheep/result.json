@@ -1,0 +1,21 @@
+{
+  "species": "Sheep",
+  "seed": 8512,
+  "ticks": 480,
+  "actions": {
+    "search": 84,
+    "aim": 3,
+    "follow": 6,
+    "reacquire": 11,
+    "approach": 6,
+    "coast": 1,
+    "wait": 1,
+    "attempt": 1,
+    "align_body": 7
+  },
+  "meat": {},
+  "standard_only": true,
+  "supplied_animal": true,
+  "supplied_sword": true,
+  "flat": true
+}

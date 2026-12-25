@@ -1,0 +1,147 @@
+{
+  "centered_32211": {
+    "x": 31.5,
+    "y": 32.0,
+    "width": 4.0,
+    "height": 13,
+    "material": 0.06686961650848389,
+    "canopy": 0.9545454545454546
+  },
+  "turned_32211": {
+    "x": 35.5,
+    "y": 32.0,
+    "width": 4.0,
+    "height": 13,
+    "material": 0.06897072494029999,
+    "canopy": 0.9545454545454546
+  },
+  "dirt_32149": null,
+  "side_cracks": {
+    "patch_change": 10.055555555555554,
+    "changed_fraction": 0.16666666666666666,
+    "core_change": 11.229166666666666,
+    "core_changed_fraction": 0.25,
+    "removed": false
+  },
+  "side_first_settle": {
+    "patch_change": 28.90740740740741,
+    "changed_fraction": 0.4444444444444444,
+    "core_change": 50.291666666666664,
+    "core_changed_fraction": 0.5625,
+    "removed": true
+  },
+  "side_second_settle": {
+    "patch_change": 31.08333333333333,
+    "changed_fraction": 0.4444444444444444,
+    "core_change": 50.291666666666664,
+    "core_changed_fraction": 0.5625,
+    "removed": true
+  },
+  "side_replay": {
+    "88": {
+      "patch_change": 10.055555555555554,
+      "changed_fraction": 0.16666666666666666,
+      "core_change": 11.229166666666666,
+      "core_changed_fraction": 0.25,
+      "removed": false
+    },
+    "144": {
+      "patch_change": 28.90740740740741,
+      "changed_fraction": 0.4444444444444444,
+      "core_change": 50.291666666666664,
+      "core_changed_fraction": 0.5625,
+      "removed": true
+    },
+    "152": {
+      "patch_change": 31.08333333333333,
+      "changed_fraction": 0.4444444444444444,
+      "core_change": 50.291666666666664,
+      "core_changed_fraction": 0.5625,
+      "removed": true
+    }
+  },
+  "side_natural": {
+    "88": {
+      "patch_change": 10.870370370370368,
+      "changed_fraction": 0.19444444444444445,
+      "core_change": 11.229166666666666,
+      "core_changed_fraction": 0.25,
+      "removed": false
+    },
+    "144": {
+      "patch_change": 30.759259259259263,
+      "changed_fraction": 0.4166666666666667,
+      "core_change": 47.02083333333333,
+      "core_changed_fraction": 0.5625,
+      "removed": true
+    },
+    "152": {
+      "patch_change": 30.111111111111118,
+      "changed_fraction": 0.4166666666666667,
+      "core_change": 44.89583333333333,
+      "core_changed_fraction": 0.5,
+      "removed": true
+    }
+  },
+  "33601_turn_loop": {
+    "1784": {
+      "x": 27.0,
+      "y": 30.0,
+      "width": 7.0,
+      "height": 13,
+      "material": 0.025879599153995514,
+      "canopy": 0.7575757575757576
+    },
+    "1792": null
+  },
+  "32211_oblique": {
+    "0": {
+      "x": 39.5,
+      "y": 36.0,
+      "width": 6.0,
+      "height": 13,
+      "material": 0.07727909088134766,
+      "canopy": 0.9545454545454546
+    },
+    "8": {
+      "x": 35.0,
+      "y": 35.5,
+      "width": 5.0,
+      "height": 12,
+      "material": 0.07838012278079987,
+      "canopy": 0.9797979797979798
+    },
+    "16": {
+      "x": 33.5,
+      "y": 36.0,
+      "width": 4.0,
+      "height": 11,
+      "material": 0.07301391661167145,
+      "canopy": 0.9318181818181818
+    },
+    "24": {
+      "x": 32.0,
+      "y": 36.0,
+      "width": 5.0,
+      "height": 11,
+      "material": 0.07429321110248566,
+      "canopy": 0.9191919191919192
+    },
+    "32": {
+      "x": 32.0,
+      "y": 34.0,
+      "width": 5.0,
+      "height": 11,
+      "material": 0.0743718147277832,
+      "canopy": 0.9393939393939394
+    },
+    "40": {
+      "x": 32.0,
+      "y": 33.0,
+      "width": 5.0,
+      "height": 11,
+      "material": 0.07608599960803986,
+      "canopy": 0.9494949494949495
+    }
+  }
+}

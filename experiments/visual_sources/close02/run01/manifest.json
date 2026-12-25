@@ -1,0 +1,414 @@
+{
+  "source_sha256": "56e3676e016ffaa28fe1b0e615a22381d97dae1360d8095b04caa62f43e6961b",
+  "classes": [
+    "lava",
+    "pumpkin",
+    "coal_ore",
+    "cow",
+    "pig",
+    "sheep",
+    "chicken"
+  ],
+  "seed": 58432,
+  "epochs": 10,
+  "steps_per_epoch": 50,
+  "original_maps": [
+    58420,
+    58421,
+    58422,
+    58423,
+    58424,
+    58425,
+    58426,
+    9940,
+    9941
+  ],
+  "course_maps": [
+    47,
+    307
+  ],
+  "validation_maps": [
+    58427,
+    9942
+  ],
+  "held_out": [
+    58428,
+    58429,
+    9943
+  ],
+  "course_rows": [
+    {
+      "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+      "tick": 1266,
+      "index": 160,
+      "seed": 307,
+      "width": 64,
+      "id": 1,
+      "sha256": "8363dd5ce3c9aa4e374e66683b8c5516de426cd0100abdf8cfe81e81d9eb7abb",
+      "kind": "lava",
+      "box": [
+        48,
+        65,
+        70,
+        73
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+      "tick": 1274,
+      "index": 161,
+      "seed": 307,
+      "width": 64,
+      "id": 2,
+      "sha256": "7fcb38a80d8582744a50db14d1bdfb5bd5296b3e91571bcd143bbd414b1c2e6a",
+      "kind": "lava",
+      "box": [
+        31,
+        65,
+        57,
+        76
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+      "tick": 1290,
+      "index": 163,
+      "seed": 307,
+      "width": 64,
+      "id": 4,
+      "sha256": "d7cc11ea2792dda68eaf25ecd6add711bd39c2495bc7518609d3417dcb4aa260",
+      "kind": "lava",
+      "box": [
+        6,
+        69,
+        84,
+        102
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+      "tick": 1298,
+      "index": 164,
+      "seed": 307,
+      "width": 64,
+      "id": 5,
+      "sha256": "20d5eca1446b2530bdcea1cca8049b3cfe72e5b62f41d71c797a4f6549c9feb8",
+      "kind": "lava",
+      "box": [
+        0,
+        70,
+        106,
+        128
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+      "tick": 1306,
+      "index": 165,
+      "seed": 307,
+      "width": 64,
+      "id": 6,
+      "sha256": "d22e9b80a660bbac97d6dff352bcbe577d8a1c3814a85fb0416975402dfdc07d",
+      "kind": "lava",
+      "box": [
+        0,
+        68,
+        128,
+        128
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+      "tick": 1314,
+      "index": 166,
+      "seed": 307,
+      "width": 64,
+      "id": 7,
+      "sha256": "10818ab52451cdf438e6e3a0f5afa07cd9f3c66e9723b735b1ec7ab661714184",
+      "kind": "lava",
+      "box": [
+        0,
+        54,
+        128,
+        128
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "diagnostics/wood_eval_seeds_10/307/frames.npz",
+      "tick": 1330,
+      "index": 168,
+      "seed": 307,
+      "width": 64,
+      "id": 9,
+      "sha256": "d5c646d23d534909082ea3d4b6309e97dddd6d3ec17d903e564a58d5695ebada",
+      "kind": "lava",
+      "box": [
+        0,
+        66,
+        128,
+        128
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/arms01/bc/47/frames.npz",
+      "tick": 1588,
+      "index": 407,
+      "seed": 47,
+      "width": 128,
+      "id": 12,
+      "sha256": "222fb5eb3e7683d9805b5d5e1b63e5efe1e155a49af259b558d995bf8d98ad0b",
+      "kind": "pumpkin",
+      "box": [
+        76,
+        69,
+        103,
+        97
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/arms01/bc/47/frames.npz",
+      "tick": 1596,
+      "index": 409,
+      "seed": 47,
+      "width": 128,
+      "id": 13,
+      "sha256": "69eec0460afb21589ad648661eda36edc765624a783203eb6734a3eb25967cbb",
+      "kind": "pumpkin",
+      "box": [
+        44,
+        71,
+        61,
+        86
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/arms01/bc/47/frames.npz",
+      "tick": 1648,
+      "index": 421,
+      "seed": 47,
+      "width": 128,
+      "id": 17,
+      "sha256": "4fa3e45990d6d0ca9bff8a848de2035b2d74e48620ee7295397634ac1c2c705d",
+      "kind": "pumpkin",
+      "box": [
+        60,
+        68,
+        77,
+        85
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/arms01/bc/47/frames.npz",
+      "tick": 3000,
+      "index": 735,
+      "seed": 47,
+      "width": 128,
+      "id": 24,
+      "sha256": "f221f072a53538221c73946816900c6f84814def125e29a4d459c9aeec3b568d",
+      "kind": "pumpkin",
+      "box": [
+        3,
+        69,
+        43,
+        99
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/arms01/dapg/47/frames.npz",
+      "index": 775,
+      "seed": 47,
+      "tick": 3888,
+      "sha256": "99407fb3930269bb8fa07b210099d794963e335abe5302dc7bd4bfe32c170410",
+      "kind": "pumpkin",
+      "box": [
+        4,
+        63,
+        35,
+        82
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/arms01/dapg/47/frames.npz",
+      "index": 818,
+      "seed": 47,
+      "tick": 4060,
+      "sha256": "e80cfbedc9f50e794e47b934fd2defd729b40ab7b479e53a6ca38a46767c3240",
+      "kind": "pumpkin",
+      "box": [
+        0,
+        72,
+        31,
+        86
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/full01/47/frames.npz",
+      "index": 422,
+      "seed": 47,
+      "tick": 1712,
+      "sha256": "0f0736f0b83a20261b9c225f2ee10bf4ee9d34802d69bfb3a9bb0a58dbfeb4c3",
+      "kind": "pumpkin",
+      "box": [
+        104,
+        69,
+        128,
+        82
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/wood01/47/frames.npz",
+      "index": 679,
+      "seed": 47,
+      "tick": 3034,
+      "sha256": "526d207fd7ccf90371f82f904d3fedf331467d3494811f5fbaffd0d60f7c5eba",
+      "kind": "pumpkin",
+      "box": [
+        98,
+        66,
+        128,
+        97
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/wood01/47/frames.npz",
+      "index": 697,
+      "seed": 47,
+      "tick": 3106,
+      "sha256": "dedce8b1218ad2740938108bc11414ef3dade0cca04ab4f6320b5a02035ea838",
+      "kind": "pumpkin",
+      "box": [
+        0,
+        71,
+        25,
+        85
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/coal/wood01/47/frames.npz",
+      "index": 490,
+      "seed": 47,
+      "tick": 2278,
+      "sha256": "f3f491c9406013ee78eecabd6a3d8ba996dfa4d1945744895b804d7131930079",
+      "kind": "pumpkin",
+      "box": [
+        116,
+        60,
+        128,
+        78
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/sprint03/47/frames.npz",
+      "index": 1139,
+      "seed": 47,
+      "tick": 5250,
+      "sha256": "da193032a51ad03f6f5680d8f49ffd2b2bedf144da157856ad226a9b591f5f10",
+      "kind": "pumpkin",
+      "box": [
+        0,
+        65,
+        34,
+        90
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/sprint03/47/frames.npz",
+      "index": 726,
+      "seed": 47,
+      "tick": 3598,
+      "sha256": "32575471c0321f53ea51543f96914f2d991c42439dda4cfeda5c3900241028b5",
+      "kind": "pumpkin",
+      "box": [
+        0,
+        63,
+        33,
+        86
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/sprint03/47/frames.npz",
+      "index": 1074,
+      "seed": 47,
+      "tick": 4988,
+      "sha256": "b0c9892b562efdbbcb934d9449b7c516630d00f3595adba661202ad82584462e",
+      "kind": "pumpkin",
+      "box": [
+        0,
+        67,
+        21,
+        78
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/sprint03/47/frames.npz",
+      "index": 712,
+      "seed": 47,
+      "tick": 3542,
+      "sha256": "c634fb317717e31422efc0338dc25a62b4198509672734e3c1e7d53e4e6326c2",
+      "kind": "pumpkin",
+      "box": [
+        5,
+        64,
+        34,
+        82
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/sprint03/47/frames.npz",
+      "index": 1060,
+      "seed": 47,
+      "tick": 4934,
+      "sha256": "51dcc49df731714cdbd2db5c2be79dc2dd89387f47bad69f12465369d4fce282",
+      "kind": "pumpkin",
+      "box": [
+        105,
+        64,
+        128,
+        77
+      ],
+      "split": "train_course_region"
+    },
+    {
+      "source": "route3/sprint03/307/frames.npz",
+      "index": 1161,
+      "seed": 307,
+      "tick": 4548,
+      "sha256": "2cab2de0ce5dca6b9ec12b7fa0761564adb06cdc93ca8702defb9203a493c1e9",
+      "kind": "lava",
+      "box": [
+        0,
+        100,
+        40,
+        128
+      ],
+      "split": "train_course_region"
+    }
+  ],
+  "batch": {
+    "original_positive": 17,
+    "background": 3,
+    "course_lava": 2,
+    "course_pumpkin": 2
+  }
+}

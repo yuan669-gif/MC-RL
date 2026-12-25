@@ -1,0 +1,8 @@
+{
+  "method": "learned wood navigation + explicit recipe rules + learned survival",
+  "additional_training": true,
+  "prior_online_decisions": 61777,
+  "prior_online_episodes": 100,
+  "wood_samples": 1311,
+  "epochs": 35
+}

@@ -1,0 +1,160 @@
+{
+  "classes": {
+    "wood03": [
+      "trunk"
+    ],
+    "hunt06": [
+      "cow",
+      "pig",
+      "sheep",
+      "chicken",
+      "wolf",
+      "other"
+    ],
+    "close01": [
+      "lava",
+      "pumpkin",
+      "coal_ore",
+      "cow",
+      "pig",
+      "sheep",
+      "chicken"
+    ]
+  },
+  "counts": {
+    "wood03_train": {
+      "n": 1838,
+      "source": {
+        "old": 289,
+        "w": 84,
+        "n": 42,
+        "b": 16,
+        "h": 45,
+        "p": 48,
+        "public": 89,
+        "ray": 1225
+      },
+      "boxes": {
+        "trunk": 3403
+      }
+    },
+    "wood03_val": {
+      "n": 185,
+      "source": {
+        "old": 65,
+        "w": 24,
+        "n": 24,
+        "b": 32,
+        "h": 24,
+        "p": 16
+      },
+      "boxes": {
+        "trunk": 267
+      }
+    },
+    "close01_train": {
+      "n": 4024,
+      "source": {
+        "lava": 696,
+        "pumpkin": 840,
+        "coal_ore": 760,
+        "cow": 168,
+        "cow_flash": 168,
+        "pig": 168,
+        "pig_flash": 168,
+        "sheep": 168,
+        "sheep_flash": 168,
+        "chicken": 168,
+        "chicken_flash": 168,
+        "hard": 384
+      },
+      "boxes": {
+        "lava": 696,
+        "pumpkin": 840,
+        "coal_ore": 760,
+        "cow": 336,
+        "pig": 336,
+        "sheep": 336,
+        "chicken": 336
+      }
+    },
+    "hunt06_train": {
+      "n": 9580,
+      "source": {
+        "confuser": 2296,
+        "cow": 168,
+        "cow_flash": 168,
+        "pig": 168,
+        "pig_flash": 168,
+        "sheep": 168,
+        "sheep_flash": 168,
+        "chicken": 168,
+        "chicken_flash": 168,
+        "legacy": 1200,
+        "hard": 384,
+        "partial": 3728,
+        "local": 440,
+        "coco": 188
+      },
+      "boxes": {
+        "cow": 1252,
+        "pig": 1339,
+        "sheep": 1738,
+        "chicken": 1339,
+        "wolf": 341,
+        "other": 223
+      }
+    },
+    "close01_val": {
+      "n": 709,
+      "source": {
+        "lava": 98,
+        "pumpkin": 119,
+        "coal_ore": 108,
+        "cow": 24,
+        "cow_flash": 24,
+        "pig": 24,
+        "pig_flash": 24,
+        "sheep": 24,
+        "sheep_flash": 24,
+        "chicken": 24,
+        "chicken_flash": 24,
+        "hard": 192
+      },
+      "boxes": {
+        "lava": 98,
+        "pumpkin": 119,
+        "coal_ore": 108,
+        "cow": 48,
+        "pig": 48,
+        "sheep": 48,
+        "chicken": 48
+      }
+    },
+    "hunt06_val": {
+      "n": 1329,
+      "source": {
+        "confuser": 325,
+        "cow": 24,
+        "cow_flash": 24,
+        "pig": 24,
+        "pig_flash": 24,
+        "sheep": 24,
+        "sheep_flash": 24,
+        "chicken": 24,
+        "chicken_flash": 24,
+        "legacy": 400,
+        "hard": 192,
+        "local": 220
+      },
+      "boxes": {
+        "cow": 122,
+        "pig": 123,
+        "sheep": 120,
+        "chicken": 157,
+        "other": 18,
+        "wolf": 32
+      }
+    }
+  }
+}

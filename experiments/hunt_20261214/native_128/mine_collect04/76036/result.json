@@ -1,0 +1,13 @@
+{
+  "seed": 76036,
+  "fixture": [
+    "wooden_pickaxe",
+    "stick"
+  ],
+  "ticks": 2600,
+  "marks": {},
+  "actions": {
+    "surface": 329,
+    "settle": 321
+  }
+}

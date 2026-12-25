@@ -1,0 +1,183 @@
+{
+  "confusion": [
+    [
+      36,
+      0,
+      0
+    ],
+    [
+      0,
+      4809,
+      324
+    ],
+    [
+      0,
+      47,
+      212
+    ]
+  ],
+  "by_map": {
+    "78105": {
+      "errors": 0,
+      "first_explore": null,
+      "switches": [
+        [
+          0,
+          "wood"
+        ]
+      ]
+    },
+    "78106": {
+      "errors": 317,
+      "first_explore": 1088,
+      "switches": [
+        [
+          0,
+          "scan"
+        ],
+        [
+          12,
+          "wood"
+        ],
+        [
+          1088,
+          "explore"
+        ],
+        [
+          1352,
+          "wood"
+        ],
+        [
+          1417,
+          "explore"
+        ],
+        [
+          1496,
+          "wood"
+        ]
+      ]
+    },
+    "78111": {
+      "errors": 0,
+      "first_explore": null,
+      "switches": [
+        [
+          0,
+          "scan"
+        ],
+        [
+          12,
+          "wood"
+        ]
+      ]
+    },
+    "78112": {
+      "errors": 54,
+      "first_explore": 960,
+      "switches": [
+        [
+          0,
+          "scan"
+        ],
+        [
+          12,
+          "wood"
+        ],
+        [
+          960,
+          "explore"
+        ],
+        [
+          973,
+          "wood"
+        ],
+        [
+          1016,
+          "explore"
+        ],
+        [
+          1028,
+          "wood"
+        ],
+        [
+          1030,
+          "explore"
+        ],
+        [
+          1038,
+          "wood"
+        ],
+        [
+          1042,
+          "explore"
+        ],
+        [
+          1053,
+          "wood"
+        ],
+        [
+          1059,
+          "explore"
+        ],
+        [
+          1069,
+          "wood"
+        ],
+        [
+          1075,
+          "explore"
+        ],
+        [
+          1085,
+          "wood"
+        ],
+        [
+          1091,
+          "explore"
+        ],
+        [
+          1101,
+          "wood"
+        ],
+        [
+          1106,
+          "explore"
+        ],
+        [
+          1118,
+          "wood"
+        ],
+        [
+          1122,
+          "explore"
+        ],
+        [
+          1134,
+          "wood"
+        ],
+        [
+          1138,
+          "explore"
+        ],
+        [
+          1151,
+          "wood"
+        ],
+        [
+          1153,
+          "explore"
+        ],
+        [
+          1168,
+          "wood"
+        ],
+        [
+          1169,
+          "explore"
+        ]
+      ]
+    }
+  },
+  "online_steps": 0,
+  "train_transitions": 13
+}

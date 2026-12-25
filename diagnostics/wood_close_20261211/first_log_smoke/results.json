@@ -1,0 +1,279 @@
+[
+  {
+    "seed": 33402,
+    "initial_recorded_distance": 4.732888698577881,
+    "final_target_distance": 2.950438541333152,
+    "swing_target_distance": 2.950438541333152,
+    "within_preferred_standoff": true,
+    "within_verification_range": true,
+    "would_swing": true,
+    "reason": "would_swing_after_partial_approach",
+    "fit": {
+      "distance": 4.925000000000001,
+      "patches": [
+        4.800000000000001,
+        5.050000000000001
+      ],
+      "lateral_displacement": 0.7701398785288627
+    },
+    "probes": [
+      {
+        "direction": "right",
+        "measured_travel": 0.7701398785288627,
+        "fit": {
+          "distance": 4.925000000000001,
+          "patches": [
+            4.800000000000001,
+            5.050000000000001
+          ],
+          "lateral_displacement": 0.7701398785288627
+        }
+      }
+    ],
+    "initial_confirmation": {
+      "confirmed": true,
+      "logit": 0.025196483358740807,
+      "mode": "raw_rgb"
+    },
+    "final_confirmation": {
+      "confirmed": true,
+      "logit": 0.0166858471930027,
+      "mode": "raw_rgb"
+    },
+    "estimated_remaining": 2.8842137558077243,
+    "approach_blocked": true,
+    "observation_keys": [
+      "equipped_items",
+      "inventory",
+      "life_stats",
+      "location_stats",
+      "pov"
+    ],
+    "final_pose": {
+      "x": -130.30000001192093,
+      "y": 64.0,
+      "z": 42.69999998807907,
+      "yaw": -51.236732,
+      "pitch": 1.2793797
+    },
+    "pickup": {
+      "attack_ticks": 72,
+      "pickup_ticks": 9,
+      "forward_travel": 0.0,
+      "first_log_tick": null,
+      "reason": "pickup_obstructed",
+      "logs_gained": 0
+    }
+  },
+  {
+    "seed": 33425,
+    "initial_recorded_distance": 4.671064376831055,
+    "final_target_distance": 2.3012496522960655,
+    "swing_target_distance": 3.443429868344911,
+    "within_preferred_standoff": false,
+    "within_verification_range": true,
+    "would_swing": true,
+    "reason": "would_swing",
+    "fit": {
+      "distance": 3.6750000000000003,
+      "patches": [
+        3.5500000000000003,
+        3.8000000000000003
+      ],
+      "lateral_displacement": 0.7730849849634777
+    },
+    "probes": [
+      {
+        "direction": "right",
+        "measured_travel": 0.7730849849634777,
+        "fit": {
+          "distance": 3.6750000000000003,
+          "patches": [
+            3.5500000000000003,
+            3.8000000000000003
+          ],
+          "lateral_displacement": 0.7730849849634777
+        }
+      }
+    ],
+    "initial_confirmation": {
+      "confirmed": true,
+      "logit": -0.006086088251322508,
+      "mode": "shadow_compensation",
+      "adjusted_scores": [
+        0.0021959692239761353,
+        0.012838930822908878
+      ]
+    },
+    "final_confirmation": {
+      "confirmed": true,
+      "logit": -0.007412069942802191,
+      "mode": "shadow_compensation",
+      "adjusted_scores": [
+        0.00028643617406487465,
+        0.010494598187506199
+      ]
+    },
+    "estimated_remaining": 2.4513853295014147,
+    "approach_blocked": false,
+    "observation_keys": [
+      "equipped_items",
+      "inventory",
+      "life_stats",
+      "location_stats",
+      "pov"
+    ],
+    "final_pose": {
+      "x": -22.653954965114927,
+      "y": 73.0,
+      "z": 248.30000001192093,
+      "yaw": -178.65912,
+      "pitch": 1.329658
+    },
+    "pickup": {
+      "attack_ticks": 72,
+      "pickup_ticks": 27,
+      "forward_travel": 1.1416836649565323,
+      "first_log_tick": null,
+      "reason": "pickup_obstructed",
+      "logs_gained": 0
+    }
+  },
+  {
+    "seed": 33562,
+    "initial_recorded_distance": 4.693762302398682,
+    "final_target_distance": 0.3287619414238064,
+    "swing_target_distance": 2.777059929574383,
+    "within_preferred_standoff": true,
+    "within_verification_range": true,
+    "would_swing": true,
+    "reason": "would_swing",
+    "fit": {
+      "distance": 4.325,
+      "patches": [
+        4.15,
+        4.5
+      ],
+      "lateral_displacement": -0.7629793312048159
+    },
+    "probes": [
+      {
+        "direction": "right",
+        "measured_travel": 0.3913589584977071,
+        "fit": null
+      },
+      {
+        "direction": "left",
+        "measured_travel": 0.7629793312048159,
+        "fit": {
+          "distance": 4.325,
+          "patches": [
+            4.15,
+            4.5
+          ],
+          "lateral_displacement": -0.7629793312048159
+        }
+      }
+    ],
+    "initial_confirmation": {
+      "confirmed": true,
+      "logit": 0.02782098948955536,
+      "mode": "raw_rgb"
+    },
+    "final_confirmation": {
+      "confirmed": true,
+      "logit": 0.033802442252635956,
+      "mode": "raw_rgb"
+    },
+    "estimated_remaining": 2.492156352345715,
+    "approach_blocked": false,
+    "observation_keys": [
+      "equipped_items",
+      "inventory",
+      "life_stats",
+      "location_stats",
+      "pov"
+    ],
+    "final_pose": {
+      "x": 179.99330041490867,
+      "y": 66.0,
+      "z": 279.67538665103086,
+      "yaw": -9.016163,
+      "pitch": 1.322299
+    },
+    "pickup": {
+      "attack_ticks": 72,
+      "pickup_ticks": 39,
+      "forward_travel": 2.415687812714492,
+      "first_log_tick": 244,
+      "reason": "log_in_inventory",
+      "logs_gained": 1
+    }
+  },
+  {
+    "seed": 33563,
+    "initial_recorded_distance": 4.74708366394043,
+    "final_target_distance": 1.9603753830287842,
+    "swing_target_distance": 3.3723284019955155,
+    "within_preferred_standoff": false,
+    "within_verification_range": true,
+    "would_swing": true,
+    "reason": "would_swing",
+    "fit": {
+      "distance": 3.825,
+      "patches": [
+        3.85,
+        3.8000000000000003
+      ],
+      "lateral_displacement": 0.7696043110703152
+    },
+    "probes": [
+      {
+        "direction": "right",
+        "measured_travel": 0.7696043110703152,
+        "fit": {
+          "distance": 3.825,
+          "patches": [
+            3.85,
+            3.8000000000000003
+          ],
+          "lateral_displacement": 0.7696043110703152
+        }
+      }
+    ],
+    "initial_confirmation": {
+      "confirmed": true,
+      "logit": 0.02370540052652359,
+      "mode": "raw_rgb"
+    },
+    "final_confirmation": {
+      "confirmed": true,
+      "logit": 0.02840033918619156,
+      "mode": "raw_rgb"
+    },
+    "estimated_remaining": 2.474025562651823,
+    "approach_blocked": false,
+    "observation_keys": [
+      "equipped_items",
+      "inventory",
+      "life_stats",
+      "location_stats",
+      "pov"
+    ],
+    "final_pose": {
+      "x": 94.35439900009341,
+      "y": 64.0,
+      "z": 248.14010794689833,
+      "yaw": 18.379576,
+      "pitch": 1.3037122
+    },
+    "pickup": {
+      "attack_ticks": 72,
+      "pickup_ticks": 23,
+      "forward_travel": 1.4115470632288951,
+      "first_log_tick": 180,
+      "reason": "log_in_inventory",
+      "logs_gained": 1
+    }
+  }
+]

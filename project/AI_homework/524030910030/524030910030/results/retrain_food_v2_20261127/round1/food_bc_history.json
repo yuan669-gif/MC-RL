@@ -1,0 +1,687 @@
+[
+  {
+    "epoch": 1,
+    "loss": 2.2328235069910685,
+    "val_acc": 0.703125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.925764192139738,
+      "forward_jump": 0.16666666666666666,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.24,
+      "look_up": 0.0,
+      "look_level": 0.0,
+      "attack": 0.0
+    },
+    "best": true
+  },
+  {
+    "epoch": 2,
+    "loss": 1.5379755391014946,
+    "val_acc": 0.715625,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9388646288209607,
+      "forward_jump": 0.2,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.24,
+      "look_up": 0.0,
+      "look_level": 0.2,
+      "attack": 0.0
+    },
+    "best": true
+  },
+  {
+    "epoch": 3,
+    "loss": 1.3328237626287671,
+    "val_acc": 0.703125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9170305676855895,
+      "forward_jump": 0.23333333333333334,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.2,
+      "look_up": 0.14285714285714285,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 4,
+    "loss": 1.212062496609158,
+    "val_acc": 0.709375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9301310043668122,
+      "forward_jump": 0.16666666666666666,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.2,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 5,
+    "loss": 1.120675676398807,
+    "val_acc": 0.70625,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9082969432314411,
+      "forward_jump": 0.13333333333333333,
+      "turn_left": 0.0,
+      "turn_right": 0.25,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 6,
+    "loss": 1.0543578611479865,
+    "val_acc": 0.715625,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.925764192139738,
+      "forward_jump": 0.2,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.16,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 7,
+    "loss": 0.9886731213993496,
+    "val_acc": 0.728125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9301310043668122,
+      "forward_jump": 0.26666666666666666,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.28,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    },
+    "best": true
+  },
+  {
+    "epoch": 8,
+    "loss": 0.9348499695460002,
+    "val_acc": 0.734375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9388646288209607,
+      "forward_jump": 0.16666666666666666,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    },
+    "best": true
+  },
+  {
+    "epoch": 9,
+    "loss": 0.8864194181230333,
+    "val_acc": 0.715625,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.925764192139738,
+      "forward_jump": 0.13333333333333333,
+      "turn_left": 0.0,
+      "turn_right": 0.25,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.32,
+      "look_up": 0.14285714285714285,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 10,
+    "loss": 0.8342979219224718,
+    "val_acc": 0.71875,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9301310043668122,
+      "forward_jump": 0.13333333333333333,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.36,
+      "look_up": 0.14285714285714285,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 11,
+    "loss": 0.7894088652398851,
+    "val_acc": 0.73125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.925764192139738,
+      "forward_jump": 0.2,
+      "turn_left": 0.0,
+      "turn_right": 0.25,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 12,
+    "loss": 0.7511561910311381,
+    "val_acc": 0.73125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.925764192139738,
+      "forward_jump": 0.26666666666666666,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.32,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 13,
+    "loss": 0.7117270403438144,
+    "val_acc": 0.734375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.925764192139738,
+      "forward_jump": 0.26666666666666666,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.36,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 14,
+    "loss": 0.6745417343245612,
+    "val_acc": 0.721875,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9082969432314411,
+      "forward_jump": 0.3,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.32,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 15,
+    "loss": 0.6363371835814582,
+    "val_acc": 0.709375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8995633187772926,
+      "forward_jump": 0.2,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.32,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 16,
+    "loss": 0.6070557746622297,
+    "val_acc": 0.68125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8427947598253275,
+      "forward_jump": 0.3,
+      "turn_left": 0.14285714285714285,
+      "turn_right": 0.25,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 17,
+    "loss": 0.5760828918880887,
+    "val_acc": 0.70625,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8864628820960698,
+      "forward_jump": 0.3,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.36,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 18,
+    "loss": 0.548663020796246,
+    "val_acc": 0.728125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9082969432314411,
+      "forward_jump": 0.3333333333333333,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 19,
+    "loss": 0.5270044055249956,
+    "val_acc": 0.7375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9170305676855895,
+      "forward_jump": 0.3,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.25,
+      "turn_right_big": 0.36,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 1.0
+    },
+    "best": true
+  },
+  {
+    "epoch": 20,
+    "loss": 0.49498399959670175,
+    "val_acc": 0.70625,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8777292576419214,
+      "forward_jump": 0.3333333333333333,
+      "turn_left": 0.0,
+      "turn_right": 0.25,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 21,
+    "loss": 0.4753621796766917,
+    "val_acc": 0.725,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9039301310043668,
+      "forward_jump": 0.3333333333333333,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 22,
+    "loss": 0.4552726580037011,
+    "val_acc": 0.7125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8864628820960698,
+      "forward_jump": 0.3,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.44,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 23,
+    "loss": 0.43698421319325764,
+    "val_acc": 0.7,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8820960698689956,
+      "forward_jump": 0.3,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.28,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 24,
+    "loss": 0.4277661290433672,
+    "val_acc": 0.715625,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9039301310043668,
+      "forward_jump": 0.3,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.32,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 25,
+    "loss": 0.40662820008065964,
+    "val_acc": 0.709375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8995633187772926,
+      "forward_jump": 0.26666666666666666,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.32,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 26,
+    "loss": 0.39019364251030814,
+    "val_acc": 0.728125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9039301310043668,
+      "forward_jump": 0.36666666666666664,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 27,
+    "loss": 0.37306761211819117,
+    "val_acc": 0.721875,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9039301310043668,
+      "forward_jump": 0.36666666666666664,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.32,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 28,
+    "loss": 0.3707408987813526,
+    "val_acc": 0.690625,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8602620087336245,
+      "forward_jump": 0.26666666666666666,
+      "turn_left": 0.14285714285714285,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 29,
+    "loss": 0.36150902145438724,
+    "val_acc": 0.7375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9213973799126638,
+      "forward_jump": 0.3333333333333333,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.25,
+      "turn_right_big": 0.32,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 30,
+    "loss": 0.34394293692376876,
+    "val_acc": 0.721875,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8951965065502183,
+      "forward_jump": 0.36666666666666664,
+      "turn_left": 0.14285714285714285,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.36,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 31,
+    "loss": 0.3315183593167199,
+    "val_acc": 0.715625,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8864628820960698,
+      "forward_jump": 0.4,
+      "turn_left": 0.0,
+      "turn_right": 0.25,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.28,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 32,
+    "loss": 0.32273662587006885,
+    "val_acc": 0.709375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8777292576419214,
+      "forward_jump": 0.3333333333333333,
+      "turn_left": 0.0,
+      "turn_right": 0.25,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.42857142857142855,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 33,
+    "loss": 0.31981563601228924,
+    "val_acc": 0.728125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8995633187772926,
+      "forward_jump": 0.3333333333333333,
+      "turn_left": 0.14285714285714285,
+      "turn_right": 0.125,
+      "turn_left_big": 0.25,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 34,
+    "loss": 0.3044158988528781,
+    "val_acc": 0.709375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8820960698689956,
+      "forward_jump": 0.36666666666666664,
+      "turn_left": 0.0,
+      "turn_right": 0.0,
+      "turn_left_big": 0.25,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 35,
+    "loss": 0.304543857773145,
+    "val_acc": 0.734375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9213973799126638,
+      "forward_jump": 0.4,
+      "turn_left": 0.0,
+      "turn_right": 0.0,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.32,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 36,
+    "loss": 0.29200852612654365,
+    "val_acc": 0.709375,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8908296943231441,
+      "forward_jump": 0.3333333333333333,
+      "turn_left": 0.0,
+      "turn_right": 0.0,
+      "turn_left_big": 0.25,
+      "turn_right_big": 0.32,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 37,
+    "loss": 0.2916606631543901,
+    "val_acc": 0.71875,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8951965065502183,
+      "forward_jump": 0.4,
+      "turn_left": 0.0,
+      "turn_right": 0.0,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.14285714285714285,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 38,
+    "loss": 0.2788808173603482,
+    "val_acc": 0.728125,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.9082969432314411,
+      "forward_jump": 0.4,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.36,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  },
+  {
+    "epoch": 39,
+    "loss": 0.2715388920572069,
+    "val_acc": 0.7,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.868995633187773,
+      "forward_jump": 0.36666666666666664,
+      "turn_left": 0.14285714285714285,
+      "turn_right": 0.125,
+      "turn_left_big": 0.0,
+      "turn_right_big": 0.32,
+      "look_up": 0.2857142857142857,
+      "look_level": 0.2,
+      "attack": 1.0
+    }
+  },
+  {
+    "epoch": 40,
+    "loss": 0.2720267828967836,
+    "val_acc": 0.71875,
+    "val_rare_acc": 1.0,
+    "per_class": {
+      "forward": 0.8951965065502183,
+      "forward_jump": 0.4,
+      "turn_left": 0.0,
+      "turn_right": 0.125,
+      "turn_left_big": 0.125,
+      "turn_right_big": 0.36,
+      "look_up": 0.14285714285714285,
+      "look_level": 0.2,
+      "attack": 0.0
+    }
+  }
+]

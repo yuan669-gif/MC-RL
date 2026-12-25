@@ -1,0 +1,146 @@
+{
+  "previous_fixed_starts": {
+    "maps": 6,
+    "first": 5,
+    "third": 4,
+    "recovered": 51,
+    "attempts": 54
+  },
+  "new_natural_spawns": {
+    "maps": 6,
+    "first": 3,
+    "third": 3,
+    "recovered": 12,
+    "attempts": 12
+  },
+  "per_map": [
+    {
+      "seed": 33701,
+      "ticks": 361,
+      "logs": 3,
+      "first": 185,
+      "third": 361,
+      "life": 20.0,
+      "longest_before_cut": [
+        96,
+        0,
+        96
+      ],
+      "canopy": 0,
+      "approach": 0,
+      "attempts": [
+        "log_collected",
+        "log_collected",
+        "log_collected"
+      ],
+      "recovery_attempts": 0,
+      "recovered": 0,
+      "unsafe_air_ticks": 0
+    },
+    {
+      "seed": 33702,
+      "ticks": 2400,
+      "logs": 0,
+      "first": null,
+      "third": null,
+      "life": 20.0,
+      "longest_before_cut": [
+        2400,
+        0,
+        2400
+      ],
+      "canopy": 0,
+      "approach": 0,
+      "attempts": [],
+      "recovery_attempts": 1,
+      "recovered": 1,
+      "unsafe_air_ticks": 0
+    },
+    {
+      "seed": 33703,
+      "ticks": 1603,
+      "logs": 3,
+      "first": 965,
+      "third": 1603,
+      "life": 20.0,
+      "longest_before_cut": [
+        679,
+        0,
+        679
+      ],
+      "canopy": 0,
+      "approach": 83,
+      "attempts": [
+        "pickup_timeout",
+        "block_break_not_confirmed",
+        "log_collected",
+        "log_collected"
+      ],
+      "recovery_attempts": 0,
+      "recovered": 0,
+      "unsafe_air_ticks": 0
+    },
+    {
+      "seed": 33704,
+      "ticks": 759,
+      "logs": 3,
+      "first": 588,
+      "third": 759,
+      "life": 20.0,
+      "longest_before_cut": [
+        128,
+        0,
+        128
+      ],
+      "canopy": 0,
+      "approach": 9,
+      "attempts": [
+        "pickup_timeout",
+        "log_collected",
+        "log_collected",
+        "log_collected"
+      ],
+      "recovery_attempts": 0,
+      "recovered": 0,
+      "unsafe_air_ticks": 0
+    },
+    {
+      "seed": 33705,
+      "ticks": 2400,
+      "logs": 0,
+      "first": null,
+      "third": null,
+      "life": 20.0,
+      "longest_before_cut": [
+        776,
+        552,
+        1328
+      ],
+      "canopy": 0,
+      "approach": 0,
+      "attempts": [],
+      "recovery_attempts": 0,
+      "recovered": 0,
+      "unsafe_air_ticks": 2112
+    },
+    {
+      "seed": 33706,
+      "ticks": 2400,
+      "logs": 0,
+      "first": null,
+      "third": null,
+      "life": 20.0,
+      "longest_before_cut": [
+        328,
+        72,
+        400
+      ],
+      "canopy": 0,
+      "approach": 0,
+      "attempts": [],
+      "recovery_attempts": 11,
+      "recovered": 11,
+      "unsafe_air_ticks": 0
+    }
+  ]
+}

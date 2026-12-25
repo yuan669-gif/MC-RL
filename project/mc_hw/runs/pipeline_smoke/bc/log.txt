@@ -1,0 +1,3 @@
+示范样本 64
+  BC epoch   1 loss 2.889 val_acc 1.000 rare_acc 1.000
+  BC 选用第 1 轮（val_acc 1.000 rare_acc 1.000）

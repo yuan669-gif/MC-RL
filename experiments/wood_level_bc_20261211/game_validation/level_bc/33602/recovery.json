@@ -1,0 +1,58 @@
+{
+  "seed": 33602,
+  "first_log_tick": null,
+  "logs": 0.0,
+  "start_frame": "b9a0c13670c72d5948b38c8c616f9fa471091d9738b5ce1bc1af4b9a3df94d7a",
+  "start_position": [
+    105.5,
+    248.5
+  ],
+  "recovery_attempts": 6,
+  "recovered": 3,
+  "censored": 0,
+  "recovery_events": [
+    {
+      "stalled_at_tick": 160,
+      "status": "recovered",
+      "evaluated_macros": 3,
+      "farthest_displacement": 0.5228254639128622
+    },
+    {
+      "stalled_at_tick": 466,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.3551254491708531
+    },
+    {
+      "stalled_at_tick": 690,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.4068823346215946
+    },
+    {
+      "stalled_at_tick": 770,
+      "status": "recovered",
+      "evaluated_macros": 3,
+      "farthest_displacement": 1.0
+    },
+    {
+      "stalled_at_tick": 810,
+      "status": "recovered",
+      "evaluated_macros": 3,
+      "farthest_displacement": 0.9616572436253819
+    },
+    {
+      "stalled_at_tick": 850,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.0
+    }
+  ],
+  "start_pose": {
+    "x": 105.5,
+    "y": 69.0,
+    "z": 248.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  }
+}

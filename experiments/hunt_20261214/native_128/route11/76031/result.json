@@ -1,0 +1,29 @@
+{
+  "seed": 76031,
+  "fixture": [
+    "wooden_pickaxe",
+    "stick"
+  ],
+  "ticks": 2600,
+  "marks": {},
+  "actions": {
+    "pitch30": 5,
+    "pitch5": 2,
+    "chop": 59,
+    "walk": 3,
+    "settle": 6,
+    "pitch-20": 2,
+    "pitch15": 1,
+    "pitch20": 1,
+    "pitch-30": 3,
+    "pitch-25": 1,
+    "yaw30": 2,
+    "yaw5": 1,
+    "pitch-5": 1,
+    "pitch10": 2,
+    "yaw-30": 4,
+    "yaw-10": 1,
+    "pitch-10": 1,
+    "hold": 555
+  }
+}

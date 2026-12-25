@@ -1,0 +1,377 @@
+{
+  "seed": 211,
+  "ticks": 1100,
+  "done": false,
+  "transitions": [
+    {
+      "phase": "explore",
+      "start": 0,
+      "end": 0,
+      "reason": "fixture"
+    }
+  ],
+  "marks": {
+    "wood": {},
+    "craft": {},
+    "tools": {},
+    "shelter": {},
+    "nightfall": {},
+    "survive_day": {},
+    "hunt": {},
+    "eat": {},
+    "torch": {},
+    "explore": {}
+  },
+  "times": {},
+  "final": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -103.97090082781979,
+    "y": 92.0,
+    "z": 260.3105242674709,
+    "yaw": -60.0,
+    "pitch": 0.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 1.0,
+    "dy": 0.0,
+    "hand": "air",
+    "planks": 0.0,
+    "stick": 0.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 0.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 0.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 15.0,
+    "sun": 1.0
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 3200,
+    "craft": 3600,
+    "tools": 4200,
+    "hunt": 6000
+  },
+  "episode": {
+    "seed": 211,
+    "survival_steps": 1100,
+    "survived_day": false,
+    "alive": true,
+    "life": 20.0,
+    "food": 20.0
+  },
+  "skills": {
+    "wood": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "log3"
+    },
+    "craft": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 3600,
+      "goal": "placed"
+    },
+    "tools": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 6000,
+      "goal": "pickaxe"
+    },
+    "shelter": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "sealed"
+    },
+    "nightfall": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 16000,
+      "goal": "night"
+    },
+    "survive_day": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 24000,
+      "goal": "t24000"
+    },
+    "hunt": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 6000,
+      "goal": "meat1"
+    },
+    "eat": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 7200,
+      "goal": "ate"
+    },
+    "torch": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 12000,
+      "goal": "torch"
+    },
+    "explore": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 1600,
+      "goal": "dist32"
+    }
+  },
+  "mining_handoff": null,
+  "meals": [],
+  "prey_estimates": [
+    [
+      1088,
+      -99.18799788197315,
+      260.27893167492084
+    ]
+  ],
+  "peak_logs_by_2400": 0,
+  "sprint_ticks": 16,
+  "early_wood": [],
+  "trunk_sha": "cd6f4cdd6ad4718c4271cae95d4cba19389a7c82973ff612e93d1b80d934232f",
+  "trunk_cut": 0.4,
+  "trunk_checks": 8,
+  "trunk_guided": 0,
+  "third_tick": null,
+  "grace": 0,
+  "vine_clears": 0,
+  "chain": {},
+  "attempts": [],
+  "safe_ticks": {},
+  "use_trunk": true,
+  "mining": {
+    "start": null,
+    "stop": "episode_ended",
+    "times": {},
+    "peak_picks": 0,
+    "peak_stone": 0,
+    "actions": {},
+    "weights": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+    "budget": 5200,
+    "deadline": 12000
+  },
+  "night": {
+    "start": null,
+    "depth": 0,
+    "confirmed": null,
+    "stay400": null,
+    "longest_stay": 0,
+    "seal_attempts": 0,
+    "mode": "dapg",
+    "weight_sha": "3b17397e0aa2359660e8a3372b68ae052ebeb46ab10bbacea974ab1370c44b6c",
+    "placements": [],
+    "raw_actions": {},
+    "adaptive": true,
+    "lighting": {},
+    "wall_tries": 0,
+    "light_actions": {},
+    "bc_sha": null,
+    "cases_sha": null,
+    "policy_actions": {},
+    "rule_actions": {},
+    "dapg_actions": {}
+  },
+  "dapg": true,
+  "night_entry": null,
+  "diagnostic_version": 2,
+  "reached_day": false,
+  "refuge": {},
+  "footing": {
+    "counts": {
+      "turn_inward": 6,
+      "walk_inward": 30,
+      "center_crown": 1,
+      "steady": 100,
+      "vertical_probe": 25,
+      "measure_floor": 325,
+      "avoid_drop": 5,
+      "inspect_floor": 25,
+      "reposition_crown": 1,
+      "inset_crown": 14,
+      "stop_inset": 1,
+      "check_neighbor": 3,
+      "aim_neighbor": 9,
+      "open_leaves": 60,
+      "inspect_opening": 6,
+      "check_lower_face": 3,
+      "step_verified": 13,
+      "take_step": 233,
+      "settle_step": 143,
+      "restore_view": 4,
+      "guarded": 37,
+      "climb": 2
+    },
+    "pace": {
+      "creep_ticks": 4,
+      "creep_blocks": 0.1880640909424788
+    },
+    "descent": null,
+    "column": null,
+    "scans": [
+      [
+        47,
+        null,
+        0.637,
+        0.0
+      ],
+      [
+        69,
+        0,
+        0.474,
+        0.0
+      ],
+      [
+        104,
+        0,
+        0.519,
+        0.0
+      ],
+      [
+        138,
+        null,
+        0.276,
+        0.0
+      ],
+      [
+        170,
+        null,
+        0.303,
+        0.0
+      ],
+      [
+        192,
+        0,
+        0.478,
+        0.0
+      ],
+      [
+        226,
+        0,
+        0.478,
+        0.0
+      ],
+      [
+        258,
+        null,
+        0.667,
+        0.0
+      ],
+      [
+        280,
+        null,
+        0.497,
+        0.0
+      ],
+      [
+        302,
+        0,
+        0.599,
+        0.0
+      ],
+      [
+        336,
+        0,
+        0.599,
+        0.0
+      ],
+      [
+        368,
+        1,
+        0.64,
+        0.0
+      ],
+      [
+        403,
+        null,
+        0.206,
+        0.0
+      ],
+      [
+        425,
+        2,
+        0.64,
+        0.0
+      ],
+      [
+        474,
+        1,
+        0.624,
+        0.0
+      ],
+      [
+        523,
+        1,
+        0.624,
+        0.0
+      ],
+      [
+        572,
+        1,
+        0.624,
+        0.0
+      ],
+      [
+        621,
+        1,
+        0.624,
+        0.0
+      ],
+      [
+        670,
+        1,
+        0.624,
+        0.0
+      ],
+      [
+        719,
+        1,
+        0.624,
+        0.0
+      ],
+      [
+        768,
+        1,
+        0.626,
+        0.0
+      ],
+      [
+        817,
+        1,
+        0.626,
+        0.0
+      ],
+      [
+        866,
+        1,
+        0.626,
+        0.0
+      ],
+      [
+        915,
+        1,
+        0.626,
+        0.0
+      ],
+      [
+        964,
+        1,
+        0.626,
+        0.0
+      ]
+    ],
+    "impacts": []
+  },
+  "log_target": 3,
+  "official": false,
+  "fixture": "crown_edge"
+}

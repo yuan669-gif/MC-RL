@@ -1,0 +1,412 @@
+{
+  "splits": {
+    "train": {
+      "samples": 5758,
+      "episodes": [
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1100.npz",
+          "sha256": "766814454e7ea15fc71186c1bacb85817d78ef419e1c2b80b0e01326042dd654",
+          "raw_rows": 36,
+          "samples": 36,
+          "full_history_rows": 35
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1101.npz",
+          "sha256": "39d621401b4b0c4aa519273d161902f4ad74177aa32d3bf45a4d31d0c5ff7d1e",
+          "raw_rows": 36,
+          "samples": 36,
+          "full_history_rows": 35
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1102.npz",
+          "sha256": "324e65be854a6cca78a06d7d22b01a44353f84a0cb96624cbbaa52e123dae36e",
+          "raw_rows": 170,
+          "samples": 170,
+          "full_history_rows": 169
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1103.npz",
+          "sha256": "1830456586e0a55e909e5269bbc50a3bd543dc17f7af266b52b7d5974591a07d",
+          "raw_rows": 43,
+          "samples": 43,
+          "full_history_rows": 42
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1105.npz",
+          "sha256": "698997d0b76df7bb165fabe4b321a5453aa4c5a7edb6fb73852a974767114be4",
+          "raw_rows": 154,
+          "samples": 154,
+          "full_history_rows": 153
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1106.npz",
+          "sha256": "4e2db31e2f896c506f5bfedb424f7edbd02aa81d5740b953335f398cb37030b2",
+          "raw_rows": 275,
+          "samples": 275,
+          "full_history_rows": 274
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1107.npz",
+          "sha256": "ce62d93dbfcaa33a197bf6150797b0ed1b3df02e09431cdb20caa6727dd41323",
+          "raw_rows": 52,
+          "samples": 52,
+          "full_history_rows": 51
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1108.npz",
+          "sha256": "3b30806e5d55f027d96ee99eb34687fda8b98ff1e28103b693d1224b32514cae",
+          "raw_rows": 97,
+          "samples": 97,
+          "full_history_rows": 96
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1110.npz",
+          "sha256": "67785b1b894ab2ed6e425611f086e981a765caf25fdd00d4220afc7aaf2a4556",
+          "raw_rows": 37,
+          "samples": 37,
+          "full_history_rows": 36
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1111.npz",
+          "sha256": "53a9f27aadc9aa85865d1b3a59b936b3577fc78f3a1dd4a37d10bec9a7026150",
+          "raw_rows": 128,
+          "samples": 128,
+          "full_history_rows": 127
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1500.npz",
+          "sha256": "b085b3eefa3f1c7f7292b03e3acc9a89acda9ce0cf450c359f8bcf242cc21276",
+          "raw_rows": 133,
+          "samples": 133,
+          "full_history_rows": 132
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1501.npz",
+          "sha256": "0c15e75b23f9f4f5e5cb32b6b0d1f016e7ba3ceb659d6bd4af41391804b02bda",
+          "raw_rows": 235,
+          "samples": 235,
+          "full_history_rows": 234
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1503.npz",
+          "sha256": "d6c67e91d1109d1c2724a79838edc62ec488ff01a1bb0e7894ee8fc7cf5ca976",
+          "raw_rows": 59,
+          "samples": 59,
+          "full_history_rows": 58
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1504.npz",
+          "sha256": "073a972b932732624b82a6686d29c1848b7c826aa87e3ea49c6d69962437f72d",
+          "raw_rows": 63,
+          "samples": 63,
+          "full_history_rows": 62
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1505.npz",
+          "sha256": "c47cfad54453ee3965eb43e83d7177486e950f0a3f0358e6d3973739c131fe3a",
+          "raw_rows": 58,
+          "samples": 58,
+          "full_history_rows": 57
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1506.npz",
+          "sha256": "bf901d2bba25d19d1f1a9dc292a674d7077ac2845d97cd8c1841a2e1826091e4",
+          "raw_rows": 300,
+          "samples": 300,
+          "full_history_rows": 299
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1508.npz",
+          "sha256": "5a00ae1e4076f265b5522e6b28fe51038f0130c2fe085d58b9f0e18bc01d8e43",
+          "raw_rows": 163,
+          "samples": 163,
+          "full_history_rows": 162
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1509.npz",
+          "sha256": "2ecc68709665f10314294f1efde3ada47f2848c79f7cd63ba5e0b775117cad04",
+          "raw_rows": 45,
+          "samples": 45,
+          "full_history_rows": 44
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1510.npz",
+          "sha256": "ccf1b9ad2fd469527e0765c6d61a93f12f378948622be8b9e6b06cd7a66a650d",
+          "raw_rows": 175,
+          "samples": 175,
+          "full_history_rows": 174
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1511.npz",
+          "sha256": "57a454008fa5ec24fe695baed5a8fbeff308dcf3458b7cc7e53d437a63093b73",
+          "raw_rows": 142,
+          "samples": 142,
+          "full_history_rows": 141
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1701.npz",
+          "sha256": "18e7f3529575dfdf62f5c9e98e57c20e64c85ff255548642c51bc6c1a8f6cfbb",
+          "raw_rows": 100,
+          "samples": 100,
+          "full_history_rows": 99
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1702.npz",
+          "sha256": "69124327c6521288667c2ffede869f1a9fed6ef02dac880c5be5cd489e3a25f0",
+          "raw_rows": 55,
+          "samples": 55,
+          "full_history_rows": 54
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1703.npz",
+          "sha256": "cc2e0bb874a3b52da1686eccb227647e5b45f3c770eb51adbb23fa437b5d4ea6",
+          "raw_rows": 98,
+          "samples": 98,
+          "full_history_rows": 97
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1704.npz",
+          "sha256": "d2fabc329351802f62b0d9fa971871f08ef1737f3f198d2cbfc67bbf5e74c4fc",
+          "raw_rows": 107,
+          "samples": 107,
+          "full_history_rows": 106
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1706.npz",
+          "sha256": "df2490b0394b682f665e93d8d44b72a5aa57eb4f33791bfd2fbbf6554095a2f8",
+          "raw_rows": 80,
+          "samples": 80,
+          "full_history_rows": 79
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1707.npz",
+          "sha256": "4b5eaa00bcc6425ce8739bbec459738ac56f783bae8a99d96cf9acb0eecf79e8",
+          "raw_rows": 180,
+          "samples": 180,
+          "full_history_rows": 179
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1708.npz",
+          "sha256": "0f513fddb0299d3769899e59d343a776650171b4cf693d2e3bdb87f4ee98a8f3",
+          "raw_rows": 210,
+          "samples": 210,
+          "full_history_rows": 209
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1709.npz",
+          "sha256": "2761c0eba54a47c948d40d341fb43a487f4de24be19b8a58a391fa9da4fd16a0",
+          "raw_rows": 110,
+          "samples": 110,
+          "full_history_rows": 109
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1711.npz",
+          "sha256": "c1f848f47b2e736e4b03b2781bb5010a75ac8fb8af2cc99c394c8bc65b2b871b",
+          "raw_rows": 88,
+          "samples": 88,
+          "full_history_rows": 87
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2000.npz",
+          "sha256": "55d55190b761a2b36c77817e07f21aff031707288045d19b1ef978bb82867acc",
+          "raw_rows": 61,
+          "samples": 61,
+          "full_history_rows": 60
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2001.npz",
+          "sha256": "deee369ee96ecf8006742f05d7351da269fd6822a7861b91e13e0967b8e031a5",
+          "raw_rows": 89,
+          "samples": 89,
+          "full_history_rows": 88
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2002.npz",
+          "sha256": "bfb1ae10b48b254d4fb2a78921e117459dd4395d2052a2917bdba5b231e46ae3",
+          "raw_rows": 80,
+          "samples": 80,
+          "full_history_rows": 79
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2003.npz",
+          "sha256": "6327bd6d37c1f2895472073255b5c53fc4679fd82cc645767acd18fe7b390736",
+          "raw_rows": 64,
+          "samples": 64,
+          "full_history_rows": 63
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2004.npz",
+          "sha256": "21a8d5a9a8e6dac3c8aaeddc929a6bb8e21eb20edda3f0987f268b89af2f522b",
+          "raw_rows": 49,
+          "samples": 49,
+          "full_history_rows": 48
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2005.npz",
+          "sha256": "5ce5d4142f91898e79a1490ce170b283636da2e8c6b45f2f5c31a47758504968",
+          "raw_rows": 365,
+          "samples": 365,
+          "full_history_rows": 364
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2006.npz",
+          "sha256": "5613adeb13dede37d88710d4f3dabf9a62c050606ff8e37d90d1b151a7074098",
+          "raw_rows": 337,
+          "samples": 337,
+          "full_history_rows": 336
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2007.npz",
+          "sha256": "fc5c9a5093de508d38144cda06dce6e8e9d83ce9ebf0f102a9331eb474e9cbbd",
+          "raw_rows": 59,
+          "samples": 59,
+          "full_history_rows": 58
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2008.npz",
+          "sha256": "d3ef03570d9569c7e1928998d02f84a3f99d50bbd06fd6b680557536a0818c1f",
+          "raw_rows": 65,
+          "samples": 65,
+          "full_history_rows": 64
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2009.npz",
+          "sha256": "a296939021dbba6130f86a9026827d3feba1815ef33be1b5704961c1cce39fbb",
+          "raw_rows": 540,
+          "samples": 540,
+          "full_history_rows": 539
+        },
+        {
+          "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33001.npz",
+          "sha256": "eec75f72ba1d300b45c708193863dbcaf5180532de51ce4d142dd986a7b90888",
+          "raw_rows": 151,
+          "samples": 151,
+          "full_history_rows": 150
+        },
+        {
+          "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33002.npz",
+          "sha256": "865247ac56cc1981852bbc98f944ab0072c253623cdad1e83395961cbc7eee93",
+          "raw_rows": 166,
+          "samples": 166,
+          "full_history_rows": 165
+        },
+        {
+          "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33003.npz",
+          "sha256": "31af5464f83c6fa5a95a48f620989fc86b27e9dbbe1dfc8af5387a93ed99fd08",
+          "raw_rows": 203,
+          "samples": 203,
+          "full_history_rows": 202
+        },
+        {
+          "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33004.npz",
+          "sha256": "42b8968807944611903719fcfef039cc163b51a3627f9d3db7c427f1a3881c93",
+          "raw_rows": 100,
+          "samples": 100,
+          "full_history_rows": 99
+        }
+      ]
+    },
+    "development": {
+      "samples": 1412,
+      "episodes": [
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1104.npz",
+          "sha256": "b9fc5988b2d095cb6db649b0b4761f6f1de12ecfa04a3f1594275be30a38dd5a",
+          "raw_rows": 100,
+          "samples": 100,
+          "full_history_rows": 99
+        },
+        {
+          "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1109.npz",
+          "sha256": "46b39a37321af57c26d5e2a020dadc6b858debb168758b1cd93d8936bfc21ce6",
+          "raw_rows": 183,
+          "samples": 183,
+          "full_history_rows": 182
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1502.npz",
+          "sha256": "d524420bae6844c117c6b62fac184fe66941851fd6b9de1a99a1f553bf9763f2",
+          "raw_rows": 86,
+          "samples": 86,
+          "full_history_rows": 85
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1507.npz",
+          "sha256": "c5084debbbf8ce0edcda371f3b19311bb3fe54f324943c555c430a1e3e10a036",
+          "raw_rows": 34,
+          "samples": 34,
+          "full_history_rows": 33
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1700.npz",
+          "sha256": "80e8fdeae198135fc7c08db1f3bab04190f9f73e4279ecf2dd2ab818a0c0c62d",
+          "raw_rows": 58,
+          "samples": 58,
+          "full_history_rows": 57
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1705.npz",
+          "sha256": "354680e135aa6f918bd0b3d94932ad0906e892792e51e16cae5203e97921cd68",
+          "raw_rows": 145,
+          "samples": 145,
+          "full_history_rows": 144
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1710.npz",
+          "sha256": "6daf9f713944797b7a32f97fbf1bc4c341165b742169ed33896d26c5ef6622be",
+          "raw_rows": 65,
+          "samples": 65,
+          "full_history_rows": 64
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2010.npz",
+          "sha256": "abdd2b64c8bdb28e338667fdb13c9847337c8073d3c935644028d36b0e117841",
+          "raw_rows": 63,
+          "samples": 63,
+          "full_history_rows": 62
+        },
+        {
+          "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2011.npz",
+          "sha256": "f9b34da8d5eaa26766f743914deaa2a39123285f5b7047a785ac03d7213be43c",
+          "raw_rows": 595,
+          "samples": 595,
+          "full_history_rows": 594
+        },
+        {
+          "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33005.npz",
+          "sha256": "eca7c392b2938723307292041505c4796114488eaf56c0fd37f505625fbf8ee1",
+          "raw_rows": 48,
+          "samples": 48,
+          "full_history_rows": 47
+        },
+        {
+          "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33006.npz",
+          "sha256": "6f762fb8cbf9c1847a4939fb0be2437e7c1e9edc5f98808fa9e14ce560baf9d3",
+          "raw_rows": 35,
+          "samples": 35,
+          "full_history_rows": 34
+        }
+      ]
+    }
+  },
+  "checkpoint_sha256": "3861aa6c68abe0752d9ef6b37c2719d518bd7cdd086b1011e2cacc7b1ddb0fd8",
+  "schema": 61,
+  "history_length": 4,
+  "max_neighbor_gap_ticks": 192,
+  "max_history_span_ticks": 384,
+  "limitations": "Historical data has missing expert provenance; this tests memory with frozen visual representations, not all temporal architectures. Saved observations are irregularly spaced.",
+  "selection": "Development macro recall with chop precision/recall floors; no final holdout used.",
+  "arms": [
+    "current_repeat",
+    "history4"
+  ],
+  "seeds": [
+    711,
+    712,
+    713
+  ],
+  "max_epochs": 30,
+  "early_stop_patience": 8,
+  "new_game_training": false,
+  "submission_promotion": false
+}

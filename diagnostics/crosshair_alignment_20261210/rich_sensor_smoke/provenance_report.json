@@ -1,0 +1,22 @@
+{
+  "episodes": [
+    {
+      "seed": 33551,
+      "decisions": 24,
+      "label_categories": {
+        "other": 16,
+        "turn_search_hazard_or_memory": 8
+      },
+      "confirmed_log_chop_labels": 0,
+      "confirmed_log_chop_executed": 0,
+      "confirmed_log_chop_interrupted": 0,
+      "changed_camera_but_identical_rgb_rows": [],
+      "all_chop_executions": [],
+      "actual_expert_return_branches": {
+        "chop_toward:179:return self.wander(state, priv)": 7,
+        "chop_toward:213:return \"forward\"": 3
+      }
+    }
+  ],
+  "note": "target_index contains privileged supervision metadata, never student input. No automatic policy-label deletion. Same-frame checks cannot prove engine sensor synchronization."
+}

@@ -1,0 +1,115 @@
+[
+  {
+    "new": {
+      "seed": 47,
+      "spawn": [
+        -145.5,
+        72.0,
+        246.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 2400,
+      "life": 20.0,
+      "explore": null,
+      "first": 874,
+      "wood": 1160,
+      "eventual": 1160,
+      "table": 1651,
+      "pick": 1678,
+      "meat": null,
+      "ate": null,
+      "mine": null,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": null,
+      "day": false,
+      "scores": {
+        "wood": 75.0,
+        "craft": 100.0,
+        "tools": 100.0,
+        "shelter": 0.0,
+        "nightfall": 10.0,
+        "survive_day": 10.0,
+        "hunt": 0.0,
+        "eat": 0.0,
+        "torch": 20.0,
+        "explore": 70.0
+      },
+      "early": [],
+      "near": {
+        "escape_scan": 1,
+        "escape_walk": 24,
+        "kept_approach": 2,
+        "near_model_cut": 1
+      },
+      "corrections": {
+        "timber": 1
+      },
+      "sprint": 23,
+      "first_near": 756,
+      "attempts": {
+        "log_collected": 3
+      }
+    }
+  },
+  {
+    "new": {
+      "seed": 83,
+      "spawn": [
+        -245.5,
+        68.0,
+        178.5,
+        0.0,
+        0.0
+      ],
+      "ticks": 2400,
+      "life": 20.0,
+      "explore": null,
+      "first": 165,
+      "wood": 406,
+      "eventual": 406,
+      "table": 1686,
+      "pick": 1713,
+      "meat": 1886,
+      "ate": null,
+      "mine": 1886,
+      "lane": null,
+      "stone": null,
+      "flat": null,
+      "coal": null,
+      "torch": null,
+      "shelter": 2219,
+      "day": false,
+      "scores": {
+        "wood": 75.0,
+        "craft": 100.0,
+        "tools": 100.0,
+        "shelter": 80.0,
+        "nightfall": 45.0,
+        "survive_day": 20.0,
+        "hunt": 75.0,
+        "eat": 30.0,
+        "torch": 20.0,
+        "explore": 70.0
+      },
+      "early": [],
+      "near": {
+        "near_model_cut": 1,
+        "blocked_repeat_jump": 4
+      },
+      "corrections": {
+        "timber": 9
+      },
+      "sprint": 26,
+      "first_near": 8,
+      "attempts": {
+        "block_break_not_confirmed": 2,
+        "log_collected": 1
+      }
+    }
+  }
+]

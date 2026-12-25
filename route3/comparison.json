@@ -1,0 +1,379 @@
+{
+  "historical_only": {
+    "noop": {
+      "median_survival_steps": 17949.5,
+      "completed_day_count": 1,
+      "failed_seeds": [
+        11,
+        23,
+        47,
+        83,
+        211,
+        307,
+        401,
+        503,
+        607
+      ]
+    },
+    "daytime": {
+      "median_survival_steps": 17356.0,
+      "completed_day_count": 1,
+      "failed_seeds": [
+        11,
+        23,
+        47,
+        83,
+        149,
+        307,
+        401,
+        503,
+        607
+      ]
+    },
+    "random_macro": {
+      "median_survival_steps": 23177.5,
+      "completed_day_count": 4,
+      "failed_seeds": [
+        11,
+        23,
+        47,
+        83,
+        211,
+        607
+      ]
+    },
+    "policy": {
+      "median_survival_steps": 23963.5,
+      "completed_day_count": 9,
+      "failed_seeds": [
+        503
+      ],
+      "recorded_sha": "327ca90c8d606bea79d2117925f04d659d3e1222a5bc7ba1c1026ce1b5784477",
+      "matches_archived_best": false
+    }
+  },
+  "v1_unpaired": {
+    "11": {
+      "ticks": 23994,
+      "completed": true,
+      "night_start": 6628,
+      "confirmed": 6792,
+      "stay400": 7191,
+      "entry": null,
+      "sealed_after": 164,
+      "shelter": null,
+      "nightfall_shelter": null,
+      "placements": null,
+      "rule_actions": {
+        "seal_above": 2
+      },
+      "decisions": 6,
+      "differed_from_rule": 4,
+      "choices": [
+        {
+          "tick": 6628,
+          "chosen": "dig_down",
+          "rule": "dig_down"
+        },
+        {
+          "tick": 6692,
+          "chosen": "dig_down",
+          "rule": "dig_down"
+        },
+        {
+          "tick": 6700,
+          "chosen": "sneak",
+          "rule": "seal_above"
+        },
+        {
+          "tick": 6708,
+          "chosen": "sneak",
+          "rule": "seal_above"
+        },
+        {
+          "tick": 6749,
+          "chosen": "sneak",
+          "rule": "seal_above"
+        },
+        {
+          "tick": 6757,
+          "chosen": "sneak",
+          "rule": "seal_above"
+        }
+      ]
+    }
+  },
+  "v2": {
+    "dapg": {
+      "11": {
+        "ticks": 23988,
+        "completed": true,
+        "night_start": 7872,
+        "confirmed": 8008,
+        "stay400": 8407,
+        "entry": {
+          "x": -132.5577269920795,
+          "y": 55.0,
+          "z": 321.427907125221,
+          "yaw": 89.99999,
+          "pitch": 5.0,
+          "life": 20.0,
+          "food": 20.0,
+          "air": 300.0,
+          "hand": "wooden_pickaxe",
+          "wooden_pickaxe": 1.0,
+          "dirt": 15.0,
+          "cobblestone": 60.0,
+          "meat": 2.0,
+          "sky": 0.0
+        },
+        "sealed_after": 136,
+        "shelter": 8008,
+        "nightfall_shelter": 8008,
+        "placements": [
+          {
+            "requested": 8005,
+            "item": "dirt",
+            "before": 15.0,
+            "consumed": 8008,
+            "after": 14.0,
+            "sky": 0.0
+          }
+        ],
+        "rule_actions": {
+          "seal_above": 1
+        },
+        "decisions": 4,
+        "differed_from_rule": 2,
+        "choices": [
+          {
+            "tick": 7872,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 7920,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 7965,
+            "chosen": "sneak",
+            "rule": "seal_above"
+          },
+          {
+            "tick": 7973,
+            "chosen": "sneak",
+            "rule": "seal_above"
+          }
+        ]
+      }
+    },
+    "rules": {
+      "11": {
+        "ticks": 23999,
+        "completed": true,
+        "night_start": 8436,
+        "confirmed": null,
+        "stay400": null,
+        "entry": {
+          "x": -187.27169408080664,
+          "y": 57.0,
+          "z": 321.3733483827246,
+          "yaw": 90.0,
+          "pitch": 5.0,
+          "life": 20.0,
+          "food": 20.0,
+          "air": 300.0,
+          "hand": "air",
+          "wooden_pickaxe": 0.0,
+          "dirt": 33.0,
+          "cobblestone": 21.0,
+          "meat": 0.0,
+          "sky": 0.0
+        },
+        "sealed_after": null,
+        "shelter": null,
+        "nightfall_shelter": null,
+        "placements": [],
+        "rule_actions": {
+          "dig_down": 23
+        },
+        "decisions": 0,
+        "differed_from_rule": 0,
+        "choices": []
+      }
+    },
+    "bc": {
+      "11": {
+        "ticks": 23999,
+        "completed": true,
+        "night_start": 4181,
+        "confirmed": 4848,
+        "stay400": 5247,
+        "entry": {
+          "x": -100.4210779995164,
+          "y": 58.0,
+          "z": 353.9500655635269,
+          "yaw": 359.99997,
+          "pitch": 35.0,
+          "life": 20.0,
+          "food": 20.0,
+          "air": 300.0,
+          "hand": "air",
+          "wooden_pickaxe": 0.0,
+          "dirt": 27.0,
+          "cobblestone": 23.0,
+          "meat": 1.0,
+          "sky": 0.0
+        },
+        "sealed_after": 667,
+        "shelter": 4848,
+        "nightfall_shelter": 4848,
+        "placements": [
+          {
+            "requested": 4845,
+            "item": "dirt",
+            "before": 27.0,
+            "consumed": 4848,
+            "after": 26.0,
+            "sky": 0.0
+          }
+        ],
+        "rule_actions": {},
+        "decisions": 14,
+        "differed_from_rule": 1,
+        "choices": [
+          {
+            "tick": 4181,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4245,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4293,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4341,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4389,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4437,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4485,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4533,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4581,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4629,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4677,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4725,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4773,
+            "chosen": "dig_down",
+            "rule": "dig_down"
+          },
+          {
+            "tick": 4821,
+            "chosen": "seal_above",
+            "rule": "dig_down"
+          }
+        ]
+      }
+    }
+  },
+  "dapg_vs_rules": {
+    "pairs": [
+      {
+        "seed": 11,
+        "ticks_delta": -11,
+        "completed_delta": 0,
+        "shelter_delta": 1,
+        "seal_latency_delta": null,
+        "handoff_same_tick": false,
+        "handoff_same_state": false
+      }
+    ],
+    "n": 1,
+    "all_ten": false,
+    "dapg": {
+      "median_ticks": 23988.0,
+      "completed": 1,
+      "confirmed": 1,
+      "stayed": 1,
+      "shelter": 1
+    },
+    "rules": {
+      "median_ticks": 23999.0,
+      "completed": 1,
+      "confirmed": 0,
+      "stayed": 0,
+      "shelter": 0
+    }
+  },
+  "dapg_vs_bc": {
+    "pairs": [
+      {
+        "seed": 11,
+        "ticks_delta": -11,
+        "completed_delta": 0,
+        "shelter_delta": 0,
+        "seal_latency_delta": -531,
+        "handoff_same_tick": false,
+        "handoff_same_state": false
+      }
+    ],
+    "n": 1,
+    "all_ten": false,
+    "dapg": {
+      "median_ticks": 23988.0,
+      "completed": 1,
+      "confirmed": 1,
+      "stayed": 1,
+      "shelter": 1
+    },
+    "bc": {
+      "median_ticks": 23999.0,
+      "completed": 1,
+      "confirmed": 1,
+      "stayed": 1,
+      "shelter": 1
+    }
+  }
+}

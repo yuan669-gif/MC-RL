@@ -1,0 +1,42 @@
+{
+  "files": {
+    "experiments/wood_single_bc_20261211/best.pt": "f861ff3cbf9ff62d2aec1132a5b4814f5f3da9c1cc5ba9ce40b8a36c1ce93042",
+    "experiments/wood_spatial_boundary_20261211/center32/diagnostic.pt": "446e9822b2c2676321aa2f76746aaf804af21def674d7e9bfba1c04243b99b47",
+    "benchmark_wood.py": "8b344c9cac650935ee9f44dd65c3587d3a8be5420ac54390f19bc6a3e5bb5ada",
+    "wood_close_signal.py": "db12b32f538610b326badfab4ca641d6d3b580641edaeb950fca27c039e2b9bc",
+    "wood_single_controller.py": "c359f343025ed742fc3c2a2210c22f89e1e99ccca64c7a20a88d10138ac3abc8",
+    "wood_batch_controller.py": "187e9c0abb9ee8529e95a30700342f6aef1fd7a0019241485531b6292c4afc89",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/__init__.py": "e30b21e586b69e77b0b8af8442b4ebff3f0729adc2deeb994e31f1d895f46579",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/agents.py": "5f75fc4f641c065e2faa5ae1938d454385434df34048a4ff6f4f37db34954f12",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/display.py": "e6a049cfea380b3ce5a44111976a06cb8d8472253d4bd674b7f93e0d6b33d159",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/evaluate.py": "ee5d36d0ae7eb9a5e58121d4b2cad74644025b623af8a6155c987b314a9579dc",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/expert.py": "1897d858db122da4a5a93cf2154f05273e6695ac43a11452f08be57365ec2644",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/features.py": "b17c6c9d883ea759697f97ddc72b945e38ea3997296b5fc41209ad194dcbadf5",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/food_gate.py": "53603093ffdb0343e0131ece657b5f1bd8ca51f40c0b31719a5e0438e2bc714a",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/imitation.py": "69314f03e6c2377ba8df8ff3d13fba07f3b04fcfe6255a6e136d032866321c45",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/log_patch.py": "08f4204bc80248af1befa7657a5c05f3e13eee50ea7c3ea2e5771c3e41eb5c2b",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/macros.py": "35a2e8d846770b9e2892f0f398ddb42019488082b8603765122c8fee5f195c11",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/mock_env.py": "4d3d6be5ec134324d075fe044cded13e4e78e7de87d301676a3aa7537c7b34bb",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/models.py": "6cf0f3e4ab69e9ea4bab8cc4563219c90b7954ad2e83c70345ea870dd6c01438",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/ppo.py": "efbbe4767b0549e37095026af6ea3cff6aecf0e6aca61483a8b700cf8919496c",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/privileged.py": "aee47721fdf588e713ff8c399d62737d3e304bd79936e04e1f5c1af01c67ebc6",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/render.py": "7279cf62a514fabe8146bedc32c68486cf458146dec0674307163df08e812c51",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/skill_chain.py": "301c0de2c44c1127aae8bae70c9c0f8f4a394570de93c05930c41440feb4295e",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/task_env.py": "432103d0c61a13353d5e5b69a4e2073d15c03d10ee85ae5d2ef168b1c5774e24",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/tasks.py": "69a40c22c01315eb9891c41c793d1dc52d2103904fcfb949fca312ab4903508f",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/vec_env.py": "fd6fd6d4d8efafc04ad21d9dfc730cce808b016ccbbfa158974cbc35bab76d45",
+    "experiments/wood_feedback_20261210/code/final_bc_wood/wood_feedback.py": "c20c3376bd6fac9bb63e02a3acb615f7248720aefc90207ce8904fde1ed18812",
+    "wood_shore_escape.py": "27f6e35687330bbc3c3c1998fe10d542289954f04cc72cb52aa975611e0214c0",
+    "run_wood_navigation.py": "568d18a585625966c451490166fb1f7ecaf542a1204bf89d5e0ca7c14006a0e0"
+  },
+  "seeds": [
+    33702,
+    33705,
+    33706
+  ],
+  "training": false,
+  "standard_observations": true,
+  "budget": 2400,
+  "starting_poses_from": "/mnt/d/2027-1/AI/Assignment2/diagnostics/wood_generalization_20261212",
+  "navigation": true
+}

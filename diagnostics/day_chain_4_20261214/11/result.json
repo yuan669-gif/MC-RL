@@ -1,0 +1,153 @@
+{
+  "seed": 11,
+  "ticks": 23989,
+  "phase": "survival",
+  "life": 20.0,
+  "food": 20.0,
+  "logs": 0.0,
+  "elapsed": 331.4,
+  "done": true,
+  "survived_day": true,
+  "survival_steps": 23989,
+  "tools_complete": true,
+  "milestones": {
+    "wood": {
+      "log1": 1056,
+      "log3": 1237
+    },
+    "craft": {
+      "log1": 1056,
+      "log3": 1237,
+      "planks": 1247,
+      "stick": 1271,
+      "table": 1279,
+      "placed": 1351
+    },
+    "tools": {
+      "log3": 1237,
+      "table": 1279,
+      "placed": 1351,
+      "sword": 1367,
+      "pickaxe": 1383,
+      "wield": 1391
+    },
+    "shelter": {
+      "dig1": 1722,
+      "dig2": 1794,
+      "dig3": 1814,
+      "sealed": 1847,
+      "stay": 2246
+    },
+    "nightfall": {
+      "log3": 1237,
+      "table": 1279,
+      "shelter": 1847,
+      "dusk": 13000,
+      "night": 16000
+    },
+    "survive_day": {
+      "log1": 1056,
+      "table": 1279,
+      "shelter": 1847,
+      "t6000": 6000,
+      "t12000": 12000,
+      "t18000": 18000,
+      "t24000": 23800,
+      "fed": 23989
+    },
+    "hunt": {},
+    "eat": {},
+    "torch": {
+      "pickaxe": 1383
+    }
+  },
+  "final_state": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -125.30000001192093,
+    "y": 61.0,
+    "z": 329.30000001192093,
+    "yaw": -152.23413,
+    "pitch": 0.0,
+    "log": 0.0,
+    "dirt": 2.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": -4.0,
+    "hand": "wooden_sword",
+    "planks": 1.0,
+    "stick": 1.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 1.0,
+    "wooden_pickaxe": 1.0,
+    "meat": 0.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 0.0,
+    "sun": 0.93071574
+  },
+  "mining": {
+    "blocked": 12,
+    "sword_hits": 0,
+    "other_hits": 396,
+    "air_requests": 4,
+    "pick_requests": 0
+  },
+  "all_ticks": {
+    "log1": 1056,
+    "log3": 1237,
+    "table": 1279,
+    "placed": 1351,
+    "sword": 1367,
+    "pickaxe": 1383,
+    "wield": 1391
+  },
+  "transitions": [
+    [
+      576,
+      "safety_water_avoid"
+    ],
+    [
+      576,
+      "safety_water_avoid"
+    ],
+    [
+      592,
+      "safety_water_avoid"
+    ],
+    [
+      608,
+      "safety_water_avoid"
+    ],
+    [
+      624,
+      "safety_water_avoid"
+    ],
+    [
+      640,
+      "safety_water_avoid"
+    ],
+    [
+      664,
+      "safety_water_avoid"
+    ],
+    [
+      736,
+      "safety_water_avoid"
+    ],
+    [
+      768,
+      "safety_water_avoid"
+    ],
+    [
+      1244,
+      "materials_ready"
+    ],
+    [
+      1388,
+      "tools_complete"
+    ]
+  ],
+  "diagnostic_only": true
+}

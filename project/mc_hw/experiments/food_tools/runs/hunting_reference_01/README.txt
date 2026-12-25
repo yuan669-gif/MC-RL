@@ -1,0 +1,1 @@
+Independent reference-conditioned hunting experiment. Fifth-round weights are initialization and frozen comparison. Inspect status.txt, pipeline.log, coverage.json, training/history.json, evaluation/results.json. No final submission changes. COMPLETE_NEEDS_* means diagnostics finished but quality gate failed. FAILED means process/code failure.

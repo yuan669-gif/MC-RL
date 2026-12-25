@@ -1,0 +1,73 @@
+# Python / tooling
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+.tox/
+.coverage
+htmlcov/
+*.egg-info/
+
+# Runtime logs and caches
+logs/
+*.log
+*.tmp
+*.swp
+.DS_Store
+.env
+
+# Large datasets, labels, features, rollouts, model weights
+*.parquet
+*.npz
+*.npy
+*.pt
+*.pth
+*.ckpt
+*.weights
+*.model
+*.onnx
+*.safetensors
+*.bin
+*.pkl
+*.pickle
+*.whl
+*.zip
+*.tar
+*.tgz
+*.gz
+*.7z
+
+# Media and rendered media
+*.html
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.webp
+*.bmp
+*.svg
+*.mp4
+*.avi
+*.mov
+*.mkv
+*.wav
+*.mp3
+
+# Documents / slide decks (kept outside source history)
+*.pdf
+*.pptx
+*.docx
+*.xlsx
+
+# Generated tabular / JSONL run records
+*.csv
+*.tsv
+*.jsonl
+
+# Downloaded slide/template bundle
+批量下载-ppt模板等17个文件/

@@ -1,0 +1,59 @@
+{
+  "frozen_at": "2026-12-18 15:51:48",
+  "used_test_for_selection": false,
+  "selection_source": "CAL-only (local 9412/9413 + public scene8), safety envelope wolf_fp=0 and background_fp_rate<=0.01, then max prey recall",
+  "configs": {
+    "A_final": {
+      "arm": "A",
+      "kind": "final",
+      "path": "experiments/hunt_20261214/native_128/yolo_02/A/A_final.pt",
+      "sha256": "c4e79c7de7e587add7e0f77283610518a9054c4de8455f6faedc87231790f652",
+      "epoch": 40,
+      "threshold": 0.84,
+      "cal_correct": 115,
+      "cal_prey": 594,
+      "cal_wolf_fp": 0,
+      "cal_bg_fp": 0,
+      "cal_other_fp": 3
+    },
+    "A_cal_best": {
+      "arm": "A",
+      "kind": "cal_best",
+      "path": "experiments/hunt_20261214/native_128/yolo_02/A/A_cal_best.pt",
+      "sha256": "cdcae8578dec63e96ba5432b750978964e99437501b99125a8127b0de9a8a465",
+      "epoch": 12,
+      "threshold": 0.64,
+      "cal_correct": 252,
+      "cal_prey": 594,
+      "cal_wolf_fp": 0,
+      "cal_bg_fp": 2,
+      "cal_other_fp": 6
+    },
+    "B_final": {
+      "arm": "B",
+      "kind": "final",
+      "path": "experiments/hunt_20261214/native_128/yolo_02/B/B_final.pt",
+      "sha256": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830",
+      "epoch": 40,
+      "threshold": 0.76,
+      "cal_correct": 231,
+      "cal_prey": 594,
+      "cal_wolf_fp": 0,
+      "cal_bg_fp": 0,
+      "cal_other_fp": 8
+    },
+    "B_cal_best": {
+      "arm": "B",
+      "kind": "cal_best",
+      "path": "experiments/hunt_20261214/native_128/yolo_02/B/B_cal_best.pt",
+      "sha256": "3dc8769f0b09ddf810e143ed23032ccd7aaec211bf4c2e3e85e5694d67bd81d5",
+      "epoch": 14,
+      "threshold": 0.56,
+      "cal_correct": 305,
+      "cal_prey": 594,
+      "cal_wolf_fp": 0,
+      "cal_bg_fp": 1,
+      "cal_other_fp": 20
+    }
+  }
+}

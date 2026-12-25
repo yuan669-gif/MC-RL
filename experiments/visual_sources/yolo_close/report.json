@@ -1,0 +1,44 @@
+{
+ "train": {
+  "images": 3640,
+  "seeds": [
+   58420,
+   58421,
+   58422,
+   58423,
+   58424,
+   58425,
+   58426
+  ]
+ },
+ "val": {
+  "images": 517,
+  "seeds": [
+   58427
+  ]
+ },
+ "test": {
+  "images": 1040,
+  "seeds": [
+   58428,
+   58429
+  ]
+ },
+ "counts": {
+  "lava": 997,
+  "pumpkin": 1199,
+  "coal_ore": 1081,
+  "cow": 240,
+  "cow_flash": 240,
+  "pig": 240,
+  "pig_flash": 240,
+  "sheep": 240,
+  "sheep_flash": 240,
+  "chicken": 240,
+  "chicken_flash": 240
+ },
+ "images": 5197,
+ "matched_flash_pairs": 960,
+ "unpaired_flash": 0,
+ "unpaired_normal": 0
+}

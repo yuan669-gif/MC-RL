@@ -1,0 +1,470 @@
+{
+  "0.17": {
+    "validation": {
+      "world_8040": {
+        "positive": 184,
+        "tp": 63,
+        "fp": 38,
+        "precision": 0.62376,
+        "recall": 0.34239
+      },
+      "world_8041": {
+        "positive": 134,
+        "tp": 93,
+        "fp": 12,
+        "precision": 0.88571,
+        "recall": 0.69403
+      },
+      "world_8042": {
+        "positive": 365,
+        "tp": 310,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.84932
+      },
+      "world_8043": {
+        "positive": 154,
+        "tp": 32,
+        "fp": 24,
+        "precision": 0.57143,
+        "recall": 0.20779
+      },
+      "world_8044": {
+        "positive": 222,
+        "tp": 75,
+        "fp": 2,
+        "precision": 0.97403,
+        "recall": 0.33784
+      },
+      "world_8045": {
+        "positive": 232,
+        "tp": 218,
+        "fp": 19,
+        "precision": 0.91983,
+        "recall": 0.93966
+      },
+      "world_8046": {
+        "positive": 191,
+        "tp": 94,
+        "fp": 15,
+        "precision": 0.86239,
+        "recall": 0.49215
+      },
+      "world_8047": {
+        "positive": 231,
+        "tp": 145,
+        "fp": 13,
+        "precision": 0.91772,
+        "recall": 0.62771
+      },
+      "total": {
+        "positive": 1713,
+        "tp": 1030,
+        "fp": 123,
+        "precision": 0.89332,
+        "recall": 0.60128
+      }
+    },
+    "retained_attempts": {
+      "pilot_08/Cow": 3,
+      "pilot_08/Pig": 4,
+      "pilot_08/Sheep": 1,
+      "pilot_09/Cow": 3,
+      "pilot_09/Pig": 3,
+      "pilot_09/Sheep": 1,
+      "field_01/8520": 0,
+      "field_01/8521": 5,
+      "field_01/8522": 6
+    }
+  },
+  "0.5": {
+    "validation": {
+      "world_8040": {
+        "positive": 184,
+        "tp": 63,
+        "fp": 36,
+        "precision": 0.63636,
+        "recall": 0.34239
+      },
+      "world_8041": {
+        "positive": 134,
+        "tp": 93,
+        "fp": 12,
+        "precision": 0.88571,
+        "recall": 0.69403
+      },
+      "world_8042": {
+        "positive": 365,
+        "tp": 310,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.84932
+      },
+      "world_8043": {
+        "positive": 154,
+        "tp": 32,
+        "fp": 24,
+        "precision": 0.57143,
+        "recall": 0.20779
+      },
+      "world_8044": {
+        "positive": 222,
+        "tp": 75,
+        "fp": 2,
+        "precision": 0.97403,
+        "recall": 0.33784
+      },
+      "world_8045": {
+        "positive": 232,
+        "tp": 218,
+        "fp": 13,
+        "precision": 0.94372,
+        "recall": 0.93966
+      },
+      "world_8046": {
+        "positive": 191,
+        "tp": 85,
+        "fp": 13,
+        "precision": 0.86735,
+        "recall": 0.44503
+      },
+      "world_8047": {
+        "positive": 231,
+        "tp": 145,
+        "fp": 13,
+        "precision": 0.91772,
+        "recall": 0.62771
+      },
+      "total": {
+        "positive": 1713,
+        "tp": 1021,
+        "fp": 113,
+        "precision": 0.90035,
+        "recall": 0.59603
+      }
+    },
+    "retained_attempts": {
+      "pilot_08/Cow": 3,
+      "pilot_08/Pig": 4,
+      "pilot_08/Sheep": 1,
+      "pilot_09/Cow": 3,
+      "pilot_09/Pig": 3,
+      "pilot_09/Sheep": 1,
+      "field_01/8520": 0,
+      "field_01/8521": 4,
+      "field_01/8522": 2
+    }
+  },
+  "0.7": {
+    "validation": {
+      "world_8040": {
+        "positive": 184,
+        "tp": 61,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.33152
+      },
+      "world_8041": {
+        "positive": 134,
+        "tp": 93,
+        "fp": 12,
+        "precision": 0.88571,
+        "recall": 0.69403
+      },
+      "world_8042": {
+        "positive": 365,
+        "tp": 305,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.83562
+      },
+      "world_8043": {
+        "positive": 154,
+        "tp": 32,
+        "fp": 8,
+        "precision": 0.8,
+        "recall": 0.20779
+      },
+      "world_8044": {
+        "positive": 222,
+        "tp": 75,
+        "fp": 1,
+        "precision": 0.98684,
+        "recall": 0.33784
+      },
+      "world_8045": {
+        "positive": 232,
+        "tp": 201,
+        "fp": 8,
+        "precision": 0.96172,
+        "recall": 0.86638
+      },
+      "world_8046": {
+        "positive": 191,
+        "tp": 84,
+        "fp": 1,
+        "precision": 0.98824,
+        "recall": 0.43979
+      },
+      "world_8047": {
+        "positive": 231,
+        "tp": 145,
+        "fp": 13,
+        "precision": 0.91772,
+        "recall": 0.62771
+      },
+      "total": {
+        "positive": 1713,
+        "tp": 996,
+        "fp": 43,
+        "precision": 0.95861,
+        "recall": 0.58144
+      }
+    },
+    "retained_attempts": {
+      "pilot_08/Cow": 3,
+      "pilot_08/Pig": 4,
+      "pilot_08/Sheep": 1,
+      "pilot_09/Cow": 3,
+      "pilot_09/Pig": 3,
+      "pilot_09/Sheep": 1,
+      "field_01/8520": 0,
+      "field_01/8521": 1,
+      "field_01/8522": 0
+    }
+  },
+  "0.8": {
+    "validation": {
+      "world_8040": {
+        "positive": 184,
+        "tp": 49,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.2663
+      },
+      "world_8041": {
+        "positive": 134,
+        "tp": 93,
+        "fp": 10,
+        "precision": 0.90291,
+        "recall": 0.69403
+      },
+      "world_8042": {
+        "positive": 365,
+        "tp": 258,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.70685
+      },
+      "world_8043": {
+        "positive": 154,
+        "tp": 32,
+        "fp": 7,
+        "precision": 0.82051,
+        "recall": 0.20779
+      },
+      "world_8044": {
+        "positive": 222,
+        "tp": 75,
+        "fp": 1,
+        "precision": 0.98684,
+        "recall": 0.33784
+      },
+      "world_8045": {
+        "positive": 232,
+        "tp": 187,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.80603
+      },
+      "world_8046": {
+        "positive": 191,
+        "tp": 45,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.2356
+      },
+      "world_8047": {
+        "positive": 231,
+        "tp": 145,
+        "fp": 13,
+        "precision": 0.91772,
+        "recall": 0.62771
+      },
+      "total": {
+        "positive": 1713,
+        "tp": 884,
+        "fp": 31,
+        "precision": 0.96612,
+        "recall": 0.51605
+      }
+    },
+    "retained_attempts": {
+      "pilot_08/Cow": 3,
+      "pilot_08/Pig": 4,
+      "pilot_08/Sheep": 1,
+      "pilot_09/Cow": 3,
+      "pilot_09/Pig": 3,
+      "pilot_09/Sheep": 1,
+      "field_01/8520": 0,
+      "field_01/8521": 1,
+      "field_01/8522": 0
+    }
+  },
+  "0.9": {
+    "validation": {
+      "world_8040": {
+        "positive": 184,
+        "tp": 23,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.125
+      },
+      "world_8041": {
+        "positive": 134,
+        "tp": 93,
+        "fp": 10,
+        "precision": 0.90291,
+        "recall": 0.69403
+      },
+      "world_8042": {
+        "positive": 365,
+        "tp": 252,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.69041
+      },
+      "world_8043": {
+        "positive": 154,
+        "tp": 12,
+        "fp": 4,
+        "precision": 0.75,
+        "recall": 0.07792
+      },
+      "world_8044": {
+        "positive": 222,
+        "tp": 10,
+        "fp": 1,
+        "precision": 0.90909,
+        "recall": 0.04505
+      },
+      "world_8045": {
+        "positive": 232,
+        "tp": 122,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.52586
+      },
+      "world_8046": {
+        "positive": 191,
+        "tp": 7,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.03665
+      },
+      "world_8047": {
+        "positive": 231,
+        "tp": 145,
+        "fp": 13,
+        "precision": 0.91772,
+        "recall": 0.62771
+      },
+      "total": {
+        "positive": 1713,
+        "tp": 664,
+        "fp": 28,
+        "precision": 0.95954,
+        "recall": 0.38762
+      }
+    },
+    "retained_attempts": {
+      "pilot_08/Cow": 3,
+      "pilot_08/Pig": 4,
+      "pilot_08/Sheep": 1,
+      "pilot_09/Cow": 3,
+      "pilot_09/Pig": 3,
+      "pilot_09/Sheep": 1,
+      "field_01/8520": 0,
+      "field_01/8521": 0,
+      "field_01/8522": 0
+    }
+  },
+  "0.95": {
+    "validation": {
+      "world_8040": {
+        "positive": 184,
+        "tp": 0,
+        "fp": 0,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "world_8041": {
+        "positive": 134,
+        "tp": 90,
+        "fp": 2,
+        "precision": 0.97826,
+        "recall": 0.67164
+      },
+      "world_8042": {
+        "positive": 365,
+        "tp": 234,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.6411
+      },
+      "world_8043": {
+        "positive": 154,
+        "tp": 1,
+        "fp": 1,
+        "precision": 0.5,
+        "recall": 0.00649
+      },
+      "world_8044": {
+        "positive": 222,
+        "tp": 2,
+        "fp": 1,
+        "precision": 0.66667,
+        "recall": 0.00901
+      },
+      "world_8045": {
+        "positive": 232,
+        "tp": 87,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.375
+      },
+      "world_8046": {
+        "positive": 191,
+        "tp": 2,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.01047
+      },
+      "world_8047": {
+        "positive": 231,
+        "tp": 143,
+        "fp": 7,
+        "precision": 0.95333,
+        "recall": 0.61905
+      },
+      "total": {
+        "positive": 1713,
+        "tp": 559,
+        "fp": 11,
+        "precision": 0.9807,
+        "recall": 0.32633
+      }
+    },
+    "retained_attempts": {
+      "pilot_08/Cow": 3,
+      "pilot_08/Pig": 4,
+      "pilot_08/Sheep": 1,
+      "pilot_09/Cow": 3,
+      "pilot_09/Pig": 3,
+      "pilot_09/Sheep": 0,
+      "field_01/8520": 0,
+      "field_01/8521": 0,
+      "field_01/8522": 0
+    }
+  }
+}

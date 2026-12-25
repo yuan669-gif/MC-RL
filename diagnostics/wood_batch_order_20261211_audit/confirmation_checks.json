@@ -1,0 +1,71 @@
+{
+  "32211_swing_cracks": {
+    "patch_change": 12.120370370370372,
+    "changed_fraction": 0.19444444444444445,
+    "core_change": 23.458333333333336,
+    "core_changed_fraction": 0.375,
+    "removed": false
+  },
+  "32211_lower_first_settle": {
+    "patch_change": 39.59259259259259,
+    "changed_fraction": 0.4722222222222222,
+    "core_change": 80.04166666666666,
+    "core_changed_fraction": 1.0,
+    "removed": true
+  },
+  "32211_lower_second_settle": {
+    "patch_change": 38.675925925925924,
+    "changed_fraction": 0.4444444444444444,
+    "core_change": 77.97916666666666,
+    "core_changed_fraction": 0.9375,
+    "removed": true
+  },
+  "32211_edge_swing_cracks": {
+    "patch_change": 10.805555555555555,
+    "changed_fraction": 0.16666666666666666,
+    "core_change": 24.3125,
+    "core_changed_fraction": 0.375,
+    "removed": false
+  },
+  "32211_edge_lower_first_settle": {
+    "patch_change": 30.73148148148148,
+    "changed_fraction": 0.4166666666666667,
+    "core_change": 40.229166666666664,
+    "core_changed_fraction": 0.6875,
+    "removed": true
+  },
+  "distance_3_9": {
+    "patch_change": 35.13888888888889,
+    "changed_fraction": 1.0,
+    "core_change": 53.229166666666664,
+    "core_changed_fraction": 1.0,
+    "removed": true
+  },
+  "distance_4_7": {
+    "patch_change": 4.777777777777778,
+    "changed_fraction": 0.0,
+    "core_change": 4.5,
+    "core_changed_fraction": 0.0,
+    "removed": false
+  },
+  "32211_aim_288": {
+    "matched": false,
+    "unadjusted_rgb_difference": 111.0
+  },
+  "32211_aim_304": {
+    "matched": true,
+    "unadjusted_rgb_difference": 48.5
+  },
+  "32211_aim_320": {
+    "matched": false,
+    "unadjusted_rgb_difference": 150.66666666666666
+  },
+  "32211_aim_336": {
+    "matched": true,
+    "unadjusted_rgb_difference": 47.333333333333336
+  },
+  "32211_aim_352": {
+    "matched": false,
+    "unadjusted_rgb_difference": 151.5
+  }
+}

@@ -1,0 +1,94 @@
+{
+  "seed": 33602,
+  "first_log_tick": null,
+  "logs": 0.0,
+  "start_frame": "9f248eb103c8720323199ae035c663e95c2518c8dd79c2b58fda321c4ccdfefd",
+  "start_position": [
+    105.5,
+    248.5
+  ],
+  "recovery_attempts": 12,
+  "recovered": 6,
+  "censored": 0,
+  "recovery_events": [
+    {
+      "stalled_at_tick": 160,
+      "status": "recovered",
+      "evaluated_macros": 3,
+      "farthest_displacement": 0.5228254639128622
+    },
+    {
+      "stalled_at_tick": 466,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.3551254491708531
+    },
+    {
+      "stalled_at_tick": 754,
+      "status": "recovered",
+      "evaluated_macros": 3,
+      "farthest_displacement": 1.0
+    },
+    {
+      "stalled_at_tick": 794,
+      "status": "recovered",
+      "evaluated_macros": 5,
+      "farthest_displacement": 1.1918977454714454
+    },
+    {
+      "stalled_at_tick": 946,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 1.0
+    },
+    {
+      "stalled_at_tick": 994,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.2511116024292619
+    },
+    {
+      "stalled_at_tick": 1098,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.0
+    },
+    {
+      "stalled_at_tick": 1194,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.0
+    },
+    {
+      "stalled_at_tick": 1322,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.0
+    },
+    {
+      "stalled_at_tick": 1442,
+      "status": "recovered",
+      "evaluated_macros": 2,
+      "farthest_displacement": 1.0
+    },
+    {
+      "stalled_at_tick": 1474,
+      "status": "recovered",
+      "evaluated_macros": 4,
+      "farthest_displacement": 0.9618170006133369
+    },
+    {
+      "stalled_at_tick": 1642,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.0
+    }
+  ],
+  "start_pose": {
+    "x": 105.5,
+    "y": 69.0,
+    "z": 248.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  }
+}

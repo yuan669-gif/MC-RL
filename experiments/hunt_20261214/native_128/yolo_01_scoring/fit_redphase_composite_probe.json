@@ -1,0 +1,28 @@
+{
+  "note": "training-like single-red-sheep composite probe, not held-out and not identical to multi-object SceneSampler batches",
+  "generated": 512,
+  "sprites": 96,
+  "backgrounds": 679,
+  "s1_present": 329,
+  "s1_strict": 78,
+  "s2_present": 397,
+  "s2_strict": 106,
+  "s1_kind": {
+    "pig": 313,
+    "cow": 43,
+    "sheep": 155,
+    "": 1
+  },
+  "s2_kind": {
+    "pig": 307,
+    "sheep": 157,
+    "cow": 48
+  },
+  "median_probs": {
+    "cow": 0.008858158253133297,
+    "pig": 0.6450417935848236,
+    "sheep": 0.19565337896347046,
+    "wolf": 0.015321192797273397,
+    "other": 0.0083777722902596
+  }
+}

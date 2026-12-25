@@ -1,0 +1,267 @@
+{
+  "33601": {
+    "seed": 33601,
+    "first_log_tick": null,
+    "logs": 0.0,
+    "start_frame": "a5e45cdd075a84590a7ef14973f60b89e64cabee999da786772dd448d1a1b1f0",
+    "start_position": [
+      512.5,
+      497.5
+    ],
+    "recovery_attempts": 0,
+    "recovered": 0,
+    "censored": 0,
+    "recovery_events": [],
+    "third_log_tick": null,
+    "cut_attempts": 0
+  },
+  "33602": {
+    "seed": 33602,
+    "first_log_tick": null,
+    "logs": 0.0,
+    "start_frame": "ae907aed363a47e06540bc6780a6eadcc2703024467fe02898ff3a6c5ee04979",
+    "start_position": [
+      105.5,
+      248.5
+    ],
+    "recovery_attempts": 11,
+    "recovered": 11,
+    "censored": 0,
+    "recovery_events": [
+      {
+        "stalled_at_tick": 160,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693212934561757
+      },
+      {
+        "stalled_at_tick": 232,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4692603198427263
+      },
+      {
+        "stalled_at_tick": 288,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693212934561757
+      },
+      {
+        "stalled_at_tick": 360,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.469321293456133
+      },
+      {
+        "stalled_at_tick": 424,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4692603198427967
+      },
+      {
+        "stalled_at_tick": 488,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.469321293456133
+      },
+      {
+        "stalled_at_tick": 560,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.9234209812696008
+      },
+      {
+        "stalled_at_tick": 992,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.469321292974062
+      },
+      {
+        "stalled_at_tick": 1344,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 0.9310296577061581
+      },
+      {
+        "stalled_at_tick": 1456,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 0.9310296577061581
+      },
+      {
+        "stalled_at_tick": 1720,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 0.5641551547197379
+      }
+    ],
+    "third_log_tick": null,
+    "cut_attempts": 0
+  },
+  "33603": {
+    "seed": 33603,
+    "first_log_tick": null,
+    "logs": 0.0,
+    "start_frame": "01ad47c4381ab5b6487033fa45efedcd243605c588a591e73dfeddaf4a90e198",
+    "start_position": [
+      100.5,
+      237.5
+    ],
+    "recovery_attempts": 8,
+    "recovered": 8,
+    "censored": 1,
+    "recovery_events": [
+      {
+        "stalled_at_tick": 24,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693212934561473
+      },
+      {
+        "stalled_at_tick": 496,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693213035240693
+      },
+      {
+        "stalled_at_tick": 832,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693212929741197
+      },
+      {
+        "stalled_at_tick": 952,
+        "status": "recovered",
+        "evaluated_macros": 3,
+        "farthest_displacement": 2.060622809833736
+      },
+      {
+        "stalled_at_tick": 1131,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693212274807765
+      },
+      {
+        "stalled_at_tick": 1772,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.469321322536201
+      },
+      {
+        "stalled_at_tick": 2156,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693213225361683
+      },
+      {
+        "stalled_at_tick": 2252,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693213225361683
+      },
+      {
+        "stalled_at_tick": 2396,
+        "status": "censored",
+        "evaluated_macros": 1,
+        "farthest_displacement": 0.0
+      }
+    ],
+    "third_log_tick": null,
+    "cut_attempts": 0
+  },
+  "32149": {
+    "seed": 32149,
+    "first_log_tick": null,
+    "logs": 0.0,
+    "start_frame": "024668e090a7b9637b06ddb5d7fcb5d5a97cddfe755bcef6d7952310aa11c55d",
+    "start_position": [
+      227.5,
+      247.5
+    ],
+    "recovery_attempts": 13,
+    "recovered": 12,
+    "censored": 0,
+    "recovery_events": [
+      {
+        "stalled_at_tick": 248,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 0.9616572436253819
+      },
+      {
+        "stalled_at_tick": 304,
+        "status": "recovered",
+        "evaluated_macros": 3,
+        "farthest_displacement": 1.0
+      },
+      {
+        "stalled_at_tick": 344,
+        "status": "recovered",
+        "evaluated_macros": 3,
+        "farthest_displacement": 1.9234209812696008
+      },
+      {
+        "stalled_at_tick": 384,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.9234209812696008
+      },
+      {
+        "stalled_at_tick": 424,
+        "status": "recovered",
+        "evaluated_macros": 3,
+        "farthest_displacement": 0.5228354692998961
+      },
+      {
+        "stalled_at_tick": 544,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693212675042482
+      },
+      {
+        "stalled_at_tick": 1136,
+        "status": "failed",
+        "evaluated_macros": 5,
+        "farthest_displacement": 0.59864057065991
+      },
+      {
+        "stalled_at_tick": 1616,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.3909213490871526
+      },
+      {
+        "stalled_at_tick": 1728,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.9160892942199155
+      },
+      {
+        "stalled_at_tick": 1776,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.4693212864472043
+      },
+      {
+        "stalled_at_tick": 1856,
+        "status": "recovered",
+        "evaluated_macros": 4,
+        "farthest_displacement": 1.23624127902616
+      },
+      {
+        "stalled_at_tick": 1928,
+        "status": "recovered",
+        "evaluated_macros": 4,
+        "farthest_displacement": 0.5404358818300068
+      },
+      {
+        "stalled_at_tick": 2232,
+        "status": "recovered",
+        "evaluated_macros": 2,
+        "farthest_displacement": 1.9199424877444455
+      }
+    ],
+    "third_log_tick": null,
+    "cut_attempts": 0
+  }
+}

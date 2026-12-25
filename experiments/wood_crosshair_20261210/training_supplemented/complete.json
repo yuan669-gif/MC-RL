@@ -1,0 +1,63 @@
+{
+  "accepted_offline": false,
+  "selected_metrics": {
+    "epoch": 29,
+    "brier": 0.044726356863975525,
+    "precision": 0.0,
+    "recall": 0.0,
+    "predicted_positives": 0,
+    "per_map": [
+      {
+        "seed": 33416,
+        "positive": 2,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "false_positive": 0
+      },
+      {
+        "seed": 33417,
+        "positive": 0,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": null,
+        "false_positive": 0
+      },
+      {
+        "seed": 33424,
+        "positive": 20,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "false_positive": 0
+      },
+      {
+        "seed": 33425,
+        "positive": 19,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "false_positive": 0
+      },
+      {
+        "seed": 33426,
+        "positive": 11,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": 0.0,
+        "false_positive": 0
+      },
+      {
+        "seed": 33427,
+        "positive": 0,
+        "predicted_positive": 0,
+        "precision": null,
+        "recall": null,
+        "false_positive": 0
+      }
+    ]
+  },
+  "epochs": 30,
+  "game_tested": false,
+  "submission_promoted": false
+}

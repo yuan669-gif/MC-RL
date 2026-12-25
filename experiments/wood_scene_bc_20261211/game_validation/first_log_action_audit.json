@@ -1,0 +1,260 @@
+{
+  "32211_weighted_turn_prefix": {
+    "rows": 20,
+    "actual_actions": {
+      "turn_left_big": 10,
+      "turn_right_big": 10
+    },
+    "predictions": {
+      "plain_bc": {
+        "turn_left_big": 10,
+        "turn_right_big": 10
+      },
+      "scene_weighted_bc": {
+        "turn_left_big": 10,
+        "turn_right_big": 10
+      }
+    },
+    "timeline": [
+      {
+        "tick": 0,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 8,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      },
+      {
+        "tick": 16,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 24,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      },
+      {
+        "tick": 32,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 40,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      },
+      {
+        "tick": 48,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 56,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      },
+      {
+        "tick": 64,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 72,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      },
+      {
+        "tick": 80,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 88,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      },
+      {
+        "tick": 96,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 104,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      },
+      {
+        "tick": 112,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 120,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      },
+      {
+        "tick": 128,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 136,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      },
+      {
+        "tick": 144,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      },
+      {
+        "tick": 152,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "turn_right_big"
+      }
+    ]
+  },
+  "32211_plain_first_log_segment": {
+    "rows": 6,
+    "actual_actions": {
+      "forward": 3,
+      "turn_right_big": 1,
+      "chop": 2
+    },
+    "predictions": {
+      "plain_bc": {
+        "chop": 3,
+        "forward": 2,
+        "turn_right_big": 1
+      },
+      "scene_weighted_bc": {
+        "chop": 4,
+        "forward": 2
+      }
+    },
+    "timeline": [
+      {
+        "tick": 1168,
+        "actual": "forward",
+        "plain": "chop",
+        "weighted": "chop"
+      },
+      {
+        "tick": 1176,
+        "actual": "forward",
+        "plain": "forward",
+        "weighted": "forward"
+      },
+      {
+        "tick": 1184,
+        "actual": "forward",
+        "plain": "forward",
+        "weighted": "chop"
+      },
+      {
+        "tick": 1192,
+        "actual": "turn_right_big",
+        "plain": "turn_right_big",
+        "weighted": "forward"
+      },
+      {
+        "tick": 1200,
+        "actual": "chop",
+        "plain": "chop",
+        "weighted": "chop"
+      },
+      {
+        "tick": 1248,
+        "actual": "chop",
+        "plain": "chop",
+        "weighted": "chop"
+      }
+    ]
+  },
+  "33601_plain_first_log_segment": {
+    "rows": 6,
+    "actual_actions": {
+      "chop": 1,
+      "back": 1,
+      "look_level": 1,
+      "turn_right_big": 1,
+      "forward": 1,
+      "turn_left_big": 1
+    },
+    "predictions": {
+      "plain_bc": {
+        "chop": 2,
+        "turn_left": 2,
+        "look_up": 1,
+        "turn_left_big": 1
+      },
+      "scene_weighted_bc": {
+        "chop": 4,
+        "turn_left": 1,
+        "turn_left_big": 1
+      }
+    },
+    "timeline": [
+      {
+        "tick": 1592,
+        "actual": "chop",
+        "plain": "chop",
+        "weighted": "chop"
+      },
+      {
+        "tick": 1640,
+        "actual": "back",
+        "plain": "chop",
+        "weighted": "chop"
+      },
+      {
+        "tick": 1648,
+        "actual": "look_level",
+        "plain": "turn_left",
+        "weighted": "chop"
+      },
+      {
+        "tick": 1656,
+        "actual": "turn_right_big",
+        "plain": "look_up",
+        "weighted": "chop"
+      },
+      {
+        "tick": 1664,
+        "actual": "forward",
+        "plain": "turn_left",
+        "weighted": "turn_left"
+      },
+      {
+        "tick": 1672,
+        "actual": "turn_left_big",
+        "plain": "turn_left_big",
+        "weighted": "turn_left_big"
+      }
+    ]
+  }
+}

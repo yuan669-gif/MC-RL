@@ -1,0 +1,3435 @@
+{
+  "counts": {
+    "33402": {
+      "old=1 engine=1": 8,
+      "old=0 engine=1": 13,
+      "old=-1 engine=0": 5,
+      "old=-1 engine=-1": 2
+    },
+    "33412": {
+      "old=1 engine=1": 10,
+      "old=-1 engine=-1": 8,
+      "old=0 engine=1": 10
+    },
+    "33422": {
+      "old=1 engine=1": 8,
+      "old=0 engine=1": 13,
+      "old=-1 engine=0": 6,
+      "old=-1 engine=-1": 1
+    }
+  },
+  "checkpoints": {
+    "center32": {
+      "epoch": 1,
+      "legacy": {
+        "tp": 8,
+        "fp": 11,
+        "tn": 2,
+        "fn": 0,
+        "precision": 0.42105263157894735,
+        "recall": 1.0,
+        "specificity": 0.15384615384615385,
+        "balanced_accuracy": 0.5769230769230769,
+        "brier": 0.2451752871274948
+      },
+      "engine_same_rows": {
+        "tp": 19,
+        "fp": 0,
+        "tn": 0,
+        "fn": 2,
+        "precision": 1.0,
+        "recall": 0.9047619047619048,
+        "specificity": null,
+        "balanced_accuracy": null,
+        "brier": 0.22752784192562103
+      },
+      "engine_all_matched": {
+        "tp": 19,
+        "fp": 3,
+        "tn": 2,
+        "fn": 2,
+        "precision": 0.8636363636363636,
+        "recall": 0.9047619047619048,
+        "specificity": 0.4,
+        "balanced_accuracy": 0.6523809523809524,
+        "brier": 0.23419128358364105
+      }
+    },
+    "full64": {
+      "epoch": 1,
+      "legacy": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 13,
+        "fn": 8,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.5,
+        "brier": 0.23101429641246796
+      },
+      "engine_same_rows": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 0,
+        "fn": 21,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": null,
+        "balanced_accuracy": null,
+        "brier": 0.319353312253952
+      },
+      "engine_all_matched": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 5,
+        "fn": 21,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.5,
+        "brier": 0.2936505675315857
+      }
+    }
+  },
+  "frames": [
+    {
+      "map_seed": 33402,
+      "row": 50,
+      "split": "validation",
+      "frame_sha256": "c8fc20b500fd416d2733f7dc8d97ecfaa97ee8d172283ec1b549851387c63658",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -130.8833343199185,
+        "y": 64.0,
+        "z": 41.7832674211153,
+        "yaw": -51.236412,
+        "pitch": 1.5841484,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.6990458965301514,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.558721125125885,
+        "full64": 0.4599193036556244
+      },
+      "requested_range": 3.65,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 59,
+      "split": "validation",
+      "frame_sha256": "69d6b9c06917d55065b82102a43e53cab5a1c4d1394f05b5a75893fba95a4168",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -130.8833343199185,
+        "y": 64.0,
+        "z": 41.7832674211153,
+        "yaw": -59.23641,
+        "pitch": 1.5841484,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.335704803466797,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5356957912445068,
+        "full64": 0.48154255747795105
+      },
+      "requested_range": 3.65,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 68,
+      "split": "validation",
+      "frame_sha256": "2a12ceac7b1a58603e849a4d5ce8730d0661a09fe1d02869e4559f73ad8fdaf4",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -130.8833343199185,
+        "y": 64.0,
+        "z": 41.7832674211153,
+        "yaw": -55.23641,
+        "pitch": 1.5841484,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.889458656311035,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5536512136459351,
+        "full64": 0.46835556626319885
+      },
+      "requested_range": 3.65,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 77,
+      "split": "validation",
+      "frame_sha256": "d0514b1e9501edc1386cfdb41067790cd02adcc5cfcca537cebad6b466656894",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -130.8833343199185,
+        "y": 64.0,
+        "z": 41.7832674211153,
+        "yaw": -47.23641,
+        "pitch": 1.5841484,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.928577423095703,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5525926351547241,
+        "full64": 0.4500417411327362
+      },
+      "requested_range": 3.65,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 86,
+      "split": "validation",
+      "frame_sha256": "f2003e5dd3ae01fa38c369d9bedc1b8850ac4e78c623d9554abe94d1d6d94a0e",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -130.8833343199185,
+        "y": 64.0,
+        "z": 41.7832674211153,
+        "yaw": -43.23641,
+        "pitch": 1.5841484,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.2107672691345215,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5441526174545288,
+        "full64": 0.43916696310043335
+      },
+      "requested_range": 3.65,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 95,
+      "split": "validation",
+      "frame_sha256": "b37fb838152aece1544c6b6318ab5f4c776b5dc11e1fbea7d15f0cfb3b6a32d6",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -130.8833343199185,
+        "y": 64.0,
+        "z": 41.7832674211153,
+        "yaw": -51.23641,
+        "pitch": -2.4158516,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.700913429260254,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.530302882194519,
+        "full64": 0.41827210783958435
+      },
+      "requested_range": 3.65,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33402,
+      "row": 104,
+      "split": "validation",
+      "frame_sha256": "8576bc1b1b5119ea5297423b6f51a35d61cab3f69f72730fa4049fe190cb22cf",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -130.8833343199185,
+        "y": 64.0,
+        "z": 41.7832674211153,
+        "yaw": -51.23641,
+        "pitch": 5.5841484,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.715247869491577,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5517191886901855,
+        "full64": 0.48295703530311584
+      },
+      "requested_range": 3.65,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33402,
+      "row": 141,
+      "split": "validation",
+      "frame_sha256": "dc6d3df475541b5102e86b60d015a6c008e60019d18a1b31a0ef355e64e40837",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.0803881053746,
+        "y": 64.0,
+        "z": 41.625047635342575,
+        "yaw": -51.2365,
+        "pitch": 1.4970044,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.9516847133636475,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5204430818557739,
+        "full64": 0.4332624673843384
+      },
+      "requested_range": 3.9,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 150,
+      "split": "validation",
+      "frame_sha256": "369e41c7bdc349509985dfafcd11217b328376763bc9b5cc6d0732b394d26298",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.0803881053746,
+        "y": 64.0,
+        "z": 41.625047635342575,
+        "yaw": -59.236504,
+        "pitch": 1.4970044,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.644975185394287,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {
+        "center32": 0.5363532304763794,
+        "full64": 0.45825210213661194
+      },
+      "requested_range": 3.9,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 159,
+      "split": "validation",
+      "frame_sha256": "d965b39928a3ef87572206761ee7caebeae79f8f20af2530ed402ea75ce052c6",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.0803881053746,
+        "y": 64.0,
+        "z": 41.625047635342575,
+        "yaw": -55.2365,
+        "pitch": 1.4970044,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.166897773742676,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5262321829795837,
+        "full64": 0.44380983710289
+      },
+      "requested_range": 3.9,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 168,
+      "split": "validation",
+      "frame_sha256": "5eda950c60b38410116d8cf2a2e91e34ecba2ae61fcb026ae0843b38ebc352e7",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.0803881053746,
+        "y": 64.0,
+        "z": 41.625047635342575,
+        "yaw": -47.2365,
+        "pitch": 1.4970044,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.196892738342285,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5260361433029175,
+        "full64": 0.4249313473701477
+      },
+      "requested_range": 3.9,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 177,
+      "split": "validation",
+      "frame_sha256": "ddb77c925ea6d2764a8ce42b9bd430eb20192feefd186b0752e4954fecbd3769",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.0803881053746,
+        "y": 64.0,
+        "z": 41.625047635342575,
+        "yaw": -43.2365,
+        "pitch": 1.4970044,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.498355388641357,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5290235280990601,
+        "full64": 0.4228546917438507
+      },
+      "requested_range": 3.9,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 186,
+      "split": "validation",
+      "frame_sha256": "abee62441fa2945bd136b3c557aaadf957ebcad7b2d54a78076cc23267ce4da5",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.0803881053746,
+        "y": 64.0,
+        "z": 41.625047635342575,
+        "yaw": -51.236504,
+        "pitch": -2.5029955,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.9541025161743164,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5109192132949829,
+        "full64": 0.396470844745636
+      },
+      "requested_range": 3.9,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33402,
+      "row": 195,
+      "split": "validation",
+      "frame_sha256": "ea5f76a23808822c11cd8a62d8e7cef8fa89b164d86816f077f1d07ee9c30f46",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.0803881053746,
+        "y": 64.0,
+        "z": 41.625047635342575,
+        "yaw": -51.2365,
+        "pitch": 5.4970045,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.968566417694092,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5293319821357727,
+        "full64": 0.46570220589637756
+      },
+      "requested_range": 3.9,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33402,
+      "row": 231,
+      "split": "validation",
+      "frame_sha256": "31085ac542b76f295d874f671e84b263eb9bb9ebe5a4a1e38f6da24ad217b87c",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.22734796544995,
+        "y": 64.0,
+        "z": 41.50704960995831,
+        "yaw": -51.236565,
+        "pitch": 1.4380078,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.140100479125977,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5069049000740051,
+        "full64": 0.42151758074760437
+      },
+      "requested_range": 4.12,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 240,
+      "split": "validation",
+      "frame_sha256": "2ef913aefec116343db50e777d0d81dd3907ac09f6ad52afe0dda964030e939e",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.22734796544995,
+        "y": 64.0,
+        "z": 41.50704960995831,
+        "yaw": -59.236565,
+        "pitch": 1.438008,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.875626564025879,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {
+        "center32": 0.5228667259216309,
+        "full64": 0.44779232144355774
+      },
+      "requested_range": 4.12,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 249,
+      "split": "validation",
+      "frame_sha256": "b451c87ba622c50276392380346ba67aa2ee9eb9f200c5683c2a45b7f0a01bc7",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.22734796544995,
+        "y": 64.0,
+        "z": 41.50704960995831,
+        "yaw": -55.236565,
+        "pitch": 1.4380078,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.373809814453125,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.522628128528595,
+        "full64": 0.43640097975730896
+      },
+      "requested_range": 4.12,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 258,
+      "split": "validation",
+      "frame_sha256": "d122c304805531498c32c7e9ba8d8822f34542a8dd057f03fe1541d344b19181",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.22734796544995,
+        "y": 64.0,
+        "z": 41.50704960995831,
+        "yaw": -47.236565,
+        "pitch": 1.438008,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.397000789642334,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5137027502059937,
+        "full64": 0.4163651168346405
+      },
+      "requested_range": 4.12,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 267,
+      "split": "validation",
+      "frame_sha256": "fe0b805213ae9063174f2de432a4f3b41754d46cace435ec07d5f8b1cba3acff",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.22734796544995,
+        "y": 64.0,
+        "z": 41.50704960995831,
+        "yaw": -43.236565,
+        "pitch": 1.4380078,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.712837219238281,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {
+        "center32": 0.5096049308776855,
+        "full64": 0.4129737615585327
+      },
+      "requested_range": 4.12,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 276,
+      "split": "validation",
+      "frame_sha256": "80da4034e93df178d88473c287675528391e50f4d091a5c17f3681171faad9cb",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.22734796544995,
+        "y": 64.0,
+        "z": 41.50704960995831,
+        "yaw": -51.236565,
+        "pitch": -2.5619922,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.142938613891602,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.501234233379364,
+        "full64": 0.3868964910507202
+      },
+      "requested_range": 4.12,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33402,
+      "row": 285,
+      "split": "validation",
+      "frame_sha256": "ed5ce8679c60f1094a21c7b8109f0b4d41fde793e0dfe80cc13bdae0d73176f2",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.22734796544995,
+        "y": 64.0,
+        "z": 41.50704960995831,
+        "yaw": -51.236565,
+        "pitch": 5.438008,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.157480239868164,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5111415386199951,
+        "full64": 0.45492807030677795
+      },
+      "requested_range": 4.12,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33402,
+      "row": 322,
+      "split": "validation",
+      "frame_sha256": "c8dc145a3eb7e27740dd767fc3bfc905f20e688d3fea3fd727342744e46cc787",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.42440175090604,
+        "y": 64.0,
+        "z": 41.348829824185586,
+        "yaw": -51.23664,
+        "pitch": 1.3658315,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.392751216888428,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.4923925995826721,
+        "full64": 0.41437652707099915
+      },
+      "requested_range": 4.38,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 331,
+      "split": "validation",
+      "frame_sha256": "521f58b6b45799c59e9ce7f639bb59053d6409dde3e6ec8660d5c2441c9bec84",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -124,
+        65,
+        45
+      ],
+      "state": {
+        "x": -131.42440175090604,
+        "y": 64.0,
+        "z": 41.348829824185586,
+        "yaw": -59.23664,
+        "pitch": 1.3658315,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 8.642481803894043,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {
+        "center32": 0.5072596669197083,
+        "full64": 0.44041407108306885
+      },
+      "requested_range": 4.38,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 340,
+      "split": "validation",
+      "frame_sha256": "432b25e5247e9494b509929f4517489d37b22a0b770b1eecf9e761d671746db8",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.42440175090604,
+        "y": 64.0,
+        "z": 41.348829824185586,
+        "yaw": -55.23664,
+        "pitch": 1.3658315,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.6512603759765625,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {
+        "center32": 0.49500423669815063,
+        "full64": 0.42387208342552185
+      },
+      "requested_range": 4.38,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 349,
+      "split": "validation",
+      "frame_sha256": "a6ba516fbdf5412fc34e633a2546b070f2310ea44138ee7ba0bc40f42bba79f4",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.42440175090604,
+        "y": 64.0,
+        "z": 41.348829824185586,
+        "yaw": -47.23664,
+        "pitch": 1.3658315,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.665328502655029,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {
+        "center32": 0.49507346749305725,
+        "full64": 0.40959373116493225
+      },
+      "requested_range": 4.38,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 358,
+      "split": "validation",
+      "frame_sha256": "5da57b90f65cd2723666155548fd158d5c92fcb9cd96eb2cd357a9145e4aaa86",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        45
+      ],
+      "state": {
+        "x": -131.42440175090604,
+        "y": 64.0,
+        "z": 41.348829824185586,
+        "yaw": -43.23664,
+        "pitch": 1.3658315,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 5.000439167022705,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": -1,
+      "scores": {
+        "center32": 0.4883657693862915,
+        "full64": 0.4011504650115967
+      },
+      "requested_range": 4.38,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33402,
+      "row": 367,
+      "split": "validation",
+      "frame_sha256": "ce905ce3b0eeaf972700a0d9e6868f6e6a72c8fb03a9809517573c18d754d6c5",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.42440175090604,
+        "y": 64.0,
+        "z": 41.348829824185586,
+        "yaw": -51.23664,
+        "pitch": -2.6341686,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.396144390106201,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.47516191005706787,
+        "full64": 0.3776111602783203
+      },
+      "requested_range": 4.38,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33402,
+      "row": 376,
+      "split": "validation",
+      "frame_sha256": "ca4c2bdc44d04cc2fc7c9a8020e560e27b749643a8a270d236bb62a24fe809d2",
+      "target_block": [
+        -128,
+        65,
+        44
+      ],
+      "hit_block": [
+        -128,
+        65,
+        44
+      ],
+      "state": {
+        "x": -131.42440175090604,
+        "y": 64.0,
+        "z": 41.348829824185586,
+        "yaw": -51.23664,
+        "pitch": 5.3658314,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.410806179046631,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {
+        "center32": 0.5009915828704834,
+        "full64": 0.4520391523838043
+      },
+      "requested_range": 4.38,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33412,
+      "row": 67,
+      "split": "train",
+      "frame_sha256": "c0eb18d11e6c1b1d604d333cc090296a71a0d0d78402acefab429ee3f8a0853c",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.28163873616984,
+        "yaw": 0.0,
+        "pitch": 1.6294574,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.7198591232299805,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 76,
+      "split": "train",
+      "frame_sha256": "e2a952fcff956c033f170769f70389973424d36eea2e3860ac30030a0b01062a",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        232,
+        72,
+        247
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.28163873616984,
+        "yaw": -8.0,
+        "pitch": 1.6294574,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 3.5925159454345703,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 85,
+      "split": "train",
+      "frame_sha256": "487a197cf1767e76236995ab7eacfc553b3ad0790257071c00ee8a168edcd8e6",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.28163873616984,
+        "yaw": -4.0,
+        "pitch": 1.6294574,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.7289631366729736,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 94,
+      "split": "train",
+      "frame_sha256": "8c43047533ee4c085192f3028a77a166f1f5a44fdae4c59e2f31608cc5fb11df",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.28163873616984,
+        "yaw": 4.0,
+        "pitch": 1.6294574,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.728938102722168,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 103,
+      "split": "train",
+      "frame_sha256": "de400b36b6bbe349b4e64d570dda49895584f7d45b14dc8cb68c2d0479bb5c93",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        230,
+        72,
+        247
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.28163873616984,
+        "yaw": 8.0,
+        "pitch": 1.6294574,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 3.5949673652648926,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 112,
+      "split": "train",
+      "frame_sha256": "4755e530086baca008bb458a78b3692b0b70f6a3f0d4f095b60deb77e780d401",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.28163873616984,
+        "yaw": 0.0,
+        "pitch": -2.3705425,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.7215380668640137,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33412,
+      "row": 121,
+      "split": "train",
+      "frame_sha256": "a0452b13363cc0c43355bf5a0b361a1cd83298f6c4f9449e6b7c987eb03ce995",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.28163873616984,
+        "yaw": 0.0,
+        "pitch": 5.6294575,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.7363531589508057,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33412,
+      "row": 157,
+      "split": "train",
+      "frame_sha256": "a1a65b976c02d0adf75b9c9348eca5f71ccea3df0ebd008490a61b87cc0fcc23",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.09316045529346,
+        "yaw": 0.0,
+        "pitch": 1.5598015,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.908277988433838,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 166,
+      "split": "train",
+      "frame_sha256": "e65bd8d1c048c720d4d24d6e7cd69258c9c2baf0183caead75c7ad8da941d327",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        232,
+        72,
+        247
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.09316045529346,
+        "yaw": -8.0,
+        "pitch": 1.5598015,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 3.5923919677734375,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 175,
+      "split": "train",
+      "frame_sha256": "e931d3b4c1371b7e43949bed1affd01ebc65f1f0c827d28c743be621d283d170",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.09316045529346,
+        "yaw": -4.0,
+        "pitch": 1.5598015,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.9178433418273926,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 184,
+      "split": "train",
+      "frame_sha256": "e28b241ac90cd4665159a4e5accdc3a98ad555d41eaf451c5535e0f67adcc36a",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.09316045529346,
+        "yaw": 4.0,
+        "pitch": 1.5598015,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.9178168773651123,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 193,
+      "split": "train",
+      "frame_sha256": "ad26e1a4f7d34def8200672078c42965217113a321f80c9f301d221c02afb9a2",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        230,
+        72,
+        247
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.09316045529346,
+        "yaw": 8.0,
+        "pitch": 1.5598015,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 3.5948429107666016,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 202,
+      "split": "train",
+      "frame_sha256": "098ace48c5e30d45600a53c3f0696b0761bee4789d860bfdce9d53f0efe731b7",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.09316045529346,
+        "yaw": 0.0,
+        "pitch": -2.4401984,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.91038179397583,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33412,
+      "row": 211,
+      "split": "train",
+      "frame_sha256": "8cc75fcc5abb91ab632e1659eddd0a729e543f9a916ee33e22a3846ef5be7682",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 244.09316045529346,
+        "yaw": 0.0,
+        "pitch": 5.5598016,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.9253013134002686,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33412,
+      "row": 248,
+      "split": "train",
+      "frame_sha256": "8617c1e20e533c91484446c6df0b9c43bdcfaef74b2f5f4f42f5dd271dd6a650",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.84043594464202,
+        "yaw": 0.0,
+        "pitch": 1.4752398,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.160937309265137,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 257,
+      "split": "train",
+      "frame_sha256": "bed6fbdb5e9491a9c983f3d0760d64504792a5570c1c1d6c81330614b14ac6c0",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        232,
+        72,
+        247
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.84043594464202,
+        "yaw": -8.0,
+        "pitch": 1.4752398,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 3.592255115509033,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 266,
+      "split": "train",
+      "frame_sha256": "b64a61e797813f6508bab4e320723b7019a03124743ad7a7d301be84c04cc2fd",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.84043594464202,
+        "yaw": -4.0,
+        "pitch": 1.4752398,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.171121120452881,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 275,
+      "split": "train",
+      "frame_sha256": "02e249ff476b278b29f0f5d0a05e2ced24703a343f8a45f4250aab2893e62ae9",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.84043594464202,
+        "yaw": 4.0,
+        "pitch": 1.4752398,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.171092987060547,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 284,
+      "split": "train",
+      "frame_sha256": "12ceb3d8e6ecd940b81dc1df0768caf31d48f7a916d682c2765951e0697295b2",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        230,
+        72,
+        247
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.84043594464202,
+        "yaw": 8.0,
+        "pitch": 1.4752398,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 3.5947065353393555,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 293,
+      "split": "train",
+      "frame_sha256": "c70db2ac0ac6cdff71adf6080c68ccf81175f393e8235001efc2159c24895aec",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.84043594464202,
+        "yaw": 0.0,
+        "pitch": -2.5247602,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.163594722747803,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33412,
+      "row": 302,
+      "split": "train",
+      "frame_sha256": "7ac3e6b4de25243fd479d895a7a68395c6ca8bb1164e2a989892a3e1fcae7f1b",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.84043594464202,
+        "yaw": 0.0,
+        "pitch": 5.4752398,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.178600788116455,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33412,
+      "row": 339,
+      "split": "train",
+      "frame_sha256": "e28a7282deecc5a37dc1286e5dc4b1e29799d96e482e3f105afbbaf204d053c3",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.5877114339906,
+        "yaw": 0.0,
+        "pitch": 1.3993735,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.413597106933594,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 348,
+      "split": "train",
+      "frame_sha256": "7a9e64cd284c4dc06eaabc8155c409a4e1d6dfa90126611eca1780c149e7e108",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        232,
+        72,
+        247
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.5877114339906,
+        "yaw": -8.0,
+        "pitch": 1.3993735,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 3.5921342372894287,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 357,
+      "split": "train",
+      "frame_sha256": "e0d2cbc60998a4d118b8a51c9c8bc7fa95dad914f60c2e801b8152b650e2b5dc",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.5877114339906,
+        "yaw": -4.0,
+        "pitch": 1.3993735,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.424398899078369,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 366,
+      "split": "train",
+      "frame_sha256": "795abe77cf4083ec782de2ddc99b6d8c00dbe5a625e217534f3a1ae9da268980",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.5877114339906,
+        "yaw": 4.0,
+        "pitch": 1.3993735,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.4243693351745605,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 375,
+      "split": "train",
+      "frame_sha256": "6c9be7be911409d92b89a5e18de39322854e3178e1e96371970fed7ae602f43e",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        230,
+        72,
+        247
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.5877114339906,
+        "yaw": 8.0,
+        "pitch": 1.3993735,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 3.594586133956909,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33412,
+      "row": 384,
+      "split": "train",
+      "frame_sha256": "320b485713926ab27c6c91db3624a7c67be0c58caaac56e5c693efd9131e2c43",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.5877114339906,
+        "yaw": 0.0,
+        "pitch": -2.6006265,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.4168291091918945,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33412,
+      "row": 393,
+      "split": "train",
+      "frame_sha256": "613cdc9d802ba9e25a79c3dd857dc9a44accf7426d548be3b1c8e56a983c249c",
+      "target_block": [
+        231,
+        72,
+        248
+      ],
+      "hit_block": [
+        231,
+        72,
+        248
+      ],
+      "state": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 243.5877114339906,
+        "yaw": 0.0,
+        "pitch": 5.3993735,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.431916236877441,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33422,
+      "row": 53,
+      "split": "train",
+      "frame_sha256": "6922267c1a545eef9f4400ab31c50ed6b5af63346d389150405373400e6b8a7c",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 54.03042539959506,
+        "y": 69.0,
+        "z": 245.01599613328392,
+        "yaw": -125.94811,
+        "pitch": -11.603196,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.7447452545166016,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 62,
+      "split": "train",
+      "frame_sha256": "2d4a88460f16673b452a3e9e0aee81410eb36abfe607aaeb3d5d4559e32c262e",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 54.03042539959506,
+        "y": 69.0,
+        "z": 245.01599613328392,
+        "yaw": -133.94812,
+        "pitch": -11.603196,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.210610389709473,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 71,
+      "split": "train",
+      "frame_sha256": "fbe1450ddac11de18d06e95a37b4f3bb367db4e99d164ad13274739802fba1c0",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 54.03042539959506,
+        "y": 69.0,
+        "z": 245.01599613328392,
+        "yaw": -129.94812,
+        "pitch": -11.603196,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.9543838500976562,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 80,
+      "split": "train",
+      "frame_sha256": "b68f5a12964da54a28770d8759d370b2ceecc73af276c39a52a3a5bc7b4ce343",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 54.03042539959506,
+        "y": 69.0,
+        "z": 245.01599613328392,
+        "yaw": -121.94811,
+        "pitch": -11.603196,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.889752149581909,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 89,
+      "split": "train",
+      "frame_sha256": "6a6c619a85bb3eaa25297fee36fbe3339857b11417a31b4b154b14fe4daa8346",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 54.03042539959506,
+        "y": 69.0,
+        "z": 245.01599613328392,
+        "yaw": -117.94812,
+        "pitch": -11.603196,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.391690254211426,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 98,
+      "split": "train",
+      "frame_sha256": "44a74ae549a616c31b4d203385c98ad18c0ba5edf9fb82b64d4a1ee1d9595271",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 54.03042539959506,
+        "y": 69.0,
+        "z": 245.01599613328392,
+        "yaw": -125.94811,
+        "pitch": -15.603196,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.8085522651672363,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33422,
+      "row": 107,
+      "split": "train",
+      "frame_sha256": "4b0a2780e45dd1c7c95ba86c6cb2a289c4c80f5bd1b13954db114fb12573fb96",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 54.03042539959506,
+        "y": 69.0,
+        "z": 245.01599613328392,
+        "yaw": -125.94812,
+        "pitch": -7.603196,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.7007663249969482,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.65,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33422,
+      "row": 143,
+      "split": "train",
+      "frame_sha256": "fb467555f0485ffbc5e0bb5afbb7034580ef4aac4c4095863e374ee2222e6efa",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.87784136767176,
+        "y": 69.0,
+        "z": 245.12381186854807,
+        "yaw": -125.91875,
+        "pitch": -11.130895,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.9290008544921875,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 152,
+      "split": "train",
+      "frame_sha256": "780a59e66e1866b6637ac2107695423f5927cc0a71fb70425e64ab008f4fe734",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.87784136767176,
+        "y": 69.0,
+        "z": 245.12381186854807,
+        "yaw": -133.91875,
+        "pitch": -11.130895,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.41758918762207,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 161,
+      "split": "train",
+      "frame_sha256": "553b5726ab7a67968e8437027d4749188e210adcae5508c4a585e4c4b6ea5941",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.87784136767176,
+        "y": 69.0,
+        "z": 245.12381186854807,
+        "yaw": -129.91875,
+        "pitch": -11.130895,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.148685932159424,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 170,
+      "split": "train",
+      "frame_sha256": "76c168a51187e77d32316039e44f8863b07c134553172f641e1b12c9887e5a03",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.87784136767176,
+        "y": 69.0,
+        "z": 245.12381186854807,
+        "yaw": -121.91874,
+        "pitch": -11.130895,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.0941386222839355,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 179,
+      "split": "train",
+      "frame_sha256": "78c8866f67e4ae55f086c23aa699475b48a457d16a4a536951681163b1804936",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.87784136767176,
+        "y": 69.0,
+        "z": 245.12381186854807,
+        "yaw": -117.91875,
+        "pitch": -11.130895,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.623074531555176,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 188,
+      "split": "train",
+      "frame_sha256": "d3c5dd71bb79fefb6f03a2d46b85090faca97485c249a11f4c52bd3ab55ff1dd",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.87784136767176,
+        "y": 69.0,
+        "z": 245.12381186854807,
+        "yaw": -125.91874,
+        "pitch": -15.130895,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.9935173988342285,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33422,
+      "row": 197,
+      "split": "train",
+      "frame_sha256": "50703ca419d07d027a2e4ec66557f4ff90d5abfb0080a0521f64c20bba8b8bc3",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.87784136767176,
+        "y": 69.0,
+        "z": 245.12381186854807,
+        "yaw": -125.91874,
+        "pitch": -7.1308947,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 3.885154962539673,
+      "old_reach": 1,
+      "four_block": 1,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 3.9,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33422,
+      "row": 234,
+      "split": "train",
+      "frame_sha256": "c9e2a0ba7b565e9bbe0cdebf013be2c5df4a21c212e939d8b192aeddb0ad7ff5",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.673161000795794,
+        "y": 69.0,
+        "z": 245.27205364997238,
+        "yaw": -125.9185,
+        "pitch": -10.549312,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.178437232971191,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 243,
+      "split": "train",
+      "frame_sha256": "8d9362ec5fcaf2fe62918860319192e86a0cc3f48b373db0bd7471abe331e406",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.673161000795794,
+        "y": 69.0,
+        "z": 245.27205364997238,
+        "yaw": -133.9185,
+        "pitch": -10.549312,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.6980438232421875,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 252,
+      "split": "train",
+      "frame_sha256": "3cd1afae7e535cd846fe400177f8854c773cff4f8f094b2a36aaa101fbeb46a8",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.673161000795794,
+        "y": 69.0,
+        "z": 245.27205364997238,
+        "yaw": -129.9185,
+        "pitch": -10.549312,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.412069320678711,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 261,
+      "split": "train",
+      "frame_sha256": "3f2febd726aacf07c3e658cd989b450334aed8340ab936dc086f3bb9ca63f57e",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.673161000795794,
+        "y": 69.0,
+        "z": 245.27205364997238,
+        "yaw": -121.91851,
+        "pitch": -10.549312,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.371394634246826,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 270,
+      "split": "train",
+      "frame_sha256": "a2e9f94fc592c95b42e9fd67d3253f7f8d42b0674435cb5c71ed418226b63199",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.673161000795794,
+        "y": 69.0,
+        "z": 245.27205364997238,
+        "yaw": -117.91851,
+        "pitch": -10.549312,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.936150550842285,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 279,
+      "split": "train",
+      "frame_sha256": "7339bb7490822c141f7c5c13efa83f195418c4d8939bbf6c31e38305e71a36fd",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.673161000795794,
+        "y": 69.0,
+        "z": 245.27205364997238,
+        "yaw": -125.91851,
+        "pitch": -14.549312,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.243880271911621,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33422,
+      "row": 288,
+      "split": "train",
+      "frame_sha256": "c1fc7696d50a92883bf7e2bad2c68558cdb49e98c108b6f5bee9e84398056d8f",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.673161000795794,
+        "y": 69.0,
+        "z": 245.27205364997238,
+        "yaw": -125.91851,
+        "pitch": -6.5493116,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.134812355041504,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.12,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    },
+    {
+      "map_seed": 33422,
+      "row": 325,
+      "split": "train",
+      "frame_sha256": "bfb87c07786e59ac29f6ea842e923d09bdf8af1331e3a3b0ef4112bf40e40741",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.468480633919825,
+        "y": 69.0,
+        "z": 245.42029543139668,
+        "yaw": -125.9183,
+        "pitch": -10.024894,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.428110122680664,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 334,
+      "split": "train",
+      "frame_sha256": "18647725abaf9459f076ef9bedb1e867e8244d887d16e52d4ad2dbb6f80c7207",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.468480633919825,
+        "y": 69.0,
+        "z": 245.42029543139668,
+        "yaw": -133.91829,
+        "pitch": -10.024894,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.978764533996582,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": -8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 343,
+      "split": "train",
+      "frame_sha256": "58094ec4cdb2fd66cb03c221870ac6e6055cb42633870239e1528f39c59e7fdc",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.468480633919825,
+        "y": 69.0,
+        "z": 245.42029543139668,
+        "yaw": -129.91829,
+        "pitch": -10.024894,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.6757025718688965,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": -4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 352,
+      "split": "train",
+      "frame_sha256": "d7ad9dfe0cc4cb89c8685e4e2c0b8dc7c85777491d3e8c1966bf3e68d7b06f57",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.468480633919825,
+        "y": 69.0,
+        "z": 245.42029543139668,
+        "yaw": -121.91829,
+        "pitch": -10.024894,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.648839950561523,
+      "old_reach": -1,
+      "four_block": 0,
+      "engine_reach": 0,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 4,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 361,
+      "split": "train",
+      "frame_sha256": "e182e3c2f0fbdf37382d0e5c4f799c18375741bf2221544a33ca791f204327d5",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        59,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.468480633919825,
+        "y": 69.0,
+        "z": 245.42029543139668,
+        "yaw": -117.91829,
+        "pitch": -10.024894,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": false,
+      "distance": 6.357006072998047,
+      "old_reach": -1,
+      "four_block": -1,
+      "engine_reach": -1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 8,
+      "pitch_offset": 0
+    },
+    {
+      "map_seed": 33422,
+      "row": 370,
+      "split": "train",
+      "frame_sha256": "b69a8302490a238a219626416e51133c37ff2d7cd30aab115d6af081aa65efac",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.468480633919825,
+        "y": 69.0,
+        "z": 245.42029543139668,
+        "yaw": -125.91829,
+        "pitch": -14.024894,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.494544506072998,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 0,
+      "pitch_offset": -4
+    },
+    {
+      "map_seed": 33422,
+      "row": 379,
+      "split": "train",
+      "frame_sha256": "5a117861b9d548a7afde23f972a15cadeeb5b328e4cdd45f6d8a44a71d8c9c7b",
+      "target_block": [
+        57,
+        71,
+        242
+      ],
+      "hit_block": [
+        57,
+        71,
+        242
+      ],
+      "state": {
+        "x": 53.468480633919825,
+        "y": 69.0,
+        "z": 245.42029543139668,
+        "yaw": -125.91829,
+        "pitch": -6.0248938,
+        "life": 20.0,
+        "air": 300.0
+      },
+      "same_log": true,
+      "distance": 4.384755611419678,
+      "old_reach": 0,
+      "four_block": 0,
+      "engine_reach": 1,
+      "scores": {},
+      "requested_range": 4.38,
+      "yaw_offset": 0,
+      "pitch_offset": 4
+    }
+  ],
+  "cross_cutoff_image_differences": [
+    {
+      "map_seed": 33402,
+      "rows": [
+        50,
+        59
+      ],
+      "distances": [
+        3.6990458965301514,
+        4.335704803466797
+      ],
+      "yaw_offsets": [
+        0,
+        -8
+      ],
+      "same_station": true,
+      "center32_mae": 23.9716796875,
+      "full64_mae": 20.405680338541668
+    },
+    {
+      "map_seed": 33402,
+      "rows": [
+        50,
+        86
+      ],
+      "distances": [
+        3.6990458965301514,
+        4.2107672691345215
+      ],
+      "yaw_offsets": [
+        0,
+        8
+      ],
+      "same_station": true,
+      "center32_mae": 30.152018229166668,
+      "full64_mae": 20.983723958333332
+    },
+    {
+      "map_seed": 33402,
+      "rows": [
+        50,
+        231
+      ],
+      "distances": [
+        3.6990458965301514,
+        4.140100479125977
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 21.87890625,
+      "full64_mae": 24.328857421875
+    },
+    {
+      "map_seed": 33402,
+      "rows": [
+        50,
+        322
+      ],
+      "distances": [
+        3.6990458965301514,
+        4.392751216888428
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 28.807942708333332,
+      "full64_mae": 33.669677734375
+    },
+    {
+      "map_seed": 33402,
+      "rows": [
+        141,
+        159
+      ],
+      "distances": [
+        3.9516847133636475,
+        4.166897773742676
+      ],
+      "yaw_offsets": [
+        0,
+        -4
+      ],
+      "same_station": true,
+      "center32_mae": 15.2880859375,
+      "full64_mae": 12.407552083333334
+    },
+    {
+      "map_seed": 33402,
+      "rows": [
+        141,
+        168
+      ],
+      "distances": [
+        3.9516847133636475,
+        4.196892738342285
+      ],
+      "yaw_offsets": [
+        0,
+        4
+      ],
+      "same_station": true,
+      "center32_mae": 16.613932291666668,
+      "full64_mae": 12.564778645833334
+    },
+    {
+      "map_seed": 33402,
+      "rows": [
+        141,
+        177
+      ],
+      "distances": [
+        3.9516847133636475,
+        4.498355388641357
+      ],
+      "yaw_offsets": [
+        0,
+        8
+      ],
+      "same_station": true,
+      "center32_mae": 28.221028645833332,
+      "full64_mae": 19.198893229166668
+    },
+    {
+      "map_seed": 33402,
+      "rows": [
+        141,
+        231
+      ],
+      "distances": [
+        3.9516847133636475,
+        4.140100479125977
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 10.639973958333334,
+      "full64_mae": 11.9609375
+    },
+    {
+      "map_seed": 33402,
+      "rows": [
+        141,
+        322
+      ],
+      "distances": [
+        3.9516847133636475,
+        4.392751216888428
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 18.673177083333332,
+      "full64_mae": 21.601725260416668
+    },
+    {
+      "map_seed": 33412,
+      "rows": [
+        67,
+        248
+      ],
+      "distances": [
+        3.7198591232299805,
+        4.160937309265137
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 17.055013020833332,
+      "full64_mae": 18.78173828125
+    },
+    {
+      "map_seed": 33412,
+      "rows": [
+        67,
+        339
+      ],
+      "distances": [
+        3.7198591232299805,
+        4.413597106933594
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 20.4677734375,
+      "full64_mae": 26.719075520833332
+    },
+    {
+      "map_seed": 33412,
+      "rows": [
+        157,
+        248
+      ],
+      "distances": [
+        3.908277988433838,
+        4.160937309265137
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 12.26171875,
+      "full64_mae": 15.108642578125
+    },
+    {
+      "map_seed": 33412,
+      "rows": [
+        157,
+        339
+      ],
+      "distances": [
+        3.908277988433838,
+        4.413597106933594
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 15.819661458333334,
+      "full64_mae": 22.600992838541668
+    },
+    {
+      "map_seed": 33422,
+      "rows": [
+        53,
+        62
+      ],
+      "distances": [
+        3.7447452545166016,
+        4.210610389709473
+      ],
+      "yaw_offsets": [
+        0,
+        -8
+      ],
+      "same_station": true,
+      "center32_mae": 31.732747395833332,
+      "full64_mae": 20.474934895833332
+    },
+    {
+      "map_seed": 33422,
+      "rows": [
+        53,
+        89
+      ],
+      "distances": [
+        3.7447452545166016,
+        4.391690254211426
+      ],
+      "yaw_offsets": [
+        0,
+        8
+      ],
+      "same_station": true,
+      "center32_mae": 30.353190104166668,
+      "full64_mae": 22.027669270833332
+    },
+    {
+      "map_seed": 33422,
+      "rows": [
+        53,
+        234
+      ],
+      "distances": [
+        3.7447452545166016,
+        4.178437232971191
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 16.7958984375,
+      "full64_mae": 19.194498697916668
+    },
+    {
+      "map_seed": 33422,
+      "rows": [
+        53,
+        325
+      ],
+      "distances": [
+        3.7447452545166016,
+        4.428110122680664
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 22.3681640625,
+      "full64_mae": 23.399251302083332
+    },
+    {
+      "map_seed": 33422,
+      "rows": [
+        143,
+        152
+      ],
+      "distances": [
+        3.9290008544921875,
+        4.41758918762207
+      ],
+      "yaw_offsets": [
+        0,
+        -8
+      ],
+      "same_station": true,
+      "center32_mae": 31.847981770833332,
+      "full64_mae": 21.045084635416668
+    },
+    {
+      "map_seed": 33422,
+      "rows": [
+        143,
+        161
+      ],
+      "distances": [
+        3.9290008544921875,
+        4.148685932159424
+      ],
+      "yaw_offsets": [
+        0,
+        -4
+      ],
+      "same_station": true,
+      "center32_mae": 19.728841145833332,
+      "full64_mae": 14.438151041666666
+    },
+    {
+      "map_seed": 33422,
+      "rows": [
+        143,
+        170
+      ],
+      "distances": [
+        3.9290008544921875,
+        4.0941386222839355
+      ],
+      "yaw_offsets": [
+        0,
+        4
+      ],
+      "same_station": true,
+      "center32_mae": 18.6513671875,
+      "full64_mae": 15.082356770833334
+    },
+    {
+      "map_seed": 33422,
+      "rows": [
+        143,
+        234
+      ],
+      "distances": [
+        3.9290008544921875,
+        4.178437232971191
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 10.034505208333334,
+      "full64_mae": 12.37255859375
+    },
+    {
+      "map_seed": 33422,
+      "rows": [
+        143,
+        325
+      ],
+      "distances": [
+        3.9290008544921875,
+        4.428110122680664
+      ],
+      "yaw_offsets": [
+        0,
+        0
+      ],
+      "same_station": false,
+      "center32_mae": 16.653645833333332,
+      "full64_mae": 17.8271484375
+    }
+  ]
+}

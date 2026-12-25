@@ -1,0 +1,2719 @@
+{
+  "149": [
+    {
+      "seed": 149,
+      "ticks": 6000,
+      "start": [
+        47.5,
+        73.0,
+        196.5,
+        0.0,
+        0.0
+      ],
+      "success": {
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "shelter": false,
+        "nightfall": false,
+        "survive_day": false,
+        "hunt": false,
+        "eat": false,
+        "torch": false,
+        "explore": false
+      },
+      "times": {
+        "log1": 1521,
+        "log3": 1724,
+        "table": 1759,
+        "placed": 1775,
+        "sword": 1786,
+        "pickaxe": 1802,
+        "wield": 1810
+      },
+      "life": 20.0,
+      "hunt_start": 1810,
+      "radius": 1.7,
+      "locks": 0,
+      "attacks": 0,
+      "brush_swings": 0,
+      "hits": [],
+      "slow": [
+        {
+          "t": 1810,
+          "pos": [
+            59.97768883295009,
+            189.5739709853825
+          ],
+          "actions": [
+            [
+              "daylight",
+              73
+            ],
+            [
+              "exit_right",
+              1
+            ],
+            [
+              "probe_exit",
+              1
+            ]
+          ],
+          "seen": 0,
+          "forward": 33
+        },
+        {
+          "t": 2010,
+          "pos": [
+            60.627341428532674,
+            190.43250924013788
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 25
+        },
+        {
+          "t": 2210,
+          "pos": [
+            59.6869308297966,
+            190.66076670167968
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 21
+        },
+        {
+          "t": 2410,
+          "pos": [
+            59.95204514841055,
+            190.38018193020818
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 24
+        },
+        {
+          "t": 2610,
+          "pos": [
+            60.325433191608745,
+            189.79354404549488
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 22
+        },
+        {
+          "t": 2810,
+          "pos": [
+            60.204104155198124,
+            190.5615680484944
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 23
+        },
+        {
+          "t": 3010,
+          "pos": [
+            60.3344544581377,
+            189.42076288204387
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 23
+        },
+        {
+          "t": 3210,
+          "pos": [
+            60.528762021489335,
+            190.22679343811194
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 22
+        },
+        {
+          "t": 3410,
+          "pos": [
+            60.69999998807907,
+            189.94022816144226
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 24
+        },
+        {
+          "t": 3610,
+          "pos": [
+            60.25383090318295,
+            190.25778405099302
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 21
+        },
+        {
+          "t": 3810,
+          "pos": [
+            60.69999998807907,
+            190.69999998807907
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 25
+        },
+        {
+          "t": 4010,
+          "pos": [
+            60.12774913899042,
+            190.47647277154147
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 20
+        },
+        {
+          "t": 4210,
+          "pos": [
+            60.67729189632779,
+            190.6757656746915
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 25
+        },
+        {
+          "t": 4410,
+          "pos": [
+            59.70354470380797,
+            190.69999998807907
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 21
+        },
+        {
+          "t": 4610,
+          "pos": [
+            59.995152559124755,
+            190.32364865092237
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 24
+        },
+        {
+          "t": 4810,
+          "pos": [
+            59.665448818786615,
+            190.30521342042675
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 22
+        },
+        {
+          "t": 5010,
+          "pos": [
+            60.17184209671578,
+            189.99040780956136
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 23
+        },
+        {
+          "t": 5210,
+          "pos": [
+            60.28114896476615,
+            189.69286281555932
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 23
+        },
+        {
+          "t": 5410,
+          "pos": [
+            60.40502927513049,
+            190.66974715654214
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 22
+        },
+        {
+          "t": 5610,
+          "pos": [
+            60.48297692345428,
+            189.52588727582184
+          ],
+          "actions": [
+            [
+              "daylight",
+              50
+            ]
+          ],
+          "seen": 0,
+          "forward": 24
+        }
+      ],
+      "actions": [
+        [
+          "daylight",
+          1070
+        ],
+        [
+          "exit_right",
+          1
+        ],
+        [
+          "probe_exit",
+          1
+        ]
+      ]
+    },
+    {
+      "seed": 149,
+      "ticks": 6000,
+      "start": [
+        47.5,
+        73.0,
+        196.5,
+        0.0,
+        0.0
+      ],
+      "success": {
+        "wood": false,
+        "craft": true,
+        "tools": true,
+        "shelter": false,
+        "nightfall": false,
+        "survive_day": false,
+        "hunt": false,
+        "eat": false,
+        "torch": false,
+        "explore": false
+      },
+      "times": {
+        "log1": 1381,
+        "log3": 3363,
+        "table": 3398,
+        "placed": 3414,
+        "sword": 3425,
+        "pickaxe": 3441,
+        "wield": 3449
+      },
+      "life": 20.0,
+      "hunt_start": 3449,
+      "radius": 2.1,
+      "locks": 0,
+      "attacks": 0,
+      "brush_swings": 207,
+      "hits": [],
+      "slow": [
+        {
+          "t": 3449,
+          "pos": [
+            58.815472948178545,
+            182.74169307017885
+          ],
+          "actions": [
+            [
+              "daylight",
+              69
+            ],
+            [
+              "clear_brush",
+              18
+            ],
+            [
+              "exit_right",
+              1
+            ],
+            [
+              "probe_exit",
+              1
+            ]
+          ],
+          "seen": 0,
+          "forward": 38
+        },
+        {
+          "t": 3849,
+          "pos": [
+            59.69999998807907,
+            181.52200670482083
+          ],
+          "actions": [
+            [
+              "daylight",
+              40
+            ],
+            [
+              "clear_brush",
+              36
+            ]
+          ],
+          "seen": 0,
+          "forward": 26
+        },
+        {
+          "t": 4049,
+          "pos": [
+            59.62389630815005,
+            182.73296041846694
+          ],
+          "actions": [
+            [
+              "daylight",
+              40
+            ],
+            [
+              "clear_brush",
+              36
+            ]
+          ],
+          "seen": 0,
+          "forward": 28
+        },
+        {
+          "t": 4249,
+          "pos": [
+            58.79873047047475,
+            182.82029178073066
+          ],
+          "actions": [
+            [
+              "daylight",
+              42
+            ],
+            [
+              "clear_brush",
+              27
+            ]
+          ],
+          "seen": 0,
+          "forward": 24
+        },
+        {
+          "t": 4449,
+          "pos": [
+            57.987185174587765,
+            182.3515927659287
+          ],
+          "actions": [
+            [
+              "daylight",
+              43
+            ],
+            [
+              "clear_brush",
+              27
+            ]
+          ],
+          "seen": 0,
+          "forward": 30
+        },
+        {
+          "t": 4649,
+          "pos": [
+            58.757885545652535,
+            183.07830558359908
+          ],
+          "actions": [
+            [
+              "daylight",
+              40
+            ],
+            [
+              "clear_brush",
+              36
+            ]
+          ],
+          "seen": 0,
+          "forward": 28
+        },
+        {
+          "t": 4849,
+          "pos": [
+            58.82426081703491,
+            183.52350741048525
+          ],
+          "actions": [
+            [
+              "daylight",
+              40
+            ],
+            [
+              "clear_brush",
+              36
+            ]
+          ],
+          "seen": 0,
+          "forward": 26
+        },
+        {
+          "t": 5449,
+          "pos": [
+            58.63392774555145,
+            183.10936076267294
+          ],
+          "actions": [
+            [
+              "daylight",
+              42
+            ],
+            [
+              "clear_brush",
+              27
+            ]
+          ],
+          "seen": 0,
+          "forward": 25
+        }
+      ],
+      "actions": [
+        [
+          "daylight",
+          547
+        ],
+        [
+          "clear_brush",
+          414
+        ],
+        [
+          "exit_right",
+          1
+        ],
+        [
+          "probe_exit",
+          1
+        ]
+      ]
+    }
+  ],
+  "47": [
+    {
+      "seed": 47,
+      "ticks": 6000,
+      "start": [
+        -149.5,
+        72.0,
+        246.5,
+        0.0,
+        0.0
+      ],
+      "success": {
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "shelter": false,
+        "nightfall": false,
+        "survive_day": false,
+        "hunt": true,
+        "eat": false,
+        "torch": false,
+        "explore": true
+      },
+      "times": {
+        "log1": 294,
+        "log3": 470,
+        "table": 799,
+        "placed": 815,
+        "sword": 826,
+        "pickaxe": 842,
+        "wield": 850,
+        "meat": 5247
+      },
+      "life": 20.0,
+      "hunt_start": 850,
+      "radius": 48.1,
+      "locks": 2,
+      "attacks": 1,
+      "brush_swings": 0,
+      "hits": [
+        5238
+      ],
+      "slow": [
+        {
+          "t": 2450,
+          "pos": [
+            -76.30467600701377,
+            278.69999998807907
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              34
+            ],
+            [
+              "hunt_out",
+              30
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "exit_right",
+              3
+            ]
+          ],
+          "seen": 0,
+          "forward": 51
+        },
+        {
+          "t": 2650,
+          "pos": [
+            -76.30000001192093,
+            278.69999998807907
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              37
+            ],
+            [
+              "hunt_out",
+              29
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "exit_right",
+              2
+            ]
+          ],
+          "seen": 0,
+          "forward": 51
+        },
+        {
+          "t": 2850,
+          "pos": [
+            -76.30000001192093,
+            278.69999998807907
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              26
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 54
+        },
+        {
+          "t": 3050,
+          "pos": [
+            -76.30000001192093,
+            278.69999998807907
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              26
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 54
+        },
+        {
+          "t": 3250,
+          "pos": [
+            -76.30000001192093,
+            278.4585474712041
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              26
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 54
+        },
+        {
+          "t": 3450,
+          "pos": [
+            -76.30000001192093,
+            278.19217284249737
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              26
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 54
+        },
+        {
+          "t": 3650,
+          "pos": [
+            -76.30000001192093,
+            277.9256925855823
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              26
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 54
+        },
+        {
+          "t": 3850,
+          "pos": [
+            -76.30000001192093,
+            277.7018703863723
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              26
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 54
+        },
+        {
+          "t": 4050,
+          "pos": [
+            -76.30000001192093,
+            277.5296025679013
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              26
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 55
+        },
+        {
+          "t": 4250,
+          "pos": [
+            -76.30000001192093,
+            277.3472830464113
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              29
+            ],
+            [
+              "daylight",
+              8
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 55
+        },
+        {
+          "t": 4450,
+          "pos": [
+            -76.30000001192093,
+            277.94381020567823
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              30
+            ],
+            [
+              "daylight",
+              7
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 55
+        },
+        {
+          "t": 4650,
+          "pos": [
+            -76.56723168716198,
+            278.69999998807907
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              49
+            ],
+            [
+              "hunt_out",
+              30
+            ],
+            [
+              "daylight",
+              7
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 58
+        },
+        {
+          "t": 4850,
+          "pos": [
+            -76.56723168716198,
+            278.69999998807907
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              37
+            ],
+            [
+              "hunt_out",
+              27
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "hunt_return",
+              3
+            ],
+            [
+              "exit_right",
+              1
+            ]
+          ],
+          "seen": 0,
+          "forward": 49
+        }
+      ],
+      "actions": [
+        [
+          "probe_exit",
+          700
+        ],
+        [
+          "hunt_out",
+          690
+        ],
+        [
+          "daylight",
+          165
+        ],
+        [
+          "exit_right",
+          50
+        ],
+        [
+          "hunt_return",
+          41
+        ],
+        [
+          "measure_floor",
+          13
+        ],
+        [
+          "settle_step",
+          11
+        ],
+        [
+          "take_step",
+          6
+        ]
+      ]
+    },
+    {
+      "seed": 47,
+      "ticks": 6000,
+      "start": [
+        -149.5,
+        72.0,
+        246.5,
+        0.0,
+        0.0
+      ],
+      "success": {
+        "wood": false,
+        "craft": true,
+        "tools": true,
+        "shelter": false,
+        "nightfall": false,
+        "survive_day": false,
+        "hunt": false,
+        "eat": false,
+        "torch": false,
+        "explore": false
+      },
+      "times": {
+        "log1": 294,
+        "log3": 2661,
+        "table": 2696,
+        "placed": 2712,
+        "sword": 2723,
+        "pickaxe": 2739,
+        "wield": 2747
+      },
+      "life": 20.0,
+      "hunt_start": 2747,
+      "radius": 7.0,
+      "locks": 14,
+      "attacks": 0,
+      "brush_swings": 165,
+      "hits": [],
+      "slow": [
+        {
+          "t": 3147,
+          "pos": [
+            -142.52355916883738,
+            241.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              106
+            ],
+            [
+              "clear_brush",
+              36
+            ],
+            [
+              "hunt_out",
+              14
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 76
+        },
+        {
+          "t": 3747,
+          "pos": [
+            -139.62315018429695,
+            238.30000001192093
+          ],
+          "actions": [
+            [
+              "hunt_out",
+              18
+            ],
+            [
+              "clear_brush",
+              18
+            ],
+            [
+              "approach",
+              9
+            ],
+            [
+              "hold_prey",
+              7
+            ],
+            [
+              "reacquire",
+              6
+            ]
+          ],
+          "seen": 13,
+          "forward": 29
+        },
+        {
+          "t": 3947,
+          "pos": [
+            -140.1671798103538,
+            238.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              70
+            ],
+            [
+              "hunt_out",
+              26
+            ],
+            [
+              "clear_brush",
+              9
+            ],
+            [
+              "exit_right",
+              2
+            ],
+            [
+              "hold_prey",
+              2
+            ]
+          ],
+          "seen": 1,
+          "forward": 61
+        },
+        {
+          "t": 4147,
+          "pos": [
+            -139.90723961366254,
+            238.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              63
+            ],
+            [
+              "hunt_out",
+              22
+            ],
+            [
+              "clear_brush",
+              22
+            ],
+            [
+              "hold_prey",
+              5
+            ],
+            [
+              "exit_right",
+              2
+            ]
+          ],
+          "seen": 1,
+          "forward": 57
+        },
+        {
+          "t": 4347,
+          "pos": [
+            -139.9248778528731,
+            238.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              69
+            ],
+            [
+              "clear_brush",
+              19
+            ],
+            [
+              "hunt_out",
+              18
+            ],
+            [
+              "hold_prey",
+              5
+            ],
+            [
+              "approach",
+              2
+            ]
+          ],
+          "seen": 3,
+          "forward": 57
+        },
+        {
+          "t": 4547,
+          "pos": [
+            -139.32580980907386,
+            238.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              64
+            ],
+            [
+              "hunt_out",
+              23
+            ],
+            [
+              "clear_brush",
+              22
+            ],
+            [
+              "hold_prey",
+              4
+            ],
+            [
+              "exit_right",
+              2
+            ]
+          ],
+          "seen": 1,
+          "forward": 59
+        },
+        {
+          "t": 4747,
+          "pos": [
+            -139.35321053000658,
+            238.30000001192093
+          ],
+          "actions": [
+            [
+              "hunt_out",
+              22
+            ],
+            [
+              "clear_brush",
+              12
+            ],
+            [
+              "approach",
+              7
+            ],
+            [
+              "hold_prey",
+              6
+            ],
+            [
+              "reacquire",
+              4
+            ]
+          ],
+          "seen": 12,
+          "forward": 30
+        },
+        {
+          "t": 4947,
+          "pos": [
+            -140.26540849160526,
+            238.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              88
+            ],
+            [
+              "hunt_return",
+              11
+            ],
+            [
+              "hunt_out",
+              10
+            ],
+            [
+              "clear_brush",
+              8
+            ],
+            [
+              "exit_right",
+              6
+            ]
+          ],
+          "seen": 1,
+          "forward": 56
+        },
+        {
+          "t": 5347,
+          "pos": [
+            -140.69999998807907,
+            241.15857594937296
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              31
+            ],
+            [
+              "clear_brush",
+              31
+            ],
+            [
+              "hunt_return",
+              28
+            ],
+            [
+              "hold_prey",
+              4
+            ],
+            [
+              "exit_right",
+              2
+            ]
+          ],
+          "seen": 2,
+          "forward": 46
+        },
+        {
+          "t": 5547,
+          "pos": [
+            -140.13175475979497,
+            241.29857896548256
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              81
+            ],
+            [
+              "clear_brush",
+              34
+            ],
+            [
+              "hunt_return",
+              18
+            ],
+            [
+              "exit_right",
+              4
+            ],
+            [
+              "explore",
+              1
+            ]
+          ],
+          "seen": 0,
+          "forward": 64
+        }
+      ],
+      "actions": [
+        [
+          "probe_exit",
+          1111
+        ],
+        [
+          "clear_brush",
+          306
+        ],
+        [
+          "hunt_out",
+          269
+        ],
+        [
+          "hunt_return",
+          92
+        ],
+        [
+          "exit_right",
+          41
+        ],
+        [
+          "hold_prey",
+          35
+        ],
+        [
+          "approach",
+          19
+        ],
+        [
+          "aim",
+          12
+        ]
+      ]
+    }
+  ],
+  "11": [
+    {
+      "seed": 11,
+      "ticks": 6000,
+      "start": [
+        -117.5,
+        65.0,
+        235.5,
+        0.0,
+        0.0
+      ],
+      "success": {
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "shelter": false,
+        "nightfall": false,
+        "survive_day": false,
+        "hunt": false,
+        "eat": false,
+        "torch": false,
+        "explore": false
+      },
+      "times": {
+        "log1": 685,
+        "log3": 900,
+        "table": 1635,
+        "placed": 1651,
+        "sword": 1662,
+        "pickaxe": 1678,
+        "wield": 1686
+      },
+      "life": 20.0,
+      "hunt_start": 1686,
+      "radius": 17.9,
+      "locks": 5,
+      "attacks": 2,
+      "brush_swings": 0,
+      "hits": [
+        3950
+      ],
+      "slow": [
+        {
+          "t": 2086,
+          "pos": [
+            -108.49456772582958,
+            224.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              37
+            ],
+            [
+              "daylight",
+              22
+            ],
+            [
+              "hunt_out",
+              18
+            ],
+            [
+              "exit_right",
+              2
+            ]
+          ],
+          "seen": 0,
+          "forward": 47
+        },
+        {
+          "t": 2286,
+          "pos": [
+            -108.42686460400103,
+            224.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              26
+            ],
+            [
+              "daylight",
+              22
+            ],
+            [
+              "hunt_out",
+              21
+            ],
+            [
+              "exit_right",
+              3
+            ]
+          ],
+          "seen": 0,
+          "forward": 44
+        },
+        {
+          "t": 2486,
+          "pos": [
+            -108.4248840188676,
+            224.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              26
+            ],
+            [
+              "daylight",
+              22
+            ],
+            [
+              "hunt_out",
+              21
+            ],
+            [
+              "exit_right",
+              3
+            ]
+          ],
+          "seen": 0,
+          "forward": 44
+        },
+        {
+          "t": 2686,
+          "pos": [
+            -108.42910074850181,
+            224.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              26
+            ],
+            [
+              "daylight",
+              22
+            ],
+            [
+              "hunt_out",
+              21
+            ],
+            [
+              "exit_right",
+              3
+            ]
+          ],
+          "seen": 0,
+          "forward": 44
+        },
+        {
+          "t": 2886,
+          "pos": [
+            -108.43331747813602,
+            224.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              26
+            ],
+            [
+              "daylight",
+              22
+            ],
+            [
+              "hunt_out",
+              21
+            ],
+            [
+              "exit_right",
+              3
+            ]
+          ],
+          "seen": 0,
+          "forward": 44
+        },
+        {
+          "t": 3086,
+          "pos": [
+            -108.43753420777023,
+            224.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              26
+            ],
+            [
+              "daylight",
+              22
+            ],
+            [
+              "hunt_out",
+              21
+            ],
+            [
+              "exit_right",
+              3
+            ]
+          ],
+          "seen": 0,
+          "forward": 44
+        },
+        {
+          "t": 3286,
+          "pos": [
+            -108.44175093740444,
+            224.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              26
+            ],
+            [
+              "daylight",
+              22
+            ],
+            [
+              "hunt_out",
+              21
+            ],
+            [
+              "exit_right",
+              3
+            ]
+          ],
+          "seen": 0,
+          "forward": 46
+        },
+        {
+          "t": 3486,
+          "pos": [
+            -108.47978995929886,
+            224.30000001192093
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              26
+            ],
+            [
+              "hunt_out",
+              25
+            ],
+            [
+              "daylight",
+              18
+            ],
+            [
+              "exit_right",
+              3
+            ]
+          ],
+          "seen": 0,
+          "forward": 44
+        },
+        {
+          "t": 3686,
+          "pos": [
+            -109.24213056782428,
+            224.38873083536203
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              26
+            ],
+            [
+              "hunt_out",
+              22
+            ],
+            [
+              "daylight",
+              18
+            ],
+            [
+              "exit_right",
+              3
+            ],
+            [
+              "hold_prey",
+              2
+            ]
+          ],
+          "seen": 1,
+          "forward": 42
+        },
+        {
+          "t": 4486,
+          "pos": [
+            -108.2957321704198,
+            209.74708212735348
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              116
+            ],
+            [
+              "hunt_out",
+              13
+            ],
+            [
+              "survey",
+              6
+            ],
+            [
+              "exit_right",
+              2
+            ],
+            [
+              "turn",
+              1
+            ]
+          ],
+          "seen": 0,
+          "forward": 63
+        },
+        {
+          "t": 4686,
+          "pos": [
+            -107.7000587550507,
+            209.31180357137407
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              147
+            ],
+            [
+              "survey",
+              7
+            ],
+            [
+              "hunt_out",
+              5
+            ],
+            [
+              "exit_right",
+              5
+            ]
+          ],
+          "seen": 0,
+          "forward": 73
+        },
+        {
+          "t": 5686,
+          "pos": [
+            -111.63128775510349,
+            223.80677316602123
+          ],
+          "actions": [
+            [
+              "hunt_return",
+              37
+            ],
+            [
+              "probe_exit",
+              19
+            ],
+            [
+              "daylight",
+              8
+            ],
+            [
+              "exit_right",
+              3
+            ]
+          ],
+          "seen": 0,
+          "forward": 46
+        }
+      ],
+      "actions": [
+        [
+          "probe_exit",
+          911
+        ],
+        [
+          "hunt_out",
+          317
+        ],
+        [
+          "daylight",
+          253
+        ],
+        [
+          "hunt_return",
+          132
+        ],
+        [
+          "measure_floor",
+          91
+        ],
+        [
+          "exit_right",
+          51
+        ],
+        [
+          "settle_step",
+          44
+        ],
+        [
+          "steady",
+          28
+        ]
+      ]
+    },
+    {
+      "seed": 11,
+      "ticks": 6000,
+      "start": [
+        -117.5,
+        65.0,
+        235.5,
+        0.0,
+        0.0
+      ],
+      "success": {
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "shelter": false,
+        "nightfall": false,
+        "survive_day": false,
+        "hunt": true,
+        "eat": false,
+        "torch": false,
+        "explore": false
+      },
+      "times": {
+        "log1": 219,
+        "log3": 2233,
+        "log4": 2233,
+        "table": 2268,
+        "placed": 2340,
+        "sword": 2351,
+        "wield": 2351,
+        "pickaxe": 2367,
+        "meat": 3538
+      },
+      "life": 20.0,
+      "hunt_start": 2367,
+      "radius": 31.8,
+      "locks": 3,
+      "attacks": 3,
+      "brush_swings": 18,
+      "hits": [
+        3275,
+        3451,
+        3507
+      ],
+      "slow": [
+        {
+          "t": 2567,
+          "pos": [
+            -135.28867341929592,
+            230.17385373541316
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              50
+            ],
+            [
+              "hunt_out",
+              32
+            ],
+            [
+              "clear_brush",
+              18
+            ],
+            [
+              "exit_right",
+              4
+            ]
+          ],
+          "seen": 0,
+          "forward": 61
+        }
+      ],
+      "actions": [
+        [
+          "probe_exit",
+          184
+        ],
+        [
+          "hunt_out",
+          99
+        ],
+        [
+          "approach",
+          78
+        ],
+        [
+          "clear_brush",
+          40
+        ],
+        [
+          "measure_floor",
+          26
+        ],
+        [
+          "settle_step",
+          22
+        ],
+        [
+          "exit_right",
+          14
+        ],
+        [
+          "take_step",
+          12
+        ]
+      ]
+    }
+  ],
+  "83": [
+    {
+      "seed": 83,
+      "ticks": 6000,
+      "start": [
+        -246.5,
+        68.0,
+        176.5,
+        0.0,
+        0.0
+      ],
+      "success": {
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "shelter": false,
+        "nightfall": false,
+        "survive_day": false,
+        "hunt": false,
+        "eat": false,
+        "torch": false,
+        "explore": false
+      },
+      "times": {
+        "log1": 352,
+        "log3": 1553,
+        "table": 1635,
+        "placed": 1707,
+        "sword": 1718,
+        "pickaxe": 1734,
+        "wield": 1742
+      },
+      "life": 20.0,
+      "hunt_start": 1742,
+      "radius": 6.2,
+      "locks": 2,
+      "attacks": 0,
+      "brush_swings": 0,
+      "hits": [],
+      "slow": [
+        {
+          "t": 1942,
+          "pos": [
+            -247.03018541048058,
+            178.49955618960473
+          ],
+          "actions": [
+            [
+              "hunt_out",
+              28
+            ],
+            [
+              "daylight",
+              22
+            ]
+          ],
+          "seen": 0,
+          "forward": 30
+        },
+        {
+          "t": 2142,
+          "pos": [
+            -248.13742596392476,
+            179.69999998807907
+          ],
+          "actions": [
+            [
+              "daylight",
+              41
+            ],
+            [
+              "hunt_out",
+              9
+            ]
+          ],
+          "seen": 0,
+          "forward": 25
+        },
+        {
+          "t": 2342,
+          "pos": [
+            -248.50992034899826,
+            179.05972531616544
+          ],
+          "actions": [
+            [
+              "daylight",
+              32
+            ],
+            [
+              "hunt_out",
+              19
+            ]
+          ],
+          "seen": 0,
+          "forward": 25
+        },
+        {
+          "t": 2542,
+          "pos": [
+            -248.1026265226502,
+            179.265141732755
+          ],
+          "actions": [
+            [
+              "daylight",
+              37
+            ],
+            [
+              "hunt_out",
+              9
+            ],
+            [
+              "hold_prey",
+              2
+            ],
+            [
+              "approach",
+              1
+            ]
+          ],
+          "seen": 1,
+          "forward": 26
+        },
+        {
+          "t": 3342,
+          "pos": [
+            -248.26434391015206,
+            178.24314317527666
+          ],
+          "actions": [
+            [
+              "probe_exit",
+              45
+            ],
+            [
+              "hunt_out",
+              19
+            ],
+            [
+              "daylight",
+              11
+            ],
+            [
+              "survey",
+              5
+            ],
+            [
+              "turn",
+              2
+            ]
+          ],
+          "seen": 0,
+          "forward": 34
+        },
+        {
+          "t": 3542,
+          "pos": [
+            -248.66107402589464,
+            177.89498752264828
+          ],
+          "actions": [
+            [
+              "hunt_out",
+              22
+            ],
+            [
+              "daylight",
+              15
+            ],
+            [
+              "survey",
+              8
+            ],
+            [
+              "explore",
+              3
+            ],
+            [
+              "hold_prey",
+              2
+            ]
+          ],
+          "seen": 1,
+          "forward": 13
+        },
+        {
+          "t": 3742,
+          "pos": [
+            -249.05925639778692,
+            179.04515781866084
+          ],
+          "actions": [
+            [
+              "daylight",
+              34
+            ],
+            [
+              "hunt_out",
+              14
+            ],
+            [
+              "explore",
+              1
+            ]
+          ],
+          "seen": 0,
+          "forward": 24
+        },
+        {
+          "t": 5142,
+          "pos": [
+            -250.30000001192093,
+            178.05443634934653
+          ],
+          "actions": [
+            [
+              "daylight",
+              44
+            ],
+            [
+              "hunt_return",
+              6
+            ]
+          ],
+          "seen": 0,
+          "forward": 27
+        },
+        {
+          "t": 5342,
+          "pos": [
+            -250.30000001192093,
+            178.16521236852245
+          ],
+          "actions": [
+            [
+              "daylight",
+              44
+            ],
+            [
+              "hunt_return",
+              6
+            ]
+          ],
+          "seen": 0,
+          "forward": 28
+        },
+        {
+          "t": 5542,
+          "pos": [
+            -250.30000001192093,
+            178.24556904014042
+          ],
+          "actions": [
+            [
+              "daylight",
+              44
+            ],
+            [
+              "hunt_return",
+              6
+            ]
+          ],
+          "seen": 0,
+          "forward": 29
+        },
+        {
+          "t": 5742,
+          "pos": [
+            -250.30000001192093,
+            178.33195658973096
+          ],
+          "actions": [
+            [
+              "daylight",
+              45
+            ],
+            [
+              "hunt_return",
+              5
+            ]
+          ],
+          "seen": 0,
+          "forward": 28
+        }
+      ],
+      "actions": [
+        [
+          "daylight",
+          697
+        ],
+        [
+          "hunt_out",
+          275
+        ],
+        [
+          "probe_exit",
+          134
+        ],
+        [
+          "hunt_return",
+          29
+        ],
+        [
+          "survey",
+          16
+        ],
+        [
+          "exit_right",
+          4
+        ],
+        [
+          "hold_prey",
+          4
+        ],
+        [
+          "explore",
+          4
+        ]
+      ]
+    },
+    {
+      "seed": 83,
+      "ticks": 6000,
+      "start": [
+        -246.5,
+        68.0,
+        176.5,
+        0.0,
+        0.0
+      ],
+      "success": {
+        "wood": true,
+        "craft": true,
+        "tools": true,
+        "shelter": false,
+        "nightfall": false,
+        "survive_day": false,
+        "hunt": false,
+        "eat": false,
+        "torch": false,
+        "explore": false
+      },
+      "times": {
+        "log1": 485,
+        "log3": 566,
+        "table": 1635,
+        "placed": 1707,
+        "sword": 1718,
+        "pickaxe": 1734,
+        "wield": 1742
+      },
+      "life": 20.0,
+      "hunt_start": 1742,
+      "radius": 6.0,
+      "locks": 12,
+      "attacks": 0,
+      "brush_swings": 211,
+      "hits": [],
+      "slow": [
+        {
+          "t": 2142,
+          "pos": [
+            -236.71335064627567,
+            186.69999998807907
+          ],
+          "actions": [
+            [
+              "clear_brush",
+              33
+            ],
+            [
+              "daylight",
+              25
+            ],
+            [
+              "hunt_out",
+              17
+            ]
+          ],
+          "seen": 0,
+          "forward": 28
+        },
+        {
+          "t": 2742,
+          "pos": [
+            -236.9370901993081,
+            186.69999998807907
+          ],
+          "actions": [
+            [
+              "hunt_out",
+              28
+            ],
+            [
+              "clear_brush",
+              21
+            ],
+            [
+              "measure_floor",
+              13
+            ],
+            [
+              "restore_view",
+              6
+            ],
+            [
+              "daylight",
+              6
+            ]
+          ],
+          "seen": 1,
+          "forward": 23
+        },
+        {
+          "t": 2942,
+          "pos": [
+            -238.29617862686726,
+            186.60308612625946
+          ],
+          "actions": [
+            [
+              "daylight",
+              28
+            ],
+            [
+              "clear_brush",
+              18
+            ],
+            [
+              "hunt_out",
+              17
+            ]
+          ],
+          "seen": 0,
+          "forward": 19
+        },
+        {
+          "t": 3142,
+          "pos": [
+            -238.29981972925265,
+            186.69999998807907
+          ],
+          "actions": [
+            [
+              "clear_brush",
+              35
+            ],
+            [
+              "daylight",
+              23
+            ],
+            [
+              "hunt_out",
+              15
+            ],
+            [
+              "hold_prey",
+              3
+            ],
+            [
+              "aim",
+              1
+            ]
+          ],
+          "seen": 1,
+          "forward": 17
+        },
+        {
+          "t": 3342,
+          "pos": [
+            -238.2989223569174,
+            186.68205332569778
+          ],
+          "actions": [
+            [
+              "clear_brush",
+              19
+            ],
+            [
+              "daylight",
+              18
+            ],
+            [
+              "hunt_out",
+              12
+            ],
+            [
+              "approach",
+              4
+            ],
+            [
+              "reacquire",
+              4
+            ]
+          ],
+          "seen": 7,
+          "forward": 21
+        },
+        {
+          "t": 3542,
+          "pos": [
+            -238.29914605358778,
+            186.61283637861914
+          ],
+          "actions": [
+            [
+              "daylight",
+              28
+            ],
+            [
+              "clear_brush",
+              18
+            ],
+            [
+              "hunt_out",
+              17
+            ]
+          ],
+          "seen": 0,
+          "forward": 19
+        },
+        {
+          "t": 3742,
+          "pos": [
+            -238.29968032857784,
+            186.69999998807907
+          ],
+          "actions": [
+            [
+              "clear_brush",
+              36
+            ],
+            [
+              "daylight",
+              22
+            ],
+            [
+              "hunt_out",
+              16
+            ],
+            [
+              "hold_prey",
+              2
+            ],
+            [
+              "aim",
+              1
+            ]
+          ],
+          "seen": 1,
+          "forward": 18
+        },
+        {
+          "t": 3942,
+          "pos": [
+            -238.2997927277865,
+            186.65658787241475
+          ],
+          "actions": [
+            [
+              "daylight",
+              24
+            ],
+            [
+              "clear_brush",
+              18
+            ],
+            [
+              "hunt_out",
+              17
+            ],
+            [
+              "hold_prey",
+              2
+            ],
+            [
+              "aim",
+              1
+            ]
+          ],
+          "seen": 1,
+          "forward": 15
+        },
+        {
+          "t": 4142,
+          "pos": [
+            -238.2889136466477,
+            186.63693352035122
+          ],
+          "actions": [
+            [
+              "daylight",
+              26
+            ],
+            [
+              "clear_brush",
+              18
+            ],
+            [
+              "hunt_out",
+              16
+            ],
+            [
+              "hold_prey",
+              2
+            ],
+            [
+              "aim",
+              1
+            ]
+          ],
+          "seen": 1,
+          "forward": 17
+        },
+        {
+          "t": 4342,
+          "pos": [
+            -238.29937718947554,
+            186.69999998807907
+          ],
+          "actions": [
+            [
+              "clear_brush",
+              36
+            ],
+            [
+              "daylight",
+              24
+            ],
+            [
+              "hunt_out",
+              16
+            ]
+          ],
+          "seen": 0,
+          "forward": 19
+        },
+        {
+          "t": 4542,
+          "pos": [
+            -238.1399581116676,
+            186.5981046369367
+          ],
+          "actions": [
+            [
+              "daylight",
+              26
+            ],
+            [
+              "clear_brush",
+              18
+            ],
+            [
+              "hunt_out",
+              17
+            ],
+            [
+              "hold_prey",
+              2
+            ],
+            [
+              "aim",
+              1
+            ]
+          ],
+          "seen": 1,
+          "forward": 19
+        },
+        {
+          "t": 4742,
+          "pos": [
+            -238.29979184636295,
+            186.69999998807907
+          ],
+          "actions": [
+            [
+              "clear_brush",
+              36
+            ],
+            [
+              "daylight",
+              25
+            ],
+            [
+              "hunt_out",
+              16
+            ]
+          ],
+          "seen": 0,
+          "forward": 19
+        },
+        {
+          "t": 5342,
+          "pos": [
+            -240.29918749296777,
+            185.92634083737514
+          ],
+          "actions": [
+            [
+              "avoid",
+              26
+            ],
+            [
+              "hunt_beyond",
+              23
+            ],
+            [
+              "retreat",
+              1
+            ]
+          ],
+          "seen": 0,
+          "forward": 1
+        },
+        {
+          "t": 5542,
+          "pos": [
+            -240.29907326410066,
+            185.92880053899145
+          ],
+          "actions": [
+            [
+              "avoid",
+              26
+            ],
+            [
+              "hunt_beyond",
+              23
+            ],
+            [
+              "retreat",
+              1
+            ]
+          ],
+          "seen": 0,
+          "forward": 1
+        },
+        {
+          "t": 5742,
+          "pos": [
+            -240.29895903523354,
+            185.93126024060777
+          ],
+          "actions": [
+            [
+              "avoid",
+              26
+            ],
+            [
+              "hunt_beyond",
+              22
+            ],
+            [
+              "retreat",
+              2
+            ]
+          ],
+          "seen": 0,
+          "forward": 2
+        }
+      ],
+      "actions": [
+        [
+          "clear_brush",
+          389
+        ],
+        [
+          "daylight",
+          382
+        ],
+        [
+          "hunt_out",
+          271
+        ],
+        [
+          "hunt_beyond",
+          96
+        ],
+        [
+          "avoid",
+          95
+        ],
+        [
+          "measure_floor",
+          65
+        ],
+        [
+          "probe_exit",
+          54
+        ],
+        [
+          "restore_view",
+          31
+        ]
+      ]
+    }
+  ]
+}

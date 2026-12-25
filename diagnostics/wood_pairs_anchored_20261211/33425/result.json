@@ -1,0 +1,65 @@
+{
+  "seed": 33425,
+  "ticks": 543,
+  "target_block": [
+    -23,
+    74,
+    245
+  ],
+  "selected_samples": 45,
+  "reason": "complete",
+  "coverage": [
+    {
+      "requested_range": 2.5,
+      "reached_geometry": false,
+      "center_hits_same_block": true,
+      "actual_horizontal_range": 2.800483707160506,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.509484041756412,
+        "y": 74.52157525185932,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3024983406066895
+      }
+    },
+    {
+      "requested_range": 3.8,
+      "reached_geometry": true,
+      "center_hits_same_block": true,
+      "actual_horizontal_range": 3.8750319879353867,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.507871565331243,
+        "y": 74.51577649695221,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.3765788078308105
+      }
+    },
+    {
+      "requested_range": 5.5,
+      "reached_geometry": true,
+      "center_hits_same_block": true,
+      "actual_horizontal_range": 5.200490947702836,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.507016922706345,
+        "y": 74.51182471858039,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.701686382293701
+      }
+    }
+  ],
+  "elapsed": 45.86342477798462
+}

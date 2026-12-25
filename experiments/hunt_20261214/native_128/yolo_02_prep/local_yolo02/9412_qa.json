@@ -1,0 +1,28 @@
+{
+  "frames": 380,
+  "objects": 390,
+  "groups": {
+    "normal_near": 20,
+    "normal_far": 18,
+    "close": 20,
+    "hit": 90,
+    "black_sheep": 4,
+    "black_sheep_hit": 12,
+    "group_wolf": 6,
+    "other": 16,
+    "moving": 194
+  },
+  "frame_without_object": 0,
+  "object_mask_area_quantiles": {
+    "min": 14,
+    "q10": 56.0,
+    "median": 131.0,
+    "q90": 291.1,
+    "max": 1111
+  },
+  "hit_red_shift_tick3_minus_0": {
+    "n": 17,
+    "median": 75.0,
+    "positive": 17
+  }
+}

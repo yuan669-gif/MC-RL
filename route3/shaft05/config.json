@@ -1,0 +1,15 @@
+{
+  "batch": "shaft05",
+  "seeds": [
+    11,
+    47
+  ],
+  "job": false,
+  "replay": "shaft03",
+  "logs": 4,
+  "files": {
+    "local_shaft.py": "1bbae10d86f0c3d941fa4816718d789176118f06943d8fc2916ce6babf58d955",
+    "home_shaft.py": "574d9d275afd82be853072fd1a3d6a1215183aee97b68dd49fe65e9f23202fe5",
+    "run_local_shaft.py": "5d6c5f9c916c272d5fa2398fd16c937b3cff7b5da1a6ac1daa0c1a475084780b"
+  }
+}

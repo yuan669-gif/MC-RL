@@ -1,0 +1,95 @@
+{
+  "seed": 33802,
+  "mode": "argmax",
+  "policy_seed": 0,
+  "budget_ticks": 2400,
+  "ticks": 2400,
+  "done": false,
+  "success": false,
+  "first_log_tick": null,
+  "third_log_tick": null,
+  "final_state": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": 223.57868116594582,
+    "y": 72.0,
+    "z": -491.24912307528325,
+    "yaw": 60.0,
+    "pitch": 0.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": -2.0
+  },
+  "decisions": 305,
+  "action_ticks": {
+    "forward": 1187,
+    "back": 48,
+    "turn_left_big": 152,
+    "forward_jump": 392,
+    "turn_left": 160,
+    "turn_right_big": 184,
+    "turn_right": 128,
+    "look_up": 8,
+    "look_level": 8,
+    "chop": 72,
+    "noop": 56,
+    "tree_step": 5
+  },
+  "action_decisions": {
+    "forward": 149,
+    "back": 6,
+    "turn_left_big": 19,
+    "forward_jump": 49,
+    "turn_left": 20,
+    "turn_right_big": 23,
+    "turn_right": 16,
+    "look_up": 1,
+    "look_level": 1,
+    "chop": 9,
+    "noop": 7,
+    "tree_step": 5
+  },
+  "max_consecutive_swing_ticks_without_log": 72,
+  "initial": {
+    "state": {
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "x": 204.5,
+      "y": 74.0,
+      "z": -504.5,
+      "yaw": 0.0,
+      "pitch": 0.0,
+      "log": 0.0,
+      "dirt": 0.0,
+      "cobblestone": 0.0,
+      "sky": 1.0,
+      "dy": 0.0
+    },
+    "pov_sha256": "9ba1c03f7c02fd8da0caaf81fdac8b645b7100c3a68e1e822d358f4423eff7cd"
+  },
+  "elapsed": 211.9817090034485,
+  "big_yaw": 30.0,
+  "navigation": true,
+  "harvest": "one_log_at_a_time",
+  "single_attempts": [
+    {
+      "reason": "pickup_timeout",
+      "logs_gained": 0,
+      "confirmed_break": true,
+      "pickup_moves": 6,
+      "automatic_pickup": false,
+      "cut_pitch": 0.0,
+      "position": [
+        221.69999998807907,
+        71.0,
+        -490.69999998807907
+      ],
+      "estimated_horizontal_range": 0.6666666666666666,
+      "attack_ticks": 72
+    }
+  ]
+}

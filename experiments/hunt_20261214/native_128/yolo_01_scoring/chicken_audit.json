@@ -1,0 +1,53 @@
+{
+  "frozen_classes": [
+    "cow",
+    "pig",
+    "sheep",
+    "wolf",
+    "other"
+  ],
+  "frozen_has_chicken": false,
+  "yolo_training_fit_has_chicken": false,
+  "note": "chicken is not in any local yolo_01 fit/cal/test labels and has no output head",
+  "old_pilot_chicken": [
+    {
+      "path": "experiments/hunt_20261214/pilot_02/Chicken/frames.npz",
+      "frames": 120,
+      "shape": [
+        64,
+        64,
+        3
+      ]
+    },
+    {
+      "path": "experiments/hunt_20261214/pilot_03/Chicken/frames.npz",
+      "frames": 120,
+      "shape": [
+        64,
+        64,
+        3
+      ]
+    }
+  ],
+  "native_pilot_chicken": [],
+  "public": {
+    "files": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "notes": "pyarrow is unavailable in this environment; raw category counts not scanned. external_mobs/pairs.npz contains only prepared cow/pig/sheep sprites."
+  },
+  "public_pairs_species": "cow/pig/sheep only (pairs.npz)",
+  "external_other_categories": {
+    "creeper": 18,
+    "zombie": 18,
+    "skeleton": 18,
+    "wolf": 46,
+    "spider": 18,
+    "donkey": 14,
+    "llama": 18,
+    "goat": 18,
+    "horse": 18,
+    "fox": 18
+  }
+}

@@ -1,0 +1,338 @@
+{
+  "threshold": 0.17,
+  "results": {
+    "world_8040": {
+      "original": {
+        "positive": 184,
+        "tp": 66,
+        "fp": 44,
+        "precision": 0.6,
+        "recall": 0.3587
+      },
+      "masked": {
+        "positive": 184,
+        "tp": 66,
+        "fp": 44,
+        "precision": 0.6,
+        "recall": 0.3587
+      },
+      "confirmed": {
+        "positive": 184,
+        "tp": 64,
+        "fp": 38,
+        "precision": 0.62745,
+        "recall": 0.34783
+      },
+      "detector_vote": {
+        "positive": 184,
+        "tp": 180,
+        "fp": 176,
+        "precision": 0.50562,
+        "recall": 0.97826
+      },
+      "combined": {
+        "positive": 184,
+        "tp": 63,
+        "fp": 38,
+        "precision": 0.62376,
+        "recall": 0.34239
+      }
+    },
+    "world_8041": {
+      "original": {
+        "positive": 134,
+        "tp": 95,
+        "fp": 14,
+        "precision": 0.87156,
+        "recall": 0.70896
+      },
+      "masked": {
+        "positive": 134,
+        "tp": 95,
+        "fp": 14,
+        "precision": 0.87156,
+        "recall": 0.70896
+      },
+      "confirmed": {
+        "positive": 134,
+        "tp": 93,
+        "fp": 12,
+        "precision": 0.88571,
+        "recall": 0.69403
+      },
+      "detector_vote": {
+        "positive": 134,
+        "tp": 134,
+        "fp": 228,
+        "precision": 0.37017,
+        "recall": 1.0
+      },
+      "combined": {
+        "positive": 134,
+        "tp": 93,
+        "fp": 12,
+        "precision": 0.88571,
+        "recall": 0.69403
+      }
+    },
+    "world_8042": {
+      "original": {
+        "positive": 365,
+        "tp": 318,
+        "fp": 1,
+        "precision": 0.99687,
+        "recall": 0.87123
+      },
+      "masked": {
+        "positive": 365,
+        "tp": 318,
+        "fp": 1,
+        "precision": 0.99687,
+        "recall": 0.87123
+      },
+      "confirmed": {
+        "positive": 365,
+        "tp": 310,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.84932
+      },
+      "detector_vote": {
+        "positive": 365,
+        "tp": 362,
+        "fp": 5,
+        "precision": 0.98638,
+        "recall": 0.99178
+      },
+      "combined": {
+        "positive": 365,
+        "tp": 310,
+        "fp": 0,
+        "precision": 1.0,
+        "recall": 0.84932
+      }
+    },
+    "world_8043": {
+      "original": {
+        "positive": 154,
+        "tp": 37,
+        "fp": 30,
+        "precision": 0.55224,
+        "recall": 0.24026
+      },
+      "masked": {
+        "positive": 154,
+        "tp": 37,
+        "fp": 30,
+        "precision": 0.55224,
+        "recall": 0.24026
+      },
+      "confirmed": {
+        "positive": 154,
+        "tp": 32,
+        "fp": 24,
+        "precision": 0.57143,
+        "recall": 0.20779
+      },
+      "detector_vote": {
+        "positive": 154,
+        "tp": 154,
+        "fp": 214,
+        "precision": 0.41848,
+        "recall": 1.0
+      },
+      "combined": {
+        "positive": 154,
+        "tp": 32,
+        "fp": 24,
+        "precision": 0.57143,
+        "recall": 0.20779
+      }
+    },
+    "world_8044": {
+      "original": {
+        "positive": 222,
+        "tp": 78,
+        "fp": 3,
+        "precision": 0.96296,
+        "recall": 0.35135
+      },
+      "masked": {
+        "positive": 222,
+        "tp": 78,
+        "fp": 3,
+        "precision": 0.96296,
+        "recall": 0.35135
+      },
+      "confirmed": {
+        "positive": 222,
+        "tp": 75,
+        "fp": 2,
+        "precision": 0.97403,
+        "recall": 0.33784
+      },
+      "detector_vote": {
+        "positive": 222,
+        "tp": 222,
+        "fp": 144,
+        "precision": 0.60656,
+        "recall": 1.0
+      },
+      "combined": {
+        "positive": 222,
+        "tp": 75,
+        "fp": 2,
+        "precision": 0.97403,
+        "recall": 0.33784
+      }
+    },
+    "world_8045": {
+      "original": {
+        "positive": 232,
+        "tp": 220,
+        "fp": 22,
+        "precision": 0.90909,
+        "recall": 0.94828
+      },
+      "masked": {
+        "positive": 232,
+        "tp": 220,
+        "fp": 22,
+        "precision": 0.90909,
+        "recall": 0.94828
+      },
+      "confirmed": {
+        "positive": 232,
+        "tp": 218,
+        "fp": 21,
+        "precision": 0.91213,
+        "recall": 0.93966
+      },
+      "detector_vote": {
+        "positive": 232,
+        "tp": 232,
+        "fp": 119,
+        "precision": 0.66097,
+        "recall": 1.0
+      },
+      "combined": {
+        "positive": 232,
+        "tp": 218,
+        "fp": 19,
+        "precision": 0.91983,
+        "recall": 0.93966
+      }
+    },
+    "world_8046": {
+      "original": {
+        "positive": 191,
+        "tp": 103,
+        "fp": 20,
+        "precision": 0.8374,
+        "recall": 0.53927
+      },
+      "masked": {
+        "positive": 191,
+        "tp": 103,
+        "fp": 20,
+        "precision": 0.8374,
+        "recall": 0.53927
+      },
+      "confirmed": {
+        "positive": 191,
+        "tp": 94,
+        "fp": 15,
+        "precision": 0.86239,
+        "recall": 0.49215
+      },
+      "detector_vote": {
+        "positive": 191,
+        "tp": 189,
+        "fp": 174,
+        "precision": 0.52066,
+        "recall": 0.98953
+      },
+      "combined": {
+        "positive": 191,
+        "tp": 94,
+        "fp": 15,
+        "precision": 0.86239,
+        "recall": 0.49215
+      }
+    },
+    "world_8047": {
+      "original": {
+        "positive": 231,
+        "tp": 150,
+        "fp": 15,
+        "precision": 0.90909,
+        "recall": 0.64935
+      },
+      "masked": {
+        "positive": 231,
+        "tp": 150,
+        "fp": 15,
+        "precision": 0.90909,
+        "recall": 0.64935
+      },
+      "confirmed": {
+        "positive": 231,
+        "tp": 145,
+        "fp": 13,
+        "precision": 0.91772,
+        "recall": 0.62771
+      },
+      "detector_vote": {
+        "positive": 231,
+        "tp": 231,
+        "fp": 138,
+        "precision": 0.62602,
+        "recall": 1.0
+      },
+      "combined": {
+        "positive": 231,
+        "tp": 145,
+        "fp": 13,
+        "precision": 0.91772,
+        "recall": 0.62771
+      }
+    },
+    "total": {
+      "original": {
+        "positive": 1713,
+        "tp": 1067,
+        "fp": 149,
+        "precision": 0.87747,
+        "recall": 0.62288
+      },
+      "masked": {
+        "positive": 1713,
+        "tp": 1067,
+        "fp": 149,
+        "precision": 0.87747,
+        "recall": 0.62288
+      },
+      "confirmed": {
+        "positive": 1713,
+        "tp": 1031,
+        "fp": 125,
+        "precision": 0.89187,
+        "recall": 0.60187
+      },
+      "detector_vote": {
+        "positive": 1713,
+        "tp": 1704,
+        "fp": 1198,
+        "precision": 0.58718,
+        "recall": 0.99475
+      },
+      "combined": {
+        "positive": 1713,
+        "tp": 1030,
+        "fp": 123,
+        "precision": 0.89332,
+        "recall": 0.60128
+      }
+    }
+  }
+}

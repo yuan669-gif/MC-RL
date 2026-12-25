@@ -1,0 +1,21 @@
+{
+  "seed": 33604,
+  "first_log_tick": null,
+  "logs": 0.0,
+  "start_frame": "7315b304970a4faccdd51ed26216d6cd468b9d9bd35f986d914b3c77936cd13c",
+  "start_position": [
+    -53.5,
+    17.5
+  ],
+  "recovery_attempts": 1,
+  "recovered": 0,
+  "censored": 0,
+  "recovery_events": [
+    {
+      "stalled_at_tick": 1304,
+      "status": "failed",
+      "evaluated_macros": 5,
+      "farthest_displacement": 0.0
+    }
+  ]
+}

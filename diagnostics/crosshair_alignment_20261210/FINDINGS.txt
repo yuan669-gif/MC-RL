@@ -1,0 +1,30 @@
+准星/画面空间与时间核查（2026-12-10）
+
+结论
+1. 没有发现可据以统一平移、翻转图像或把标签整体延后一帧的证据。
+2. 确认旧priv_ray会丢失超出引擎交互距离的原始LineOfSight。因此旧None混合了“没有射线命中”和“有命中但够不到”；这个信息损失会妨碍分开学习材质与距离。
+3. 这不证明旧“当前可砍原木”标签错误：可见但超距的原木对联合目标本来就是合理负例。不能把此次检查包装成发现了全部训练失败的唯一原因。
+
+检查证据
+A. 读已安装MineRL/Malmo源代码，保存只读副本source/：POV handler从OpenGL图像做上下翻转；pov_array对同尺寸64x64保持像素不变。ObservationFromRayImplementation使用partialTicks=0；视频渲染采用插值。源码差异只是潜在风险，不能据此断定每帧错位。
+B. 已知彩色方块墙诊断世界，固定出生位置与已知方块坐标，完整307ticks，记录原始LineOfSight坐标/type/distance/inRange、RGB、yaw/pitch；包含静止24ticks、已知方块中心转向、5度突变/分8tick转动、上下转动、后退。
+   初始3.5格的log位于RGB中心，原ray数组[1,2,3.5]。
+   后退后log仍在中心，原始ray距离6.949989且inRange=false；旧handler重放输出[0,0,0]。
+   静止、不同yaw/pitch的中心材质与命中对应。已知彩色场景的简单颜色原型检查中，高置信像素290/290在0tick偏移时一致；±1至±3tick移位反而更差。边界混色样本不纳入此指标。这仅是本场景证据，不是自然地图分割真值、也不能排除任何瞬时/复杂动作同步问题。
+   controlled/holds.jpg提供带中心标记的可复查画面；controlled/analysis.json给出数值。不能用固定空间偏移“修正”全部旧数据。
+C. 对原两批1496条记录找像素完全相同但标签相反的冲突：1479种完整图、1459种32x32中心图，均无冲突组。它不证明所有标签正确，只没有找到这种直接矛盾。
+D. 新完整射线记录器在自然地图33551跑192ticks/24决策，正常完成，无训练；每条原始RGB哈希与学生观测哈希一致，标准输入仍仅vec/pov/mask。保存了多条6–39格远处方块射线，旧handler会过滤，而新侧表保留。该短测没有原木，不能视为采木成绩。
+
+已实施改动（未训练、未部署）
+- wood_sensor_schema.py：新采样工厂仅在审核侧表保留完整原始ray/pose/RGB哈希；原priv_ray返回值保持完全一致，不额外向学生提供特权信息。
+- collect_wood_audited.py：使用新工厂，保存完整射线、原始传感器位姿与分离监督目标，按步断言原始RGB哈希与学生RGB一致。
+- 分离监督center_log（材质）、log_reachable（以原木为条件的可达性）、joint_choppable（原联合目标）；-1表示未知或不适用。旧非零ray仍能提供材质证据，旧None仅材质/条件距离未知，原联合标签仍保留0。
+- export_spatial_label_audit.py：逐条断言原joint_choppable标签不变，派生索引separated_targets/labels.json不覆盖旧数据。1496条中材质已知201正/544负/751未知；条件距离201正/1295未知；联合标签201正/1295负。说明旧数据不能直接支撑条件距离头的正负训练。
+- spatial_wood_model.py：未训练候选结构，局部卷积输出材质热图，中心使用31/32两个像素的连续中心邻域；上下文模块单独估计距离。远离中心的热图输出尚无监督，不能当作已验证的树干坐标。
+- masked_binary_loss屏蔽未知，避免把丢失信息硬当材质负例。结构与标签语义检查、旧handler等价检查、mock动作/记忆/RNG等价检查通过。
+
+诊断脚本的已纠正问题
+最早controlled/records.jsonl的legacy_ray字段由extract读取，但该场景没有priv_grid，而extract要求priv_grid，导致字段恒None。此诊断展示字段无效。RGB、完整raw射线和位姿不受影响；最终controlled/analysis.json的legacy_ray_array已用原handler对保存原始JSON正确重放，今后采样脚本也直接保存priv_ray数组。不要引用旧legacy_ray恒None作证据。
+
+后续顺序
+不重复旧的二分类训练。先收集同目标的近/远、中心/边缘、短暂静止样本，保留完整ray和所有时间，得到材质/距离各自的可审计正负例。以地图划分和独立目标验证局部中心与距离两个任务；满足质量后才考虑训练并接入短测。既有采木和生存权重保持原样，本轮无新训练，无剩余游戏进程。

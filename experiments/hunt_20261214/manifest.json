@@ -1,0 +1,13 @@
+{
+  "experiments\\hunt_20261214\\code\\final_bc_wood\\expert.py": "e56c1df992c975bb42aae2570a2013927bf37aacd6826d97bbb623763f6d139a",
+  "experiments\\hunt_20261214\\code\\final_bc_wood\\features.py": "460d0dcfc14fefd2f82e6637a219d5bd62ad22cd61e0910b78b11fd62b721329",
+  "experiments\\hunt_20261214\\code\\final_bc_wood\\macros.py": "802b0f60cd089e28008d1c7235556fdf7ba818a17771e5b7998a1d82cccca059",
+  "experiments\\hunt_20261214\\code\\final_bc_wood\\mock_env.py": "a74ab2ea7ce17999a3dc695515bc92061b5dccb97cd13d41c3fc123a2ff1aac6",
+  "experiments\\hunt_20261214\\code\\final_bc_wood\\privileged.py": "c4ca50f6a6bb4af55b538077b5ed29525c61311acacb7915effbb7376f71a3a4",
+  "experiments\\hunt_20261214\\code\\final_bc_wood\\tasks.py": "1a048fcf0ee56c08af72a7ba63572f1a19f6093122f2dbe6fe13daeb64261a1b",
+  "experiments\\hunt_20261214\\check_meals.py": "7a85bca3dbe215e78d4d747eadc2f677236134183f84852c4ee3b39cab518bb9",
+  "experiments\\hunt_20261214\\hunt_probe.py": "702db375825a16fe4d2ce2bc491a8048184ca15915b9c16e0ff4467c5dc4ba65",
+  "experiments\\hunt_20261214\\pilot.py": "16924eb95bc75fce6cda587cd1f29deef9daf89730c2e9148edaef4f5fbe6351",
+  "project\\mc_hw\\experiments\\food_tools\\runs\\hunting_close_factor_03\\training\\candidate.pt": "2f876a3f23bd75aaac306d1399f542e1dd4472177e6d78c70e47ca52912679c2",
+  "project\\mc_hw\\experiments\\food_tools\\runs\\hunting_close_factor_03\\weights\\visual.pt": "fc26bea580faaba429693103c017f5f67d978f5dadd2f83b64b74a621f7e6d7b"
+}

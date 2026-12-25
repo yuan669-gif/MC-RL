@@ -1,0 +1,1 @@
+Continue from user-retained factor02 with original training replay plus new near-aim/reach-boundary episodes. New disjoint validation and holdout seeds. Privileged diagnostics/teacher only; student RGB inputs unchanged. Gate thresholds unchanged. Retained baseline frozen, not deployed. Existing search, wood and final submission unchanged. Supplied-animal/sword pilot only.

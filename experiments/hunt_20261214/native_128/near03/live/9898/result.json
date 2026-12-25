@@ -1,0 +1,15 @@
+{
+  "seed": 9898,
+  "kind": "Chicken",
+  "ticks": 480,
+  "meat": {},
+  "actions": {
+    "survey": 27,
+    "aim": 15,
+    "approach": 33,
+    "reacquire": 18,
+    "level": 27
+  },
+  "feedback": {},
+  "attempts": []
+}

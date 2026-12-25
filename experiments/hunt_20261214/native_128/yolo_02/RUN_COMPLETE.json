@@ -1,0 +1,18 @@
+{
+  "status": "COMPLETE",
+  "seeds": {
+    "model": 20261217,
+    "aux": 20261218,
+    "data": 20261217
+  },
+  "epochs": 40,
+  "steps": 120,
+  "batch": 16,
+  "lambda_aux": 0.5,
+  "cal": {
+    "frames": 1876,
+    "objects": 1075,
+    "backgrounds": 821
+  },
+  "test_evaluated": false
+}

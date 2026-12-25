@@ -1,0 +1,3621 @@
+[
+ {
+  "id": 0,
+  "filename": "images/ff14c8a4-2024-10-20_22.23.01.png",
+  "sha256": "69fbe9e8560a00c85936b75fc67ca87e7c597ba12d7c64a3ae960a684e466e52",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     32,
+     21,
+     72,
+     71
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 1,
+  "filename": "images/f21b358a-2024-10-20_22.22.12.png",
+  "sha256": "1f2fd404fea55b0c3c350a6899eea8115a0136e4dfafbc6f8de060f29843f6cd",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     76,
+     50,
+     81,
+     56
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     0,
+     62,
+     40,
+     92
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     0,
+     52,
+     8,
+     64
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 2,
+  "filename": "images/e454a9ab-2024-10-20_22.21.17.png",
+  "sha256": "2f89e5587e7199d4c9091bedd09115242e89e1010ac2868349f0b9d5a851d6c1",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     52,
+     58,
+     68,
+     82
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     40,
+     60,
+     52,
+     76
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 3,
+  "filename": "images/deaa72ca-2024-10-20_22.21.09.png",
+  "sha256": "559d192f290066fde1fefb55bbd54e451d4b8264551fdd6d2a86869b6a8075c8",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     74,
+     46,
+     83,
+     62
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 4,
+  "filename": "images/dd37605c-2024-10-20_22.22.19.png",
+  "sha256": "01fa4d6fb34a5f5c09dc18b6a57a2a07db886530d47782411f4d6cbe3fab31a0",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     37,
+     38,
+     68,
+     73
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 5,
+  "filename": "images/d476b907-2024-10-20_22.20.54.png",
+  "sha256": "2e01d2440f2cb3d551c4f73cef2ab8931c4e811fcaa92d00d81272e873c8964b",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     87,
+     47,
+     99,
+     61
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     1,
+     65,
+     15,
+     82
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     52,
+     34,
+     68,
+     56
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     79,
+     29,
+     93,
+     42
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 6,
+  "filename": "images/d1102104-2024-10-20_22.21.58.png",
+  "sha256": "1e369cd18c56c9bef08df4bb08f73cf7e6ee8d75de8dafbd523fdf35ff5fe71e",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     61,
+     45,
+     83,
+     70
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 7,
+  "filename": "images/d089afa4-2024-10-20_22.20.37.png",
+  "sha256": "97dd6cd2c55762f32d16872aa010324ac2934e84c94b394200fa248c79588c5a",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     94,
+     61,
+     124,
+     87
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 8,
+  "filename": "images/cda62cfe-2024-10-20_22.22.31.png",
+  "sha256": "cd0315182e9a4ee4fdf7cda297ca0e3f456c10a863b5201fdcbf0fdcd4f3fa85",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     37,
+     60,
+     46,
+     74
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     66,
+     50,
+     71,
+     57
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 9,
+  "filename": "images/b8ad98e8-2024-10-20_22.22.27.png",
+  "sha256": "dfde68c40714fd4b273abedb0606dc82e6a480e5b877fb200ab4b917946210b1",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     77,
+     48,
+     85,
+     54
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 10,
+  "filename": "images/b20c40d1-2024-10-20_22.22.42.png",
+  "sha256": "03e60006a4204ae30eb75e6bd4758e616bee46f83258f562f2dc2613885e8803",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     35,
+     38,
+     76,
+     70
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 12,
+  "filename": "images/ae039876-2024-10-20_22.21.19.png",
+  "sha256": "40f76d89c4cb8a82335d2612088e69dbd278a510bd5581c38009c567c3cc4de9",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     61,
+     50,
+     89,
+     70
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     22,
+     62,
+     29,
+     70
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 13,
+  "filename": "images/ad46812f-2024-10-20_22.19.50.png",
+  "sha256": "d823867fe03b4827ee62e20b3041d62f01fecc93f133ae8b4c034a86a846e6e8",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     85,
+     50,
+     106,
+     68
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 14,
+  "filename": "images/a8d00719-2024-10-20_22.22.28.png",
+  "sha256": "edf95aafe03b8a5e3f4bd19fd301e7e512886f3da6b557a3430fe6d37d2fed0a",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     37,
+     38,
+     46,
+     46
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     29,
+     51,
+     34,
+     57
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     15,
+     64,
+     35,
+     81
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 16,
+  "filename": "images/8fa7024a-2024-10-20_22.20.34.png",
+  "sha256": "bb09665acff785e3dd705e833f8442654f6ef1ac56543ca796a51ea486a824e9",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     82,
+     47,
+     93,
+     61
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     101,
+     63,
+     128,
+     99
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     40,
+     52,
+     53,
+     75
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 17,
+  "filename": "images/863f741b-2024-10-20_22.20.29.png",
+  "sha256": "48bb0fc41e977a227c7eab60ce90056c2c615ba73cabbce614d3fc6eb0ca9b24",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     14,
+     25,
+     82,
+     93
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     61,
+     66,
+     122,
+     128
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 18,
+  "filename": "images/82f877e9-2024-10-20_22.21.37.png",
+  "sha256": "309a1ff429f171b8e7dcf2e91b607bdd310a25d6947b6a6c2feb6015778d0249",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     86,
+     41,
+     126,
+     87
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     0,
+     40,
+     31,
+     91
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 20,
+  "filename": "images/7c0b4ab0-2024-10-20_22.23.15.png",
+  "sha256": "414263034f9502d80eae71c45ec3a74e8cb76c857d7c0dec61ac0a68e9bfbfc7",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     83,
+     48,
+     102,
+     75
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 21,
+  "filename": "images/7bb2b8ee-2024-10-20_22.22.47.png",
+  "sha256": "7b51c0c59724b7a8f1d6fd31f151677374b9e4c67e6c087bd327c15431fab17f",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     33,
+     27,
+     50,
+     50
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     62,
+     28,
+     77,
+     43
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     48,
+     2,
+     58,
+     12
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     74,
+     5,
+     80,
+     14
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 22,
+  "filename": "images/7ab5aef9-2024-10-20_22.19.45.png",
+  "sha256": "81cfca4fb8c0b74bb8191bf5487a3b93f32835c7f88ff634da8774e7b8ba3f65",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     65,
+     34,
+     85,
+     55
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 23,
+  "filename": "images/738f076e-2024-10-20_22.22.37.png",
+  "sha256": "3a024658808b1fbe04636f82daa733fbd82ad5401784e61b61d49339bcb0ca48",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     57,
+     29,
+     66,
+     38
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     113,
+     5,
+     127,
+     22
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 24,
+  "filename": "images/6e30cea0-2024-10-20_22.19.07.png",
+  "sha256": "76869ab545c93f00df5fecaa29b13c407c238094a9aa0347d7157a0f47494537",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     33,
+     70,
+     46,
+     81
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     56,
+     70,
+     65,
+     79
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 25,
+  "filename": "images/6c842fba-2024-10-20_22.22.06.png",
+  "sha256": "d24690453b6ff62e2721202c68bdead9a02c1e2cae22609d25fbe032768c7b6e",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     71,
+     36,
+     87,
+     49
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 26,
+  "filename": "images/6ad77380-2024-10-20_22.23.04.png",
+  "sha256": "9c8a6ad3abb0f0ea3e4b509cefc95325284b91b240be6d31e0fe616d84b3bfa8",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     17,
+     25,
+     25,
+     37
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     49,
+     19,
+     56,
+     30
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     97,
+     30,
+     102,
+     38
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     85,
+     27,
+     96,
+     42
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 27,
+  "filename": "images/66faa857-2024-10-20_22.21.00.png",
+  "sha256": "7aca2f5ed6368e6ef53fabe6e33bec53b064c867f9be414efdd548179bf3bae8",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     66,
+     19,
+     96,
+     51
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 28,
+  "filename": "images/6599adcf-2024-10-20_22.22.02.png",
+  "sha256": "759156ed702a6ee399c422940b9e59ac40c08b5e3e6b9a5b29ba32a65558145f",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     41,
+     36,
+     64,
+     50
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 29,
+  "filename": "images/6539e9f7-2024-10-20_22.23.12.png",
+  "sha256": "3ded9541fbeca494183e434f64e1b9d562b9a247547b3f6271b0772495b71d28",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     31,
+     56,
+     55,
+     71
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     56,
+     55,
+     74,
+     79
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 30,
+  "filename": "images/5dd5ad56-2024-10-20_22.21.55.png",
+  "sha256": "002620833792fc131ab7b6f9c68b3b6287f79ed285c0e474cb0c3185ae1531b8",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     52,
+     60,
+     73,
+     88
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     7,
+     51,
+     20,
+     59
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 31,
+  "filename": "images/5add2bc1-2024-10-20_22.23.06.png",
+  "sha256": "ce3481abe1f7fedee7e0f1b6be7ce192ce1234078834f2dbb5385c05338fd002",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     47,
+     31,
+     67,
+     45
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     29,
+     45,
+     47,
+     64
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 32,
+  "filename": "images/52d1f54a-2024-10-20_22.21.04.png",
+  "sha256": "5f465021ffb1bc1d292029642d793001a9a1fce91bbdba12b3861546b3011e67",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     37,
+     17,
+     62,
+     59
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 33,
+  "filename": "images/47c758d4-2024-10-20_22.20.57.png",
+  "sha256": "00a320b3d7ea1f15e4a06ce5c08f791accb1eb89fae567b17c2267ca9b0a9e38",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     51,
+     24,
+     71,
+     37
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 34,
+  "filename": "images/46d24eb7-2024-10-20_22.20.16.png",
+  "sha256": "e853fdf14a443fcf9be4da82f3457d311203e578e14f759c8d435265b71de2de",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     11,
+     47,
+     22,
+     54
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     45,
+     51,
+     74,
+     81
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     76,
+     78,
+     105,
+     98
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 35,
+  "filename": "images/402c4b16-2024-10-20_22.21.51.png",
+  "sha256": "ec2462f130ae1014a05e02d604e047e92f7adf0dc6662e634fc64f390725ba79",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     76,
+     54,
+     94,
+     71
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 36,
+  "filename": "images/3bd86f66-2024-10-20_22.23.21.png",
+  "sha256": "712e55711fcddc186f744a83e13225ae7f33c1cd4f93fd40711d90a8bcf48db8",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     95,
+     13,
+     127,
+     42
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 37,
+  "filename": "images/39e7043d-2024-10-20_22.22.44.png",
+  "sha256": "295688ca463d1065f62a7e51ddf4159b96541aa9561174410003bce768f654e7",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     70,
+     32,
+     97,
+     64
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 39,
+  "filename": "images/2c35efc6-2024-10-20_22.21.27.png",
+  "sha256": "e173dd7e8518f210267d70b52afd9d8ca3dda10854790d31a2452c894ac978f8",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     55,
+     75,
+     68,
+     98
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     73,
+     61,
+     80,
+     68
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     88,
+     70,
+     95,
+     82
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     97,
+     84,
+     120,
+     101
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 40,
+  "filename": "images/224a2293-2024-10-20_22.22.56.png",
+  "sha256": "2e42597e160343a5be8ca6120701938b41eb4a4e15c5196e34fea0f086205366",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     57,
+     32,
+     84,
+     60
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 41,
+  "filename": "images/1defdd55-2024-10-20_22.21.35.png",
+  "sha256": "380bda0dea2dae4e6885eec5faee3537ad016713b8c85ffeb2c84d7f7947295d",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     4,
+     28,
+     40,
+     66
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 42,
+  "filename": "images/14da52a7-2024-10-20_22.20.19.png",
+  "sha256": "0668ae82343fe4ea384628294202f2c40a8c4c572f5799ced70bcc9ed5f63f77",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     91,
+     69,
+     110,
+     98
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     44,
+     57,
+     57,
+     72
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     83,
+     42,
+     94,
+     49
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     104,
+     42,
+     114,
+     51
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 43,
+  "filename": "images/14a1786c-2024-10-20_22.23.09.png",
+  "sha256": "ba5c0adfddbd991f71badfe233dd5b3a707adc65abfe5183ea983a5a7c59549b",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     29,
+     0,
+     93,
+     77
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 44,
+  "filename": "images/06092b21-2024-10-20_22.22.09.png",
+  "sha256": "7e78c55fb502e044515c5b773f078f0f693cb9fb1f39a2d475600a55ef00c791",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     47,
+     51,
+     56,
+     66
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     37,
+     45,
+     50,
+     54
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 45,
+  "filename": "images/frame_9807.png",
+  "sha256": "a2bb40d132fb00003d17f3dc84dc97e9cc42b56c1c778e703acea317abf98bc5",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     63,
+     44,
+     78,
+     59
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 46,
+  "filename": "images/frame_9191.png",
+  "sha256": "ec1f504e0e24a48f11aacd3d1e0297457225409d62aa694bae3393f42a34dbed",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     80,
+     47,
+     93,
+     57
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 49,
+  "filename": "images/frame_8945.png",
+  "sha256": "8abeffa74668988932b9049f70a8810d04b6c5bad11ab6bb18922ecaac0d7147",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     43,
+     47,
+     53,
+     56
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 63,
+  "filename": "images/frame_8250.png",
+  "sha256": "7cf5b7c39531d04466c4cf2fa9a6e2b8325c87589d36f70453cf5e6136d9c374",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     84,
+     44,
+     100,
+     65
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 65,
+  "filename": "images/frame_7939.png",
+  "sha256": "6f4b699bcd35f6c8c0225de8d2a1b25cad8e1b634d75d3b70c7d7afb554d87ca",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     67,
+     58,
+     80,
+     70
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 72,
+  "filename": "images/frame_7574.png",
+  "sha256": "7a3a7fe9f961d3dff5d72b4631420cb825b4c4c75c96c27e615c7f0899f48f6d",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     49,
+     32,
+     63,
+     48
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 78,
+  "filename": "images/frame_7114.png",
+  "sha256": "65455d71743e6251d7d08205adda136fe7f04c18895d0eadcb7e90b6a9cc3c40",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     38,
+     94,
+     77,
+     128
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 82,
+  "filename": "images/frame_6657.png",
+  "sha256": "b19cbc8e7127b9c26e5a92c48a692dd6b129ba9d5bc6a55bfa489034f56afddc",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     70,
+     23,
+     89,
+     49
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 83,
+  "filename": "images/frame_6395.png",
+  "sha256": "54bfe29d257eabf028b105c66add24103bf735de490295f13d4610217c377cf0",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     30,
+     0,
+     57,
+     36
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 85,
+  "filename": "images/frame_25106.png",
+  "sha256": "0b153869de202805fde0545b236718acab558c049e56313d1dbe540fe905a810",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     89,
+     56,
+     113,
+     83
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 86,
+  "filename": "images/frame_24594.png",
+  "sha256": "6b0504256749c7fb383f37e00439d36b86de5be71363a6ea21f4402e48784b5c",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     58,
+     77,
+     83,
+     101
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 93,
+  "filename": "images/frame_23981.png",
+  "sha256": "4b414c3b03b86066d3c0b55d68282fd3869e77266144bf775a33d718c84c340a",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     38,
+     63,
+     66,
+     90
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 99,
+  "filename": "images/frame_23653.png",
+  "sha256": "c0cc2cfaefd26353708f7cb5293d5cb578ab4428f8c700823fa3eff3f7e2c29a",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     67,
+     66,
+     82,
+     98
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 101,
+  "filename": "images/frame_23289.png",
+  "sha256": "51aa68b320e9e9366db51331f58f83ea29927d0016e0bedc612cf2f06b116045",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     31,
+     54,
+     52,
+     80
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 102,
+  "filename": "images/frame_22948.png",
+  "sha256": "5f570914e76e64d4c51c9fab9a0fb0f21f2f6d54aa01d136d03aa17991349544",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     21,
+     57,
+     59,
+     91
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 103,
+  "filename": "images/frame_21315.png",
+  "sha256": "ce4495fb465e1e769b673c77af56f696bd241dbb6a3b3ecbd42078ad7454931a",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     49,
+     32,
+     66,
+     48
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 104,
+  "filename": "images/frame_20844.png",
+  "sha256": "0783c85ed1fa17cbb94194457f82575f2a0714297d2acf8e37404e8242144a45",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     84,
+     58,
+     128,
+     91
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 105,
+  "filename": "images/frame_20588.png",
+  "sha256": "2b638ce29ff68b0d43dfa4fe2b03cc84760356d0a71a5b8457911756ecb63442",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     54,
+     33,
+     70,
+     54
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     95,
+     65,
+     123,
+     89
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 106,
+  "filename": "images/frame_20279.png",
+  "sha256": "73b98221e7858dca35bfc62eb54ed4064519301c56cbdf5346af85c0ac7322da",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     42,
+     56,
+     63,
+     75
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 107,
+  "filename": "images/frame_19876.png",
+  "sha256": "028c53773443800baf56106a84798bbe9603076e5990300c240af73948f51844",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     87,
+     42,
+     105,
+     64
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 108,
+  "filename": "images/frame_19603.png",
+  "sha256": "686c93eed3a8a7913ebc78ed73f7a3245384db605a7e3f462f14b69d39ac183c",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     45,
+     25,
+     88,
+     56
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 109,
+  "filename": "images/frame_19224.png",
+  "sha256": "143ad18f1e6502e345cd65a27b72d24bbeb781480a7b5a6e3081277b87640dc3",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     48,
+     38,
+     83,
+     76
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 135,
+  "filename": "images/frame_13745.png",
+  "sha256": "73bbafd434b222efe91fa9c319b9b05ac943d2d23cc09fd027ce433c87639737",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     55,
+     38,
+     77,
+     72
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 136,
+  "filename": "images/frame_13321.png",
+  "sha256": "3b588a620b450bd6cb812e3bfb42662ac38c67ab5ab5eb8f56cfa39f8a32af64",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     24,
+     36,
+     59,
+     72
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 139,
+  "filename": "images/frame_132280.png",
+  "sha256": "6be6e2d80ccaab5f720d24af6b0364d004703790e23fa65e230c563d860af9b6",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     47,
+     54,
+     54,
+     60
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 141,
+  "filename": "images/frame_131219.png",
+  "sha256": "f08cac35d649ab115e4f6a25bf59578df0ce160b3d18d3006f017eb137cbba17",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     63,
+     37,
+     74,
+     51
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 142,
+  "filename": "images/frame_13049.png",
+  "sha256": "6da288bf059d4c7162d23547e55c68702eceb6fc81f37f4a601720bfc0e137b6",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     63,
+     39,
+     83,
+     69
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 143,
+  "filename": "images/frame_129014.png",
+  "sha256": "246a1f0f18d52ae1c25af142bc8da2d5f30efcf4cf2c19195804a3ca6bf85e29",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     3,
+     46,
+     31,
+     70
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     91,
+     35,
+     111,
+     49
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 144,
+  "filename": "images/frame_128529.png",
+  "sha256": "63e1bc0dfa2ad7fe861fac1fba2295225ed88cf8c38b0e29f292936846085449",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     14,
+     38,
+     34,
+     56
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     96,
+     34,
+     125,
+     58
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 145,
+  "filename": "images/frame_128097.png",
+  "sha256": "7824e77d4d7ad9275f463aeb3c26fc7dab97d93d63dd13618a32d3889ff10d40",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     70,
+     41,
+     102,
+     70
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     43,
+     38,
+     57,
+     52
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 146,
+  "filename": "images/frame_12791.png",
+  "sha256": "9c71c1f7eb17c5ecb068fdc540f2bbf82d324002ab1ef5164311759fe522e0f7",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     75,
+     53,
+     94,
+     75
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 147,
+  "filename": "images/frame_127534.png",
+  "sha256": "739fba5707847388dca538c5c4b5d33b3263a3919cb9f9395b54e044bcadf7dd",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     46,
+     13,
+     85,
+     60
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 148,
+  "filename": "images/frame_127206.png",
+  "sha256": "5bc03d76a284e897591cfbe0f84af3bbfc7a5fab9dc3756b61f2b88fcd26543f",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     8,
+     7,
+     86,
+     93
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 149,
+  "filename": "images/frame_125806.png",
+  "sha256": "e31179427e3889d2e1fb6b9fb72b7dbb1630e72ae206baaa52b208748833a18f",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     33,
+     48,
+     69,
+     102
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 150,
+  "filename": "images/frame_12454.png",
+  "sha256": "5f4b2222db738cdc30ccc426cbe2bd002e0deb0cd50500532a4dcd36b6744959",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     68,
+     36,
+     112,
+     90
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 151,
+  "filename": "images/frame_123068.png",
+  "sha256": "fd174c149e52281870bef0a3ce250a9303f6694dd424c289ebd955750844c5d9",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     47,
+     52,
+     68,
+     68
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 152,
+  "filename": "images/frame_122797.png",
+  "sha256": "3e567daf33a19ee20da811f90018bafa902fa3db2153cc312edf1536a76f06e8",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     45,
+     41,
+     66,
+     57
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 153,
+  "filename": "images/frame_12242.png",
+  "sha256": "7e6c7d7aa84e7bc5cc4eb51c72d5d0af2f97ba538f483b79c9e787c4c43e4229",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     0,
+     4,
+     68,
+     81
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 154,
+  "filename": "images/frame_122061.png",
+  "sha256": "04fe3c02abe12b126bbe6a12a6d5c2b3f44a69a892c20f4b1af0a774173ac632",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     73,
+     43,
+     109,
+     71
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 155,
+  "filename": "images/frame_121351.png",
+  "sha256": "e99ad208e48157215e14838f3341522ab20147c0bbbfaea2c6c06fff6c96ccf4",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     67,
+     0,
+     128,
+     62
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 156,
+  "filename": "images/frame_120784.png",
+  "sha256": "78b195110976b0a72ca43bc0a2be74c5bc3ee0245ab44311ca8426e5bc5323af",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     42,
+     12,
+     66,
+     37
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 157,
+  "filename": "images/frame_120510.png",
+  "sha256": "5f1000c26a771d6ec09797c3a661a2ee7222d4bddcf1ba184994bff631cd526e",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     58,
+     47,
+     89,
+     81
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 158,
+  "filename": "images/frame_120184.png",
+  "sha256": "b4fdf39b2d12c938f9b33ab77c8a9f98ac65349ccb92d012411c4cf0d2493143",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     46,
+     70,
+     75,
+     91
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 167,
+  "filename": "images/frame_114457.png",
+  "sha256": "2c63bd44b9a2ec47f5aceb983d56862c6e582df8fa47a85f0898c738c244095a",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     51,
+     1,
+     56,
+     8
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     116,
+     12,
+     124,
+     23
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 169,
+  "filename": "images/frame_113436.png",
+  "sha256": "20c3cfb6826d04d41628813c0055ce1e2b2fd7b56875b78b1b5e5a7d80b23231",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     47,
+     15,
+     57,
+     25
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 170,
+  "filename": "images/frame_113143.png",
+  "sha256": "988d747289e9990a71deb1f162bcac8eda76e4149201ca3b5f358f3540ac2b47",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     91,
+     27,
+     99,
+     35
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     124,
+     32,
+     128,
+     44
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 172,
+  "filename": "images/frame_111378.png",
+  "sha256": "78c93c395f40f0a818272c201f6683d1800d276c8878cfa8fec36d8fabb7ea42",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     88,
+     73,
+     107,
+     99
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 173,
+  "filename": "images/frame_110802.png",
+  "sha256": "d20f7dbd837b4b097c8ec2ef2f613aa45e2a328b0dfcbcd8f62a17655aae75d0",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     26,
+     62,
+     46,
+     85
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 174,
+  "filename": "images/frame_110066.png",
+  "sha256": "01d4c8788ae75024ed924d8526a6b1c3b2ac460921ae2c148168d59e88cf6836",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     32,
+     68,
+     55,
+     92
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     61,
+     23,
+     68,
+     34
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 175,
+  "filename": "images/frame_109719.png",
+  "sha256": "14262388a4bf68f69e4d81e039c8d3e2a32cf971902f4c2214d12c29032c7b8d",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     50,
+     57,
+     69,
+     82
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 176,
+  "filename": "images/frame_109377.png",
+  "sha256": "3f239e50524a9054a638cc888535a8b36edafcce22b82abf704c82abf00e1544",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     37,
+     47,
+     95,
+     111
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 177,
+  "filename": "images/frame_10835.png",
+  "sha256": "77702139909dc4c25d96b0a7d7a8e46d62a0757310e1d481d77d4c406263087f",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     45,
+     19,
+     58,
+     41
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 178,
+  "filename": "images/frame_106929.png",
+  "sha256": "c178edb94a0ea60cc21b1cfc2700bebefee367a688cbf7727bb3ac83deb8bd10",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     71,
+     20,
+     89,
+     37
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 179,
+  "filename": "images/frame_106627.png",
+  "sha256": "9d7ecd83ff957a667cbf1bbd40042821e25ed5ffddbbb5b752cc1ecc00a49220",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     43,
+     33,
+     62,
+     58
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 180,
+  "filename": "images/frame_106277.png",
+  "sha256": "879f9d529b88a90fc538ad52b736de52e6ad46a40f3b66c37684974cce556bba",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     56,
+     25,
+     72,
+     50
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 181,
+  "filename": "images/frame_105883.png",
+  "sha256": "a31120ad0d0716e54be6e897721ec5dff535319914d0728a1ecb4f35bc6a648b",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     59,
+     50,
+     90,
+     88
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 182,
+  "filename": "images/frame_105545.png",
+  "sha256": "43717be2aea8458c398f65d9c92975039a5be87a3f21de940e663bca03c791ad",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     46,
+     59,
+     69,
+     89
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 183,
+  "filename": "images/frame_10183.png",
+  "sha256": "cb65eca85ef48fc9746d34b899f23e97c9f80f076c25be671332cdca9e866d82",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     44,
+     52,
+     60,
+     73
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 184,
+  "filename": "images/frame_242571.png",
+  "sha256": "d48aa1c50c4e4cc4cebc786203d6ce4d10f06a0ea1fb4f1b99cddba365fa6a3b",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     0,
+     87,
+     73,
+     128
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 187,
+  "filename": "images/frame_193347.png",
+  "sha256": "f87a3c5343771e5b06b318d573ac4d438fc34946c9b399ab1f478f098a68f0ae",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     55,
+     34,
+     73,
+     77
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 188,
+  "filename": "images/frame_190673.png",
+  "sha256": "e764713dd8e68f709f20724750d77f6f09e9a94c6ec8ca85d464680cb4debf0c",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     8,
+     42,
+     43,
+     84
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 191,
+  "filename": "images/frame_241079.png",
+  "sha256": "954214b6274521e275d3b7042b02e99d8ac7ad5e74de1e38f3ca0ef8fdab824f",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     88,
+     57,
+     128,
+     103
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 193,
+  "filename": "images/frame_266767.png",
+  "sha256": "3c90ccd94f01e1b81bdb6488c685f5f34b4b7285a2a7760bd96a3ac9d3fd81d7",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     80,
+     53,
+     119,
+     106
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 194,
+  "filename": "images/frame_189281.png",
+  "sha256": "eb912d82de603836473d1270b7501bf9de9b80b6c504cdcde8973030ee2bed41",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     44,
+     43,
+     94,
+     108
+    ]
+   },
+   {
+    "kind": "chicken",
+    "box": [
+     90,
+     94,
+     121,
+     117
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 198,
+  "filename": "images/frame_192462.png",
+  "sha256": "5aa7f414fc7c22eedd3a02a8a3a053ca66f22e463781891dd4e888db69ade620",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     59,
+     65,
+     93,
+     99
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 200,
+  "filename": "images/frame_206669.png",
+  "sha256": "579952cf6162735ad18f421c2f90bc552dce7efce57da65c9556b335edc7d83f",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     1,
+     10,
+     111,
+     128
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 201,
+  "filename": "images/frame_94376.png",
+  "sha256": "8ebb2130f5d8fc2e744fd929e43b994742e5eba4ed119b2bd285ffe57cf39ed4",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     36,
+     20,
+     56,
+     40
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 203,
+  "filename": "images/frame_271585.png",
+  "sha256": "c1add966e3a3d2bdb61f994fd72a49bd1c6707a191b8847d37381763b1145907",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     88,
+     82,
+     105,
+     113
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 206,
+  "filename": "images/frame_271624.png",
+  "sha256": "98aad27c02c6869f0c7af5b99848805a3ea79e8c62767424f36b02d3d18b30d0",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     87,
+     82,
+     105,
+     112
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 208,
+  "filename": "images/frame_257387.png",
+  "sha256": "81641ab66a52416e837b46395c3deec7f40a4f5fd25755cb23cd4c6c06e495f0",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     91,
+     21,
+     103,
+     43
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 209,
+  "filename": "images/frame_271432.png",
+  "sha256": "6c1aaf99574f82a2b88b8e0829bd6e2f07c5c7406ca364d2b21aaf036109c9b9",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     54,
+     90,
+     71,
+     119
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 210,
+  "filename": "images/frame_187490.png",
+  "sha256": "54a06f041e43a6bd4c4e4b86657ab717be70da625d502873d68cf2d48e3be89d",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     89,
+     40,
+     128,
+     75
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 211,
+  "filename": "images/frame_268837.png",
+  "sha256": "09d84e5297068d1e7905bedad2bd868af307bf0667dc87d4537743224d3dba47",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     35,
+     20,
+     53,
+     46
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 213,
+  "filename": "images/frame_185287.png",
+  "sha256": "a403173322f8fefe3847a36ae716298b724600e164b7a8d6841aab863a30270c",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     38,
+     44,
+     49,
+     62
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 216,
+  "filename": "images/frame_134274.png",
+  "sha256": "e31e9aa4fa5dccb6de151655d0efea0a82036a2e49203774d70363b52f49a3fe",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     74,
+     49,
+     104,
+     80
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 217,
+  "filename": "images/frame_269646.png",
+  "sha256": "db62ce50987b8a2ba3756d1963bb984f2da56d75f6bebd8d2f2883d2d076d707",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     52,
+     67,
+     81,
+     106
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 220,
+  "filename": "images/frame_95046.png",
+  "sha256": "688e651386f814132747eb79db2635695e46692d8914db26585efdd417966292",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     45,
+     26,
+     59,
+     42
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     79,
+     44,
+     121,
+     105
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 222,
+  "filename": "images/frame_188429.png",
+  "sha256": "6cf805a5c189adffa759d8ea071b3a169b0192317da7211a7fdfd9a58bca57e3",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     12,
+     44,
+     30,
+     67
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 227,
+  "filename": "images/frame_114666.png",
+  "sha256": "13587fd514ccc74dd8e6984835774ec1451b5032e86c9e2f02a10e968af18482",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     90,
+     24,
+     97,
+     31
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 228,
+  "filename": "images/frame_99140.png",
+  "sha256": "bb4591a5aabb77d08a9a72cd9fa1aa02b6c74a0f059995af4e0d25e6c55861b7",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     32,
+     45,
+     73,
+     95
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     49,
+     5,
+     65,
+     32
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 229,
+  "filename": "images/frame_205076.png",
+  "sha256": "01390e2941ecef1d30a8bf3a7cfa2585d7411bf38b89425e9ab3d570bcc89f53",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     65,
+     63,
+     78,
+     94
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 231,
+  "filename": "images/frame_270166.png",
+  "sha256": "9ca0704d4da7c0c485b0077314288330074c330fa5f8f4c3ac79393857e9062f",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     9,
+     82,
+     40,
+     128
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 232,
+  "filename": "images/frame_129903.png",
+  "sha256": "128041bb7892d2224aaefac41b1f89825a0771b768b24aa491604d94e9eea53c",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     56,
+     41,
+     85,
+     75
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 233,
+  "filename": "images/frame_97594.png",
+  "sha256": "9dd20f18d7e8df91a53f9b90834510d99ea779e605193ddcbd54e41b3c810f38",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     40,
+     5,
+     60,
+     18
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 234,
+  "filename": "images/frame_206385.png",
+  "sha256": "c5d758a7bd7b95e4fc14e0881ee21d1a3186ef66948d32211e131cffe90d102e",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     69,
+     47,
+     101,
+     108
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 240,
+  "filename": "images/frame_92204.png",
+  "sha256": "867cf8228fe1959005011bf0e0a07fa405c632751ebe7dc8a1d58d9fe5cadd93",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     40,
+     45,
+     76,
+     81
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 241,
+  "filename": "images/frame_191455.png",
+  "sha256": "6f69a40a4ae454e82f859075d34b55d8cf83924dc8a355cdbaedee72a62afa36",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     40,
+     24,
+     60,
+     59
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 242,
+  "filename": "images/frame_236478.png",
+  "sha256": "e34bb9f81230d6e2454692bca45963ee04536be2924c42aadc0494ed4e2dda71",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     49,
+     51,
+     67,
+     79
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 243,
+  "filename": "images/frame_258558.png",
+  "sha256": "dc8c1448104d71fc9ec69eebc6512283f3c7e4d84de50bb8175aa5f39ae80a15",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     25,
+     107,
+     38,
+     127
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 244,
+  "filename": "images/frame_104512.png",
+  "sha256": "5bff13c9f3985f327795fc58a00785fd1f2beaf6ae1e01f39d8f6220e8fa4bcd",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     23,
+     30,
+     63,
+     57
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 245,
+  "filename": "images/frame_103255.png",
+  "sha256": "6016da95e74842710f970e37ec8de4bfe50b156696fd20c048b41f913f444017",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     61,
+     33,
+     100,
+     67
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 246,
+  "filename": "images/frame_208811.png",
+  "sha256": "3029edb00378a20ca75ff4129463a3433be20852c587d5d913a9805a16359dbf",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     71,
+     50,
+     123,
+     128
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 247,
+  "filename": "images/frame_190602.png",
+  "sha256": "758da6dcbf532b416555f3a6c580d9d264d70e82d691c6683f90f553c2b9e480",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     43,
+     32,
+     65,
+     70
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 248,
+  "filename": "images/frame_236914.png",
+  "sha256": "8775a3e36d6e11af4cd65c14f49d64a7f017eb7094870876e4fe12cbf51947cb",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     29,
+     60,
+     81,
+     128
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 249,
+  "filename": "images/frame_267030.png",
+  "sha256": "b294311f20bd2519c7411858f9a91f0f87b68e4fa4cae9e4925ed3ec91ea9fc2",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     66,
+     0,
+     100,
+     58
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 252,
+  "filename": "images/frame_131637.png",
+  "sha256": "d9f6994df1a18e3b1ae370d3cdf5656dd8bc860e277c9e3d1e1ebde065561e66",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     39,
+     39,
+     106,
+     100
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 254,
+  "filename": "images/frame_178009.png",
+  "sha256": "830b24e2cd1b114b97577f9412a4171f848da22b2474c9542ff741d50b6c8c8d",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     50,
+     41,
+     74,
+     76
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 255,
+  "filename": "images/frame_266476.png",
+  "sha256": "93ff7d3513ca4d942ee0243e858d6eafecb4eb4ff591758dfc0fc64e485446d7",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     67,
+     83,
+     85,
+     111
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 257,
+  "filename": "images/frame_238669.png",
+  "sha256": "a02de08e336262fac4e821df4af8d2071ee87e5bf92898c9a9e6dd1d2c6302c6",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     63,
+     22,
+     92,
+     46
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 261,
+  "filename": "images/frame_272625.png",
+  "sha256": "2915d3d65c5fef1e5c72ff90379f440ca8dceb3da3adb89dae06ff11b5580256",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     32,
+     68,
+     59,
+     119
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 262,
+  "filename": "images/frame_205686.png",
+  "sha256": "e9d0ef17207bb7ae212b0bc25fad4a28176c1a9a0c0c8d8f4879a5b1b4fd650a",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     75,
+     56,
+     103,
+     90
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 265,
+  "filename": "images/frame_185606.png",
+  "sha256": "87a8caef9f915e3bd5c28b5b0039dee3cfe74adb42ef7b7d2baa0cc601b13868",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     105,
+     28,
+     120,
+     51
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 266,
+  "filename": "images/frame_95759.png",
+  "sha256": "09b0cedf912ceaa3c9cd3455afcd4124887fb1036069bb2dec94082f9c18b49a",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     31,
+     15,
+     62,
+     74
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 267,
+  "filename": "images/frame_238288.png",
+  "sha256": "aecb9aad4f4c9fa9fbfd3a8fa66c634e65f8237d87fdd20293731a479a8a63d5",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     17,
+     0,
+     85,
+     55
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 268,
+  "filename": "images/frame_269004.png",
+  "sha256": "632751a02051e6c13fae4b6e288a2a6994f38da4d3e339fc2cb63e98a195dbf2",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     114,
+     21,
+     128,
+     50
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 270,
+  "filename": "images/frame_270024.png",
+  "sha256": "8752d41b06236c0d76842e365b5c0c865218946953a7d60f3e4467fb614739d2",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     99,
+     56,
+     128,
+     109
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 275,
+  "filename": "images/frame_272009.png",
+  "sha256": "e840cb510f8324d5e64e7eb5e32982dc86dcd56fec066ee5e20aa8077a0c335c",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     89,
+     17,
+     119,
+     71
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 281,
+  "filename": "images/frame_272151.png",
+  "sha256": "86f5377da42bf8dcf1d12cd096940dcd9f57de1d0fcf59eb3b13a3a89954f25c",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     0,
+     14,
+     14,
+     72
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 282,
+  "filename": "images/frame_265362.png",
+  "sha256": "215b2d6be98ecb0ba8c33f94ebc172abaf64ba551e51642a573ada4fd4a7b3c4",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     34,
+     37,
+     75,
+     88
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 283,
+  "filename": "images/frame_191065.png",
+  "sha256": "1affd96865c6574483f63b5bf5b691f6c4fb973da504255a328efcb1e0b7f890",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     49,
+     71,
+     85,
+     110
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 286,
+  "filename": "images/frame_188085.png",
+  "sha256": "63933719f848428d24147b833ed50b79aa91f84e74109c7d48284da8685a199b",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     34,
+     15,
+     101,
+     88
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 287,
+  "filename": "images/frame_242286.png",
+  "sha256": "f82e8f19efcd5b66096efa8902fb89434a97036dba8e0e0e3dc49ffab3284baa",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     13,
+     74,
+     47,
+     108
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 288,
+  "filename": "images/frame_95038.png",
+  "sha256": "1950f7c6b6599bceb42b53ab81bce57711d3d628a0d141e18ebd6a7572af73b9",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     43,
+     25,
+     58,
+     42
+    ]
+   },
+   {
+    "kind": "sheep",
+    "box": [
+     81,
+     44,
+     119,
+     99
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 290,
+  "filename": "images/frame_191853.png",
+  "sha256": "eecc77aef46856ad866ade8e4f5114cc91385ea20013ceb41cf70dc3ed30199e",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     55,
+     83,
+     71,
+     110
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 291,
+  "filename": "images/frame_264889.png",
+  "sha256": "ddd5ca73cf75e75f362ea9b482740d362bafae6f1970ac14b72b1775133b52d2",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     38,
+     24,
+     56,
+     39
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 292,
+  "filename": "images/frame_263824.png",
+  "sha256": "cbc0b486fe05718c61a36ffc6348e0fbff401f0af77de9e092190e82b6e23212",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     55,
+     88,
+     74,
+     107
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 293,
+  "filename": "images/frame_271549.png",
+  "sha256": "658984f30991fde48d50e69f91223759c3d5ba819f42ee386168445c5c2e23e5",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     89,
+     85,
+     106,
+     116
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 294,
+  "filename": "images/frame_270290.png",
+  "sha256": "6c08f80e5f9bf6b4b480334948e9cbb61a6bb4440bdb448fe66a58a670865a88",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     19,
+     40,
+     51,
+     84
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 295,
+  "filename": "images/frame_242020.png",
+  "sha256": "f92526ef5e952dd630f8b60bfee49eb9e5985a67fe036d8c1e1c89363aee8951",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     27,
+     68,
+     44,
+     94
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 297,
+  "filename": "images/frame_190493.png",
+  "sha256": "a80e08ce9bef3388e29b3afbdd0c57bd9535f47f0a82d4dbafe16c38112d85fe",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     31,
+     90,
+     71,
+     128
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 302,
+  "filename": "images/frame_258053.png",
+  "sha256": "c312701615bc99e6be0dc071017b62efd726a512158f4b7213b832167168f565",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     25,
+     115,
+     37,
+     128
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 304,
+  "filename": "images/frame_184988.png",
+  "sha256": "17214cab6a8d89c052e1239897a27cd0d06d8bcb6e135237ea4eeb69fbbd832e",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     66,
+     53,
+     82,
+     70
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 306,
+  "filename": "images/frame_131845.png",
+  "sha256": "1c0d91008f47d35f4efedad2cea76f2d6183a868908c7012162b833d1f81cf8a",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     76,
+     50,
+     128,
+     100
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 307,
+  "filename": "images/frame_257749.png",
+  "sha256": "ab436767ff166629a1c3495160014a92dba8891233ac43ce7c6f2e75c6af504b",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     56,
+     82,
+     68,
+     100
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 308,
+  "filename": "images/frame_130965.png",
+  "sha256": "4a26ed81e4239c99933c9e5006f4f6cffc848156a26a8d4a5e675d7577580ea9",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     25,
+     14,
+     41,
+     27
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 309,
+  "filename": "images/frame_207988.png",
+  "sha256": "610cdd8dd27b95d58c531fad2473282757d3453eb614c34bfa5dc6fdc41de8f5",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     37,
+     51,
+     56,
+     87
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 313,
+  "filename": "images/frame_92483.png",
+  "sha256": "b23507ccdcb9ab04d70202cabb3b79bbdff39e57268c2f59cd8d9e0ed3f12f36",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     53,
+     30,
+     84,
+     61
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 316,
+  "filename": "images/frame_134874.png",
+  "sha256": "a5b54959335a9f5320167c84f19905282df46784e373173abc526d70748ab977",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     88,
+     26,
+     102,
+     40
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 318,
+  "filename": "images/frame_258862.png",
+  "sha256": "43f88ca3f3ef4ccbbd99b53f353aa13e97520b72727deb37e467bf3301d56877",
+  "boxes": [
+   {
+    "kind": "chicken",
+    "box": [
+     112,
+     47,
+     118,
+     58
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 320,
+  "filename": "images/frame_192848.png",
+  "sha256": "ce792b6f8969c0a83fb48f54ab69f9e9d24b00d422895727faf9d32b60b37a09",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     44,
+     36,
+     78,
+     73
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 321,
+  "filename": "images/frame_237531.png",
+  "sha256": "c923c61502906fa67a9aec9a8e61aa3916070b158cc7acafb374476b1c4843f3",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     42,
+     55,
+     128,
+     121
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 323,
+  "filename": "images/frame_127215.png",
+  "sha256": "9b01753717ebaccd8e7c913f80e718b18d2ee1a681e0444aa22cc2f1d0ccc344",
+  "boxes": [
+   {
+    "kind": "sheep",
+    "box": [
+     17,
+     30,
+     71,
+     81
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 325,
+  "filename": "images/frame_103994.png",
+  "sha256": "32aef5779e4c14362a28c139e160e17d9d043524ec7c8e1e91ad10ddfb32dbc4",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     64,
+     33,
+     105,
+     69
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 343,
+  "filename": "images/frame_22016.png",
+  "sha256": "5575b884459309cb03b8b239242fa77ff740374ab2227c9715e8400ae5ad01a2",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     72,
+     59,
+     107,
+     91
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 355,
+  "filename": "images/frame_5086.png",
+  "sha256": "400140cca3d6d38a24041770c0919983c2bd9f821520f11b6860513a3d350e00",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     40,
+     50,
+     59,
+     67
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 357,
+  "filename": "images/frame_21838.png",
+  "sha256": "a87e0d959904753274384261528539e5154816d8e477ff820820c526c34f15db",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     39,
+     50,
+     87,
+     98
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 359,
+  "filename": "images/frame_22467.png",
+  "sha256": "686a80b6e8fe2490706d27cf99005e320a471867161c36a737cdcb9f21fb97e5",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     45,
+     41,
+     65,
+     78
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 367,
+  "filename": "images/frame_31760.png",
+  "sha256": "073fda76a29c25541aa9a1eb7ff04b397397c29df284f16336c04bf2330f5c44",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     44,
+     17,
+     86,
+     63
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 368,
+  "filename": "images/frame_7274.png",
+  "sha256": "10ddd427b54c071be1e1ab711039b1d15a811503af8a9d87577afdae22a7f8ef",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     49,
+     38,
+     95,
+     71
+    ]
+   },
+   {
+    "kind": "cow",
+    "box": [
+     65,
+     20,
+     83,
+     41
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 373,
+  "filename": "images/frame_32090.png",
+  "sha256": "00c93a865d6355592cfa14a66dd1efdf246e56956f2585954744e6f5d1e7e713",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     73,
+     45,
+     101,
+     89
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 376,
+  "filename": "images/frame_8584.png",
+  "sha256": "46444c3f9f36cc41952532faf18f1ad0fbba4ca41a36cb56fc2559c4f81b0f4e",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     53,
+     34,
+     80,
+     76
+    ]
+   },
+   {
+    "kind": "pig",
+    "box": [
+     28,
+     21,
+     39,
+     29
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 383,
+  "filename": "images/frame_25603.png",
+  "sha256": "cb8994d5df180ebfcafeea6a38db76cc6d617595bb50afcec9506c697d101cc5",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     95,
+     25,
+     119,
+     45
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 390,
+  "filename": "images/frame_24286.png",
+  "sha256": "015b810c0246840afa73717e0d1eeb2e6b90f03cd29a0841bd7d37b93a1fcb87",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     68,
+     1,
+     98,
+     59
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 391,
+  "filename": "images/frame_31106.png",
+  "sha256": "e05c9249aa62d33235d1a064faf99daa684b2a48f75121589a838193f26f6306",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     15,
+     16,
+     94,
+     89
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 395,
+  "filename": "images/frame_20386.png",
+  "sha256": "00d7e2dc6e7b8755135cc0440a1691d3988326feed45d0c102ab31c22e494e68",
+  "boxes": [
+   {
+    "kind": "cow",
+    "box": [
+     97,
+     21,
+     128,
+     48
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 398,
+  "filename": "images/frame_30157.png",
+  "sha256": "e11c9190648d10509f43f4b5ccf533e33a813d49275b752d2a841720a5a73c21",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     50,
+     6,
+     118,
+     84
+    ]
+   }
+  ],
+  "split": "train"
+ },
+ {
+  "id": 405,
+  "filename": "images/frame_7762.png",
+  "sha256": "0dc40d4685b35781fb819b098df7bba3d81a31c314fdea25d8e6911fd026e6f2",
+  "boxes": [
+   {
+    "kind": "pig",
+    "box": [
+     60,
+     18,
+     98,
+     54
+    ]
+   }
+  ],
+  "split": "train"
+ }
+]

@@ -1,0 +1,19 @@
+{
+  "decisions": 732,
+  "categories": {
+    "turn_target_outside_rough_view": 104,
+    "turn_target_in_rough_view": 41,
+    "other": 350,
+    "chop_close_obstacle": 29,
+    "chop_ray_log": 133,
+    "turn_search_hazard_or_memory": 74,
+    "chop_unconfirmed_crosshair": 1
+  },
+  "chop_outcomes": {
+    "leaves": 29,
+    "log": 133,
+    "dirt": 1
+  },
+  "alignment": "all saved RGB hashes, labels, timestamps, and post-to-next-pre chains verified",
+  "caveats": "crosshair confirmation is not segmentation; rough view is not visibility; mixed teacher/student episodes are not policy scores"
+}

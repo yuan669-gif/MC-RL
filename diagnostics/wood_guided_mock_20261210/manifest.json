@@ -1,0 +1,22 @@
+{
+  "seeds": [
+    33420
+  ],
+  "ticks": 96,
+  "kind": "mock",
+  "action_repeat": 8,
+  "policy_seed": 0,
+  "expert_execution_fraction": 0.85,
+  "stop_logs": 6,
+  "student_input_keys": [
+    "vec",
+    "pov",
+    "mask"
+  ],
+  "schema": 61,
+  "expert_source_sha256": "1897d858db122da4a5a93cf2154f05273e6695ac43a11452f08be57365ec2644",
+  "collector_sha256": "ae72d0bd486843e9b8f55895ee48e63dfb77354ebd0e79465d24b33887d4b36d",
+  "training": false,
+  "final_holdout_used": false,
+  "notes": "Every decision saved; label and student proposal both refer to pre-action observation."
+}

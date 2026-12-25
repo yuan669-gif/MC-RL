@@ -1,0 +1,212 @@
+{
+  "9410": {
+    "split": "train",
+    "frames": 304,
+    "objects": 314,
+    "species": {
+      "cow": 64,
+      "pig": 51,
+      "sheep": 84,
+      "chicken": 36,
+      "wolf": 65,
+      "other": 14
+    },
+    "groups": {
+      "normal_near": 20,
+      "normal_far": 20,
+      "close": 20,
+      "hit": 90,
+      "black_sheep": 4,
+      "black_sheep_hit": 12,
+      "group_wolf": 6,
+      "other": 14,
+      "moving": 118
+    },
+    "fix": {
+      "original_sha256": "f8129b22c2f213387aaf9a6be87b4c3f9d926c8fe2c3634db6656d4e1a5aabfb",
+      "fixed_sha256": "d0d35d9bc73d7138f3d0acd09174c4779b07987c232296432020010cd978e3ee",
+      "rabbit_frames_removed": 2,
+      "moving_duplicate_frames_removed": 86,
+      "static_boxes_repaired": 194,
+      "boxes_low_iou": 70,
+      "old_boxes_without_mask_pixel": 21,
+      "box_mask_mismatches": 0,
+      "method": "every surviving object_box regenerated as [xmin,ymin,xmax+1,ymax+1] from object_mask via y,x=np.where(mask)"
+    }
+  },
+  "9411": {
+    "split": "train",
+    "frames": 314,
+    "objects": 324,
+    "species": {
+      "cow": 64,
+      "pig": 39,
+      "sheep": 101,
+      "chicken": 39,
+      "wolf": 67,
+      "other": 14
+    },
+    "groups": {
+      "normal_near": 20,
+      "normal_far": 20,
+      "close": 20,
+      "hit": 90,
+      "black_sheep": 4,
+      "black_sheep_hit": 12,
+      "group_wolf": 6,
+      "other": 14,
+      "moving": 128
+    },
+    "fix": {
+      "original_sha256": "ec4e08d0265dfa371a24bd14b12d4bfbb6fcef9ae16504111fa867869404efd6",
+      "fixed_sha256": "740341304eb9c5fcb42d98c2234b063eca38c0b71b1c1817028a6589e8636608",
+      "rabbit_frames_removed": 2,
+      "moving_duplicate_frames_removed": 65,
+      "static_boxes_repaired": 193,
+      "boxes_low_iou": 77,
+      "old_boxes_without_mask_pixel": 22,
+      "box_mask_mismatches": 0,
+      "method": "every surviving object_box regenerated as [xmin,ymin,xmax+1,ymax+1] from object_mask via y,x=np.where(mask)"
+    }
+  },
+  "9412": {
+    "split": "cal",
+    "frames": 349,
+    "objects": 359,
+    "species": {
+      "cow": 64,
+      "pig": 63,
+      "sheep": 94,
+      "chicken": 50,
+      "wolf": 74,
+      "other": 14
+    },
+    "groups": {
+      "normal_near": 20,
+      "normal_far": 18,
+      "close": 20,
+      "hit": 90,
+      "black_sheep": 4,
+      "black_sheep_hit": 12,
+      "group_wolf": 6,
+      "other": 14,
+      "moving": 165
+    },
+    "fix": {
+      "original_sha256": "8e833580544423ab49da052d303a43511a5b0e58c17d516132f80c5bd8a9618e",
+      "fixed_sha256": "be351c8009d05a23bf2e506605d12233cf71824b8cd67b306ac226fe43e9866a",
+      "rabbit_frames_removed": 2,
+      "moving_duplicate_frames_removed": 29,
+      "static_boxes_repaired": 194,
+      "boxes_low_iou": 92,
+      "old_boxes_without_mask_pixel": 20,
+      "box_mask_mismatches": 0,
+      "method": "every surviving object_box regenerated as [xmin,ymin,xmax+1,ymax+1] from object_mask via y,x=np.where(mask)"
+    }
+  },
+  "9413": {
+    "split": "cal",
+    "frames": 340,
+    "objects": 350,
+    "species": {
+      "cow": 62,
+      "pig": 42,
+      "sheep": 108,
+      "chicken": 51,
+      "wolf": 73,
+      "other": 14
+    },
+    "groups": {
+      "normal_near": 20,
+      "normal_far": 20,
+      "close": 20,
+      "hit": 90,
+      "black_sheep": 4,
+      "black_sheep_hit": 12,
+      "group_wolf": 6,
+      "other": 14,
+      "moving": 154
+    },
+    "fix": {
+      "original_sha256": "a5919f1d13f12498abaf6c00aec1433c789675526b835bdc3afd6dbcc34c76b1",
+      "fixed_sha256": "cfc7254045d2bae7a4edb4f8922b55fcbb860dc890dee3711253b16b2b1ff0d8",
+      "rabbit_frames_removed": 2,
+      "moving_duplicate_frames_removed": 50,
+      "static_boxes_repaired": 195,
+      "boxes_low_iou": 73,
+      "old_boxes_without_mask_pixel": 21,
+      "box_mask_mismatches": 0,
+      "method": "every surviving object_box regenerated as [xmin,ymin,xmax+1,ymax+1] from object_mask via y,x=np.where(mask)"
+    }
+  },
+  "9414": {
+    "split": "test",
+    "frames": 335,
+    "objects": 342,
+    "species": {
+      "cow": 64,
+      "pig": 61,
+      "sheep": 107,
+      "chicken": 40,
+      "wolf": 56,
+      "other": 14
+    },
+    "groups": {
+      "normal_near": 20,
+      "normal_far": 20,
+      "close": 20,
+      "hit": 90,
+      "black_sheep": 4,
+      "black_sheep_hit": 12,
+      "group_wolf": 5,
+      "other": 14,
+      "moving": 150
+    },
+    "fix": {
+      "original_sha256": "203ffd9346f1b3b157b6ec659cc22054fdd06aeea1d2799b0a7eea78667552ac",
+      "fixed_sha256": "33686fdcaffcbd01c01de8e0ba0a561c923a4c23e56950cedf6184645374f314",
+      "rabbit_frames_removed": 2,
+      "moving_duplicate_frames_removed": 54,
+      "static_boxes_repaired": 192,
+      "boxes_low_iou": 76,
+      "old_boxes_without_mask_pixel": 23,
+      "box_mask_mismatches": 0,
+      "method": "every surviving object_box regenerated as [xmin,ymin,xmax+1,ymax+1] from object_mask via y,x=np.where(mask)"
+    }
+  },
+  "9415": {
+    "split": "test",
+    "frames": 299,
+    "objects": 306,
+    "species": {
+      "cow": 60,
+      "pig": 55,
+      "sheep": 92,
+      "chicken": 38,
+      "wolf": 47,
+      "other": 14
+    },
+    "groups": {
+      "normal_near": 20,
+      "normal_far": 20,
+      "close": 20,
+      "hit": 90,
+      "black_sheep": 4,
+      "black_sheep_hit": 12,
+      "group_wolf": 5,
+      "other": 14,
+      "moving": 114
+    },
+    "fix": {
+      "original_sha256": "77a3dd45fa4d8087d9a301f59defe3e3b55ec3069234a0addef9737ca27d910b",
+      "fixed_sha256": "54f582f62277d66db460726b913e6e7c7106e5300881a45b368aa1fa64816f45",
+      "rabbit_frames_removed": 2,
+      "moving_duplicate_frames_removed": 90,
+      "static_boxes_repaired": 191,
+      "boxes_low_iou": 82,
+      "old_boxes_without_mask_pixel": 14,
+      "box_mask_mismatches": 0,
+      "method": "every surviving object_box regenerated as [xmin,ymin,xmax+1,ymax+1] from object_mask via y,x=np.where(mask)"
+    }
+  }
+}

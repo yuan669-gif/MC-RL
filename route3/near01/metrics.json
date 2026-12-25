@@ -1,0 +1,163 @@
+{
+  "splits": {
+    "train": [
+      8520,
+      8521,
+      9131,
+      9132,
+      9210,
+      9211,
+      9212,
+      9230,
+      9410,
+      9411,
+      9412,
+      9413,
+      32149,
+      32211,
+      33601,
+      33602,
+      33603,
+      33604,
+      33701,
+      33702,
+      33703,
+      33704,
+      33705,
+      33801,
+      33802,
+      33803,
+      33805,
+      33806
+    ],
+    "val": [
+      8522,
+      9130,
+      9220,
+      9414,
+      33706,
+      33804
+    ],
+    "test": [
+      9231,
+      9415,
+      33901,
+      33902,
+      33903,
+      33904,
+      33905,
+      33906
+    ]
+  },
+  "selected": {
+    "trees": 32,
+    "cut": 0.5500000000000002,
+    "val": {
+      "precision": 1.0,
+      "recall": 0.900990099009901,
+      "tp": 91,
+      "fp": 0,
+      "positive": 101,
+      "negative": 1396,
+      "detected_frames": 13,
+      "positive_frames": 14
+    }
+  },
+  "test": {
+    "precision": 1.0,
+    "recall": 0.8169014084507042,
+    "tp": 58,
+    "fp": 0,
+    "positive": 71,
+    "negative": 1513,
+    "detected_frames": 9,
+    "positive_frames": 10
+  },
+  "per_test_map": {
+    "9231": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "positive": 0,
+      "negative": 250,
+      "detected_frames": 0,
+      "positive_frames": 0
+    },
+    "9415": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "positive": 0,
+      "negative": 73,
+      "detected_frames": 0,
+      "positive_frames": 0
+    },
+    "33901": {
+      "precision": 1.0,
+      "recall": 0.9166666666666666,
+      "tp": 11,
+      "fp": 0,
+      "positive": 12,
+      "negative": 229,
+      "detected_frames": 1,
+      "positive_frames": 2
+    },
+    "33902": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "positive": 0,
+      "negative": 250,
+      "detected_frames": 0,
+      "positive_frames": 0
+    },
+    "33903": {
+      "precision": 1.0,
+      "recall": 0.9130434782608695,
+      "tp": 21,
+      "fp": 0,
+      "positive": 23,
+      "negative": 203,
+      "detected_frames": 3,
+      "positive_frames": 3
+    },
+    "33904": {
+      "precision": 1.0,
+      "recall": 0.6774193548387096,
+      "tp": 21,
+      "fp": 0,
+      "positive": 31,
+      "negative": 177,
+      "detected_frames": 4,
+      "positive_frames": 4
+    },
+    "33905": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "tp": 0,
+      "fp": 0,
+      "positive": 0,
+      "negative": 250,
+      "detected_frames": 0,
+      "positive_frames": 0
+    },
+    "33906": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "tp": 5,
+      "fp": 0,
+      "positive": 5,
+      "negative": 81,
+      "detected_frames": 1,
+      "positive_frames": 1
+    }
+  },
+  "accepted": true,
+  "online_steps": 0,
+  "training_patches": 15306,
+  "source": "wood_yolo_01",
+  "note": "Overlapping RGB crops from annotated boxes. Not gameplay or exact ray labels."
+}

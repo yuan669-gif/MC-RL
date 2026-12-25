@@ -1,0 +1,33 @@
+{
+  "episodes": [
+    {
+      "seed": 33560,
+      "reason": "no_target_in_navigation_budget",
+      "target_block": null,
+      "selected_samples": 0,
+      "center_cases": [],
+      "counts": {
+        "center_log": {},
+        "log_reachable": {},
+        "joint_choppable": {}
+      },
+      "same_target_count": 0
+    },
+    {
+      "seed": 33561,
+      "reason": "no_target_in_navigation_budget",
+      "target_block": null,
+      "selected_samples": 0,
+      "center_cases": [],
+      "counts": {
+        "center_log": {},
+        "log_reachable": {},
+        "joint_choppable": {}
+      },
+      "same_target_count": 0
+    }
+  ],
+  "selected_total": 0,
+  "training": false,
+  "note": "Selected frames settle for 8 ticks; all rows remain in records. Same target block belongs to one map; never split by random frames. This small cohort diagnoses coverage, not final generalization."
+}

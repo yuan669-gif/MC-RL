@@ -1,0 +1,70 @@
+{
+  "seeds": [
+    32149,
+    32211,
+    33601,
+    33602,
+    33603,
+    33604
+  ],
+  "tick_budget": 2400,
+  "mode": "argmax",
+  "action_repeat": 1,
+  "observations": "standard",
+  "checkpoints": {
+    "plain_bc": "422cc9c99d1f9414a075d7b93c8f7963457daeb4c4736a25adb7df2d248334fd",
+    "level_bc": "c8e90870c8b53da726602dcae752072cb3f383312b24b8ecfc564ab952c536e7"
+  },
+  "poses": {
+    "32149": {
+      "x": 227.5,
+      "y": 68.0,
+      "z": 247.5,
+      "yaw": 0.0,
+      "pitch": 0.0
+    },
+    "32211": {
+      "x": -166.5,
+      "y": 71.0,
+      "z": 189.5,
+      "yaw": 0.0,
+      "pitch": 0.0
+    },
+    "33601": {
+      "x": 512.5,
+      "y": 71.0,
+      "z": 497.5,
+      "yaw": 0.0,
+      "pitch": 0.0
+    },
+    "33602": {
+      "x": 105.5,
+      "y": 69.0,
+      "z": 248.5,
+      "yaw": 0.0,
+      "pitch": 0.0
+    },
+    "33603": {
+      "x": 100.5,
+      "y": 73.0,
+      "z": 237.5,
+      "yaw": 0.0,
+      "pitch": 0.0
+    },
+    "33604": {
+      "x": -53.5,
+      "y": 65.0,
+      "z": 17.5,
+      "yaw": 0.0,
+      "pitch": 0.0
+    }
+  },
+  "control": "same 30-degree turn and three-log controller for both checkpoints",
+  "code": {
+    "benchmark_wood.py": "5b9fd2c5db9dc1658064e0267ce9c07d5cb14c58b495286fec2e066747d56579",
+    "wood_batch_controller.py": "187e9c0abb9ee8529e95a30700342f6aef1fd7a0019241485531b6292c4afc89",
+    "wood_close_signal.py": "b4f0630f33739117de519a2f90bb688c9295f504a5cbbbfaa4df1cf64cf7b645",
+    "compare_wood_scene_bc.py": "a3af0e4df0fcb00a5ba91a4aa58d1f39b790dfc7aa657ce3502765036d572569"
+  },
+  "training": false
+}

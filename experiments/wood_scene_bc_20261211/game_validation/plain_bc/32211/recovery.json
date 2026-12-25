@@ -1,0 +1,21 @@
+{
+  "seed": 32211,
+  "first_log_tick": 1278,
+  "logs": 3.0,
+  "start_frame": "110b6c0140f0edadda3908f37837c3fef6a7ab5e27ebf8425c4d488f67111f24",
+  "start_position": [
+    -166.5,
+    189.5
+  ],
+  "recovery_attempts": 1,
+  "recovered": 1,
+  "censored": 0,
+  "recovery_events": [
+    {
+      "stalled_at_tick": 544,
+      "status": "recovered",
+      "evaluated_macros": 3,
+      "farthest_displacement": 1.9234209299686742
+    }
+  ]
+}

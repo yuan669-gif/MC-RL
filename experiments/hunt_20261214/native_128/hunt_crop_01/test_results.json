@@ -1,0 +1,3100 @@
+{
+  "classes": [
+    "cow",
+    "pig",
+    "sheep",
+    "chicken",
+    "wolf",
+    "other",
+    "empty"
+  ],
+  "cut": 0.98,
+  "metrics": {
+    "frozen_B": [
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 17,
+        "n": 59,
+        "pass_seq": 7,
+        "seq": 15
+      },
+      {
+        "pass_n": 6,
+        "n": 86,
+        "pass_seq": 3,
+        "seq": 20
+      },
+      {
+        "pass_n": 1,
+        "n": 33,
+        "pass_seq": 1,
+        "seq": 10
+      },
+      {
+        "pass_n": 2,
+        "n": 43,
+        "pass_seq": 2,
+        "seq": 16
+      },
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 0,
+        "n": 61,
+        "pass_seq": 0,
+        "seq": 61
+      }
+    ],
+    "B_plus_crop": [
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 13,
+        "n": 59,
+        "pass_seq": 5,
+        "seq": 15
+      },
+      {
+        "pass_n": 4,
+        "n": 86,
+        "pass_seq": 2,
+        "seq": 20
+      },
+      {
+        "pass_n": 1,
+        "n": 33,
+        "pass_seq": 1,
+        "seq": 10
+      },
+      {
+        "pass_n": 0,
+        "n": 43,
+        "pass_seq": 0,
+        "seq": 16
+      },
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 0,
+        "n": 61,
+        "pass_seq": 0,
+        "seq": 61
+      }
+    ],
+    "search_plus_crop": [
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 21,
+        "n": 59,
+        "pass_seq": 8,
+        "seq": 15
+      },
+      {
+        "pass_n": 18,
+        "n": 86,
+        "pass_seq": 7,
+        "seq": 20
+      },
+      {
+        "pass_n": 4,
+        "n": 33,
+        "pass_seq": 3,
+        "seq": 10
+      },
+      {
+        "pass_n": 1,
+        "n": 43,
+        "pass_seq": 1,
+        "seq": 16
+      },
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 1,
+        "n": 61,
+        "pass_seq": 1,
+        "seq": 61
+      }
+    ],
+    "objectness_only": [
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 56,
+        "n": 59,
+        "pass_seq": 15,
+        "seq": 15
+      },
+      {
+        "pass_n": 76,
+        "n": 86,
+        "pass_seq": 19,
+        "seq": 20
+      },
+      {
+        "pass_n": 28,
+        "n": 33,
+        "pass_seq": 10,
+        "seq": 10
+      },
+      {
+        "pass_n": 34,
+        "n": 43,
+        "pass_seq": 14,
+        "seq": 16
+      },
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 54,
+        "n": 61,
+        "pass_seq": 54,
+        "seq": 61
+      }
+    ],
+    "objectness_plus_crop": [
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 27,
+        "n": 59,
+        "pass_seq": 9,
+        "seq": 15
+      },
+      {
+        "pass_n": 36,
+        "n": 86,
+        "pass_seq": 13,
+        "seq": 20
+      },
+      {
+        "pass_n": 25,
+        "n": 33,
+        "pass_seq": 8,
+        "seq": 10
+      },
+      {
+        "pass_n": 3,
+        "n": 43,
+        "pass_seq": 2,
+        "seq": 16
+      },
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 5,
+        "n": 61,
+        "pass_seq": 5,
+        "seq": 61
+      }
+    ],
+    "reference_crop_only": [
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 27,
+        "n": 59,
+        "pass_seq": 9,
+        "seq": 15
+      },
+      {
+        "pass_n": 36,
+        "n": 86,
+        "pass_seq": 11,
+        "seq": 20
+      },
+      {
+        "pass_n": 30,
+        "n": 33,
+        "pass_seq": 9,
+        "seq": 10
+      },
+      {
+        "pass_n": 2,
+        "n": 43,
+        "pass_seq": 2,
+        "seq": 16
+      },
+      {
+        "pass_n": 0,
+        "n": 0,
+        "pass_seq": 0,
+        "seq": 0
+      },
+      {
+        "pass_n": 0,
+        "n": 61,
+        "pass_seq": 0,
+        "seq": 61
+      }
+    ]
+  },
+  "rows": [
+    {
+      "kind": 1,
+      "seq": "9515_pig_0",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.6172803044319153,
+      "raw": 0.6172803044319153,
+      "reference": 0.9440026879310608
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_0",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.6755231618881226,
+      "raw": 0.6755231618881226,
+      "reference": 0.587092936038971
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_0",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.6732969880104065,
+      "raw": 0.6732969880104065,
+      "reference": 0.587092936038971
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_0",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.6732969880104065,
+      "raw": 0.6732969880104065,
+      "reference": 0.587092936038971
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_0",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.6732969880104065,
+      "raw": 0.6732969880104065,
+      "reference": 0.587092936038971
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_0",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.041168421506881714,
+      "reference": 0.05760649964213371
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_0",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.015493536368012428,
+      "reference": 0.04671705886721611
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_0",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.0004928272101096809,
+      "reference": 0.013628354296088219
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_0",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.029754942283034325,
+      "reference": 0.43637633323669434
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_0",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.2850003242492676,
+      "reference": 0.8730912208557129
+    },
+    {
+      "kind": 3,
+      "seq": "9515_chicken_0",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9570347666740417,
+      "reference": 0.9810774922370911
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_1",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.006818913388997316,
+      "reference": 0.05632062628865242
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_1",
+      "tick": 3,
+      "base": true,
+      "score": 0.07763873785734177,
+      "loose": 0.07763873785734177,
+      "raw": 0.07763873785734177,
+      "reference": 0.07165113091468811
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_1",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.05522887781262398,
+      "raw": 0.05522887781262398,
+      "reference": 0.32121706008911133
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_1",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.998212993144989,
+      "reference": 0.9968569278717041
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_1",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.6032388210296631,
+      "raw": 0.6032388210296631,
+      "reference": 0.6217847466468811
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_1",
+      "tick": 6,
+      "base": true,
+      "score": 0.6014721393585205,
+      "loose": 0.6014721393585205,
+      "raw": 0.6014721393585205,
+      "reference": 0.3121007978916168
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_1",
+      "tick": 9,
+      "base": true,
+      "score": 0.40714994072914124,
+      "loose": 0.40714994072914124,
+      "raw": 0.40714994072914124,
+      "reference": 0.6710925102233887
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_1",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.4903269112110138,
+      "reference": 0.35202935338020325
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_1",
+      "tick": 0,
+      "base": true,
+      "score": 0.9996590614318848,
+      "loose": 0.9996590614318848,
+      "raw": 0.9996590614318848,
+      "reference": 0.9995507597923279
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_1",
+      "tick": 3,
+      "base": true,
+      "score": 0.9999746084213257,
+      "loose": 0.9999746084213257,
+      "raw": 0.9999746084213257,
+      "reference": 0.9999468922615051
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_1",
+      "tick": 6,
+      "base": true,
+      "score": 0.9998205304145813,
+      "loose": 0.9998205304145813,
+      "raw": 0.9998205304145813,
+      "reference": 0.9997321367263794
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_1",
+      "tick": 9,
+      "base": true,
+      "score": 0.9999641180038452,
+      "loose": 0.9999641180038452,
+      "raw": 0.9999641180038452,
+      "reference": 0.9975001811981201
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_1",
+      "tick": 13,
+      "base": true,
+      "score": 0.9994348287582397,
+      "loose": 0.9994348287582397,
+      "raw": 0.9994348287582397,
+      "reference": 0.9920123815536499
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_2",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.15340173244476318,
+      "reference": 0.10636308789253235
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_2",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9999942779541016,
+      "raw": 0.9999942779541016,
+      "reference": 0.999973714351654
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_3",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9665627479553223,
+      "reference": 0.9564597010612488
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_3",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9000027775764465,
+      "reference": 0.872405469417572
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_3",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9000027775764465,
+      "reference": 0.872405469417572
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_3",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9000027775764465,
+      "reference": 0.872405469417572
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_3",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.8999221920967102,
+      "reference": 0.872405469417572
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_4",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.09922640770673752,
+      "reference": 0.09363116323947906
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_4",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.8475469946861267,
+      "reference": 0.7515119910240173
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_4",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.4646269679069519,
+      "raw": 0.4646269679069519,
+      "reference": 0.4100356101989746
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_4",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.8006758689880371,
+      "raw": 0.8006758689880371,
+      "reference": 0.5554250478744507
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_4",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.3302481174468994,
+      "reference": 0.01199780497699976
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_4",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.961966335773468,
+      "reference": 0.9859129786491394
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_4",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.9996995329856873,
+      "raw": 0.9996995329856873,
+      "reference": 0.9947587847709656
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_4",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.7677325010299683,
+      "raw": 0.7677325010299683,
+      "reference": 0.9643123149871826
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_4",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.9384680390357971,
+      "raw": 0.9384680390357971,
+      "reference": 0.9946178793907166
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_4",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.863303542137146
+    },
+    {
+      "kind": 3,
+      "seq": "9515_chicken_4",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9910773634910583,
+      "reference": 0.9999184012413025
+    },
+    {
+      "kind": 3,
+      "seq": "9515_chicken_4",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9920591711997986,
+      "reference": 0.9993469715118408
+    },
+    {
+      "kind": 3,
+      "seq": "9515_chicken_4",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.9939901232719421,
+      "raw": 0.9939901232719421,
+      "reference": 0.9997159242630005
+    },
+    {
+      "kind": 3,
+      "seq": "9515_chicken_4",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9997535943984985,
+      "reference": 0.999842643737793
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_4",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.974380612373352,
+      "reference": 0.983451247215271
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_4",
+      "tick": 3,
+      "base": true,
+      "score": 1.0,
+      "loose": 1.0,
+      "raw": 1.0,
+      "reference": 0.9996904730796814
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_4",
+      "tick": 6,
+      "base": true,
+      "score": 0.9999973177909851,
+      "loose": 0.9999973177909851,
+      "raw": 0.9999973177909851,
+      "reference": 0.9999961256980896
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_4",
+      "tick": 9,
+      "base": true,
+      "score": 0.9999969601631165,
+      "loose": 0.9999969601631165,
+      "raw": 0.9999969601631165,
+      "reference": 0.9998467564582825
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_4",
+      "tick": 13,
+      "base": true,
+      "score": 0.09332425892353058,
+      "loose": 0.09332425892353058,
+      "raw": 0.09332425892353058,
+      "reference": 0.502126157283783
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_6",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9992090463638306,
+      "raw": 0.9992090463638306,
+      "reference": 0.9997166991233826
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_6",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.9978049397468567,
+      "raw": 0.9978049397468567,
+      "reference": 0.9996374249458313
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_6",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.9978049397468567,
+      "raw": 0.9978049397468567,
+      "reference": 0.9996374249458313
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_6",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.997829258441925,
+      "raw": 0.997829258441925,
+      "reference": 0.9996374249458313
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_6",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.997829258441925,
+      "raw": 0.997829258441925,
+      "reference": 0.9996374249458313
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_7",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.460776686668396,
+      "reference": 0.20022082328796387
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_7",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.3783016502857208,
+      "reference": 0.07054111361503601
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_7",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 9.999370377045125e-05
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_7",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9940465092658997,
+      "reference": 0.6356513500213623
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_7",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9749476909637451,
+      "reference": 0.8877824544906616
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_7",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.966727077960968,
+      "raw": 0.966727077960968,
+      "reference": 0.8860290050506592
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_7",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9684888124465942,
+      "reference": 0.9649652242660522
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_7",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9680073261260986,
+      "reference": 0.9649652242660522
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_7",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9587298631668091,
+      "reference": 0.9649652242660522
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_7",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9587298631668091,
+      "reference": 0.9649652242660522
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_7",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.6111897826194763,
+      "reference": 0.8461731672286987
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_7",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.004488243721425533,
+      "reference": 0.43515318632125854
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_8",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9987931847572327,
+      "raw": 0.9987931847572327,
+      "reference": 0.9995557069778442
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_8",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.5897448658943176,
+      "reference": 0.7922515869140625
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_8",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.8175676465034485,
+      "raw": 0.8175676465034485,
+      "reference": 0.9032610058784485
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_8",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.8175676465034485,
+      "raw": 0.8175676465034485,
+      "reference": 0.9032610058784485
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_8",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.8271877765655518,
+      "raw": 0.8271877765655518,
+      "reference": 0.9048062562942505
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_8",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9988385438919067,
+      "raw": 0.9988385438919067,
+      "reference": 0.9985557794570923
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_8",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.9769015312194824,
+      "raw": 0.9769015312194824,
+      "reference": 0.9389126300811768
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_8",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.9732096195220947,
+      "raw": 0.9732096195220947,
+      "reference": 0.9707211852073669
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_8",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.9730820059776306,
+      "raw": 0.9730820059776306,
+      "reference": 0.9707211852073669
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_8",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.9732096195220947,
+      "raw": 0.9732096195220947,
+      "reference": 0.9707211852073669
+    },
+    {
+      "kind": 3,
+      "seq": "9515_chicken_8",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9950703978538513,
+      "reference": 0.9999687075614929
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_8",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.0001639638066990301,
+      "reference": 0.05435046926140785
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_8",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.004561212845146656,
+      "reference": 0.04251069575548172
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_8",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.041782718151807785,
+      "reference": 0.03261440247297287
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_8",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.04223517328500748,
+      "reference": 0.03261440247297287
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_8",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.038174308836460114,
+      "reference": 0.007633073255419731
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_9",
+      "tick": 9,
+      "base": true,
+      "score": 0.9201646447181702,
+      "loose": 0.9201646447181702,
+      "raw": 0.9201646447181702,
+      "reference": 0.9993771314620972
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_9",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.8131079077720642,
+      "raw": 0.9997362494468689,
+      "reference": 0.952248215675354
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_9",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9915404915809631,
+      "reference": 0.7919743061065674
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_9",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9915404915809631,
+      "reference": 0.7919743061065674
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_9",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9915404915809631,
+      "reference": 0.7919743061065674
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_9",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9915404915809631,
+      "reference": 0.7919743061065674
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_10",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.003792705712839961,
+      "reference": 0.03410321846604347
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_10",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.012567022815346718
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_10",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.08667218685150146
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_10",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.15147557854652405,
+      "reference": 0.7762200236320496
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_10",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.18731558322906494,
+      "reference": 0.34911656379699707
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_10",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.1276666671037674,
+      "reference": 0.33882150053977966
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_10",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.1276666671037674,
+      "reference": 0.33882150053977966
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_10",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.1276666671037674,
+      "reference": 0.33882150053977966
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_11",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9997342228889465,
+      "reference": 0.996588408946991
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_11",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9994967579841614,
+      "reference": 0.9961275458335876
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_11",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9995558857917786,
+      "reference": 0.9961275458335876
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_11",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9995579719543457,
+      "reference": 0.9961275458335876
+    },
+    {
+      "kind": 1,
+      "seq": "9515_pig_11",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9995067715644836,
+      "reference": 0.9961275458335876
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_11",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.989150881767273,
+      "reference": 0.800525963306427
+    },
+    {
+      "kind": 4,
+      "seq": "9515_wolf_11",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9870450496673584,
+      "reference": 0.3039831519126892
+    },
+    {
+      "kind": 3,
+      "seq": "9515_chicken_11",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9999985694885254,
+      "reference": 0.9999693036079407
+    },
+    {
+      "kind": 3,
+      "seq": "9515_chicken_11",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9999931454658508,
+      "reference": 0.9999803304672241
+    },
+    {
+      "kind": 3,
+      "seq": "9515_chicken_11",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9999997615814209,
+      "reference": 0.9999884366989136
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_11",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.997613251209259,
+      "reference": 0.999720573425293
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_11",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.9885993599891663,
+      "raw": 0.9885993599891663,
+      "reference": 0.9943470358848572
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_11",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.9880311489105225,
+      "raw": 0.9880311489105225,
+      "reference": 0.9943470358848572
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_11",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.9878237843513489,
+      "raw": 0.9878237843513489,
+      "reference": 0.9943470358848572
+    },
+    {
+      "kind": 2,
+      "seq": "9515_sheep_11",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.9870247840881348,
+      "raw": 0.9870247840881348,
+      "reference": 0.9943470358848572
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_0",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.3984614610671997,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_1",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.3984614610671997,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_2",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.3984614610671997,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_3",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.8082702159881592,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_4",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.8036051988601685,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_5",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.8082702159881592,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_6",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.99466872215271,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_7",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9942917227745056,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_8",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.12561151385307312,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_9",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.1354936808347702,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_10",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.13550937175750732,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_11",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.13529177010059357,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_12",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.13529177010059357,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_13",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.110759437084198,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_14",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.23621058464050293,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_15",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.22835952043533325,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_16",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.23101656138896942,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_17",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.7017823457717896,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_18",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.7023863196372986,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_19",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.6417986154556274,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_20",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.6321446895599365,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_21",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.16508585214614868,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_22",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.16508585214614868,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_23",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.21159452199935913,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_24",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 8.554814849048853e-05,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_25",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9793076515197754,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_26",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9796478152275085,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_27",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9797422885894775,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9515_empty_28",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9797422885894775,
+      "reference": -1
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_0",
+      "tick": 0,
+      "base": true,
+      "score": 0.9986664056777954,
+      "loose": 0.9986664056777954,
+      "raw": 0.9986664056777954,
+      "reference": 0.9995109438896179
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_0",
+      "tick": 3,
+      "base": true,
+      "score": 0.9961792826652527,
+      "loose": 0.9961792826652527,
+      "raw": 0.9961792826652527,
+      "reference": 0.9977564215660095
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_0",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.10739587247371674
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_0",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.1893123984336853
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_0",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.1893123984336853
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_0",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9982264637947083,
+      "reference": 0.9996446371078491
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_0",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.9999647736549377
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_0",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.9993632435798645,
+      "raw": 0.9993632435798645,
+      "reference": 0.9999158382415771
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_0",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9325159192085266,
+      "reference": 0.996401309967041
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_0",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9991788268089294,
+      "reference": 0.9992128014564514
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_1",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9996957778930664,
+      "raw": 0.9996957778930664,
+      "reference": 0.9995456337928772
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_1",
+      "tick": 3,
+      "base": true,
+      "score": 0.9999967217445374,
+      "loose": 0.9999967217445374,
+      "raw": 0.9999967217445374,
+      "reference": 0.999985933303833
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_1",
+      "tick": 6,
+      "base": true,
+      "score": 0.9996952414512634,
+      "loose": 0.9996952414512634,
+      "raw": 0.9996952414512634,
+      "reference": 0.986279308795929
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_1",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.9997311234474182,
+      "raw": 0.9997311234474182,
+      "reference": 0.9998983144760132
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_1",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.931200385093689,
+      "raw": 0.931200385093689,
+      "reference": 0.9229675531387329
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_1",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9999975562095642,
+      "reference": 0.9999601244926453
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_1",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.995669424533844,
+      "raw": 0.995669424533844,
+      "reference": 0.9964785575866699
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_1",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.9961676597595215,
+      "raw": 0.9961676597595215,
+      "reference": 0.9717519879341125
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_1",
+      "tick": 9,
+      "base": true,
+      "score": 0.9876506328582764,
+      "loose": 0.9876506328582764,
+      "raw": 0.9876506328582764,
+      "reference": 0.8434509038925171
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_1",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.994499683380127,
+      "reference": 0.9998998045921326
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_1",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9999760389328003,
+      "reference": 0.9999973773956299
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_1",
+      "tick": 3,
+      "base": true,
+      "score": 0.9999926686286926,
+      "loose": 0.9999926686286926,
+      "raw": 0.9999926686286926,
+      "reference": 0.9999564290046692
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_1",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9999995827674866,
+      "reference": 0.9983307123184204
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_1",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.9970986843109131,
+      "raw": 0.9970986843109131,
+      "reference": 0.9949999451637268
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_1",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9815159440040588,
+      "reference": 0.999154806137085
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_1",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.8538126349449158
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_1",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.05534541979432106
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_1",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.005274783819913864,
+      "raw": 0.005274783819913864,
+      "reference": 0.01359966304153204
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_3",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.5035998821258545,
+      "raw": 0.5035998821258545,
+      "reference": 0.13371650874614716
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_4",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9993393421173096,
+      "reference": 0.9999896287918091
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_4",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.999508261680603,
+      "reference": 0.8724294900894165
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_4",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.9803076982498169
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_4",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.37073224782943726
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_4",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.041022296994924545
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_4",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.9982649683952332,
+      "raw": 0.9999954104423523,
+      "reference": 0.8891405463218689
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_4",
+      "tick": 9,
+      "base": true,
+      "score": 0.9654809832572937,
+      "loose": 0.9654809832572937,
+      "raw": 0.9654809832572937,
+      "reference": 0.949391782283783
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_4",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.9998284578323364
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_4",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.9902284145355225
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_4",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.6200655102729797
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_4",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.8292778134346008,
+      "reference": 0.1967768669128418
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_4",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.16063684225082397
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_4",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.19763816893100739
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_4",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.8813696503639221,
+      "raw": 0.8813696503639221,
+      "reference": 0.05041582137346268
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_4",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.08936230838298798,
+      "reference": 0.3698748052120209
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_5",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.030719777569174767,
+      "reference": 0.15091007947921753
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_5",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.6342436671257019,
+      "reference": 0.4867585301399231
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_6",
+      "tick": 0,
+      "base": true,
+      "score": 0.3022986352443695,
+      "loose": 0.3022986352443695,
+      "raw": 0.3022986352443695,
+      "reference": 0.9275574684143066
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_6",
+      "tick": 3,
+      "base": true,
+      "score": 0.1753711998462677,
+      "loose": 0.1753711998462677,
+      "raw": 0.1753711998462677,
+      "reference": 0.8971825838088989
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_6",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.0004369546368252486
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_6",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.000269238167675212
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_6",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.04241108149290085
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_6",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.2536381781101227
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_6",
+      "tick": 0,
+      "base": true,
+      "score": 0.9849367737770081,
+      "loose": 0.9849367737770081,
+      "raw": 0.9849367737770081,
+      "reference": 0.9991095662117004
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_6",
+      "tick": 3,
+      "base": true,
+      "score": 0.9996500015258789,
+      "loose": 0.9996500015258789,
+      "raw": 0.9996500015258789,
+      "reference": 0.9997953176498413
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_6",
+      "tick": 13,
+      "base": true,
+      "score": 0.9992389678955078,
+      "loose": 0.9992389678955078,
+      "raw": 0.9992389678955078,
+      "reference": 0.999791145324707
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_6",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.999876856803894
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_6",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9993183016777039,
+      "reference": 0.9986976981163025
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_6",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.999314546585083,
+      "reference": 0.9986976981163025
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_6",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9994211196899414,
+      "reference": 0.9986976981163025
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_6",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9993168711662292,
+      "reference": 0.9986976981163025
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_7",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.8638154864311218,
+      "reference": 0.9395724534988403
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_7",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.7425849437713623,
+      "reference": 0.6606162190437317
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_7",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.9813849925994873,
+      "raw": 0.9813849925994873,
+      "reference": 0.9951818585395813
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_8",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9441062211990356,
+      "raw": 0.9441062211990356,
+      "reference": 0.985392689704895
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_8",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.7329804301261902,
+      "raw": 0.7329804301261902,
+      "reference": 0.895047664642334
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_8",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.6820968985557556,
+      "raw": 0.6820968985557556,
+      "reference": 0.8968170881271362
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_8",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9942456483840942,
+      "reference": 0.9973164200782776
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_8",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.9999085664749146
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_8",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.0022790671791881323,
+      "reference": 0.999897837638855
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_8",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.997689425945282,
+      "reference": 0.999896228313446
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_8",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.12164412438869476,
+      "reference": 0.026333676651120186
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_8",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.0026276190765202045
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_8",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.47780153155326843,
+      "reference": 0.011515948921442032
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_9",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.5794429183006287,
+      "reference": 0.01816430129110813
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_9",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9991397857666016,
+      "reference": 0.9016058444976807
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_9",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9298168420791626,
+      "reference": 0.9065430164337158
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_9",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9305566549301147,
+      "reference": 0.9065430164337158
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_9",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.6688586473464966,
+      "reference": 0.22042079269886017
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_9",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.0663018450140953,
+      "raw": 0.0663018450140953,
+      "reference": 0.07057438045740128
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_10",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9804441928863525,
+      "reference": 0.9997543096542358
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_10",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.2238451987504959,
+      "raw": 0.2238451987504959,
+      "reference": 0.9996917247772217
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_10",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.4072535037994385,
+      "raw": 0.4072535037994385,
+      "reference": 0.9851874113082886
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_10",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.998879611492157,
+      "raw": 0.998879611492157,
+      "reference": 0.9994362592697144
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_10",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9994874000549316,
+      "reference": 0.8196502923965454
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_10",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.002509462647140026,
+      "reference": 0.0005797711783088744
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_10",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.008129087276756763,
+      "raw": 0.008129087276756763,
+      "reference": 0.0064452048391103745
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_10",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.0077619608491659164,
+      "raw": 0.0077619608491659164,
+      "reference": 0.13150842487812042
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_10",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.022038130089640617,
+      "raw": 0.022038130089640617,
+      "reference": 0.3327431082725525
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_10",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.0018699706997722387,
+      "reference": 0.03246720880270004
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_10",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.99998939037323,
+      "reference": 0.9999278783798218
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_10",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.9999616146087646
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_10",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9999925494194031,
+      "reference": 0.9999771118164062
+    },
+    {
+      "kind": 3,
+      "seq": "9517_chicken_10",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9998918175697327,
+      "reference": 0.9999362826347351
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_10",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9999802708625793,
+      "raw": 0.9999802708625793,
+      "reference": 0.9999873638153076
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_10",
+      "tick": 3,
+      "base": true,
+      "score": 0.9999999403953552,
+      "loose": 0.9999999403953552,
+      "raw": 0.9999999403953552,
+      "reference": 0.9999999403953552
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_10",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.9999949932098389,
+      "raw": 0.9999949932098389,
+      "reference": 0.9986355900764465
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_10",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.9999922513961792,
+      "raw": 0.9999922513961792,
+      "reference": 0.9999904632568359
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_10",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9927345514297485,
+      "reference": 0.8148871064186096
+    },
+    {
+      "kind": 4,
+      "seq": "9517_wolf_11",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": 0.015241985209286213
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_11",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.990260124206543,
+      "reference": 0.996109127998352
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_11",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9894025325775146,
+      "reference": 0.9989908337593079
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_11",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.985511839389801,
+      "reference": 0.9989789128303528
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_11",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9368971586227417,
+      "reference": 0.9988840222358704
+    },
+    {
+      "kind": 2,
+      "seq": "9517_sheep_11",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9760944843292236,
+      "reference": 0.9990342855453491
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_11",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9262905716896057,
+      "raw": 0.9262905716896057,
+      "reference": 0.8856149315834045
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_11",
+      "tick": 3,
+      "base": false,
+      "score": -1,
+      "loose": 0.3880804777145386,
+      "raw": 0.3880804777145386,
+      "reference": 0.2693306505680084
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_11",
+      "tick": 6,
+      "base": false,
+      "score": -1,
+      "loose": 0.8102402687072754,
+      "raw": 0.8102402687072754,
+      "reference": 0.42390164732933044
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_11",
+      "tick": 9,
+      "base": false,
+      "score": -1,
+      "loose": 0.7407650351524353,
+      "raw": 0.7407650351524353,
+      "reference": 0.30160409212112427
+    },
+    {
+      "kind": 1,
+      "seq": "9517_pig_11",
+      "tick": 13,
+      "base": false,
+      "score": -1,
+      "loose": 0.9061565399169922,
+      "raw": 0.9061565399169922,
+      "reference": 0.3305061459541321
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_0",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.13193777203559875,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_1",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.13315410912036896,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_2",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.1326817274093628,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_3",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.0035638734698295593,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_4",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.003564368234947324,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_5",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.0035088099539279938,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_6",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.08831848949193954,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_7",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9999994039535522,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_8",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9989221692085266,
+      "raw": 0.9989221692085266,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_9",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.15165618062019348,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_10",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9981168508529663,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_11",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_12",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_13",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9136917591094971,
+      "raw": 0.9136917591094971,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_14",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9136917591094971,
+      "raw": 0.9136917591094971,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_15",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9328616857528687,
+      "raw": 0.9328616857528687,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_16",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": 0.9221423268318176,
+      "raw": 0.9221423268318176,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_17",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_18",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_19",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.18881487846374512,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_20",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.18535134196281433,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_21",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.18612384796142578,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_22",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_23",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_24",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": -1,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_25",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9542800188064575,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_26",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9542800188064575,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_27",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9542800188064575,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_28",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9542800188064575,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_29",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.1069103479385376,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_30",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.9085034728050232,
+      "reference": -1
+    },
+    {
+      "kind": 6,
+      "seq": "9517_empty_31",
+      "tick": 0,
+      "base": false,
+      "score": -1,
+      "loose": -1,
+      "raw": 0.8719494342803955,
+      "reference": -1
+    }
+  ]
+}

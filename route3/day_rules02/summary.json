@@ -1,0 +1,99 @@
+[
+  {
+    "seed": 11,
+    "ticks": 23999,
+    "reached_day": true,
+    "marks": {
+      "wood": {
+        "log1": 1220,
+        "log3": 1439
+      },
+      "craft": {
+        "log1": 1220,
+        "log3": 1439,
+        "planks": 1602,
+        "stick": 1626,
+        "table": 1634,
+        "placed": 1650
+      },
+      "tools": {
+        "log3": 1439,
+        "table": 1634,
+        "placed": 1650,
+        "sword": 1661,
+        "pickaxe": 1677,
+        "wield": 1685
+      },
+      "shelter": {},
+      "nightfall": {
+        "log3": 1439,
+        "table": 1634,
+        "dusk": 13000,
+        "night": 16000
+      },
+      "survive_day": {
+        "log1": 1220,
+        "table": 1634,
+        "t6000": 6000,
+        "t12000": 12000,
+        "t18000": 18000,
+        "t24000": 23800,
+        "fed": 23999
+      },
+      "hunt": {},
+      "eat": {},
+      "torch": {
+        "pickaxe": 1677,
+        "cobble": 6946
+      },
+      "explore": {
+        "dist8": 27,
+        "dist16": 51,
+        "dist32": 95,
+        "unhurt": 1600
+      }
+    },
+    "night": {
+      "start": 8436,
+      "depth": 0,
+      "confirmed": null,
+      "stay400": null,
+      "longest_stay": 0,
+      "seal_attempts": 0,
+      "mode": "rules",
+      "weight_sha": null,
+      "placements": [],
+      "policy_actions": {},
+      "rule_actions": {
+        "dig_down": 23
+      },
+      "dapg_actions": {}
+    },
+    "night_entry": {
+      "x": -187.27169408080664,
+      "y": 57.0,
+      "z": 321.3733483827246,
+      "yaw": 90.0,
+      "pitch": 5.0,
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "hand": "air",
+      "wooden_pickaxe": 0.0,
+      "dirt": 33.0,
+      "cobblestone": 21.0,
+      "meat": 0.0,
+      "sky": 0.0
+    },
+    "dapg": false,
+    "times": {
+      "log1": 1220,
+      "log3": 1439,
+      "table": 1634,
+      "placed": 1650,
+      "sword": 1661,
+      "pickaxe": 1677,
+      "wield": 1685
+    }
+  }
+]

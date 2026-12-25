@@ -1,0 +1,347 @@
+{
+  "epochs": 25,
+  "accepted_offline": false,
+  "selected": {
+    "epoch": 1,
+    "train_loss": {
+      "center_log": 0.6919162367519579,
+      "log_reachable": 0.6622616648674011
+    },
+    "validation": {
+      "center_log": {
+        "tp": 123,
+        "fp": 145,
+        "tn": 93,
+        "fn": 3,
+        "precision": 0.458955223880597,
+        "recall": 0.9761904761904762,
+        "specificity": 0.3907563025210084,
+        "balanced_accuracy": 0.6834733893557423,
+        "brier": 0.2506323754787445
+      },
+      "log_reachable": {
+        "tp": 9,
+        "fp": 11,
+        "tn": 8,
+        "fn": 23,
+        "precision": 0.45,
+        "recall": 0.28125,
+        "specificity": 0.42105263157894735,
+        "balanced_accuracy": 0.3511513157894737,
+        "brier": 0.29361382126808167
+      },
+      "joint_choppable": {
+        "tp": 0,
+        "fp": 0,
+        "tn": 681,
+        "fn": 101,
+        "precision": null,
+        "recall": 0.0,
+        "specificity": 1.0,
+        "balanced_accuracy": 0.5,
+        "brier": 0.11703094840049744
+      },
+      "boundary_reach": {
+        "tp": 8,
+        "fp": 11,
+        "tn": 2,
+        "fn": 0,
+        "precision": 0.42105263157894735,
+        "recall": 1.0,
+        "specificity": 0.15384615384615385,
+        "balanced_accuracy": 0.5769230769230769,
+        "brier": 0.2451752871274948
+      }
+    },
+    "validation_per_map": {
+      "33402": {
+        "center_log": {
+          "tp": 27,
+          "fp": 1,
+          "tn": 0,
+          "fn": 0,
+          "precision": 0.9642857142857143,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.24471904337406158
+        },
+        "log_reachable": {
+          "tp": 8,
+          "fp": 11,
+          "tn": 2,
+          "fn": 0,
+          "precision": 0.42105263157894735,
+          "recall": 1.0,
+          "specificity": 0.15384615384615385,
+          "balanced_accuracy": 0.5769230769230769,
+          "brier": 0.2451752871274948
+        },
+        "joint_choppable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 20,
+          "fn": 8,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.1992764174938202
+        }
+      },
+      "33414": {
+        "center_log": {
+          "tp": 14,
+          "fp": 8,
+          "tn": 24,
+          "fn": 0,
+          "precision": 0.6363636363636364,
+          "recall": 1.0,
+          "specificity": 0.75,
+          "balanced_accuracy": 0.875,
+          "brier": 0.24891938269138336
+        },
+        "log_reachable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "specificity": null,
+          "balanced_accuracy": null,
+          "brier": null
+        },
+        "joint_choppable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 68,
+          "fn": 14,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.13226869702339172
+        }
+      },
+      "33416": {
+        "center_log": {
+          "tp": 2,
+          "fp": 56,
+          "tn": 0,
+          "fn": 0,
+          "precision": 0.034482758620689655,
+          "recall": 1.0,
+          "specificity": 0.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.2560561001300812
+        },
+        "log_reachable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "specificity": null,
+          "balanced_accuracy": null,
+          "brier": null
+        },
+        "joint_choppable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 93,
+          "fn": 2,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.048059869557619095
+        }
+      },
+      "33417": {
+        "center_log": {
+          "tp": 0,
+          "fp": 43,
+          "tn": 0,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.0,
+          "balanced_accuracy": null,
+          "brier": 0.25829216837882996
+        },
+        "log_reachable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "specificity": null,
+          "balanced_accuracy": null,
+          "brier": null
+        },
+        "joint_choppable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 115,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "specificity": 1.0,
+          "balanced_accuracy": null,
+          "brier": 0.04160238429903984
+        }
+      },
+      "33423": {
+        "center_log": {
+          "tp": 21,
+          "fp": 7,
+          "tn": 17,
+          "fn": 2,
+          "precision": 0.75,
+          "recall": 0.9130434782608695,
+          "specificity": 0.7083333333333334,
+          "balanced_accuracy": 0.8106884057971014,
+          "brier": 0.24697457253932953
+        },
+        "log_reachable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "specificity": null,
+          "balanced_accuracy": null,
+          "brier": null
+        },
+        "joint_choppable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 41,
+          "fn": 23,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.2344549149274826
+        }
+      },
+      "33425": {
+        "center_log": {
+          "tp": 49,
+          "fp": 16,
+          "tn": 33,
+          "fn": 0,
+          "precision": 0.7538461538461538,
+          "recall": 1.0,
+          "specificity": 0.673469387755102,
+          "balanced_accuracy": 0.8367346938775511,
+          "brier": 0.24820548295974731
+        },
+        "log_reachable": {
+          "tp": 1,
+          "fp": 0,
+          "tn": 6,
+          "fn": 23,
+          "precision": 1.0,
+          "recall": 0.041666666666666664,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5208333333333334,
+          "brier": 0.32752078771591187
+        },
+        "joint_choppable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 72,
+          "fn": 43,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.258688360452652
+        }
+      },
+      "33426": {
+        "center_log": {
+          "tp": 10,
+          "fp": 3,
+          "tn": 12,
+          "fn": 1,
+          "precision": 0.7692307692307693,
+          "recall": 0.9090909090909091,
+          "specificity": 0.8,
+          "balanced_accuracy": 0.8545454545454545,
+          "brier": 0.24757353961467743
+        },
+        "log_reachable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "specificity": null,
+          "balanced_accuracy": null,
+          "brier": null
+        },
+        "joint_choppable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 22,
+          "fn": 11,
+          "precision": null,
+          "recall": 0.0,
+          "specificity": 1.0,
+          "balanced_accuracy": 0.5,
+          "brier": 0.22327902913093567
+        }
+      },
+      "33427": {
+        "center_log": {
+          "tp": 0,
+          "fp": 11,
+          "tn": 7,
+          "fn": 0,
+          "precision": 0.0,
+          "recall": null,
+          "specificity": 0.3888888888888889,
+          "balanced_accuracy": null,
+          "brier": 0.2556159198284149
+        },
+        "log_reachable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 0,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "specificity": null,
+          "balanced_accuracy": null,
+          "brier": null
+        },
+        "joint_choppable": {
+          "tp": 0,
+          "fp": 0,
+          "tn": 250,
+          "fn": 0,
+          "precision": null,
+          "recall": null,
+          "specificity": 1.0,
+          "balanced_accuracy": null,
+          "brier": 0.054479941725730896
+        }
+      }
+    },
+    "gate": {
+      "material": false,
+      "reach": false,
+      "joint": false,
+      "boundary_reach": false
+    },
+    "score": 0.5442461967468262
+  },
+  "game_tested": false
+}

@@ -1,0 +1,11 @@
+{
+  "complete": true,
+  "used_test_for_selection": false,
+  "schemes": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "note": "TEST evaluated once after FROZEN_SELECTION.json"
+}

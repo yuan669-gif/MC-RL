@@ -1,0 +1,37 @@
+{
+  "criterion": "mean present recall over cow, pig, normal sheep, red-phase sheep - 1.5*empty_fp_rate - hard_fp_rate; top candidate, localized; CAL only",
+  "scheme1": {
+    "threshold": 0.32,
+    "cow": 0.9444444444444444,
+    "pig": 0.9411764705882353,
+    "normal_sheep": 0.8898305084745762,
+    "red_sheep": 0.78125,
+    "empty_fp": 0.0375,
+    "hard_fp": 0.03409090909090909,
+    "utility_presence": 0.7988344467859049,
+    "utility_3group": 0.8270882848088731
+  },
+  "scheme2": {
+    "threshold": 0.4,
+    "cow": 0.9444444444444444,
+    "pig": 0.9411764705882353,
+    "normal_sheep": 0.847457627118644,
+    "red_sheep": 0.84375,
+    "empty_fp": 0.025,
+    "hard_fp": 0.022727272727272728,
+    "utility_presence": 0.8339798628105582,
+    "utility_3group": 0.8505352545058428
+  },
+  "scheme3": {
+    "base_scheme": "scheme2 prey-sum score, threshold .40",
+    "retain_threshold": 0.25,
+    "grace_ticks": 6,
+    "conflict_mass": 0.5,
+    "conflict_rule": "all_kind nonprey OR nonprey_sum >= conflict_mass",
+    "assoc_iou": 0.1,
+    "assoc_center_px": 8.0,
+    "selection": "CAL only; maximize mean presence over cow/pig/normal-sheep/red-sheep, minus 1.5*empty_fp_rate and hard_fp_rate; ties prefer shorter grace and higher retain threshold",
+    "note": "CAL background frames are independent teleports; retention risk on background streams is not counted"
+  },
+  "note": "Fixed-.40 table is the controlled scoring comparison; cal_selected table uses the CAL-only threshold criterion (scheme1 optimum .32, scheme2 .40).  Scheme 3 inherits scheme-2 threshold .40 and adds CAL-selected tracker parameters."
+}

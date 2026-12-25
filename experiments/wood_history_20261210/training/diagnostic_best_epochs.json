@@ -1,0 +1,50 @@
+[
+  {
+    "run": "current_repeat_711",
+    "max_macro_recall": 0.3016868278384209,
+    "epoch": 4,
+    "chop_precision": 0.4054878056049347,
+    "chop_recall": 0.49259260296821594,
+    "accepted": 0
+  },
+  {
+    "run": "current_repeat_712",
+    "max_macro_recall": 0.29757962226867674,
+    "epoch": 4,
+    "chop_precision": 0.4115942120552063,
+    "chop_recall": 0.5259259343147278,
+    "accepted": 0
+  },
+  {
+    "run": "current_repeat_713",
+    "max_macro_recall": 0.300041975826025,
+    "epoch": 6,
+    "chop_precision": 0.42271292209625244,
+    "chop_recall": 0.4962962865829468,
+    "accepted": 0
+  },
+  {
+    "run": "history4_711",
+    "max_macro_recall": 0.310030747205019,
+    "epoch": 8,
+    "chop_precision": 0.4177631437778473,
+    "chop_recall": 0.4703703820705414,
+    "accepted": 0
+  },
+  {
+    "run": "history4_712",
+    "max_macro_recall": 0.2977780357003212,
+    "epoch": 8,
+    "chop_precision": 0.4320557415485382,
+    "chop_recall": 0.4592592716217041,
+    "accepted": 0
+  },
+  {
+    "run": "history4_713",
+    "max_macro_recall": 0.30727813988924024,
+    "epoch": 8,
+    "chop_precision": 0.43421053886413574,
+    "chop_recall": 0.4888888895511627,
+    "accepted": 0
+  }
+]

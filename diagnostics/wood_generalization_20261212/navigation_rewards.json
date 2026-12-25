@@ -1,0 +1,512 @@
+{
+  "offline": true,
+  "reward_sha256": "4aa1bbdf0f50887a2fe122d0b5ed40e2552cf0e1b1ceee2a866c5825705f354c",
+  "runs": {
+    "diagnostics\\wood_generalization_20261212": [
+      {
+        "seed": 33701,
+        "first_log_tick": 185,
+        "third_log_tick": 361,
+        "excluded_decisions": 32,
+        "confirmed_exits": 0,
+        "penalty": 0,
+        "bonus": 0,
+        "net": 0,
+        "events": []
+      },
+      {
+        "seed": 33702,
+        "first_log_tick": null,
+        "third_log_tick": null,
+        "excluded_decisions": 0,
+        "confirmed_exits": 0,
+        "penalty": -5.84,
+        "bonus": 0.0,
+        "net": -5.84,
+        "events": [
+          {
+            "start": 24,
+            "anchor": [
+              -45.5,
+              237.69999998807907
+            ],
+            "outcome": "open",
+            "penalty": -5.84,
+            "bonus": 0.0
+          }
+        ]
+      },
+      {
+        "seed": 33703,
+        "first_log_tick": 965,
+        "third_log_tick": 1603,
+        "excluded_decisions": 57,
+        "confirmed_exits": 1,
+        "penalty": -1.46,
+        "bonus": 0.2,
+        "net": -1.26,
+        "events": [
+          {
+            "start": 174,
+            "anchor": [
+              -39.30000001192093,
+              373.5634078622513
+            ],
+            "outcome": "exit",
+            "penalty": -1.16,
+            "bonus": 0.2,
+            "end": 703,
+            "exit_distance": 9.668
+          },
+          {
+            "start": 1134,
+            "anchor": [
+              -50.75722044100103,
+              367.46850522883835
+            ],
+            "outcome": "reset",
+            "penalty": -0.3,
+            "bonus": 0.0,
+            "end": 1328
+          }
+        ]
+      },
+      {
+        "seed": 33704,
+        "first_log_tick": 588,
+        "third_log_tick": 759,
+        "excluded_decisions": 52,
+        "confirmed_exits": 0,
+        "penalty": -0.05,
+        "bonus": 0.0,
+        "net": -0.05,
+        "events": [
+          {
+            "start": 160,
+            "anchor": [
+              199.56860827189925,
+              193.97068119633067
+            ],
+            "outcome": "reset",
+            "penalty": -0.05,
+            "bonus": 0.0,
+            "end": 217
+          }
+        ]
+      },
+      {
+        "seed": 33705,
+        "first_log_tick": null,
+        "third_log_tick": null,
+        "excluded_decisions": 264,
+        "confirmed_exits": 0,
+        "penalty": 0,
+        "bonus": 0,
+        "net": 0,
+        "events": []
+      },
+      {
+        "seed": 33706,
+        "first_log_tick": null,
+        "third_log_tick": null,
+        "excluded_decisions": 0,
+        "confirmed_exits": 3,
+        "penalty": -3.3,
+        "bonus": 0.43,
+        "net": -2.87,
+        "events": [
+          {
+            "start": 248,
+            "anchor": [
+              -240.02375294476403,
+              362.2182366394709
+            ],
+            "outcome": "exit",
+            "penalty": -0.36,
+            "bonus": 0.2,
+            "end": 456,
+            "exit_distance": 9.926
+          },
+          {
+            "start": 616,
+            "anchor": [
+              -239.30000001192093,
+              348.30000001192093
+            ],
+            "outcome": "exit",
+            "penalty": -0.48,
+            "bonus": 0.2,
+            "end": 872,
+            "exit_distance": 5.164
+          },
+          {
+            "start": 1176,
+            "anchor": [
+              -250.69999998807907,
+              358.30000001192093
+            ],
+            "outcome": "exit",
+            "penalty": -0.04,
+            "bonus": 0.03,
+            "end": 1232,
+            "exit_distance": 8.761
+          },
+          {
+            "start": 1392,
+            "anchor": [
+              -239.30000001192093,
+              348.30000001192093
+            ],
+            "outcome": "open",
+            "penalty": -2.42,
+            "bonus": 0.0
+          }
+        ]
+      }
+    ],
+    "diagnostics\\wood_single_failure_20261212\\crown_harvest": [
+      {
+        "seed": 32149,
+        "first_log_tick": null,
+        "third_log_tick": null,
+        "excluded_decisions": 2,
+        "confirmed_exits": 8,
+        "penalty": -3.42,
+        "bonus": 1.07,
+        "net": -2.35,
+        "events": [
+          {
+            "start": 248,
+            "anchor": [
+              214.30000001192093,
+              270.30000001192093
+            ],
+            "outcome": "exit",
+            "penalty": -0.14,
+            "bonus": 0.105,
+            "end": 368,
+            "exit_distance": 5.923
+          },
+          {
+            "start": 384,
+            "anchor": [
+              214.30000001192093,
+              264.30000001192093
+            ],
+            "outcome": "exit",
+            "penalty": -0.1,
+            "bonus": 0.075,
+            "end": 488,
+            "exit_distance": 8.581
+          },
+          {
+            "start": 560,
+            "anchor": [
+              211.48170921052454,
+              248.30000001192093
+            ],
+            "outcome": "exit",
+            "penalty": -1.04,
+            "bonus": 0.2,
+            "end": 1064,
+            "exit_distance": 30.527
+          },
+          {
+            "start": 1080,
+            "anchor": [
+              219.69999998807907,
+              277.69999998807907
+            ],
+            "outcome": "exit",
+            "penalty": -0.07,
+            "bonus": 0.0525,
+            "end": 1160,
+            "exit_distance": 8.106
+          },
+          {
+            "start": 1184,
+            "anchor": [
+              212.30000001192093,
+              282.69999998807907
+            ],
+            "outcome": "exit",
+            "penalty": -0.88,
+            "bonus": 0.2,
+            "end": 1600,
+            "exit_distance": 7.477
+          },
+          {
+            "start": 1624,
+            "anchor": [
+              204.30000001192093,
+              283.925020410679
+            ],
+            "outcome": "exit",
+            "penalty": -0.66,
+            "bonus": 0.2,
+            "end": 1952,
+            "exit_distance": 6.149
+          },
+          {
+            "start": 1968,
+            "anchor": [
+              198.30000001192093,
+              282.5795861850316
+            ],
+            "outcome": "exit",
+            "penalty": -0.05,
+            "bonus": 0.0375,
+            "end": 2032,
+            "exit_distance": 7.355
+          },
+          {
+            "start": 2056,
+            "anchor": [
+              190.30000001192093,
+              282.5795861850316
+            ],
+            "outcome": "exit",
+            "penalty": -0.36,
+            "bonus": 0.2,
+            "end": 2264,
+            "exit_distance": 7.071
+          },
+          {
+            "start": 2312,
+            "anchor": [
+              184.30000001192093,
+              272.30000001192093
+            ],
+            "outcome": "open",
+            "penalty": -0.12,
+            "bonus": 0.0
+          }
+        ]
+      },
+      {
+        "seed": 32211,
+        "first_log_tick": 357,
+        "third_log_tick": 1727,
+        "excluded_decisions": 72,
+        "confirmed_exits": 2,
+        "penalty": -0.86,
+        "bonus": 0.365,
+        "net": -0.495,
+        "events": [
+          {
+            "start": 523,
+            "anchor": [
+              -167.06970482396915,
+              191.69999998807907
+            ],
+            "outcome": "exit",
+            "penalty": -0.22,
+            "bonus": 0.165,
+            "end": 667,
+            "exit_distance": 6.651
+          },
+          {
+            "start": 795,
+            "anchor": [
+              -173.30000001192093,
+              188.30000001192093
+            ],
+            "outcome": "exit",
+            "penalty": -0.36,
+            "bonus": 0.2,
+            "end": 992,
+            "exit_distance": 5.117
+          },
+          {
+            "start": 1368,
+            "anchor": [
+              -174.30000001192093,
+              174.30000001192093
+            ],
+            "outcome": "reset",
+            "penalty": -0.28,
+            "bonus": 0.0,
+            "end": 1528
+          }
+        ]
+      },
+      {
+        "seed": 33601,
+        "first_log_tick": 631,
+        "third_log_tick": 1862,
+        "excluded_decisions": 62,
+        "confirmed_exits": 0,
+        "penalty": -1.06,
+        "bonus": 0.0,
+        "net": -1.06,
+        "events": [
+          {
+            "start": 536,
+            "anchor": [
+              524.6999999880791,
+              514.3000000119209
+            ],
+            "outcome": "reset",
+            "penalty": -0.12,
+            "bonus": 0.0,
+            "end": 632
+          },
+          {
+            "start": 792,
+            "anchor": [
+              525.4551299747133,
+              518.3321166448255
+            ],
+            "outcome": "reset",
+            "penalty": -0.66,
+            "bonus": 0.0,
+            "end": 1112
+          },
+          {
+            "start": 1506,
+            "anchor": [
+              522.2909352081969,
+              515.954155042944
+            ],
+            "outcome": "reset",
+            "penalty": -0.28,
+            "bonus": 0.0,
+            "end": 1666
+          }
+        ]
+      },
+      {
+        "seed": 33602,
+        "first_log_tick": 2275,
+        "third_log_tick": null,
+        "excluded_decisions": 25,
+        "confirmed_exits": 6,
+        "penalty": -2.57,
+        "bonus": 0.6475,
+        "net": -1.9225,
+        "events": [
+          {
+            "start": 160,
+            "anchor": [
+              105.5,
+              278.69999998807907
+            ],
+            "outcome": "exit",
+            "penalty": -1.56,
+            "bonus": 0.2,
+            "end": 904,
+            "exit_distance": 6.087
+          },
+          {
+            "start": 960,
+            "anchor": [
+              118.69999998807907,
+              276.2104491267998
+            ],
+            "outcome": "exit",
+            "penalty": -0.68,
+            "bonus": 0.2,
+            "end": 1304,
+            "exit_distance": 25.566
+          },
+          {
+            "start": 1400,
+            "anchor": [
+              93.30000001192093,
+              256.30000001192093
+            ],
+            "outcome": "exit",
+            "penalty": -0.03,
+            "bonus": 0.0225,
+            "end": 1456,
+            "exit_distance": 5.193
+          },
+          {
+            "start": 1528,
+            "anchor": [
+              87.30000001192093,
+              251.30000001192093
+            ],
+            "outcome": "exit",
+            "penalty": -0.04,
+            "bonus": 0.03,
+            "end": 1584,
+            "exit_distance": 8.768
+          },
+          {
+            "start": 1720,
+            "anchor": [
+              71.30000001192093,
+              224.30000001192093
+            ],
+            "outcome": "exit",
+            "penalty": -0.16,
+            "bonus": 0.12,
+            "end": 1848,
+            "exit_distance": 8.282
+          },
+          {
+            "start": 1936,
+            "anchor": [
+              52.30000001192093,
+              234.69999998807907
+            ],
+            "outcome": "exit",
+            "penalty": -0.1,
+            "bonus": 0.075,
+            "end": 2041,
+            "exit_distance": 8.761
+          }
+        ]
+      },
+      {
+        "seed": 33603,
+        "first_log_tick": 335,
+        "third_log_tick": 511,
+        "excluded_decisions": 32,
+        "confirmed_exits": 1,
+        "penalty": -0.07,
+        "bonus": 0.0525,
+        "net": -0.0175,
+        "events": [
+          {
+            "start": 24,
+            "anchor": [
+              100.5,
+              237.69999998807907
+            ],
+            "outcome": "exit",
+            "penalty": -0.07,
+            "bonus": 0.0525,
+            "end": 104,
+            "exit_distance": 7.859
+          }
+        ]
+      },
+      {
+        "seed": 33604,
+        "first_log_tick": 320,
+        "third_log_tick": 937,
+        "excluded_decisions": 54,
+        "confirmed_exits": 1,
+        "penalty": -0.28,
+        "bonus": 0.2,
+        "net": -0.08,
+        "events": [
+          {
+            "start": 456,
+            "anchor": [
+              -46.518078925415,
+              25.69999998807907
+            ],
+            "outcome": "exit",
+            "penalty": -0.28,
+            "bonus": 0.2,
+            "end": 632,
+            "exit_distance": 6.111
+          }
+        ]
+      }
+    ]
+  }
+}

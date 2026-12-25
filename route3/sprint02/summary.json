@@ -1,0 +1,117 @@
+[
+  {
+    "seed": 149,
+    "ticks": 1831,
+    "pose": "bc",
+    "spawn": [
+      48.5,
+      72.0,
+      196.5,
+      0.0,
+      0.0
+    ],
+    "log1": 420,
+    "log3": 1689,
+    "logs2400": 3,
+    "dist32": null,
+    "pick": 1823,
+    "meat": null,
+    "ate": null,
+    "mine": null,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {},
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 70.0
+    }
+  },
+  {
+    "seed": 401,
+    "ticks": 2323,
+    "pose": "bc",
+    "spawn": [
+      231.5,
+      69.0,
+      248.5,
+      0.0,
+      0.0
+    ],
+    "log1": 2005,
+    "log3": 2237,
+    "logs2400": 3,
+    "dist32": 991,
+    "pick": 2315,
+    "meat": null,
+    "ate": null,
+    "mine": null,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "near_model_cut": 1
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 100.0
+    }
+  },
+  {
+    "seed": 47,
+    "ticks": 505,
+    "pose": "bc",
+    "spawn": [
+      -145.5,
+      71.0,
+      250.5,
+      0.0,
+      0.0
+    ],
+    "log1": 167,
+    "log3": 419,
+    "logs2400": 3,
+    "dist32": null,
+    "pick": 497,
+    "meat": null,
+    "ate": null,
+    "mine": null,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "near_model_cut": 1
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 10.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 0.0
+    }
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "schema_revision": 2,
+  "samples": 1496,
+  "counts": {
+    "center_log": {
+      "-1": 751,
+      "0": 544,
+      "1": 201
+    },
+    "log_reachable": {
+      "-1": 1295,
+      "1": 201
+    },
+    "joint_choppable": {
+      "0": 1295,
+      "1": 201
+    }
+  },
+  "note": "-1 unknown/not applicable. Legacy no-hit rows cannot be reinterpreted as negative material labels; original datasets unchanged. No model fitted."
+}

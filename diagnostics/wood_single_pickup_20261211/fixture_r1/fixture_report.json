@@ -1,0 +1,27 @@
+{
+  "attempts": [
+    {
+      "reason": "pickup_timeout",
+      "logs_gained": 0,
+      "confirmed_break": true,
+      "pickup_moves": 5,
+      "automatic_pickup": false,
+      "cut_pitch": 0.0,
+      "position": [
+        0.5,
+        64.0,
+        4.699999988079071
+      ],
+      "estimated_horizontal_range": 0.35,
+      "attack_ticks": 64,
+      "measured_horizontal_range": 0.30000001192092896
+    }
+  ],
+  "logs": 1.0,
+  "automatic_pickups": 0,
+  "attack_starts": [
+    51
+  ],
+  "pickup_each": false,
+  "within_one_block": false
+}

@@ -1,0 +1,16 @@
+{
+  "source": "diagnostics/wood_batch_order_20261211_32211_natural/argmax_32211/initial.json",
+  "seed": 32211,
+  "budget": 850,
+  "placement": {
+    "x": -165.5,
+    "y": 72.0,
+    "z": 188.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "checkpoint": "experiments/wood_scene_bc_20261211/plain_bc/best.pt",
+  "sha256": "422cc9c99d1f9414a075d7b93c8f7963457daeb4c4736a25adb7df2d248334fd",
+  "standard_observations": true,
+  "training": false
+}

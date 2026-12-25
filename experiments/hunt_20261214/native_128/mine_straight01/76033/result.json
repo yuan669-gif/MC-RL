@@ -1,0 +1,29 @@
+{
+  "seed": 76033,
+  "ticks": 5200,
+  "marks": {
+    "cobblestone": 1104,
+    "first_loss": 2212,
+    "reserve_active": 2216
+  },
+  "actions": {
+    "aim": 150,
+    "chop": 996,
+    "walk": 51,
+    "settle": 102,
+    "equip_pickaxe": 1
+  },
+  "sha": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+  "start": {
+    "x": 194.5,
+    "y": 68.0,
+    "z": 141.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "policy": "Straight",
+  "life": 20.0,
+  "done": false,
+  "picks": 2,
+  "budget": 5200
+}

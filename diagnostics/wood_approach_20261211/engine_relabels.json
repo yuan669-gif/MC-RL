@@ -1,0 +1,6369 @@
+{
+  "labels": [
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 49,
+      "frame_sha256": "52e6eb340d15b5e61f71b2a3af3a25d4e4a1d7dd8119a14d9291c5acc5ec74c1",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.68084515794814,
+        "y": 73.75374910140522,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3538036346435547
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 58,
+      "frame_sha256": "670a5227dc46e88f41c304c8fa795d43c1cfd73f6695d78e7c9f390ca30a7d0c",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.27346773331053,
+        "y": 73.73451774502517,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.015357494354248
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 67,
+      "frame_sha256": "4fab53aa1670bd7ad958a103d402b00be93561d7977c6a45ace0310ef395bd95",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.72378153850688,
+        "z": 251.03243010561445,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 1.826414704322815
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 76,
+      "frame_sha256": "501f247cc6a67c8e0d01757f8b22e668b268b647707a991d7a793306f45b3889",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.73572303328639,
+        "z": 251.3233318193734,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.036569118499756
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 85,
+      "frame_sha256": "0ee8a61af6638006deead14fac661cc6e838230d348361818b3f84cda8381912",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.75240843128526,
+        "z": 251.69447489539877,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.330209493637085
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 95,
+      "frame_sha256": "ae6054a83f1dfc751d033bef2137c404a15000ae970fe6b4837c622a424d2aab",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.68084527092603,
+        "y": 73.50771302015684,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3526816368103027
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 104,
+      "frame_sha256": "a892e8ba2923d73d3c0a3cbb78b8fadf472faa597ad18836b3cbeeb20fd016d8",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.27346775194047,
+        "y": 73.52385841096306,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.014396905899048
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 113,
+      "frame_sha256": "411889d779d40639f6780f6bd80653226997a9c271cfc14cf5c4af74d52ede8c",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.53287183106411,
+        "z": 251.0324300384641,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 1.8255441188812256
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 122,
+      "frame_sha256": "67bdf3971824d31c710e6035310fcda67fb3a72e76cf44f1272a1c3b6377ebe1",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.52284653769422,
+        "z": 251.32333165652764,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.0355982780456543
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 131,
+      "frame_sha256": "8c73138922052439b5a3a38002446c5490f2becbd6d046bc35e298a011fd4ae7",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.508838561518,
+        "z": 251.69447489452682,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.329098701477051
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 141,
+      "frame_sha256": "8f1983fe78a23171169a4c87e4c497945ab59c22cb040a809131fdcef2d1fd8f",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.6808451786997,
+        "y": 73.25896126333326,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.377572536468506
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 150,
+      "frame_sha256": "04cad5c41fdca21adb4ee0a3b537c3d9c299922308e0f738e04bedb72a38b0ac",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.27346783239705,
+        "y": 73.31087386246242,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.0357089042663574
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 159,
+      "frame_sha256": "4674da683eb92cdd00d41ba4aec453f1dfc27b0f043aa3438fa7ca82bff1acaa",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.33985491170513,
+        "z": 251.0324300642574,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 1.8448580503463745
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 168,
+      "frame_sha256": "f1be7afc918ce0ecd376c8b301883f0eadfc01d70fafc583c558e5f2ef536e0c",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.30762037271556,
+        "z": 251.3233316237485,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.0571343898773193
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 177,
+      "frame_sha256": "a2e403b3967c256769a595e50342cf8048d540ae1e92c47faedb6aa3629638f0",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.26258024082662,
+        "z": 251.69447485760682,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3537402153015137
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 217,
+      "frame_sha256": "f964687b7563b8f97784d58f644ca0dea9eb9754eaa99a782109255147f72ae4",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 189.83750676640193,
+        "y": 74.4839239285829,
+        "z": 255.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 11.836055755615234
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 226,
+      "frame_sha256": "9838e844f62575542c8733ee7553816499ccac105be7db28859a88bfe45cb9e2",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.4971129201121,
+        "y": 73.87409205715747,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.4811487197875977
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 235,
+      "frame_sha256": "f047f03a746c8e19ae4bd9f6ec943fefc26ea2423aca5f3e421008180228739d",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.84774095500768,
+        "z": 251.03235141813357,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.1201295852661133
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 244,
+      "frame_sha256": "fd8da6185eecaccf7775d17449be5672610b9e4f6d3a14aadac40ac86db8170b",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.87394568594617,
+        "z": 251.52878544757462,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.4791433811187744
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 253,
+      "frame_sha256": "0f26c90cf012141e29374c807b2741a9af5b41125787f1aa8f6b2fcd4f989791",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 197.0,
+        "y": 75.82806153907092,
+        "z": 273.64373809759473,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 30.251205444335938
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 263,
+      "frame_sha256": "0bf009ce0f4c6f4c721191afe5389072ca4b37460f2cb9fd6c480671add8020d",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 196.55667579532093,
+        "y": 73.0,
+        "z": 259.0492365151111,
+        "type": "grass",
+        "prop_snowy": false,
+        "inRange": false,
+        "distance": 19.65923309326172
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 272,
+      "frame_sha256": "c5a2654b75714abef204233afc53b1f3935f42244ed9841f7ab536e6c95a1822",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.49711261177958,
+        "y": 73.51045217565816,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.473590850830078
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 281,
+      "frame_sha256": "95349bba037cbb9647060028a6cf52f71614ce703f71781aef68f5e9e503c266",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.52181303565315,
+        "z": 251.03235140229123,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.1133553981781006
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 290,
+      "frame_sha256": "8b2937457c8bb0e62f3f8296c060e2cb0f6d531147ebf35ec6e870cea21425dd",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.5105152755935,
+        "z": 251.5287853522819,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.471590042114258
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 299,
+      "frame_sha256": "51a0e13b4763b84c8ffb7aeea352371b208a82ab75facfc4f273e9e6da4332b3",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 195.0,
+        "y": 72.77825530830127,
+        "z": 270.7795278856992,
+        "type": "grass",
+        "prop_snowy": false,
+        "inRange": false,
+        "distance": 26.690410614013672
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 309,
+      "frame_sha256": "781f5d942248463c5eec17c609987e35de0ea2bf621f6f4dee7fff3f64cee1ad",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 185.09999999403954,
+        "y": 72.76002102737655,
+        "z": 252.14499169047002,
+        "type": "tallgrass",
+        "prop_type": "tall_grass",
+        "inRange": false,
+        "distance": 6.331877708435059
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 318,
+      "frame_sha256": "74cc0d1a5639052da9cdda372a3acf5692421d799a9170c186e54777274ea6b9",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.49711267666123,
+        "y": 73.14405049074426,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.5043344497680664
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 327,
+      "frame_sha256": "b3618390f54426d2d768d6b65d86b9cf239f6ce6e99d3e0f8b362a62dc91e732",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.19340974781011,
+        "z": 251.03235126374938,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.1409108638763428
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 336,
+      "frame_sha256": "baf9caa4b0ca97336371d8af7f19190d6dacc7a9cad12a19c4f8bdd7ead3066a",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.14432464178878,
+        "z": 251.52878544324415,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.5023159980773926
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 345,
+      "frame_sha256": "85fdc0439f761c05e78aac8703f6da9bcf720c8e92f10f992cfadbec1b0362d2",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 190.0,
+        "y": 71.16014283646052,
+        "z": 263.61899894268583,
+        "type": "grass",
+        "prop_snowy": false,
+        "inRange": false,
+        "distance": 18.11150550842285
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 387,
+      "frame_sha256": "a0fc267c393f70a17aefbe6a57404274f93abda9a5a97e75913a2aa37c319acb",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 190.53061328652743,
+        "y": 74.79038989286778,
+        "z": 255.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 14.129033088684082
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 396,
+      "frame_sha256": "16762c1678ae07f2f165faebfea776091a59e2fc60594b30e2081b8444727817",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.7948091734451,
+        "y": 74.07051079475877,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.438599109649658
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 405,
+      "frame_sha256": "0bf8ce198670e5137432071312639a788e67cca0d71ce49ae07d33af0c9215ac",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 74.02161818640228,
+        "z": 251.03224611377703,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.848363876342773
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 414,
+      "frame_sha256": "98958b8ab4062feecdb6be75359634e9cbbb5963b63c890cc2f64f14aa75b3e7",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 74.06782988528582,
+        "z": 251.80305905297112,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.406235218048096
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 423,
+      "frame_sha256": "da685da9b6990731e050a787900473a53ce7fb9416f210a325f869ec06a3b336",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 197.0,
+        "y": 76.31021186397234,
+        "z": 274.2680760211434,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 32.476436614990234
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 433,
+      "frame_sha256": "ffd368e320e46e0885aa3d9fc56b4cb08c30752f7eb6d90bc3324a93fcea4250",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 195.0,
+        "y": 73.20177928858023,
+        "z": 257.69342929531314,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 19.303241729736328
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 442,
+      "frame_sha256": "ae2c63689ad7336bc3bd2670305061f7427b7002b3374a9c523a7125685f23d6",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.79480906641928,
+        "y": 73.5025456378216,
+        "z": 251.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.421180248260498
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 451,
+      "frame_sha256": "36ed687ef02cce6114ef7cb2f3e3156251d18a94df5c9946dcc0aef62e554680",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.51529261286481,
+        "z": 251.03224590146104,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.832835674285889
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 460,
+      "frame_sha256": "2dd4e2f76495263168992ee4ab6bbf132da26a33c48b4ae3e3238ca5920f41d6",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.50324458226834,
+        "z": 251.80305918135454,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.388920307159424
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 469,
+      "frame_sha256": "57b41a49ab71eb34c3bfbfb9d5e1b7c02bbaafd762d6f4d768a46b59a12b3965",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 194.85019232571548,
+        "y": 73.0,
+        "z": 271.18932568127747,
+        "type": "grass",
+        "prop_snowy": false,
+        "inRange": false,
+        "distance": 28.616491317749023
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 479,
+      "frame_sha256": "46e141fd73ba02cd3ac5f3e3c13b915ee66f9b0103df6ae11dd3616ebe383299",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.647557836989,
+        "y": 73.0,
+        "z": 250.2493600591534,
+        "type": "grass",
+        "prop_snowy": false,
+        "inRange": false,
+        "distance": 4.915863990783691
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 488,
+      "frame_sha256": "872cb65db4e77d28501325b99bf57e56f3f3651ea90c3682087a7d80f41ef484",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.36136204286308,
+        "y": 73.0,
+        "z": 250.67243750425322,
+        "type": "grass",
+        "prop_snowy": false,
+        "inRange": false,
+        "distance": 4.915863513946533
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 497,
+      "frame_sha256": "625b049aed8f8fd3fdce12fd1b42fe482eb7f4e0301633060c4e5faa291e5bed",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 73.0057094537416,
+        "z": 251.03224607019504,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.870594501495361
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 506,
+      "frame_sha256": "2c3b8d47bd2e7e5c9688578144c5cbfed0d783ff9fa857b4b5813b6bf24cde11",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 182.0,
+        "y": 72.9350268786758,
+        "z": 251.80305900807699,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.431023597717285
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33401,
+      "row": 515,
+      "frame_sha256": "e063731f8d3f2d0f0e98991c3f4950dab0466bd9b4eede69aade46330ae50509",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 187.80509485690442,
+        "y": 71.54712824097554,
+        "z": 261.09999999403954,
+        "type": "tallgrass",
+        "prop_type": "tall_grass",
+        "inRange": false,
+        "distance": 16.43541145324707
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 46,
+      "frame_sha256": "9e5dc5506f9c53fb0953071af723cc1690faeee4eaf164bec598e3fe9da84331",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.84511415499117,
+        "y": 72.74170170892316,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.1417856216430664
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 55,
+      "frame_sha256": "bd56eab0262ec8b5ef202e5d1aa2d668a4118e66c919e5a8310548cce09a57df",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.6095498444129,
+        "y": 72.73679319934573,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.0554025173187256
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 64,
+      "frame_sha256": "ae6760488da5899a4b10f2b1e642cd384cd610c8985a6b3d58634ffa5c359c8f",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.3897431691959,
+        "y": 72.73345720059949,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 1.9966933727264404
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 73,
+      "frame_sha256": "30920fe58eaebaeff947d87ca5eb72a88e06fbd40595bef2aac17606bcdba481",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.1800954430651,
+        "y": 72.73149692941989,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 1.9621952772140503
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 82,
+      "frame_sha256": "e704497fb6829a7803e749ae7e78fa5a208d2779179584a2cc274e7b0b9e7e2f",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.01419487197967,
+        "y": 73.01537702168058,
+        "z": 219.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 6.958101749420166
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 92,
+      "frame_sha256": "ca82437817d4d99b0649739e13820493c671199c620dd9e75f0d0975eafc1473",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.84511410239514,
+        "y": 72.51762175145176,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.1407744884490967
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 101,
+      "frame_sha256": "2c4aec43bf26323627c5065f0835f89d26c39f2e745f099964de9106200aa112",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.6095498935038,
+        "y": 72.52175089725519,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.0544321537017822
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 110,
+      "frame_sha256": "394d3dd943a7e522428f92b32bc954bfb61b76e41819c6513f41b7b755265e60",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.38974315804853,
+        "y": 72.5245572186749,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 1.9957507848739624
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 119,
+      "frame_sha256": "1edf05c1fe0f7dc0106a233b0a8ba4d03c27242b3b61411e2110642da524fd14",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.18009543306584,
+        "y": 72.52620624642088,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 1.9612690210342407
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 128,
+      "frame_sha256": "6da48e7253ee0b3cfe8a89427f062b95de83c0bacef8b937713efda3767e8079",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.01419487099054,
+        "y": 72.28739982715298,
+        "z": 219.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 6.954816818237305
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 138,
+      "frame_sha256": "dca44c3162b83ac115981a0e30d87efd4dcc2e72a3eaedcfcac71d998f68cec3",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.84511418626374,
+        "y": 72.29127182618875,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.163445472717285
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 147,
+      "frame_sha256": "efe01260267e7b595328e563a796db4ee049cc8b4c4d32877a7c66a5ba2c43a7",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.60954987935736,
+        "y": 72.30453019576373,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.076188802719116
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 156,
+      "frame_sha256": "b89e567e2bfe3e17ad9c507c26b55a8f1bee28da028f959c6237db83baa46cb4",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.38974317455404,
+        "y": 72.31354105724905,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.016885995864868
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 165,
+      "frame_sha256": "5beb9628ed329d570b2d0d64206666f5a5e3e6e5b066a21a0e03411df8864462",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.18009544470465,
+        "y": 72.31883594494045,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 1.982038974761963
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 174,
+      "frame_sha256": "4f440a217b5fda7c1e9f66d44bd526a4bb8804a4a4e850cb199af341de9e7cd0",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.0297267393558,
+        "y": 71.24457564429478,
+        "z": 217.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 9.05202579498291
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 214,
+      "frame_sha256": "e49141bb535c3d662c6abec66f873c9c3d9a0fa8572dedd580176dc9741d5eac",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": null,
+      "targets": {
+        "center_log": -1,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": -1,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 223,
+      "frame_sha256": "fee94035da528037cb1f2924bf4515bf7c38e732b993618a7c36c4a348c441b4",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.7516029169571,
+        "y": 72.86717473775036,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.3863792419433594
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 232,
+      "frame_sha256": "3562b6cfed4b8601958dc052f3aae644e7e89e20b8553986eb780680fad44723",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.39024024924504,
+        "y": 72.86014565618106,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.2900781631469727
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 241,
+      "frame_sha256": "52daaa03f68ac66ca3fcd9a66c4dcd37bd7eea0e8445aa5f4fb84b8ebeadcfdb",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.04518778367947,
+        "y": 72.8560184456975,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.2335338592529297
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 250,
+      "frame_sha256": "803478fb84897dcf12bd3e815db49d097d1bb5d08b3af27ce63d1283aef9e52b",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -301.7426820990209,
+        "y": 73.22049499580999,
+        "z": 219.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 8.226988792419434
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 260,
+      "frame_sha256": "c4f1a71d4866cc6d7a1ca8cf9d4165abb67d4e52c9411ce4eefffe6ad18cbdfb",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -316.0,
+        "y": 71.52649127081254,
+        "z": 195.64279110622994,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 34.67345428466797
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 269,
+      "frame_sha256": "1dd64ba6852df7dfdf1b128acf48b0c6137e5cdb246cadf4b7131b7753986027",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.751602913984,
+        "y": 72.51343445998259,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.3790271282196045
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 278,
+      "frame_sha256": "4ede40f0bc6c3036abc63641ad037868e9c28eed83ae65bf5bd703de0cb51f8c",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.39024027497175,
+        "y": 72.51646494078524,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.282935380935669
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 287,
+      "frame_sha256": "64d504866876df959e2f6357dfbdb50fd07234ebed8359a5a5301a3b611af80d",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.0451877907542,
+        "y": 72.51824432389574,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.2265138626098633
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 296,
+      "frame_sha256": "59d9fd830fe1bda6438fd7dcf48435471ca4ead95b6104854342893388b6046e",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -301.74268209931984,
+        "y": 72.36110592233824,
+        "z": 219.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 8.209127426147461
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 306,
+      "frame_sha256": "23b1fc5acb6560947539f44c7377969d82c341daab3b0828e562d877aaa3bc5f",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -317.198554280655,
+        "y": 67.46758164506495,
+        "z": 193.0,
+        "type": "grass",
+        "prop_snowy": false,
+        "inRange": false,
+        "distance": 37.909854888916016
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 315,
+      "frame_sha256": "053e65f9bd43334c51c130c470ccd1a21e22667a9f4a36c1960eb94f10be512c",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.75160295793836,
+        "y": 72.15667760521555,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.4089787006378174
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 324,
+      "frame_sha256": "58acb16130e064322c29d2a7ef92dad16308e1583c86c3c169b0659e85e193f0",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.3902402856969,
+        "y": 72.16985342980537,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.312035083770752
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 333,
+      "frame_sha256": "065b577be41280affe154c9734ad50ef9794d9afeeb968e15a127e784f610b7e",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.0451877739758,
+        "y": 72.1775898084037,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.255113363265991
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 342,
+      "frame_sha256": "7970005d1d13f71591f595634d620f226605ce23625afe88e57dcde551b4a969",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -301.8945486000943,
+        "y": 68.47623907586001,
+        "z": 197.0,
+        "type": "dirt",
+        "prop_snowy": false,
+        "prop_variant": "dirt",
+        "inRange": false,
+        "distance": 30.488473892211914
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 384,
+      "frame_sha256": "3e45dd2772bedc726fd94db430a15c2d33c1974536d2d1bd103defcc676abccf",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": null,
+      "targets": {
+        "center_log": -1,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": -1,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 393,
+      "frame_sha256": "84e916af7d8ad79eff5e26934acfb17416dd7ab1883dbf3ef93dcf724895ee6a",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.94183986166354,
+        "y": 73.04805746824769,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.16754150390625
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 402,
+      "frame_sha256": "e44d42834e877512b3f84ade43aa3967e51719d50e2f0be4937beadd18e66125",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.39091474161916,
+        "y": 73.03591596982675,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.020967960357666
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 411,
+      "frame_sha256": "638e056ce38b675744866644e2d162b00e7603080ed5860328642c88e970dde8",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.4207341660364,
+        "y": 73.44696608415946,
+        "z": 219.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 9.983196258544922
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 420,
+      "frame_sha256": "5408fc85e8a1bab2d076c72962b82210c0847f7576cc78e03b007e89a5fd3b6f",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -301.3810258848678,
+        "y": 73.44190785896197,
+        "z": 219.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 9.92213249206543
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 430,
+      "frame_sha256": "420bb8088482727358521be7a99bb6d0677117206c3adca90270b7bb814106b1",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -316.2051789892696,
+        "y": 71.83769240598977,
+        "z": 196.0,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 36.1078987121582
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 439,
+      "frame_sha256": "653a30a59b35b0caf29105b08b93858426fd20b22648cc08199fd8e07bccbb28",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.9418398435869,
+        "y": 72.50839952304761,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.150990962982178
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 448,
+      "frame_sha256": "e263c3d066ad7b2d905265f2f6e6ca09fb1f2d228567dc0c877684d1e324c5ef",
+      "split": "archive",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.390914726643,
+        "y": 72.51156498225724,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.004887104034424
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 457,
+      "frame_sha256": "68578050d3de68370080960cf504448f58cd3314c0d985e289f053d534dbe68e",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.4207342287938,
+        "y": 72.40439854374827,
+        "z": 219.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 9.951221466064453
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 466,
+      "frame_sha256": "6f739c28d36fcd704be8d7a985e0144c0a5523fc34b09f87e8f739ae6b2fb2e7",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -301.3810258875618,
+        "y": 72.4057173008318,
+        "z": 219.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 9.890353202819824
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 476,
+      "frame_sha256": "a89c0b8b8bee84e03a43dfac16cda72b75690e0f9a853adb209f5ff622ab3a14",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -317.5629591769388,
+        "y": 67.6117500336574,
+        "z": 193.0,
+        "type": "grass",
+        "prop_snowy": false,
+        "inRange": false,
+        "distance": 39.70947265625
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 485,
+      "frame_sha256": "f28eeb877a84f778e56827939c34849458a21055f2ce67249591cbe9f8f79105",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.94183996633745,
+        "y": 71.9652695198899,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.191235065460205
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 494,
+      "frame_sha256": "685fed2e3fb9d98aea84ec931e5b9eab4fe0fd3d87ef684bc4ae6d51af1fb19d",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.3909147307645,
+        "y": 71.98384044907577,
+        "z": 224.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.043989658355713
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 503,
+      "frame_sha256": "fb49b065c09105c729e7da0264892cf6f27199fc6264d406ede353b3f19bbfea",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -302.6433064643201,
+        "y": 71.09927860211224,
+        "z": 217.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 12.057515144348145
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33424,
+      "row": 512,
+      "frame_sha256": "82edc16fea4a10c57ec5e759677bdfc40e0904c9899f83b46932b4158c9cd86d",
+      "split": "archive",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -301.516017885359,
+        "y": 68.56578208227091,
+        "z": 197.0,
+        "type": "dirt",
+        "prop_snowy": false,
+        "prop_variant": "dirt",
+        "inRange": false,
+        "distance": 32.14513397216797
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 73,
+      "frame_sha256": "ca0d514cd76b5c7288cb310af8071d6e34fb2f4154851bf6b13986aca0fabdc6",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.99626473758536,
+        "y": 74.76504214883938,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3469908237457275
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 82,
+      "frame_sha256": "bd8d3a729ed09c50ba04b64d805f0f4584ca24cf5ae66a3cbdcd32526bdfb8db",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.750555798829833,
+        "y": 74.76293977970442,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.312971591949463
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 91,
+      "frame_sha256": "c4f40e148712c4ee886cdc3926309d1b2dadff44f2d71b7b6e12c878b91c849b",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.509484044339246,
+        "y": 74.76243499013412,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3047993183135986
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 100,
+      "frame_sha256": "e6cd6674c552d65da62b07dbc608b33f895920c25e1b09e615723893b17b75d0",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.267022737306146,
+        "y": 74.76350137733628,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3220317363739014
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 109,
+      "frame_sha256": "5c25c0cefb6bbe1e22b6300d824454937d20bc00b6bd0aaf2f77ba68f406e10c",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.018385060204423,
+        "y": 74.7661966279926,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3656222820281982
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 119,
+      "frame_sha256": "33331ad59345a04049278f3ac5bfb05ce6f0cc812ea3017e165de9b169b00543",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.996264755221368,
+        "y": 74.5197736682775,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3446481227874756
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 128,
+      "frame_sha256": "e9d376815d64d6ba1607b47f0dc0c79d174c8553192c1a031587693cc099ded1",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.75055579735417,
+        "y": 74.5212264335895,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3106627464294434
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 137,
+      "frame_sha256": "85e8a33f853dbd991d766a5bee3c82ffe90a4ee1a2a622d0823b202381a7f387",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.509484041756412,
+        "y": 74.52157525185932,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3024983406066895
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 146,
+      "frame_sha256": "34a585c57fbee4ceae35bdf3202bea5ee263feb38611f32fcacade283a3a1ff5",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.26702273066943,
+        "y": 74.52083836087066,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.319713830947876
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 155,
+      "frame_sha256": "fea47d1f12420018e4a6905be7e1160704c8230f67d5c2470fa147424f0e12dd",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.018385026908128,
+        "y": 74.51897590064442,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3632607460021973
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 165,
+      "frame_sha256": "a5012915f72fe2e050e2459a9b31a81d4a65746c873433330c8f4b045134a3c4",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.99626476342517,
+        "y": 74.27205821478587,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3682045936584473
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 174,
+      "frame_sha256": "ea950b83ebd13b26aaa9f62cc98de6b8aa17c4d20925043ea5cf01e904c40455",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.750555813433017,
+        "y": 74.27710158019333,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.3338775634765625
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 183,
+      "frame_sha256": "bf1748ca694c69eab7b1ec93fce753ab701dcab30b8b2a3738c98ecdd7b76e68",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.509484044361127,
+        "y": 74.27831252967809,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.325631618499756
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 192,
+      "frame_sha256": "b572e5862de8468f8f823b3b588abb3d6bf8c30c96160f8b85a9fa9d59c5e9d6",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.267022731071595,
+        "y": 74.27575436806951,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.34302020072937
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 201,
+      "frame_sha256": "15af966e277382b50174e6138e51fa921da36ca843117b12fa8e0cad7a295864",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.018385044345187,
+        "y": 74.26928871597406,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 2.38700532913208
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 242,
+      "frame_sha256": "cdcd23356805c6e23cdaa223eb31a624310edc4308ffe612dcd37ae88db5dd1a",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -23.222763144989152,
+        "y": 74.87399560715667,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.4482078552246094
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 251,
+      "frame_sha256": "1abca45c64a197e1699a1a297c360eb804af0ce53be8f5de9b9281d83d80fd4e",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.86196683283866,
+        "y": 74.87023704846698,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.397181987762451
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 260,
+      "frame_sha256": "010c7f37c0fd49254b3a4bba8f1ac10e888e482e100e9c31ceb9427ca6b8ee4f",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.50787156762534,
+        "y": 74.86927846350703,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.3841633796691895
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 269,
+      "frame_sha256": "ec09bb64ed6869c4b64ec6bc0e4e8ae1ba0bf4ddcad323fe9b62c8d8f6e85b5d",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.152599658563098,
+        "y": 74.87106825502472,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.4084277153015137
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 278,
+      "frame_sha256": "e859367cf62b331c4c98d3cf4423f454b939f168516bc3b88ee7bf45a5f8aa32",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -21.788169527078956,
+        "y": 74.87570438346218,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.4713337421417236
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 288,
+      "frame_sha256": "97c6c49d5ce0db662b8a966ef5ec521616f3b2950dcb9d747cf2179e4268d97e",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -23.22276316292125,
+        "y": 74.51380425545305,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.4404797554016113
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 297,
+      "frame_sha256": "f99b674c50ea8535cb70d4c42a42762040a0ebb74d15dfb43f451ede40d1e51a",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.861966811399533,
+        "y": 74.51537571662506,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.389568328857422
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 306,
+      "frame_sha256": "8cfa8adec1ebb0b4818d1b182809a53e3453c65d5592303b712a1458f0317f82",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.507871565331243,
+        "y": 74.51577649695221,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.3765788078308105
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 315,
+      "frame_sha256": "0ea13bb3b050be5909cdd58af2322ca5f9f7ff11f2e209ef22c9a234e6b99120",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.152599632412315,
+        "y": 74.51502818080746,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.4007887840270996
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 324,
+      "frame_sha256": "035301e5130f1dc897f5a1b16722408bdc9420b1fac7a5a03ec7abfe6871119f",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -21.788169504194553,
+        "y": 74.5130898156507,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.4635536670684814
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 334,
+      "frame_sha256": "9da66da3de4231559957939ee4ae0f3f359c546cf33ffdc131895c70ff85cf98",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -23.222763131154768,
+        "y": 74.15059270310992,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.4707300662994385
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 343,
+      "frame_sha256": "b6a16477c89678f7353bbc413ac375505bda2c5884accffe8a9bc44c7aa0cc92",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.86196680990074,
+        "y": 74.15753887866758,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.4193708896636963
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 352,
+      "frame_sha256": "c3fb1ff2e9eb701cc90323d5293e12d59a9691288f02edce357fe3f67cf54b7d",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.50787156595639,
+        "y": 74.15931039546285,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.4062674045562744
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 361,
+      "frame_sha256": "b251ddcc284f06f678240415adbcde8a740fb50bb8143b97af879a2441c9ad60",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.15259966456746,
+        "y": 74.15600271164492,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.4306905269622803
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 370,
+      "frame_sha256": "6d8f698d0bcdc9d710d988131b83d432c043417dc76cc81598a8f1f343aae364",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -21.788169491849438,
+        "y": 74.14743471530554,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.4940080642700195
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 413,
+      "frame_sha256": "03bfdd73a75f99e46183dd2d8183bb892142015eb82cb895198f49442068ff5c",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -23.50306734994223,
+        "y": 75.01179664259865,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 4.807431697845459
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 422,
+      "frame_sha256": "2515bc10069914fc5e99dfbf3110dd193f16c7ed62c22325596d432d78dae3e8",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.993250592219958,
+        "y": 75.0,
+        "z": 246.07200721496557,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 4.662684440612793
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 431,
+      "frame_sha256": "232fc9257f059be126cda573f3dbdd2396451cfc6f1b95b53d622347d36e02b9",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.507747282590106,
+        "y": 75.0,
+        "z": 246.05326889551236,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 4.662678241729736
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 440,
+      "frame_sha256": "94e284619fdf16c42e7987e439aaa3be7ebedc34030d4a46b296de6bd5751a43",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.02249797232002,
+        "y": 75.0,
+        "z": 246.08541618561307,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 4.662632465362549
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 449,
+      "frame_sha256": "5e04fc34595e90c08b5b3040e23d8e80cd483c7534b2459d63fad1ec7f738577",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -21.543260220514767,
+        "y": 75.0,
+        "z": 246.16809724152574,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 4.662588596343994
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 459,
+      "frame_sha256": "32f27d24c3114017151101905543ce23464fee9f1e621da20422953c09908c69",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -23.503067331940183,
+        "y": 74.50973064377784,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 4.792708396911621
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 468,
+      "frame_sha256": "846f97265a5dbd6c0cb26d2866cad15618640763f4d67a87b9b205a0c1a1fbb7",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.999813267568516,
+        "y": 74.51138672658612,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.720729351043701
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 477,
+      "frame_sha256": "dee7f1f6c25596e51908d0509e74fda6eda6f4bd765fd97111afa3c437535b4c",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.507016922706345,
+        "y": 74.51182471858039,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.701686382293701
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 486,
+      "frame_sha256": "9362916c155158a32a0551f784a59541984d98ef73e0a559f31c507c1f3dd0c3",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.012336692457083,
+        "y": 74.51107112089036,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.73439359664917
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 495,
+      "frame_sha256": "b048a59461783e916d28f671254220f86166795189c305fd6e793c33048887d2",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -21.505122380612434,
+        "y": 74.50908379955753,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 4.820723533630371
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 505,
+      "frame_sha256": "72a8f0c6ab130ace0f29db280804bfc5ec6f4117eec6fcb161be35658d328cfb",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -23.503067345084865,
+        "y": 74.00475872030653,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 4.830778121948242
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 514,
+      "frame_sha256": "dfbbcc51500e8ece49af841a33af3bc1e2e125be85955d6c17055ee81f93a644",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.99981326699091,
+        "y": 74.01399875024916,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.758227348327637
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 523,
+      "frame_sha256": "87c1c3acf16a73f276f36f05583ae50554122d8de228007c245b8c54d6649c5e",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.507016925236407,
+        "y": 74.01644248712132,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.739033222198486
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 532,
+      "frame_sha256": "0462da5ccc89ef47862ba8b1c4f852a390c750e6ed3e3d532b08b06b2091be2f",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -22.012336727208726,
+        "y": 74.01223785218893,
+        "z": 246.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.772000789642334
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_anchored_20261211",
+      "seed": 33425,
+      "row": 541,
+      "frame_sha256": "d0fa52ae233b784633607edfcca64d549893d21a76498ebef766c4abb912c076",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -21.505122432326655,
+        "y": 74.00114968865462,
+        "z": 246.0,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 4.8590168952941895
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 50,
+      "frame_sha256": "c8fc20b500fd416d2733f7dc8d97ecfaa97ee8d172283ec1b549851387c63658",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.51787593188908,
+        "z": 44.098195988274995,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.6990458965301514
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 59,
+      "frame_sha256": "69d6b9c06917d55065b82102a43e53cab5a1c4d1394f05b5a75893fba95a4168",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -127.15907543530524,
+        "y": 65.50029891440853,
+        "z": 44.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.335704803466797
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 68,
+      "frame_sha256": "2a12ceac7b1a58603e849a4d5ce8730d0661a09fe1d02869e4559f73ad8fdaf4",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -127.6892063091722,
+        "y": 65.51261897922315,
+        "z": 44.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.889458656311035
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 77,
+      "frame_sha256": "d0514b1e9501edc1386cfdb41067790cd02adcc5cfcca537cebad6b466656894",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.51153897736594,
+        "z": 44.44941452692948,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.928577423095703
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 86,
+      "frame_sha256": "f2003e5dd3ae01fa38c369d9bedc1b8850ac4e78c623d9554abe94d1d6d94a0e",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.5037482256538,
+        "z": 44.84976836612247,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.2107672691345215
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 95,
+      "frame_sha256": "b37fb838152aece1544c6b6318ab5f4c776b5dc11e1fbea7d15f0cfb3b6a32d6",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.77572028773095,
+        "z": 44.098195989747666,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.700913429260254
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 104,
+      "frame_sha256": "8576bc1b1b5119ea5297423b6f51a35d61cab3f69f72730fa4049fe190cb22cf",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.25867461325775,
+        "z": 44.09819586524719,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.715247869491577
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 141,
+      "frame_sha256": "dc6d3df475541b5102e86b60d015a6c008e60019d18a1b31a0ef355e64e40837",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.51696068065225,
+        "z": 44.09818396754926,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.9516847133636475
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 150,
+      "frame_sha256": "369e41c7bdc349509985dfafcd11217b328376763bc9b5cc6d0732b394d26298",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -127.09030952358859,
+        "y": 65.49888327500692,
+        "z": 44.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.644975185394287
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 159,
+      "frame_sha256": "d965b39928a3ef87572206761ee7caebeae79f8f20af2530ed402ea75ce052c6",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -127.65827864016346,
+        "y": 65.51134904556604,
+        "z": 44.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.166897773742676
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 168,
+      "frame_sha256": "5eda950c60b38410116d8cf2a2e91e34ecba2ae61fcb026ae0843b38ebc352e7",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.51056692991446,
+        "z": 44.47340553152645,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.196892738342285
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 177,
+      "frame_sha256": "ddb77c925ea6d2764a8ce42b9bd430eb20192feefd186b0752e4954fecbd3769",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.5027063572044,
+        "z": 44.90112062097931,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.498355388641357
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 186,
+      "frame_sha256": "abee62441fa2945bd136b3c557aaadf957ebcad7b2d54a78076cc23267ce4da5",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.79243344543261,
+        "z": 44.0981837361666,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.9541025161743164
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 195,
+      "frame_sha256": "ea5f76a23808822c11cd8a62d8e7cef8fa89b164d86816f077f1d07ee9c30f46",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.24009760467034,
+        "z": 44.098183930796964,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.968566417694092
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 231,
+      "frame_sha256": "31085ac542b76f295d874f671e84b263eb9bb9ebe5a4a1e38f6da24ad217b87c",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.51641256685275,
+        "z": 44.09817459614969,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.140100479125977
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 240,
+      "frame_sha256": "2ef913aefec116343db50e777d0d81dd3907ac09f6ad52afe0dda964030e939e",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -127.03902475537737,
+        "y": 65.49800933543953,
+        "z": 44.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.875626564025879
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 249,
+      "frame_sha256": "b451c87ba622c50276392380346ba67aa2ee9eb9f200c5683c2a45b7f0a01bc7",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -127.63521280397751,
+        "y": 65.51056504793907,
+        "z": 44.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.373809814453125
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 258,
+      "frame_sha256": "d122c304805531498c32c7e9ba8d8822f34542a8dd057f03fe1541d344b19181",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.50998480196557,
+        "z": 44.491297637753874,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.397000789642334
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 267,
+      "frame_sha256": "fe0b805213ae9063174f2de432a4f3b41754d46cace435ec07d5f8b1cba3acff",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.5020824080156,
+        "z": 44.93941832089983,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.712837219238281
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 276,
+      "frame_sha256": "80da4034e93df178d88473c287675528391e50f4d091a5c17f3681171faad9cb",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.80503330243275,
+        "z": 44.09817463975391,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.142938613891602
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 285,
+      "frame_sha256": "ed5ce8679c60f1094a21c7b8109f0b4d41fde793e0dfe80cc13bdae0d73176f2",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.2263779545014,
+        "z": 44.09817466705081,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.157480239868164
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 322,
+      "frame_sha256": "c8dc145a3eb7e27740dd767fc3bfc905f20e688d3fea3fd727342744e46cc787",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.51556446902698,
+        "z": 44.098162375593226,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.392751216888428
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 331,
+      "frame_sha256": "521f58b6b45799c59e9ce7f639bb59053d6409dde3e6ec8660d5c2441c9bec84",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -124.0,
+        "y": 65.41452917562182,
+        "z": 45.76794058908195,
+        "type": "leaves",
+        "variant": "oak",
+        "prop_check_decay": false,
+        "prop_decayable": true,
+        "inRange": false,
+        "distance": 8.642481803894043
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 340,
+      "frame_sha256": "432b25e5247e9494b509929f4517489d37b22a0b770b1eecf9e761d671746db8",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -127.6042853041278,
+        "y": 65.50941854828781,
+        "z": 44.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.6512603759765625
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 349,
+      "frame_sha256": "a6ba516fbdf5412fc34e633a2546b070f2310ea44138ee7ba0bc40f42bba79f4",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.50908407265388,
+        "z": 44.51528865356344,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.665328502655029
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 358,
+      "frame_sha256": "5da57b90f65cd2723666155548fd158d5c92fcb9cd96eb2cd357a9145e4aaa86",
+      "split": "validation",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.50111699169872,
+        "z": 44.99077026627959,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 5.000439167022705
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 367,
+      "frame_sha256": "ce905ce3b0eeaf972700a0d9e6868f6e6a72c8fb03a9809517573c18d754d6c5",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.8218156160561,
+        "z": 44.098162543238985,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.396144390106201
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33402,
+      "row": 376,
+      "frame_sha256": "ca4c2bdc44d04cc2fc7c9a8020e560e27b749643a8a270d236bb62a24fe809d2",
+      "split": "validation",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": -128.0,
+        "y": 65.20786672804041,
+        "z": 44.098162647346406,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.410806179046631
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 67,
+      "frame_sha256": "c0eb18d11e6c1b1d604d333cc090296a71a0d0d78402acefab429ee3f8a0853c",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.5144493270769,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.7198591232299805
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 76,
+      "frame_sha256": "e2a952fcff956c033f170769f70389973424d36eea2e3860ac30030a0b01062a",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 232.0,
+        "y": 72.51806267391196,
+        "z": 247.83772928669822,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.5925159454345703
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 85,
+      "frame_sha256": "487a197cf1767e76236995ab7eacfc553b3ad0790257071c00ee8a168edcd8e6",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.76030768824683,
+        "y": 72.51419100050174,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.7289631366729736
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 94,
+      "frame_sha256": "8c43047533ee4c085192f3028a77a166f1f5a44fdae4c59e2f31608cc5fb11df",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.24005053593203,
+        "y": 72.5141917088642,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.728938102722168
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 103,
+      "frame_sha256": "de400b36b6bbe349b4e64d570dda49895584f7d45b14dc8cb68c2d0479bb5c93",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.0,
+        "y": 72.51799311532328,
+        "z": 247.84020384080492,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.5949673652648926
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 112,
+      "frame_sha256": "4755e530086baca008bb458a78b3692b0b70f6a3f0d4f095b60deb77e780d401",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.77373617388152,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.7215380668640137
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 121,
+      "frame_sha256": "a0452b13363cc0c43355bf5a0b361a1cd83298f6c4f9449e6b7c987eb03ce995",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.25376991407798,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.7363531589508057
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 157,
+      "frame_sha256": "a1a65b976c02d0adf75b9c9348eca5f71ccea3df0ebd008490a61b87cc0fcc23",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.51397221941018,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.908277988433838
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 166,
+      "frame_sha256": "e65bd8d1c048c720d4d24d6e7cd69258c9c2baf0183caead75c7ad8da941d327",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 232.0,
+        "y": 72.52254190585153,
+        "z": 247.64925120138736,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.5923919677734375
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 175,
+      "frame_sha256": "e931d3b4c1371b7e43949bed1affd01ebc65f1f0c827d28c743be621d283d170",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.77350233753256,
+        "y": 72.51371272147446,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.9178433418273926
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 184,
+      "frame_sha256": "e28b241ac90cd4665159a4e5accdc3a98ad555d41eaf451c5535e0f67adcc36a",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.22687408983683,
+        "y": 72.51371343301419,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.9178168773651123
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 193,
+      "frame_sha256": "ad26e1a4f7d34def8200672078c42965217113a321f80c9f301d221c02afb9a2",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.0,
+        "y": 72.52247540604769,
+        "z": 247.65172545546162,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.5948429107666016
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 202,
+      "frame_sha256": "098ace48c5e30d45600a53c3f0696b0761bee4789d860bfdce9d53f0efe731b7",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.78640674379395,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.91038179397583
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 211,
+      "frame_sha256": "8cc75fcc5abb91ab632e1659eddd0a729e543f9a916ee33e22a3846ef5be7682",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.23974420099678,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.9253013134002686
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 248,
+      "frame_sha256": "8617c1e20e533c91484446c6df0b9c43bdcfaef74b2f5f4f42f5dd271dd6a650",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.51309963689927,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.160937309265137
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 257,
+      "frame_sha256": "bed6fbdb5e9491a9c983f3d0760d64504792a5570c1c1d6c81330614b14ac6c0",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 232.0,
+        "y": 72.52770989186735,
+        "z": 247.39652631342162,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.592255115509033
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 266,
+      "frame_sha256": "b64a61e797813f6508bab4e320723b7019a03124743ad7a7d301be84c04cc2fd",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.79119455086544,
+        "y": 72.51283800696271,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.171121120452881
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 275,
+      "frame_sha256": "02e249ff476b278b29f0f5d0a05e2ced24703a343f8a45f4250aab2893e62ae9",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.2092062114219,
+        "y": 72.51283872433085,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.171092987060547
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 284,
+      "frame_sha256": "12ceb3d8e6ecd940b81dc1df0768caf31d48f7a916d682c2765951e0697295b2",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.0,
+        "y": 72.52764691091465,
+        "z": 247.39900106810288,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.5947065353393555
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 293,
+      "frame_sha256": "c70db2ac0ac6cdff71adf6080c68ccf81175f393e8235001efc2159c24895aec",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.80316433198512,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.163594722747803
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 302,
+      "frame_sha256": "7ac3e6b4de25243fd479d895a7a68395c6ca8bb1164e2a989892a3e1fcae7f1b",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.22158661492628,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.178600788116455
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 339,
+      "frame_sha256": "e28a7282deecc5a37dc1286e5dc4b1e29799d96e482e3f105afbbaf204d053c3",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.5125306959453,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.413597106933594
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 348,
+      "frame_sha256": "7a9e64cd284c4dc06eaabc8155c409a4e1d6dfa90126611eca1780c149e7e108",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 232.0,
+        "y": 72.53253298549016,
+        "z": 247.1438017847356,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.5921342372894287
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 357,
+      "frame_sha256": "e0d2cbc60998a4d118b8a51c9c8bc7fa95dad914f60c2e801b8152b650e2b5dc",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.80888681245722,
+        "y": 72.5122676695762,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.424398899078369
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 366,
+      "frame_sha256": "795abe77cf4083ec782de2ddc99b6d8c00dbe5a625e217534f3a1ae9da268980",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.1915382848209,
+        "y": 72.51226839073803,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.4243693351745605
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 375,
+      "frame_sha256": "6c9be7be911409d92b89a5e18de39322854e3178e1e96371970fed7ae602f43e",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.0,
+        "y": 72.5324732885682,
+        "z": 247.1462768371127,
+        "type": "leaves",
+        "variant": "birch",
+        "prop_check_decay": true,
+        "prop_decayable": true,
+        "inRange": true,
+        "distance": 3.594586133956909
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 384,
+      "frame_sha256": "320b485713926ab27c6c91db3624a7c67be0c58caaac56e5c693efd9131e2c43",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.82022710022459,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.4168291091918945
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33412,
+      "row": 393,
+      "frame_sha256": "613cdc9d802ba9e25a79c3dd857dc9a44accf7426d548be3b1c8e56a983c249c",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 231.5,
+        "y": 72.20335601693907,
+        "z": 248.0,
+        "type": "log",
+        "variant": "birch",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.431916236877441
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 53,
+      "frame_sha256": "6922267c1a545eef9f4400ab31c50ed6b5af63346d389150405373400e6b8a7c",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.37311858391811,
+        "z": 242.86249738917905,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.7447452545166016
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 62,
+      "frame_sha256": "2d4a88460f16673b452a3e9e0aee81410eb36abfe607aaeb3d5d4559e32c262e",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.46681218764303,
+        "z": 242.15351918863553,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.210610389709473
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 71,
+      "frame_sha256": "fbe1450ddac11de18d06e95a37b4f3bb367db4e99d164ad13274739802fba1c0",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.41528091898991,
+        "z": 242.52876755255969,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.9543838500976562
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 80,
+      "frame_sha256": "b68f5a12964da54a28770d8759d370b2ceecc73af276c39a52a3a5bc7b4ce343",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.263685374591866,
+        "y": 71.40227950137033,
+        "z": 243.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.889752149581909
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 89,
+      "frame_sha256": "6a6c619a85bb3eaa25297fee36fbe3339857b11417a31b4b154b14fe4daa8346",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.83077001683882,
+        "y": 71.50322284782948,
+        "z": 243.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.391690254211426
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 98,
+      "frame_sha256": "44a74ae549a616c31b4d203385c98ad18c0ba5edf9fb82b64d4a1ee1d9595271",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.6442760273892,
+        "z": 242.86249752769376,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.8085522651672363
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 107,
+      "frame_sha256": "4b0a2780e45dd1c7c95ba86c6cb2a289c4c80f5bd1b13954db114fb12573fb96",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.1096345111798,
+        "z": 242.86249735276294,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.7007663249969482
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 143,
+      "frame_sha256": "fb467555f0485ffbc5e0bb5afbb7034580ef4aac4c4095863e374ee2222e6efa",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.37841367061516,
+        "z": 242.8624003772949,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.9290008544921875
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 152,
+      "frame_sha256": "780a59e66e1866b6637ac2107695423f5927cc0a71fb70425e64ab008f4fe734",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.47272758827017,
+        "z": 242.117140276866,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.41758918762207
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 161,
+      "frame_sha256": "553b5726ab7a67968e8437027d4749188e210adcae5508c4a585e4c4b6ea5941",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.42082071371706,
+        "z": 242.51183804740353,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.148685932159424
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 170,
+      "frame_sha256": "76c168a51187e77d32316039e44f8863b07c134553172f641e1b12c9887e5a03",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.28765651218649,
+        "y": 71.41028825529864,
+        "z": 243.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.0941386222839355
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 179,
+      "frame_sha256": "78c8866f67e4ae55f086c23aa699475b48a457d16a4a536951681163b1804936",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.88606909697104,
+        "y": 71.51238544719232,
+        "z": 243.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.623074531555176
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 188,
+      "frame_sha256": "d3c5dd71bb79fefb6f03a2d46b85090faca97485c249a11f4c52bd3ab55ff1dd",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.66226936288221,
+        "z": 242.8624005893886,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.9935173988342285
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 197,
+      "frame_sha256": "50703ca419d07d027a2e4ec66557f4ff90d5abfb0080a0521f64c20bba8b8bc3",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.10225967087035,
+        "z": 242.86240062293123,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 3.885154962539673
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 234,
+      "frame_sha256": "c9e2a0ba7b565e9bbe0cdebf013be2c5df4a21c212e939d8b192aeddb0ad7ff5",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.38485435788961,
+        "z": 242.8623901380477,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.178437232971191
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 243,
+      "frame_sha256": "8d9362ec5fcaf2fe62918860319192e86a0cc3f48b373db0bd7471abe331e406",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.47996924966031,
+        "z": 242.06827267804198,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.6980438232421875
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 252,
+      "frame_sha256": "3cd1afae7e535cd846fe400177f8854c773cff4f8f094b2a36aaa101fbeb46a8",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.42762154405463,
+        "z": 242.48884584769127,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.412069320678711
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 261,
+      "frame_sha256": "3f2febd726aacf07c3e658cd989b450334aed8340ab936dc086f3bb9ca63f57e",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.32098054701851,
+        "y": 71.4201728765028,
+        "z": 243.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.371394634246826
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 270,
+      "frame_sha256": "a2e9f94fc592c95b42e9fd67d3253f7f8d42b0674435cb5c71ed418226b63199",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.961162445810295,
+        "y": 71.52354710485888,
+        "z": 243.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.936150550842285
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 279,
+      "frame_sha256": "7339bb7490822c141f7c5c13efa83f195418c4d8939bbf6c31e38305e71a36fd",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.68591930703242,
+        "z": 242.86239033786075,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.243880271911621
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 288,
+      "frame_sha256": "c1fc7696d50a92883bf7e2bad2c68558cdb49e98c108b6f5bee9e84398056d8f",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.09152613655546,
+        "z": 242.86239035986614,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.134812355041504
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 325,
+      "frame_sha256": "bfb87c07786e59ac29f6ea842e923d09bdf8af1331e3a3b0ef4112bf40e40741",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.39045380801905,
+        "z": 242.86238004154416,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.428110122680664
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 334,
+      "frame_sha256": "18647725abaf9459f076ef9bedb1e867e8244d887d16e52d4ad2dbb6f80c7207",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.48626503108353,
+        "z": 242.01940529317744,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.978764533996582
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 343,
+      "frame_sha256": "58094ec4cdb2fd66cb03c221870ac6e6055cb42633870239e1528f39c59e7fdc",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.43353408341991,
+        "z": 242.4658537263452,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.6757025718688965
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 352,
+      "frame_sha256": "d7ad9dfe0cc4cb89c8685e4e2c0b8dc7c85777491d3e8c1966bf3e68d7b06f57",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.35430519298127,
+        "y": 71.42885691437866,
+        "z": 243.0,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": false,
+        "distance": 4.648839950561523
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 361,
+      "frame_sha256": "e182e3c2f0fbdf37382d0e5c4f799c18375741bf2221544a33ca791f204327d5",
+      "split": "calibration",
+      "same_target": false,
+      "full_ray": {
+        "hitType": "block",
+        "x": 59.0,
+        "y": 71.72605917035375,
+        "z": 242.48934748785237,
+        "type": "double_plant",
+        "variant": "upper",
+        "prop_facing": "north",
+        "prop_variant": "sunflower",
+        "inRange": false,
+        "distance": 6.357006072998047
+      },
+      "targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      },
+      "previous_targets": {
+        "center_log": 0,
+        "log_reachable": -1,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 370,
+      "frame_sha256": "b69a8302490a238a219626416e51133c37ff2d7cd30aab115d6af081aa65efac",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.70920570478377,
+        "z": 242.86238007172275,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.494544506072998
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    },
+    {
+      "source": "wood_pairs_boundary_20261211",
+      "seed": 33422,
+      "row": 379,
+      "frame_sha256": "5a117861b9d548a7afde23f972a15cadeeb5b328e4cdd45f6d8a44a71d8c9c7b",
+      "split": "calibration",
+      "same_target": true,
+      "full_ray": {
+        "hitType": "block",
+        "x": 57.0,
+        "y": 71.07991326548064,
+        "z": 242.86237990393678,
+        "type": "log",
+        "variant": "oak",
+        "prop_axis": "y",
+        "inRange": true,
+        "distance": 4.384755611419678
+      },
+      "targets": {
+        "center_log": 1,
+        "log_reachable": 1,
+        "joint_choppable": 1
+      },
+      "previous_targets": {
+        "center_log": 1,
+        "log_reachable": 0,
+        "joint_choppable": 0
+      }
+    }
+  ],
+  "same_target_counts": {
+    "1": 128,
+    "0": 21
+  },
+  "same_target_changed": 36
+}

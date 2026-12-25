@@ -1,0 +1,6 @@
+import json,hashlib,sys
+from pathlib import Path
+r=Path(sys.argv[1]);m=json.loads((r/'experiment.json').read_text());assert all(hashlib.sha256(Path(f).read_bytes()).hexdigest()==h for f,h in m['final_hashes'].items());natural=json.loads((r/'natural_evaluation/report.json').read_text())['episodes'];summary=dict(adopted=False,final_unchanged=True,background_validation=json.loads((r/'training/result.json').read_text()),natural=dict(episodes=len(natural),tools_complete=sum(x['tools_complete'] for x in natural),hunting_entered=sum(x['food_stage_entered'] for x in natural),meat_obtained=sum(x['meat_gained']>0 for x in natural),eating_confirmed=sum(x['food_restored']>0 for x in natural)),fresh_natural=[x for x in natural if x['seed'] in m['natural_fresh_worlds']],note='Worlds 1410 and 3400 supply background training; 3401 supplies background validation. Reused natural scenes are development diagnostics, not independent final results.')
+for group in ['evaluation','distractor_evaluation']:
+ rows=json.loads((r/group/'results.json').read_text());summary[group]=dict(episodes=len(rows),successes=sum(x['meat_gain']>0 for x in rows),meat=sum(x['meat_gain'] for x in rows))
+(r/'summary.json').write_text(json.dumps(summary,indent=2));(r/'status.txt').write_text('COMPLETE_BACKGROUND_AND_CENTER_DIAGNOSTICS');print(summary,flush=True)

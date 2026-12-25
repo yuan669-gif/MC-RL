@@ -1,0 +1,16 @@
+{
+  "hash": "458880b26dcece9f1622ec366b991f1ac5530d8025179e590173948b99ae6b97",
+  "passed": true,
+  "stats": {
+    "hit": 390,
+    "lost": 0,
+    "fp": 85,
+    "fp_kept": 79,
+    "other_blocked": 0,
+    "defer": 2,
+    "blocked": 3,
+    "roam": 34,
+    "lava": 12,
+    "walk": 7
+  }
+}

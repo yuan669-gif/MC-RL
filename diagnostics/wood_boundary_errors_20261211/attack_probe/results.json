@@ -1,0 +1,26 @@
+[
+  {
+    "requested_distance": 3.9,
+    "measured_distance": 3.9000000953674316,
+    "engine_in_range": true,
+    "block_broken": true,
+    "break_tick": 61,
+    "attack_ticks": 61
+  },
+  {
+    "requested_distance": 4.25,
+    "measured_distance": 4.25,
+    "engine_in_range": true,
+    "block_broken": true,
+    "break_tick": 61,
+    "attack_ticks": 61
+  },
+  {
+    "requested_distance": 4.7,
+    "measured_distance": 4.699999809265137,
+    "engine_in_range": false,
+    "block_broken": false,
+    "break_tick": null,
+    "attack_ticks": 100
+  }
+]

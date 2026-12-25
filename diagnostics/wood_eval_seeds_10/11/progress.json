@@ -1,0 +1,8 @@
+{
+  "seed": 11,
+  "mode": "argmax",
+  "ticks": 600,
+  "logs": 1.0,
+  "life": 20.0,
+  "elapsed": 74.50751519203186
+}

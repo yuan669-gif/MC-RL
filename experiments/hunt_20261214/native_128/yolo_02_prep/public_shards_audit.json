@@ -1,0 +1,3550 @@
+{
+  "files": [
+    "train-00000-of-00035.parquet",
+    "train-00010-of-00035.parquet"
+  ],
+  "frames": 1920,
+  "frames_by_shard": {
+    "train-00000-of-00035.parquet": 909,
+    "train-00010-of-00035.parquet": 1011
+  },
+  "split_values": [
+    "train"
+  ],
+  "source_column_stats": {
+    "capture_unique": 1,
+    "captures": [
+      [
+        "dataset-v2",
+        1597
+      ]
+    ],
+    "clean_plates": {
+      "has_clean_plate": 1455,
+      "no_clean_plate": 142
+    },
+    "unique_scene_capture": 10
+  },
+  "raw_objects": {
+    "slime": 357,
+    "player": 45,
+    "vindicator": 26,
+    "wither_skeleton": 48,
+    "blaze": 60,
+    "creeper": 489,
+    "zombie": 512,
+    "piglin": 25,
+    "evoker": 35,
+    "axolotl": 14,
+    "bat": 549,
+    "skeleton": 544,
+    "ocelot": 38,
+    "wolf": 72,
+    "chicken": 205,
+    "sheep": 326,
+    "cow": 240,
+    "enderman": 137,
+    "spider": 167,
+    "mooshroom": 27,
+    "pig": 233,
+    "armadillo": 39,
+    "llama": 59,
+    "happy_ghast": 39,
+    "cat": 24,
+    "fox": 75,
+    "parched": 32,
+    "wandering_trader": 43,
+    "allay": 26,
+    "phantom": 29,
+    "bee": 30,
+    "witch": 52,
+    "husk": 31,
+    "donkey": 28,
+    "zoglin": 14,
+    "zombie_villager": 51,
+    "zombified_piglin": 38,
+    "bogged": 33,
+    "stray": 37,
+    "mule": 17,
+    "copper_golem": 24,
+    "polar_bear": 15,
+    "skeleton_horse": 16,
+    "frog": 19,
+    "snow_golem": 41,
+    "piglin_brute": 35,
+    "camel_husk": 23,
+    "drowned": 107,
+    "iron_golem": 21,
+    "creaking": 41,
+    "zombie_horse": 24,
+    "endermite": 17,
+    "parrot": 46,
+    "goat": 390,
+    "villager": 36,
+    "ravager": 23,
+    "vex": 29,
+    "ender_dragon": 4,
+    "trader_llama": 24,
+    "rabbit": 89,
+    "shulker": 30,
+    "ghast": 34,
+    "pillager": 35,
+    "cave_spider": 21,
+    "horse": 50,
+    "sniffer": 17,
+    "magma_cube": 16,
+    "strider": 15,
+    "zombie_nautilus": 7,
+    "glow_squid": 67,
+    "panda": 10,
+    "guardian": 5,
+    "nautilus": 8,
+    "wither": 6,
+    "silverfish": 11,
+    "breeze": 19,
+    "camel": 29,
+    "hoglin": 4,
+    "warden": 8,
+    "turtle": 11,
+    "squid": 12,
+    "dolphin": 3,
+    "tadpole": 3,
+    "salmon": 2,
+    "tropical_fish": 1,
+    "pufferfish": 2,
+    "elder_guardian": 2,
+    "cod": 2
+  },
+  "qualified_objects": {
+    "vindicator": 12,
+    "wither_skeleton": 15,
+    "blaze": 30,
+    "creeper": 253,
+    "piglin": 14,
+    "slime": 269,
+    "skeleton": 273,
+    "ocelot": 22,
+    "wolf": 40,
+    "chicken": 103,
+    "sheep": 183,
+    "cow": 114,
+    "mooshroom": 13,
+    "zombie": 249,
+    "bat": 265,
+    "cat": 15,
+    "allay": 21,
+    "player": 25,
+    "pig": 141,
+    "enderman": 39,
+    "phantom": 18,
+    "spider": 108,
+    "witch": 22,
+    "armadillo": 21,
+    "husk": 18,
+    "axolotl": 10,
+    "donkey": 12,
+    "zoglin": 12,
+    "llama": 37,
+    "zombie_villager": 25,
+    "zombified_piglin": 23,
+    "mule": 11,
+    "copper_golem": 14,
+    "polar_bear": 11,
+    "skeleton_horse": 13,
+    "frog": 7,
+    "snow_golem": 28,
+    "drowned": 12,
+    "creaking": 16,
+    "zombie_horse": 14,
+    "endermite": 8,
+    "goat": 298,
+    "wandering_trader": 20,
+    "bogged": 14,
+    "ravager": 13,
+    "bee": 20,
+    "ender_dragon": 2,
+    "trader_llama": 12,
+    "parched": 12,
+    "parrot": 15,
+    "camel_husk": 11,
+    "shulker": 19,
+    "ghast": 24,
+    "vex": 22,
+    "piglin_brute": 16,
+    "pillager": 18,
+    "villager": 18,
+    "stray": 22,
+    "strider": 7,
+    "horse": 29,
+    "rabbit": 44,
+    "sniffer": 10,
+    "panda": 5,
+    "happy_ghast": 25,
+    "iron_golem": 11,
+    "magma_cube": 11,
+    "wither": 3,
+    "silverfish": 7,
+    "breeze": 11,
+    "fox": 48,
+    "cave_spider": 17,
+    "evoker": 16,
+    "hoglin": 1,
+    "glow_squid": 42,
+    "camel": 13,
+    "turtle": 9,
+    "warden": 2,
+    "zombie_nautilus": 3,
+    "nautilus": 3,
+    "pufferfish": 1
+  },
+  "rows_with_qualified": {
+    "vindicator": 12,
+    "wither_skeleton": 15,
+    "creeper": 212,
+    "blaze": 30,
+    "chicken": 94,
+    "wolf": 36,
+    "skeleton": 217,
+    "sheep": 153,
+    "piglin": 14,
+    "ocelot": 22,
+    "cow": 94,
+    "slime": 212,
+    "mooshroom": 13,
+    "zombie": 199,
+    "bat": 206,
+    "cat": 15,
+    "allay": 21,
+    "player": 25,
+    "pig": 121,
+    "spider": 93,
+    "enderman": 33,
+    "phantom": 18,
+    "witch": 20,
+    "axolotl": 10,
+    "husk": 18,
+    "armadillo": 21,
+    "donkey": 12,
+    "zoglin": 11,
+    "llama": 33,
+    "zombie_villager": 25,
+    "zombified_piglin": 23,
+    "mule": 11,
+    "copper_golem": 14,
+    "polar_bear": 11,
+    "skeleton_horse": 13,
+    "frog": 7,
+    "snow_golem": 28,
+    "drowned": 12,
+    "creaking": 16,
+    "endermite": 8,
+    "zombie_horse": 14,
+    "goat": 179,
+    "wandering_trader": 19,
+    "bogged": 13,
+    "bee": 20,
+    "ravager": 13,
+    "trader_llama": 12,
+    "ender_dragon": 2,
+    "parched": 12,
+    "parrot": 15,
+    "shulker": 19,
+    "camel_husk": 11,
+    "ghast": 23,
+    "vex": 22,
+    "piglin_brute": 15,
+    "pillager": 18,
+    "villager": 17,
+    "stray": 21,
+    "strider": 7,
+    "horse": 26,
+    "rabbit": 36,
+    "sniffer": 10,
+    "panda": 5,
+    "happy_ghast": 23,
+    "iron_golem": 11,
+    "magma_cube": 11,
+    "wither": 3,
+    "silverfish": 7,
+    "breeze": 11,
+    "fox": 43,
+    "cave_spider": 17,
+    "evoker": 16,
+    "hoglin": 1,
+    "glow_squid": 30,
+    "camel": 13,
+    "turtle": 9,
+    "warden": 2,
+    "zombie_nautilus": 3,
+    "nautilus": 3,
+    "pufferfish": 1
+  },
+  "images_with_qualified": {
+    "vindicator": 12,
+    "wither_skeleton": 15,
+    "blaze": 30,
+    "creeper": 212,
+    "piglin": 14,
+    "slime": 212,
+    "skeleton": 217,
+    "ocelot": 22,
+    "wolf": 36,
+    "chicken": 94,
+    "sheep": 153,
+    "cow": 94,
+    "mooshroom": 13,
+    "zombie": 199,
+    "bat": 206,
+    "cat": 15,
+    "allay": 21,
+    "player": 25,
+    "pig": 121,
+    "enderman": 33,
+    "phantom": 18,
+    "spider": 93,
+    "witch": 20,
+    "armadillo": 21,
+    "husk": 18,
+    "axolotl": 10,
+    "donkey": 12,
+    "zoglin": 11,
+    "llama": 33,
+    "zombie_villager": 25,
+    "zombified_piglin": 23,
+    "mule": 11,
+    "copper_golem": 14,
+    "polar_bear": 11,
+    "skeleton_horse": 13,
+    "frog": 7,
+    "snow_golem": 28,
+    "drowned": 12,
+    "creaking": 16,
+    "zombie_horse": 14,
+    "endermite": 8,
+    "goat": 179,
+    "wandering_trader": 19,
+    "bogged": 13,
+    "ravager": 13,
+    "bee": 20,
+    "ender_dragon": 2,
+    "trader_llama": 12,
+    "parched": 12,
+    "parrot": 15,
+    "camel_husk": 11,
+    "shulker": 19,
+    "ghast": 23,
+    "vex": 22,
+    "piglin_brute": 15,
+    "pillager": 18,
+    "villager": 17,
+    "stray": 21,
+    "strider": 7,
+    "horse": 26,
+    "rabbit": 36,
+    "sniffer": 10,
+    "panda": 5,
+    "happy_ghast": 23,
+    "iron_golem": 11,
+    "magma_cube": 11,
+    "wither": 3,
+    "silverfish": 7,
+    "breeze": 11,
+    "fox": 43,
+    "cave_spider": 17,
+    "evoker": 16,
+    "hoglin": 1,
+    "glow_squid": 30,
+    "camel": 13,
+    "turtle": 9,
+    "warden": 2,
+    "zombie_nautilus": 3,
+    "nautilus": 3,
+    "pufferfish": 1
+  },
+  "spots_with_qualified": {
+    "vindicator": 11,
+    "wither_skeleton": 13,
+    "blaze": 29,
+    "creeper": 123,
+    "piglin": 13,
+    "slime": 106,
+    "skeleton": 123,
+    "ocelot": 21,
+    "wolf": 30,
+    "chicken": 65,
+    "sheep": 87,
+    "cow": 62,
+    "mooshroom": 13,
+    "zombie": 109,
+    "bat": 108,
+    "cat": 14,
+    "allay": 20,
+    "player": 23,
+    "pig": 79,
+    "enderman": 31,
+    "phantom": 18,
+    "spider": 64,
+    "witch": 20,
+    "armadillo": 20,
+    "husk": 18,
+    "axolotl": 10,
+    "donkey": 12,
+    "zoglin": 11,
+    "llama": 29,
+    "zombie_villager": 25,
+    "zombified_piglin": 22,
+    "mule": 11,
+    "copper_golem": 14,
+    "polar_bear": 10,
+    "skeleton_horse": 13,
+    "frog": 7,
+    "snow_golem": 26,
+    "drowned": 11,
+    "creaking": 16,
+    "zombie_horse": 13,
+    "endermite": 8,
+    "goat": 58,
+    "wandering_trader": 18,
+    "bogged": 12,
+    "ravager": 13,
+    "bee": 19,
+    "ender_dragon": 2,
+    "trader_llama": 12,
+    "parched": 12,
+    "parrot": 14,
+    "camel_husk": 10,
+    "shulker": 17,
+    "ghast": 22,
+    "vex": 22,
+    "piglin_brute": 15,
+    "pillager": 17,
+    "villager": 17,
+    "stray": 19,
+    "strider": 7,
+    "horse": 22,
+    "rabbit": 31,
+    "sniffer": 10,
+    "panda": 5,
+    "happy_ghast": 23,
+    "iron_golem": 11,
+    "magma_cube": 11,
+    "wither": 3,
+    "silverfish": 6,
+    "breeze": 11,
+    "fox": 32,
+    "cave_spider": 15,
+    "evoker": 16,
+    "hoglin": 1,
+    "glow_squid": 24,
+    "camel": 12,
+    "turtle": 8,
+    "warden": 2,
+    "zombie_nautilus": 3,
+    "nautilus": 3,
+    "pufferfish": 1
+  },
+  "scenes_with_qualified": {
+    "vindicator": 6,
+    "wither_skeleton": 7,
+    "blaze": 10,
+    "creeper": 10,
+    "piglin": 8,
+    "slime": 10,
+    "skeleton": 10,
+    "ocelot": 9,
+    "wolf": 10,
+    "chicken": 10,
+    "sheep": 10,
+    "cow": 10,
+    "mooshroom": 7,
+    "zombie": 10,
+    "bat": 10,
+    "cat": 8,
+    "allay": 9,
+    "player": 10,
+    "pig": 10,
+    "enderman": 10,
+    "phantom": 8,
+    "spider": 10,
+    "witch": 8,
+    "armadillo": 8,
+    "husk": 7,
+    "axolotl": 7,
+    "donkey": 8,
+    "zoglin": 7,
+    "llama": 10,
+    "zombie_villager": 9,
+    "zombified_piglin": 9,
+    "mule": 6,
+    "copper_golem": 7,
+    "polar_bear": 7,
+    "skeleton_horse": 7,
+    "frog": 3,
+    "snow_golem": 10,
+    "drowned": 6,
+    "creaking": 7,
+    "zombie_horse": 8,
+    "endermite": 5,
+    "goat": 10,
+    "wandering_trader": 8,
+    "bogged": 8,
+    "ravager": 7,
+    "bee": 10,
+    "ender_dragon": 2,
+    "trader_llama": 5,
+    "parched": 7,
+    "parrot": 9,
+    "camel_husk": 7,
+    "shulker": 9,
+    "ghast": 9,
+    "vex": 9,
+    "piglin_brute": 6,
+    "pillager": 8,
+    "villager": 8,
+    "stray": 8,
+    "strider": 7,
+    "horse": 9,
+    "rabbit": 10,
+    "sniffer": 7,
+    "panda": 4,
+    "happy_ghast": 9,
+    "iron_golem": 7,
+    "magma_cube": 7,
+    "wither": 3,
+    "silverfish": 5,
+    "breeze": 9,
+    "fox": 10,
+    "cave_spider": 10,
+    "evoker": 9,
+    "hoglin": 1,
+    "glow_squid": 10,
+    "camel": 8,
+    "turtle": 4,
+    "warden": 2,
+    "zombie_nautilus": 3,
+    "nautilus": 2,
+    "pufferfish": 1
+  },
+  "shards_with_qualified": {
+    "vindicator": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "wither_skeleton": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "blaze": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "creeper": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "piglin": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "slime": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "skeleton": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "ocelot": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "wolf": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "chicken": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "sheep": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "cow": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "mooshroom": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "zombie": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "bat": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "cat": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "allay": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "player": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "pig": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "enderman": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "phantom": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "spider": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "witch": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "armadillo": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "husk": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "axolotl": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "donkey": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "zoglin": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "llama": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "zombie_villager": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "zombified_piglin": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "mule": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "copper_golem": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "polar_bear": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "skeleton_horse": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "frog": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "snow_golem": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "drowned": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "creaking": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "zombie_horse": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "endermite": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "goat": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "wandering_trader": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "bogged": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "ravager": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "bee": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "ender_dragon": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "trader_llama": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "parched": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "parrot": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "camel_husk": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "shulker": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "ghast": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "vex": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "piglin_brute": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "pillager": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "villager": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "stray": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "strider": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "horse": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "rabbit": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "sniffer": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "panda": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "happy_ghast": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "iron_golem": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "magma_cube": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "wither": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "silverfish": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "breeze": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "fox": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "cave_spider": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "evoker": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "hoglin": [
+      "train-00000-of-00035.parquet"
+    ],
+    "glow_squid": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "camel": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "turtle": [
+      "train-00000-of-00035.parquet",
+      "train-00010-of-00035.parquet"
+    ],
+    "warden": [
+      "train-00010-of-00035.parquet"
+    ],
+    "zombie_nautilus": [
+      "train-00010-of-00035.parquet"
+    ],
+    "nautilus": [
+      "train-00010-of-00035.parquet"
+    ],
+    "pufferfish": [
+      "train-00010-of-00035.parquet"
+    ]
+  },
+  "qualified_rows_per_spot_quantiles": {
+    "vindicator": {
+      "n": 11,
+      "max": 2,
+      "mean": 1.0909090909090908
+    },
+    "wither_skeleton": {
+      "n": 13,
+      "max": 2,
+      "mean": 1.1538461538461537
+    },
+    "creeper": {
+      "n": 123,
+      "max": 5,
+      "mean": 1.7235772357723578
+    },
+    "blaze": {
+      "n": 29,
+      "max": 2,
+      "mean": 1.0344827586206897
+    },
+    "chicken": {
+      "n": 65,
+      "max": 4,
+      "mean": 1.4461538461538461
+    },
+    "wolf": {
+      "n": 30,
+      "max": 3,
+      "mean": 1.2
+    },
+    "skeleton": {
+      "n": 123,
+      "max": 5,
+      "mean": 1.7642276422764227
+    },
+    "sheep": {
+      "n": 87,
+      "max": 5,
+      "mean": 1.7586206896551724
+    },
+    "piglin": {
+      "n": 13,
+      "max": 2,
+      "mean": 1.0769230769230769
+    },
+    "ocelot": {
+      "n": 21,
+      "max": 2,
+      "mean": 1.0476190476190477
+    },
+    "cow": {
+      "n": 62,
+      "max": 4,
+      "mean": 1.5161290322580645
+    },
+    "slime": {
+      "n": 106,
+      "max": 5,
+      "mean": 2.0
+    },
+    "mooshroom": {
+      "n": 13,
+      "max": 1,
+      "mean": 1.0
+    },
+    "zombie": {
+      "n": 109,
+      "max": 4,
+      "mean": 1.8256880733944953
+    },
+    "bat": {
+      "n": 108,
+      "max": 5,
+      "mean": 1.9074074074074074
+    },
+    "cat": {
+      "n": 14,
+      "max": 2,
+      "mean": 1.0714285714285714
+    },
+    "allay": {
+      "n": 20,
+      "max": 2,
+      "mean": 1.05
+    },
+    "player": {
+      "n": 23,
+      "max": 2,
+      "mean": 1.0869565217391304
+    },
+    "pig": {
+      "n": 79,
+      "max": 5,
+      "mean": 1.5316455696202531
+    },
+    "spider": {
+      "n": 64,
+      "max": 3,
+      "mean": 1.453125
+    },
+    "enderman": {
+      "n": 31,
+      "max": 2,
+      "mean": 1.064516129032258
+    },
+    "phantom": {
+      "n": 18,
+      "max": 1,
+      "mean": 1.0
+    },
+    "witch": {
+      "n": 20,
+      "max": 1,
+      "mean": 1.0
+    },
+    "axolotl": {
+      "n": 10,
+      "max": 1,
+      "mean": 1.0
+    },
+    "husk": {
+      "n": 18,
+      "max": 1,
+      "mean": 1.0
+    },
+    "armadillo": {
+      "n": 20,
+      "max": 2,
+      "mean": 1.05
+    },
+    "donkey": {
+      "n": 12,
+      "max": 1,
+      "mean": 1.0
+    },
+    "zoglin": {
+      "n": 11,
+      "max": 1,
+      "mean": 1.0
+    },
+    "llama": {
+      "n": 29,
+      "max": 2,
+      "mean": 1.1379310344827587
+    },
+    "zombie_villager": {
+      "n": 25,
+      "max": 1,
+      "mean": 1.0
+    },
+    "zombified_piglin": {
+      "n": 22,
+      "max": 2,
+      "mean": 1.0454545454545454
+    },
+    "mule": {
+      "n": 11,
+      "max": 1,
+      "mean": 1.0
+    },
+    "copper_golem": {
+      "n": 14,
+      "max": 1,
+      "mean": 1.0
+    },
+    "polar_bear": {
+      "n": 10,
+      "max": 2,
+      "mean": 1.1
+    },
+    "skeleton_horse": {
+      "n": 13,
+      "max": 1,
+      "mean": 1.0
+    },
+    "frog": {
+      "n": 7,
+      "max": 1,
+      "mean": 1.0
+    },
+    "snow_golem": {
+      "n": 26,
+      "max": 2,
+      "mean": 1.0769230769230769
+    },
+    "drowned": {
+      "n": 11,
+      "max": 2,
+      "mean": 1.0909090909090908
+    },
+    "creaking": {
+      "n": 16,
+      "max": 1,
+      "mean": 1.0
+    },
+    "endermite": {
+      "n": 8,
+      "max": 1,
+      "mean": 1.0
+    },
+    "zombie_horse": {
+      "n": 13,
+      "max": 2,
+      "mean": 1.0769230769230769
+    },
+    "goat": {
+      "n": 58,
+      "max": 6,
+      "mean": 3.086206896551724
+    },
+    "wandering_trader": {
+      "n": 18,
+      "max": 2,
+      "mean": 1.0555555555555556
+    },
+    "bogged": {
+      "n": 12,
+      "max": 2,
+      "mean": 1.0833333333333333
+    },
+    "bee": {
+      "n": 19,
+      "max": 2,
+      "mean": 1.0526315789473684
+    },
+    "ravager": {
+      "n": 13,
+      "max": 1,
+      "mean": 1.0
+    },
+    "trader_llama": {
+      "n": 12,
+      "max": 1,
+      "mean": 1.0
+    },
+    "ender_dragon": {
+      "n": 2,
+      "max": 1,
+      "mean": 1.0
+    },
+    "parched": {
+      "n": 12,
+      "max": 1,
+      "mean": 1.0
+    },
+    "parrot": {
+      "n": 14,
+      "max": 2,
+      "mean": 1.0714285714285714
+    },
+    "shulker": {
+      "n": 17,
+      "max": 2,
+      "mean": 1.1176470588235294
+    },
+    "camel_husk": {
+      "n": 10,
+      "max": 2,
+      "mean": 1.1
+    },
+    "ghast": {
+      "n": 22,
+      "max": 2,
+      "mean": 1.0454545454545454
+    },
+    "vex": {
+      "n": 22,
+      "max": 1,
+      "mean": 1.0
+    },
+    "piglin_brute": {
+      "n": 15,
+      "max": 1,
+      "mean": 1.0
+    },
+    "pillager": {
+      "n": 17,
+      "max": 2,
+      "mean": 1.0588235294117647
+    },
+    "villager": {
+      "n": 17,
+      "max": 1,
+      "mean": 1.0
+    },
+    "stray": {
+      "n": 19,
+      "max": 2,
+      "mean": 1.105263157894737
+    },
+    "strider": {
+      "n": 7,
+      "max": 1,
+      "mean": 1.0
+    },
+    "horse": {
+      "n": 22,
+      "max": 3,
+      "mean": 1.1818181818181819
+    },
+    "rabbit": {
+      "n": 31,
+      "max": 3,
+      "mean": 1.1612903225806452
+    },
+    "sniffer": {
+      "n": 10,
+      "max": 1,
+      "mean": 1.0
+    },
+    "panda": {
+      "n": 5,
+      "max": 1,
+      "mean": 1.0
+    },
+    "happy_ghast": {
+      "n": 23,
+      "max": 1,
+      "mean": 1.0
+    },
+    "iron_golem": {
+      "n": 11,
+      "max": 1,
+      "mean": 1.0
+    },
+    "magma_cube": {
+      "n": 11,
+      "max": 1,
+      "mean": 1.0
+    },
+    "wither": {
+      "n": 3,
+      "max": 1,
+      "mean": 1.0
+    },
+    "silverfish": {
+      "n": 6,
+      "max": 2,
+      "mean": 1.1666666666666667
+    },
+    "breeze": {
+      "n": 11,
+      "max": 1,
+      "mean": 1.0
+    },
+    "fox": {
+      "n": 32,
+      "max": 2,
+      "mean": 1.34375
+    },
+    "cave_spider": {
+      "n": 15,
+      "max": 2,
+      "mean": 1.1333333333333333
+    },
+    "evoker": {
+      "n": 16,
+      "max": 1,
+      "mean": 1.0
+    },
+    "hoglin": {
+      "n": 1,
+      "max": 1,
+      "mean": 1.0
+    },
+    "glow_squid": {
+      "n": 24,
+      "max": 2,
+      "mean": 1.25
+    },
+    "camel": {
+      "n": 12,
+      "max": 2,
+      "mean": 1.0833333333333333
+    },
+    "turtle": {
+      "n": 8,
+      "max": 2,
+      "mean": 1.125
+    },
+    "warden": {
+      "n": 2,
+      "max": 1,
+      "mean": 1.0
+    },
+    "zombie_nautilus": {
+      "n": 3,
+      "max": 1,
+      "mean": 1.0
+    },
+    "nautilus": {
+      "n": 3,
+      "max": 1,
+      "mean": 1.0
+    },
+    "pufferfish": {
+      "n": 1,
+      "max": 1,
+      "mean": 1.0
+    }
+  },
+  "stats": {
+    "vindicator/area": [
+      1259,
+      332,
+      13007,
+      12
+    ],
+    "vindicator/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      12
+    ],
+    "vindicator/visibility": [
+      0.9729,
+      0.6952,
+      1.0,
+      12
+    ],
+    "vindicator/distance": [
+      16.47,
+      4.92,
+      38.16,
+      12
+    ],
+    "wither_skeleton/area": [
+      1254,
+      181,
+      22882,
+      15
+    ],
+    "wither_skeleton/truncated": [
+      0.0,
+      0.0,
+      0.2176,
+      15
+    ],
+    "wither_skeleton/visibility": [
+      0.9969,
+      0.3854,
+      1.0,
+      15
+    ],
+    "wither_skeleton/distance": [
+      19.5,
+      4.98,
+      93.09,
+      15
+    ],
+    "blaze/area": [
+      1748,
+      185,
+      156886,
+      30
+    ],
+    "blaze/truncated": [
+      0.0,
+      0.0,
+      0.3578,
+      30
+    ],
+    "blaze/visibility": [
+      1.0,
+      0.8864,
+      1.0,
+      30
+    ],
+    "blaze/distance": [
+      19.29,
+      2.3,
+      72.82,
+      30
+    ],
+    "creeper/area": [
+      943,
+      181,
+      106425,
+      253
+    ],
+    "creeper/truncated": [
+      0.0,
+      0.0,
+      0.4095,
+      253
+    ],
+    "creeper/visibility": [
+      0.9802,
+      0.5,
+      1.0,
+      253
+    ],
+    "creeper/distance": [
+      20.26,
+      1.93,
+      69.7,
+      253
+    ],
+    "piglin/area": [
+      1489,
+      218,
+      21226,
+      14
+    ],
+    "piglin/truncated": [
+      0.0,
+      0.0,
+      0.0409,
+      14
+    ],
+    "piglin/visibility": [
+      0.9917,
+      0.9271,
+      1.0,
+      14
+    ],
+    "piglin/distance": [
+      14.18,
+      5.31,
+      54.15,
+      14
+    ],
+    "slime/area": [
+      2729,
+      185,
+      241023,
+      269
+    ],
+    "slime/truncated": [
+      0.0,
+      0.0,
+      0.4415,
+      269
+    ],
+    "slime/visibility": [
+      0.9976,
+      0.4515,
+      1.0,
+      269
+    ],
+    "slime/distance": [
+      17.66,
+      1.85,
+      44.32,
+      269
+    ],
+    "skeleton/area": [
+      1196,
+      182,
+      139411,
+      273
+    ],
+    "skeleton/truncated": [
+      0.0,
+      0.0,
+      0.4381,
+      273
+    ],
+    "skeleton/visibility": [
+      0.958,
+      0.4636,
+      1.0,
+      273
+    ],
+    "skeleton/distance": [
+      19.98,
+      2.77,
+      80.91,
+      273
+    ],
+    "ocelot/area": [
+      1352,
+      186,
+      17744,
+      22
+    ],
+    "ocelot/truncated": [
+      0.0,
+      0.0,
+      0.122,
+      22
+    ],
+    "ocelot/visibility": [
+      1.0,
+      0.6202,
+      1.0,
+      22
+    ],
+    "ocelot/distance": [
+      14.72,
+      4.03,
+      36.59,
+      22
+    ],
+    "wolf/area": [
+      731,
+      181,
+      11193,
+      40
+    ],
+    "wolf/truncated": [
+      0.0,
+      0.0,
+      0.3424,
+      40
+    ],
+    "wolf/visibility": [
+      0.9852,
+      0.5615,
+      1.0,
+      40
+    ],
+    "wolf/distance": [
+      19.44,
+      3.83,
+      60.57,
+      40
+    ],
+    "chicken/area": [
+      657,
+      187,
+      15741,
+      103
+    ],
+    "chicken/truncated": [
+      0.0,
+      0.0,
+      0.3468,
+      103
+    ],
+    "chicken/visibility": [
+      0.9941,
+      0.4398,
+      1.0,
+      103
+    ],
+    "chicken/distance": [
+      15.78,
+      3.66,
+      44.85,
+      103
+    ],
+    "sheep/area": [
+      1050,
+      185,
+      64762,
+      183
+    ],
+    "sheep/truncated": [
+      0.0,
+      0.0,
+      0.4169,
+      183
+    ],
+    "sheep/visibility": [
+      0.9954,
+      0.5504,
+      1.0,
+      183
+    ],
+    "sheep/distance": [
+      24.45,
+      3.15,
+      81.43,
+      183
+    ],
+    "cow/area": [
+      1201,
+      180,
+      72742,
+      114
+    ],
+    "cow/truncated": [
+      0.0,
+      0.0,
+      0.3927,
+      114
+    ],
+    "cow/visibility": [
+      0.9682,
+      0.4922,
+      1.0,
+      114
+    ],
+    "cow/distance": [
+      25.33,
+      3.17,
+      99.87,
+      114
+    ],
+    "mooshroom/area": [
+      1116,
+      190,
+      19333,
+      13
+    ],
+    "mooshroom/truncated": [
+      0.0,
+      0.0,
+      0.1425,
+      13
+    ],
+    "mooshroom/visibility": [
+      0.9858,
+      0.7517,
+      1.0,
+      13
+    ],
+    "mooshroom/distance": [
+      27.72,
+      7.81,
+      58.83,
+      13
+    ],
+    "zombie/area": [
+      1224,
+      181,
+      137538,
+      249
+    ],
+    "zombie/truncated": [
+      0.0,
+      0.0,
+      0.4319,
+      249
+    ],
+    "zombie/visibility": [
+      0.9884,
+      0.4167,
+      1.0,
+      249
+    ],
+    "zombie/distance": [
+      19.38,
+      1.76,
+      75.61,
+      249
+    ],
+    "bat/area": [
+      1200,
+      181,
+      25620,
+      265
+    ],
+    "bat/truncated": [
+      0.0,
+      0.0,
+      0.4354,
+      265
+    ],
+    "bat/visibility": [
+      0.9963,
+      0.3649,
+      1.0,
+      265
+    ],
+    "bat/distance": [
+      10.91,
+      2.16,
+      52.28,
+      265
+    ],
+    "cat/area": [
+      383,
+      200,
+      2704,
+      15
+    ],
+    "cat/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      15
+    ],
+    "cat/visibility": [
+      1.0,
+      0.5696,
+      1.0,
+      15
+    ],
+    "cat/distance": [
+      17.95,
+      6.01,
+      35.84,
+      15
+    ],
+    "allay/area": [
+      874,
+      195,
+      11844,
+      21
+    ],
+    "allay/truncated": [
+      0.0,
+      0.0,
+      0.3162,
+      21
+    ],
+    "allay/visibility": [
+      1.0,
+      0.9771,
+      1.0,
+      21
+    ],
+    "allay/distance": [
+      12.6,
+      3.4,
+      22.95,
+      21
+    ],
+    "player/area": [
+      1100,
+      181,
+      21484,
+      25
+    ],
+    "player/truncated": [
+      0.0,
+      0.0,
+      0.2254,
+      25
+    ],
+    "player/visibility": [
+      0.9757,
+      0.6919,
+      1.0,
+      25
+    ],
+    "player/distance": [
+      19.34,
+      4.58,
+      82.46,
+      25
+    ],
+    "pig/area": [
+      771,
+      184,
+      34829,
+      141
+    ],
+    "pig/truncated": [
+      0.0,
+      0.0,
+      0.3685,
+      141
+    ],
+    "pig/visibility": [
+      0.998,
+      0.4582,
+      1.0,
+      141
+    ],
+    "pig/distance": [
+      22.09,
+      3.19,
+      72.04,
+      141
+    ],
+    "enderman/area": [
+      761,
+      185,
+      61715,
+      39
+    ],
+    "enderman/truncated": [
+      0.0,
+      0.0,
+      0.4001,
+      39
+    ],
+    "enderman/visibility": [
+      0.9978,
+      0.5476,
+      1.0,
+      39
+    ],
+    "enderman/distance": [
+      24.13,
+      3.65,
+      75.81,
+      39
+    ],
+    "phantom/area": [
+      4765,
+      217,
+      40872,
+      18
+    ],
+    "phantom/truncated": [
+      0.0,
+      0.0,
+      0.2419,
+      18
+    ],
+    "phantom/visibility": [
+      0.9932,
+      0.8195,
+      1.0,
+      18
+    ],
+    "phantom/distance": [
+      17.72,
+      3.3,
+      36.49,
+      18
+    ],
+    "spider/area": [
+      1072,
+      189,
+      25742,
+      108
+    ],
+    "spider/truncated": [
+      0.0,
+      0.0,
+      0.441,
+      108
+    ],
+    "spider/visibility": [
+      1.0,
+      0.7635,
+      1.0,
+      108
+    ],
+    "spider/distance": [
+      25.05,
+      4.55,
+      66.58,
+      108
+    ],
+    "witch/area": [
+      1199,
+      210,
+      6148,
+      22
+    ],
+    "witch/truncated": [
+      0.0,
+      0.0,
+      0.21,
+      22
+    ],
+    "witch/visibility": [
+      0.9884,
+      0.812,
+      1.0,
+      22
+    ],
+    "witch/distance": [
+      23.34,
+      9.29,
+      56.95,
+      22
+    ],
+    "armadillo/area": [
+      745,
+      182,
+      11052,
+      21
+    ],
+    "armadillo/truncated": [
+      0.0,
+      0.0,
+      0.3763,
+      21
+    ],
+    "armadillo/visibility": [
+      1.0,
+      0.6611,
+      1.0,
+      21
+    ],
+    "armadillo/distance": [
+      17.55,
+      6.29,
+      38.88,
+      21
+    ],
+    "husk/area": [
+      731,
+      209,
+      18368,
+      18
+    ],
+    "husk/truncated": [
+      0.0,
+      0.0,
+      0.3707,
+      18
+    ],
+    "husk/visibility": [
+      0.9916,
+      0.8624,
+      1.0,
+      18
+    ],
+    "husk/distance": [
+      29.91,
+      5.18,
+      86.32,
+      18
+    ],
+    "axolotl/area": [
+      1347,
+      180,
+      10241,
+      10
+    ],
+    "axolotl/truncated": [
+      0.0,
+      0.0,
+      0.2959,
+      10
+    ],
+    "axolotl/visibility": [
+      0.9987,
+      0.6605,
+      1.0,
+      10
+    ],
+    "axolotl/distance": [
+      17.15,
+      4.37,
+      31.48,
+      10
+    ],
+    "donkey/area": [
+      870,
+      273,
+      76711,
+      12
+    ],
+    "donkey/truncated": [
+      0.0,
+      0.0,
+      0.3409,
+      12
+    ],
+    "donkey/visibility": [
+      1.0,
+      0.9111,
+      1.0,
+      12
+    ],
+    "donkey/distance": [
+      25.46,
+      2.71,
+      62.96,
+      12
+    ],
+    "zoglin/area": [
+      3548,
+      208,
+      35569,
+      12
+    ],
+    "zoglin/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      12
+    ],
+    "zoglin/visibility": [
+      0.9901,
+      0.9604,
+      1.0,
+      12
+    ],
+    "zoglin/distance": [
+      31.81,
+      5.39,
+      110.23,
+      12
+    ],
+    "llama/area": [
+      1811,
+      207,
+      61933,
+      37
+    ],
+    "llama/truncated": [
+      0.0,
+      0.0,
+      0.3288,
+      37
+    ],
+    "llama/visibility": [
+      0.9913,
+      0.64,
+      1.0,
+      37
+    ],
+    "llama/distance": [
+      23.61,
+      3.26,
+      79.86,
+      37
+    ],
+    "zombie_villager/area": [
+      643,
+      183,
+      100691,
+      25
+    ],
+    "zombie_villager/truncated": [
+      0.0,
+      0.0,
+      0.3551,
+      25
+    ],
+    "zombie_villager/visibility": [
+      0.9717,
+      0.5514,
+      1.0,
+      25
+    ],
+    "zombie_villager/distance": [
+      23.47,
+      3.4,
+      92.69,
+      25
+    ],
+    "zombified_piglin/area": [
+      768,
+      182,
+      27433,
+      23
+    ],
+    "zombified_piglin/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      23
+    ],
+    "zombified_piglin/visibility": [
+      0.9725,
+      0.7767,
+      1.0,
+      23
+    ],
+    "zombified_piglin/distance": [
+      29.95,
+      5.42,
+      63.15,
+      23
+    ],
+    "mule/area": [
+      1108,
+      188,
+      37576,
+      11
+    ],
+    "mule/truncated": [
+      0.0,
+      0.0,
+      0.4217,
+      11
+    ],
+    "mule/visibility": [
+      0.9826,
+      0.5679,
+      1.0,
+      11
+    ],
+    "mule/distance": [
+      29.61,
+      5.11,
+      67.85,
+      11
+    ],
+    "copper_golem/area": [
+      761,
+      180,
+      4171,
+      14
+    ],
+    "copper_golem/truncated": [
+      0.0,
+      0.0,
+      0.1572,
+      14
+    ],
+    "copper_golem/visibility": [
+      0.9585,
+      0.6071,
+      1.0,
+      14
+    ],
+    "copper_golem/distance": [
+      23.74,
+      11.53,
+      65.91,
+      14
+    ],
+    "polar_bear/area": [
+      1838,
+      202,
+      5332,
+      11
+    ],
+    "polar_bear/truncated": [
+      0.0,
+      0.0,
+      0.0845,
+      11
+    ],
+    "polar_bear/visibility": [
+      1.0,
+      0.4735,
+      1.0,
+      11
+    ],
+    "polar_bear/distance": [
+      18.32,
+      9.52,
+      49.64,
+      11
+    ],
+    "skeleton_horse/area": [
+      1354,
+      284,
+      20079,
+      13
+    ],
+    "skeleton_horse/truncated": [
+      0.0,
+      0.0,
+      0.4256,
+      13
+    ],
+    "skeleton_horse/visibility": [
+      0.9962,
+      0.777,
+      1.0,
+      13
+    ],
+    "skeleton_horse/distance": [
+      25.92,
+      7.34,
+      44.78,
+      13
+    ],
+    "frog/area": [
+      1402,
+      723,
+      9448,
+      7
+    ],
+    "frog/truncated": [
+      0.0,
+      0.0,
+      0.3756,
+      7
+    ],
+    "frog/visibility": [
+      1.0,
+      0.9961,
+      1.0,
+      7
+    ],
+    "frog/distance": [
+      12.46,
+      6.33,
+      21.9,
+      7
+    ],
+    "snow_golem/area": [
+      1603,
+      190,
+      29037,
+      28
+    ],
+    "snow_golem/truncated": [
+      0.0,
+      0.0,
+      0.4179,
+      28
+    ],
+    "snow_golem/visibility": [
+      0.9842,
+      0.8671,
+      1.0,
+      28
+    ],
+    "snow_golem/distance": [
+      25.04,
+      3.5,
+      56.3,
+      28
+    ],
+    "drowned/area": [
+      1001,
+      212,
+      10526,
+      12
+    ],
+    "drowned/truncated": [
+      0.0,
+      0.0,
+      0.213,
+      12
+    ],
+    "drowned/visibility": [
+      0.9841,
+      0.4822,
+      1.0,
+      12
+    ],
+    "drowned/distance": [
+      23.72,
+      7.68,
+      75.06,
+      12
+    ],
+    "creaking/area": [
+      1797,
+      191,
+      27674,
+      16
+    ],
+    "creaking/truncated": [
+      0.0,
+      0.0,
+      0.3851,
+      16
+    ],
+    "creaking/visibility": [
+      0.9921,
+      0.6892,
+      1.0,
+      16
+    ],
+    "creaking/distance": [
+      24.53,
+      4.76,
+      77.82,
+      16
+    ],
+    "zombie_horse/area": [
+      654,
+      184,
+      8462,
+      14
+    ],
+    "zombie_horse/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      14
+    ],
+    "zombie_horse/visibility": [
+      0.9573,
+      0.7964,
+      1.0,
+      14
+    ],
+    "zombie_horse/distance": [
+      32.38,
+      8.98,
+      59.38,
+      14
+    ],
+    "endermite/area": [
+      473,
+      207,
+      4046,
+      8
+    ],
+    "endermite/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      8
+    ],
+    "endermite/visibility": [
+      1.0,
+      1.0,
+      1.0,
+      8
+    ],
+    "endermite/distance": [
+      14.68,
+      4.89,
+      21.18,
+      8
+    ],
+    "goat/area": [
+      1546,
+      180,
+      86172,
+      298
+    ],
+    "goat/truncated": [
+      0.0,
+      0.0,
+      0.4393,
+      298
+    ],
+    "goat/visibility": [
+      0.9002,
+      0.4525,
+      1.0,
+      298
+    ],
+    "goat/distance": [
+      17.81,
+      2.14,
+      83.58,
+      298
+    ],
+    "wandering_trader/area": [
+      1208,
+      185,
+      14205,
+      20
+    ],
+    "wandering_trader/truncated": [
+      0.0,
+      0.0,
+      0.4124,
+      20
+    ],
+    "wandering_trader/visibility": [
+      0.9921,
+      0.8095,
+      1.0,
+      20
+    ],
+    "wandering_trader/distance": [
+      22.56,
+      5.65,
+      64.61,
+      20
+    ],
+    "bogged/area": [
+      733,
+      263,
+      12862,
+      14
+    ],
+    "bogged/truncated": [
+      0.0,
+      0.0,
+      0.3542,
+      14
+    ],
+    "bogged/visibility": [
+      0.9681,
+      0.7416,
+      1.0,
+      14
+    ],
+    "bogged/distance": [
+      30.96,
+      5.66,
+      57.25,
+      14
+    ],
+    "ravager/area": [
+      6776,
+      213,
+      343725,
+      13
+    ],
+    "ravager/truncated": [
+      0.0,
+      0.0,
+      0.3327,
+      13
+    ],
+    "ravager/visibility": [
+      0.9848,
+      0.6715,
+      1.0,
+      13
+    ],
+    "ravager/distance": [
+      21.6,
+      3.01,
+      170.42,
+      13
+    ],
+    "bee/area": [
+      1830,
+      231,
+      19670,
+      20
+    ],
+    "bee/truncated": [
+      0.0,
+      0.0,
+      0.2904,
+      20
+    ],
+    "bee/visibility": [
+      0.9835,
+      0.5587,
+      1.0,
+      20
+    ],
+    "bee/distance": [
+      15.58,
+      2.9,
+      32.92,
+      20
+    ],
+    "ender_dragon/area": [
+      2785,
+      487,
+      2785,
+      2
+    ],
+    "ender_dragon/truncated": [
+      0.0359,
+      0.0,
+      0.0359,
+      2
+    ],
+    "ender_dragon/visibility": [
+      0.9874,
+      0.9733,
+      0.9874,
+      2
+    ],
+    "ender_dragon/distance": [
+      177.6,
+      70.54,
+      177.6,
+      2
+    ],
+    "trader_llama/area": [
+      1313,
+      245,
+      22907,
+      12
+    ],
+    "trader_llama/truncated": [
+      0.0,
+      0.0,
+      0.4276,
+      12
+    ],
+    "trader_llama/visibility": [
+      0.9805,
+      0.8106,
+      1.0,
+      12
+    ],
+    "trader_llama/distance": [
+      39.21,
+      6.4,
+      55.79,
+      12
+    ],
+    "parched/area": [
+      1446,
+      254,
+      5033,
+      12
+    ],
+    "parched/truncated": [
+      0.0,
+      0.0,
+      0.1344,
+      12
+    ],
+    "parched/visibility": [
+      0.9748,
+      0.7832,
+      1.0,
+      12
+    ],
+    "parched/distance": [
+      24.04,
+      8.33,
+      67.85,
+      12
+    ],
+    "parrot/area": [
+      1011,
+      207,
+      17952,
+      15
+    ],
+    "parrot/truncated": [
+      0.0,
+      0.0,
+      0.2615,
+      15
+    ],
+    "parrot/visibility": [
+      1.0,
+      0.9324,
+      1.0,
+      15
+    ],
+    "parrot/distance": [
+      10.56,
+      2.84,
+      23.1,
+      15
+    ],
+    "camel_husk/area": [
+      1278,
+      181,
+      84739,
+      11
+    ],
+    "camel_husk/truncated": [
+      0.0,
+      0.0,
+      0.3759,
+      11
+    ],
+    "camel_husk/visibility": [
+      0.9667,
+      0.52,
+      1.0,
+      11
+    ],
+    "camel_husk/distance": [
+      32.88,
+      5.3,
+      127.89,
+      11
+    ],
+    "shulker/area": [
+      1398,
+      207,
+      48129,
+      19
+    ],
+    "shulker/truncated": [
+      0.0,
+      0.0,
+      0.4433,
+      19
+    ],
+    "shulker/visibility": [
+      1.0,
+      0.5709,
+      1.0,
+      19
+    ],
+    "shulker/distance": [
+      23.46,
+      2.9,
+      56.23,
+      19
+    ],
+    "ghast/area": [
+      5376,
+      640,
+      129360,
+      24
+    ],
+    "ghast/truncated": [
+      0.0,
+      0.0,
+      0.4353,
+      24
+    ],
+    "ghast/visibility": [
+      1.0,
+      0.517,
+      1.0,
+      24
+    ],
+    "ghast/distance": [
+      78.72,
+      10.87,
+      177.82,
+      24
+    ],
+    "vex/area": [
+      914,
+      214,
+      16658,
+      22
+    ],
+    "vex/truncated": [
+      0.0,
+      0.0,
+      0.3793,
+      22
+    ],
+    "vex/visibility": [
+      0.9954,
+      0.5026,
+      1.0,
+      22
+    ],
+    "vex/distance": [
+      11.32,
+      3.03,
+      31.71,
+      22
+    ],
+    "piglin_brute/area": [
+      532,
+      229,
+      32075,
+      16
+    ],
+    "piglin_brute/truncated": [
+      0.0,
+      0.0,
+      0.0157,
+      16
+    ],
+    "piglin_brute/visibility": [
+      0.98,
+      0.6667,
+      1.0,
+      16
+    ],
+    "piglin_brute/distance": [
+      31.21,
+      3.52,
+      70.22,
+      16
+    ],
+    "pillager/area": [
+      1407,
+      184,
+      19288,
+      18
+    ],
+    "pillager/truncated": [
+      0.0,
+      0.0,
+      0.3839,
+      18
+    ],
+    "pillager/visibility": [
+      0.9632,
+      0.8573,
+      1.0,
+      18
+    ],
+    "pillager/distance": [
+      25.7,
+      4.59,
+      64.9,
+      18
+    ],
+    "villager/area": [
+      1030,
+      191,
+      15884,
+      18
+    ],
+    "villager/truncated": [
+      0.0,
+      0.0,
+      0.0357,
+      18
+    ],
+    "villager/visibility": [
+      0.9972,
+      0.8,
+      1.0,
+      18
+    ],
+    "villager/distance": [
+      24.03,
+      4.62,
+      47.62,
+      18
+    ],
+    "stray/area": [
+      699,
+      230,
+      19361,
+      22
+    ],
+    "stray/truncated": [
+      0.0,
+      0.0,
+      0.1537,
+      22
+    ],
+    "stray/visibility": [
+      0.992,
+      0.7245,
+      1.0,
+      22
+    ],
+    "stray/distance": [
+      31.19,
+      7.4,
+      55.71,
+      22
+    ],
+    "strider/area": [
+      1051,
+      335,
+      9199,
+      7
+    ],
+    "strider/truncated": [
+      0.0,
+      0.0,
+      0.2801,
+      7
+    ],
+    "strider/visibility": [
+      0.9881,
+      0.8509,
+      1.0,
+      7
+    ],
+    "strider/distance": [
+      31.86,
+      9.78,
+      41.2,
+      7
+    ],
+    "horse/area": [
+      930,
+      197,
+      29305,
+      29
+    ],
+    "horse/truncated": [
+      0.0,
+      0.0,
+      0.4276,
+      29
+    ],
+    "horse/visibility": [
+      1.0,
+      0.8889,
+      1.0,
+      29
+    ],
+    "horse/distance": [
+      30.22,
+      6.07,
+      110.0,
+      29
+    ],
+    "rabbit/area": [
+      458,
+      183,
+      7530,
+      44
+    ],
+    "rabbit/truncated": [
+      0.0,
+      0.0,
+      0.2435,
+      44
+    ],
+    "rabbit/visibility": [
+      1.0,
+      0.4397,
+      1.0,
+      44
+    ],
+    "rabbit/distance": [
+      14.42,
+      2.91,
+      26.65,
+      44
+    ],
+    "sniffer/area": [
+      3550,
+      287,
+      50619,
+      10
+    ],
+    "sniffer/truncated": [
+      0.0,
+      0.0,
+      0.3497,
+      10
+    ],
+    "sniffer/visibility": [
+      0.9987,
+      0.7909,
+      1.0,
+      10
+    ],
+    "sniffer/distance": [
+      35.35,
+      6.9,
+      148.73,
+      10
+    ],
+    "panda/area": [
+      1001,
+      294,
+      27297,
+      5
+    ],
+    "panda/truncated": [
+      0.0,
+      0.0,
+      0.0833,
+      5
+    ],
+    "panda/visibility": [
+      0.9614,
+      0.9342,
+      1.0,
+      5
+    ],
+    "panda/distance": [
+      34.72,
+      9.41,
+      60.24,
+      5
+    ],
+    "happy_ghast/area": [
+      2791,
+      320,
+      35462,
+      25
+    ],
+    "happy_ghast/truncated": [
+      0.0,
+      0.0,
+      0.3959,
+      25
+    ],
+    "happy_ghast/visibility": [
+      0.9968,
+      0.7304,
+      1.0,
+      25
+    ],
+    "happy_ghast/distance": [
+      78.07,
+      9.61,
+      177.56,
+      25
+    ],
+    "iron_golem/area": [
+      1067,
+      194,
+      133921,
+      11
+    ],
+    "iron_golem/truncated": [
+      0.0,
+      0.0,
+      0.2428,
+      11
+    ],
+    "iron_golem/visibility": [
+      0.9293,
+      0.5515,
+      1.0,
+      11
+    ],
+    "iron_golem/distance": [
+      38.73,
+      3.84,
+      109.02,
+      11
+    ],
+    "magma_cube/area": [
+      1752,
+      191,
+      58469,
+      11
+    ],
+    "magma_cube/truncated": [
+      0.0,
+      0.0,
+      0.3609,
+      11
+    ],
+    "magma_cube/visibility": [
+      1.0,
+      0.9695,
+      1.0,
+      11
+    ],
+    "magma_cube/distance": [
+      14.34,
+      3.35,
+      38.21,
+      11
+    ],
+    "wither/area": [
+      720,
+      663,
+      1529,
+      3
+    ],
+    "wither/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      3
+    ],
+    "wither/visibility": [
+      0.8139,
+      0.5641,
+      0.9758,
+      3
+    ],
+    "wither/distance": [
+      66.79,
+      39.41,
+      81.92,
+      3
+    ],
+    "silverfish/area": [
+      1548,
+      588,
+      4914,
+      7
+    ],
+    "silverfish/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      7
+    ],
+    "silverfish/visibility": [
+      0.989,
+      0.7102,
+      1.0,
+      7
+    ],
+    "silverfish/distance": [
+      9.08,
+      3.4,
+      14.93,
+      7
+    ],
+    "breeze/area": [
+      1360,
+      189,
+      12943,
+      11
+    ],
+    "breeze/truncated": [
+      0.0,
+      0.0,
+      0.2445,
+      11
+    ],
+    "breeze/visibility": [
+      0.9991,
+      0.6173,
+      1.0,
+      11
+    ],
+    "breeze/distance": [
+      17.11,
+      3.03,
+      44.94,
+      11
+    ],
+    "fox/area": [
+      680,
+      182,
+      40996,
+      48
+    ],
+    "fox/truncated": [
+      0.0,
+      0.0,
+      0.3792,
+      48
+    ],
+    "fox/visibility": [
+      0.9846,
+      0.5964,
+      1.0,
+      48
+    ],
+    "fox/distance": [
+      18.63,
+      2.62,
+      51.07,
+      48
+    ],
+    "cave_spider/area": [
+      1416,
+      263,
+      11544,
+      17
+    ],
+    "cave_spider/truncated": [
+      0.0,
+      0.0,
+      0.2602,
+      17
+    ],
+    "cave_spider/visibility": [
+      1.0,
+      0.6079,
+      1.0,
+      17
+    ],
+    "cave_spider/distance": [
+      16.51,
+      4.74,
+      40.93,
+      17
+    ],
+    "evoker/area": [
+      372,
+      200,
+      44972,
+      16
+    ],
+    "evoker/truncated": [
+      0.0,
+      0.0,
+      0.3084,
+      16
+    ],
+    "evoker/visibility": [
+      0.9624,
+      0.8381,
+      1.0,
+      16
+    ],
+    "evoker/distance": [
+      32.31,
+      4.52,
+      81.04,
+      16
+    ],
+    "hoglin/area": [
+      526,
+      526,
+      526,
+      1
+    ],
+    "hoglin/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      1
+    ],
+    "hoglin/visibility": [
+      0.9943,
+      0.9943,
+      0.9943,
+      1
+    ],
+    "hoglin/distance": [
+      72.8,
+      72.8,
+      72.8,
+      1
+    ],
+    "glow_squid/area": [
+      538,
+      186,
+      11742,
+      42
+    ],
+    "glow_squid/truncated": [
+      0.0,
+      0.0,
+      0.3204,
+      42
+    ],
+    "glow_squid/visibility": [
+      0.7918,
+      0.3532,
+      1.0,
+      42
+    ],
+    "glow_squid/distance": [
+      29.79,
+      6.03,
+      67.87,
+      42
+    ],
+    "camel/area": [
+      1053,
+      317,
+      15934,
+      13
+    ],
+    "camel/truncated": [
+      0.0,
+      0.0,
+      0.2009,
+      13
+    ],
+    "camel/visibility": [
+      1.0,
+      0.9452,
+      1.0,
+      13
+    ],
+    "camel/distance": [
+      42.67,
+      7.53,
+      113.51,
+      13
+    ],
+    "turtle/area": [
+      2355,
+      251,
+      16163,
+      9
+    ],
+    "turtle/truncated": [
+      0.1459,
+      0.0,
+      0.4277,
+      9
+    ],
+    "turtle/visibility": [
+      0.9976,
+      0.7012,
+      1.0,
+      9
+    ],
+    "turtle/distance": [
+      13.09,
+      5.98,
+      27.68,
+      9
+    ],
+    "warden/area": [
+      120273,
+      549,
+      120273,
+      2
+    ],
+    "warden/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      2
+    ],
+    "warden/visibility": [
+      1.0,
+      0.9997,
+      1.0,
+      2
+    ],
+    "warden/distance": [
+      46.99,
+      4.67,
+      46.99,
+      2
+    ],
+    "zombie_nautilus/area": [
+      323,
+      259,
+      422,
+      3
+    ],
+    "zombie_nautilus/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      3
+    ],
+    "zombie_nautilus/visibility": [
+      0.7492,
+      0.4286,
+      0.8152,
+      3
+    ],
+    "zombie_nautilus/distance": [
+      57.74,
+      53.18,
+      58.53,
+      3
+    ],
+    "nautilus/area": [
+      325,
+      256,
+      795,
+      3
+    ],
+    "nautilus/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      3
+    ],
+    "nautilus/visibility": [
+      0.8075,
+      0.4338,
+      0.9727,
+      3
+    ],
+    "nautilus/distance": [
+      31.51,
+      20.74,
+      53.36,
+      3
+    ],
+    "pufferfish/area": [
+      1009,
+      1009,
+      1009,
+      1
+    ],
+    "pufferfish/truncated": [
+      0.0,
+      0.0,
+      0.0,
+      1
+    ],
+    "pufferfish/visibility": [
+      0.9277,
+      0.9277,
+      0.9277,
+      1
+    ],
+    "pufferfish/distance": [
+      19.79,
+      19.79,
+      19.79,
+      1
+    ]
+  },
+  "group_rows": {
+    "group_wolf_rows": 4,
+    "chicken_rows": 94,
+    "wolf_rows": 36
+  },
+  "cooccurrence_top": [
+    [
+      [],
+      429
+    ],
+    [
+      [
+        "goat"
+      ],
+      40
+    ],
+    [
+      [
+        "creeper"
+      ],
+      37
+    ],
+    [
+      [
+        "bat"
+      ],
+      36
+    ],
+    [
+      [
+        "slime"
+      ],
+      34
+    ],
+    [
+      [
+        "skeleton"
+      ],
+      32
+    ],
+    [
+      [
+        "sheep"
+      ],
+      30
+    ],
+    [
+      [
+        "zombie"
+      ],
+      28
+    ],
+    [
+      [
+        "pig"
+      ],
+      21
+    ],
+    [
+      [
+        "chicken"
+      ],
+      18
+    ],
+    [
+      [
+        "spider"
+      ],
+      16
+    ],
+    [
+      [
+        "cow"
+      ],
+      12
+    ],
+    [
+      [
+        "goat",
+        "zombie"
+      ],
+      9
+    ],
+    [
+      [
+        "goat",
+        "skeleton"
+      ],
+      9
+    ],
+    [
+      [
+        "rabbit"
+      ],
+      8
+    ],
+    [
+      [
+        "creeper",
+        "slime"
+      ],
+      7
+    ],
+    [
+      [
+        "ghast"
+      ],
+      7
+    ],
+    [
+      [
+        "blaze"
+      ],
+      6
+    ],
+    [
+      [
+        "creeper",
+        "goat"
+      ],
+      6
+    ],
+    [
+      [
+        "bat",
+        "sheep"
+      ],
+      6
+    ],
+    [
+      [
+        "horse"
+      ],
+      6
+    ],
+    [
+      [
+        "zombified_piglin"
+      ],
+      5
+    ],
+    [
+      [
+        "creeper",
+        "zombie"
+      ],
+      5
+    ],
+    [
+      [
+        "polar_bear"
+      ],
+      5
+    ],
+    [
+      [
+        "wolf"
+      ],
+      5
+    ],
+    [
+      [
+        "fox"
+      ],
+      5
+    ],
+    [
+      [
+        "vex"
+      ],
+      5
+    ],
+    [
+      [
+        "player"
+      ],
+      5
+    ],
+    [
+      [
+        "armadillo"
+      ],
+      5
+    ],
+    [
+      [
+        "mule"
+      ],
+      5
+    ]
+  ],
+  "row_category_patterns": [
+    [
+      [
+        "creeper"
+      ],
+      34
+    ],
+    [
+      [
+        "bat"
+      ],
+      32
+    ],
+    [
+      [
+        "skeleton"
+      ],
+      32
+    ],
+    [
+      [
+        "goat"
+      ],
+      30
+    ],
+    [
+      [
+        "sheep"
+      ],
+      27
+    ],
+    [
+      [
+        "slime"
+      ],
+      26
+    ],
+    [
+      [
+        "zombie"
+      ],
+      25
+    ],
+    [
+      [
+        "chicken"
+      ],
+      18
+    ],
+    [
+      [
+        "pig"
+      ],
+      18
+    ],
+    [
+      [
+        "spider"
+      ],
+      16
+    ],
+    [
+      [
+        "cow"
+      ],
+      10
+    ],
+    [
+      [
+        "rabbit"
+      ],
+      7
+    ],
+    [
+      [
+        "ghast"
+      ],
+      7
+    ],
+    [
+      [
+        "creeper",
+        "slime"
+      ],
+      6
+    ],
+    [
+      [
+        "blaze"
+      ],
+      6
+    ],
+    [
+      [
+        "goat",
+        "goat"
+      ],
+      6
+    ],
+    [
+      [
+        "zombified_piglin"
+      ],
+      5
+    ],
+    [
+      [
+        "polar_bear"
+      ],
+      5
+    ],
+    [
+      [
+        "goat",
+        "zombie"
+      ],
+      5
+    ],
+    [
+      [
+        "goat",
+        "skeleton"
+      ],
+      5
+    ],
+    [
+      [
+        "fox"
+      ],
+      5
+    ],
+    [
+      [
+        "creeper",
+        "goat"
+      ],
+      5
+    ],
+    [
+      [
+        "vex"
+      ],
+      5
+    ],
+    [
+      [
+        "slime",
+        "slime"
+      ],
+      5
+    ],
+    [
+      [
+        "player"
+      ],
+      5
+    ],
+    [
+      [
+        "armadillo"
+      ],
+      5
+    ],
+    [
+      [
+        "mule"
+      ],
+      5
+    ],
+    [
+      [
+        "horse"
+      ],
+      5
+    ],
+    [
+      [
+        "wolf"
+      ],
+      4
+    ],
+    [
+      [
+        "chicken",
+        "sheep"
+      ],
+      4
+    ]
+  ],
+  "note": "qualified means area>=180, not crowd/dark/invisible, truncated<=.45, visibility>=.35; no image decoding; only two local shards of 35"
+}

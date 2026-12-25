@@ -1,0 +1,403 @@
+{
+  "episodes": [
+    {
+      "seed": 33401,
+      "reason": "complete",
+      "target_block": [
+        182,
+        73,
+        251
+      ],
+      "selected_samples": 45,
+      "center_cases": [
+        {
+          "seed": 33401,
+          "row": 113,
+          "target_block": [
+            182,
+            73,
+            251
+          ],
+          "same_target": true,
+          "metadata": {
+            "requested_range": 2.5,
+            "yaw_offset": 0,
+            "pitch_offset": 0
+          },
+          "targets": {
+            "center_log": 1,
+            "log_reachable": 1,
+            "joint_choppable": 1
+          },
+          "full_ray": {
+            "hitType": "block",
+            "x": 182.0,
+            "y": 73.53287183106411,
+            "z": 251.0324300384641,
+            "type": "log",
+            "variant": "oak",
+            "prop_axis": "y",
+            "inRange": true,
+            "distance": 1.8255441188812256
+          },
+          "frame_sha256": "411889d779d40639f6780f6bd80653226997a9c271cfc14cf5c4af74d52ede8c"
+        },
+        {
+          "seed": 33401,
+          "row": 281,
+          "target_block": [
+            182,
+            73,
+            251
+          ],
+          "same_target": true,
+          "metadata": {
+            "requested_range": 3.8,
+            "yaw_offset": 0,
+            "pitch_offset": 0
+          },
+          "targets": {
+            "center_log": 1,
+            "log_reachable": 1,
+            "joint_choppable": 1
+          },
+          "full_ray": {
+            "hitType": "block",
+            "x": 182.0,
+            "y": 73.52181303565315,
+            "z": 251.03235140229123,
+            "type": "log",
+            "variant": "oak",
+            "prop_axis": "y",
+            "inRange": true,
+            "distance": 3.1133553981781006
+          },
+          "frame_sha256": "95349bba037cbb9647060028a6cf52f71614ce703f71781aef68f5e9e503c266"
+        },
+        {
+          "seed": 33401,
+          "row": 451,
+          "target_block": [
+            182,
+            73,
+            251
+          ],
+          "same_target": true,
+          "metadata": {
+            "requested_range": 5.5,
+            "yaw_offset": 0,
+            "pitch_offset": 0
+          },
+          "targets": {
+            "center_log": 1,
+            "log_reachable": 0,
+            "joint_choppable": 0
+          },
+          "full_ray": {
+            "hitType": "block",
+            "x": 182.0,
+            "y": 73.51529261286481,
+            "z": 251.03224590146104,
+            "type": "log",
+            "variant": "oak",
+            "prop_axis": "y",
+            "inRange": false,
+            "distance": 4.832835674285889
+          },
+          "frame_sha256": "36ed687ef02cce6114ef7cb2f3e3156251d18a94df5c9946dcc0aef62e554680"
+        }
+      ],
+      "counts": {
+        "center_log": {
+          "1": 33,
+          "0": 12
+        },
+        "log_reachable": {
+          "1": 24,
+          "-1": 12,
+          "0": 9
+        },
+        "joint_choppable": {
+          "1": 24,
+          "0": 21
+        }
+      },
+      "same_target_count": 28,
+      "same_target_near_far_pair": true,
+      "unique_selected_images": 45
+    },
+    {
+      "seed": 33424,
+      "reason": "complete",
+      "target_block": [
+        -303,
+        72,
+        223
+      ],
+      "selected_samples": 45,
+      "center_cases": [
+        {
+          "seed": 33424,
+          "row": 110,
+          "target_block": [
+            -303,
+            72,
+            223
+          ],
+          "same_target": true,
+          "metadata": {
+            "requested_range": 2.5,
+            "yaw_offset": 0,
+            "pitch_offset": 0
+          },
+          "targets": {
+            "center_log": 1,
+            "log_reachable": 1,
+            "joint_choppable": 1
+          },
+          "full_ray": {
+            "hitType": "block",
+            "x": -302.38974315804853,
+            "y": 72.5245572186749,
+            "z": 224.0,
+            "type": "log",
+            "variant": "oak",
+            "prop_axis": "y",
+            "inRange": true,
+            "distance": 1.9957507848739624
+          },
+          "frame_sha256": "394d3dd943a7e522428f92b32bc954bfb61b76e41819c6513f41b7b755265e60"
+        },
+        {
+          "seed": 33424,
+          "row": 278,
+          "target_block": [
+            -303,
+            72,
+            223
+          ],
+          "same_target": true,
+          "metadata": {
+            "requested_range": 3.8,
+            "yaw_offset": 0,
+            "pitch_offset": 0
+          },
+          "targets": {
+            "center_log": 1,
+            "log_reachable": 1,
+            "joint_choppable": 1
+          },
+          "full_ray": {
+            "hitType": "block",
+            "x": -302.39024027497175,
+            "y": 72.51646494078524,
+            "z": 224.0,
+            "type": "log",
+            "variant": "oak",
+            "prop_axis": "y",
+            "inRange": true,
+            "distance": 3.282935380935669
+          },
+          "frame_sha256": "4ede40f0bc6c3036abc63641ad037868e9c28eed83ae65bf5bd703de0cb51f8c"
+        },
+        {
+          "seed": 33424,
+          "row": 448,
+          "target_block": [
+            -303,
+            72,
+            223
+          ],
+          "same_target": true,
+          "metadata": {
+            "requested_range": 5.5,
+            "yaw_offset": 0,
+            "pitch_offset": 0
+          },
+          "targets": {
+            "center_log": 1,
+            "log_reachable": 0,
+            "joint_choppable": 0
+          },
+          "full_ray": {
+            "hitType": "block",
+            "x": -302.390914726643,
+            "y": 72.51156498225724,
+            "z": 224.0,
+            "type": "log",
+            "variant": "oak",
+            "prop_axis": "y",
+            "inRange": false,
+            "distance": 5.004887104034424
+          },
+          "frame_sha256": "e263c3d066ad7b2d905265f2f6e6ca09fb1f2d228567dc0c877684d1e324c5ef"
+        }
+      ],
+      "counts": {
+        "center_log": {
+          "1": 29,
+          "0": 14,
+          "-1": 2
+        },
+        "log_reachable": {
+          "1": 21,
+          "-1": 16,
+          "0": 8
+        },
+        "joint_choppable": {
+          "1": 21,
+          "0": 24
+        }
+      },
+      "same_target_count": 23,
+      "same_target_near_far_pair": true,
+      "unique_selected_images": 45
+    },
+    {
+      "seed": 33425,
+      "reason": "complete",
+      "target_block": [
+        -23,
+        74,
+        245
+      ],
+      "selected_samples": 45,
+      "center_cases": [
+        {
+          "seed": 33425,
+          "row": 137,
+          "target_block": [
+            -23,
+            74,
+            245
+          ],
+          "same_target": true,
+          "metadata": {
+            "requested_range": 2.5,
+            "yaw_offset": 0,
+            "pitch_offset": 0
+          },
+          "targets": {
+            "center_log": 1,
+            "log_reachable": 1,
+            "joint_choppable": 1
+          },
+          "full_ray": {
+            "hitType": "block",
+            "x": -22.509484041756412,
+            "y": 74.52157525185932,
+            "z": 246.0,
+            "type": "log",
+            "variant": "oak",
+            "prop_axis": "y",
+            "inRange": true,
+            "distance": 2.3024983406066895
+          },
+          "frame_sha256": "85e8a33f853dbd991d766a5bee3c82ffe90a4ee1a2a622d0823b202381a7f387"
+        },
+        {
+          "seed": 33425,
+          "row": 306,
+          "target_block": [
+            -23,
+            74,
+            245
+          ],
+          "same_target": true,
+          "metadata": {
+            "requested_range": 3.8,
+            "yaw_offset": 0,
+            "pitch_offset": 0
+          },
+          "targets": {
+            "center_log": 1,
+            "log_reachable": 1,
+            "joint_choppable": 1
+          },
+          "full_ray": {
+            "hitType": "block",
+            "x": -22.507871565331243,
+            "y": 74.51577649695221,
+            "z": 246.0,
+            "type": "log",
+            "variant": "oak",
+            "prop_axis": "y",
+            "inRange": true,
+            "distance": 3.3765788078308105
+          },
+          "frame_sha256": "8cfa8adec1ebb0b4818d1b182809a53e3453c65d5592303b712a1458f0317f82"
+        },
+        {
+          "seed": 33425,
+          "row": 477,
+          "target_block": [
+            -23,
+            74,
+            245
+          ],
+          "same_target": true,
+          "metadata": {
+            "requested_range": 5.5,
+            "yaw_offset": 0,
+            "pitch_offset": 0
+          },
+          "targets": {
+            "center_log": 1,
+            "log_reachable": 0,
+            "joint_choppable": 0
+          },
+          "full_ray": {
+            "hitType": "block",
+            "x": -22.507016922706345,
+            "y": 74.51182471858039,
+            "z": 246.0,
+            "type": "log",
+            "variant": "oak",
+            "prop_axis": "y",
+            "inRange": false,
+            "distance": 4.701686382293701
+          },
+          "frame_sha256": "dee7f1f6c25596e51908d0509e74fda6eda6f4bd765fd97111afa3c437535b4c"
+        }
+      ],
+      "counts": {
+        "center_log": {
+          "1": 30,
+          "0": 15
+        },
+        "log_reachable": {
+          "1": 24,
+          "-1": 15,
+          "0": 6
+        },
+        "joint_choppable": {
+          "1": 24,
+          "0": 21
+        }
+      },
+      "same_target_count": 25,
+      "same_target_near_far_pair": true,
+      "unique_selected_images": 45
+    }
+  ],
+  "selected_total": 135,
+  "near_far_maps": 3,
+  "counts": {
+    "center_log": {
+      "1": 92,
+      "0": 41,
+      "-1": 2
+    },
+    "log_reachable": {
+      "1": 69,
+      "-1": 43,
+      "0": 23
+    },
+    "joint_choppable": {
+      "1": 69,
+      "0": 66
+    }
+  },
+  "training": false,
+  "note": "Selected frames settle for 8 ticks; all rows remain in records. Same target block belongs to one map; never split by random frames. This small cohort diagnoses coverage, not final generalization."
+}

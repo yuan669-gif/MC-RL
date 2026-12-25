@@ -1,0 +1,184 @@
+{
+  "seed": 79217,
+  "ticks": 164,
+  "done": false,
+  "transitions": [],
+  "marks": {
+    "wood": {},
+    "craft": {},
+    "tools": {},
+    "shelter": {},
+    "nightfall": {},
+    "survive_day": {},
+    "hunt": {
+      "meat1": 164
+    },
+    "eat": {
+      "meat1": 164
+    },
+    "torch": {},
+    "explore": {}
+  },
+  "times": {
+    "sword": 1,
+    "wield": 1,
+    "meat": 164
+  },
+  "final": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -4.730716591958927,
+    "y": 64.0,
+    "z": 2.1063717151414414,
+    "yaw": 92.85872,
+    "pitch": 34.396748,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 1.0,
+    "dy": 0.0,
+    "hand": "wooden_sword",
+    "planks": 0.0,
+    "stick": 0.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 1.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 1.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 15.0,
+    "sun": 1.0
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 12000,
+    "craft": 12000,
+    "tools": 12000,
+    "hunt": 6000
+  },
+  "episode": {
+    "seed": 79217,
+    "survival_steps": 164,
+    "survived_day": false,
+    "alive": true,
+    "life": 20.0,
+    "food": 20.0
+  },
+  "skills": {
+    "wood": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "log3"
+    },
+    "craft": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 3600,
+      "goal": "placed"
+    },
+    "tools": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 6000,
+      "goal": "pickaxe"
+    },
+    "shelter": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "sealed"
+    },
+    "nightfall": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 16000,
+      "goal": "night"
+    },
+    "survive_day": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 24000,
+      "goal": "t24000"
+    },
+    "hunt": {
+      "score": 50.0,
+      "success": true,
+      "horizon": 6000,
+      "goal": "meat1"
+    },
+    "eat": {
+      "score": 30.0,
+      "success": false,
+      "horizon": 7200,
+      "goal": "ate"
+    },
+    "torch": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 12000,
+      "goal": "torch"
+    },
+    "explore": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 1600,
+      "goal": "dist32"
+    }
+  },
+  "fixture": "corner",
+  "animal": "Chicken",
+  "hunt_line": {
+    "origin": [
+      0.5,
+      64.0,
+      0.5
+    ],
+    "start": 0,
+    "brake_until": 88,
+    "hits": [
+      84
+    ],
+    "detours": 1,
+    "mode": "pursue",
+    "changes": [
+      [
+        56,
+        "pursue",
+        "chicken"
+      ],
+      [
+        148,
+        "search",
+        "lost"
+      ],
+      [
+        156,
+        "pursue",
+        "chicken"
+      ]
+    ],
+    "lost_checks": 0,
+    "target": [
+      "chicken",
+      91.42408791980603,
+      36.7546589433069
+    ],
+    "previous_box": [
+      160,
+      "chicken",
+      93.92346455325311
+    ],
+    "lead": -1.089027602987116
+  },
+  "turns": [
+    [
+      35,
+      "blocked",
+      0.0,
+      90.0
+    ]
+  ],
+  "terrain": {}
+}

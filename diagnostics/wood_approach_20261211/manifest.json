@@ -1,0 +1,121 @@
+{
+  "seeds": [
+    33401,
+    33412,
+    33422,
+    33402,
+    33425,
+    33562,
+    33563
+  ],
+  "budget_ticks": 1300,
+  "navigation_budget": 800,
+  "requested_ranges": [
+    4.23,
+    4.44,
+    4.67,
+    4.9,
+    5.22
+  ],
+  "range_mode": "ray_to_block_face",
+  "camera_offsets": [
+    [
+      0,
+      0
+    ],
+    [
+      -4,
+      0
+    ],
+    [
+      4,
+      0
+    ]
+  ],
+  "approach_splits": {
+    "33401": "calibration",
+    "33412": "calibration",
+    "33422": "calibration",
+    "33402": "validation",
+    "33425": "validation",
+    "33562": "validation",
+    "33563": "validation"
+  },
+  "approach_ticks": 4,
+  "approach_settle_ticks": 10,
+  "reach_rule": "engine",
+  "action_repeat": 1,
+  "resolution": [
+    64,
+    64
+  ],
+  "training": false,
+  "kind": "minerl",
+  "anchors": {
+    "33412": {
+      "seed": 33412,
+      "row": 4,
+      "source": "diagnostics/wood_crosshair_data_20261210/33412/records.jsonl",
+      "split": "train",
+      "placement": {
+        "x": 231.5,
+        "y": 71.0,
+        "z": 245.69999998807907,
+        "yaw": 0.0,
+        "pitch": 0.0
+      }
+    },
+    "33422": {
+      "seed": 33422,
+      "row": 12,
+      "source": "diagnostics/wood_crosshair_guided_20261210/33422/records.jsonl",
+      "split": "train",
+      "placement": {
+        "x": 55.528114634187595,
+        "y": 69.0,
+        "z": 243.92996591019582,
+        "yaw": -120.0,
+        "pitch": -15.0
+      }
+    },
+    "33402": {
+      "seed": 33402,
+      "row": 11,
+      "source": "diagnostics/wood_audited_20261210/33402/records.jsonl",
+      "split": "validation",
+      "placement": {
+        "x": -130.30000001192093,
+        "y": 64.0,
+        "z": 42.251642257027626,
+        "yaw": -45.0,
+        "pitch": 0.0
+      }
+    },
+    "33401": {
+      "seed": 33401,
+      "row": 20,
+      "source": "diagnostics/wood_audited_20261210/33401/records.jsonl",
+      "placement": {
+        "x": 179.8845126160934,
+        "y": 72.0,
+        "z": 249.0544322366898,
+        "yaw": -45.0,
+        "pitch": 0.0
+      }
+    },
+    "33425": {
+      "seed": 33425,
+      "row": 39,
+      "source": "diagnostics/wood_crosshair_guided_20261210/33425/records.jsonl",
+      "placement": {
+        "x": -22.590071795002906,
+        "y": 73.0,
+        "z": 248.30000001192093,
+        "yaw": -180.0,
+        "pitch": 0.0
+      }
+    }
+  },
+  "notes": "Natural terrain sensor diagnostic. Anchors, if set, specify the initial player placement from prior observed poses. Keep each map/target in one split.",
+  "source_sha256": "8c4b6fc63ffb48f76393291bef1f8b617607a2b652137295d994d479fe209038"
+}

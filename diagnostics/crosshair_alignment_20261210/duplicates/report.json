@@ -1,0 +1,15 @@
+{
+  "samples": 1496,
+  "full_frame": {
+    "unique_inputs": 1479,
+    "conflicting_groups": 0,
+    "affected_samples": 0,
+    "groups": []
+  },
+  "center32": {
+    "unique_inputs": 1459,
+    "conflicting_groups": 0,
+    "affected_samples": 0,
+    "groups": []
+  }
+}

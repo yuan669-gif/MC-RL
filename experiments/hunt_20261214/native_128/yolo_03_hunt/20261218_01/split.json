@@ -1,0 +1,84 @@
+{
+  "maps": {
+    "train": [
+      9860,
+      9861,
+      9862,
+      9863,
+      9864,
+      9865,
+      9866
+    ],
+    "cal": [
+      9867,
+      9868
+    ],
+    "test": [
+      9869,
+      9870,
+      9871
+    ]
+  },
+  "classes": [
+    "cow",
+    "pig",
+    "sheep",
+    "chicken",
+    "wolf",
+    "other"
+  ],
+  "counts": {
+    "train": {
+      "water_empty": 480,
+      "other_empty": 240,
+      "water_prey": 240,
+      "land_prey": 150,
+      "wolf_other": 90
+    },
+    "cal": {
+      "water_empty": 160,
+      "other_empty": 80,
+      "water_prey": 80,
+      "land_prey": 50,
+      "wolf_other": 30
+    },
+    "test": {
+      "water_empty": 160,
+      "other_empty": 80,
+      "water_prey": 80,
+      "land_prey": 50,
+      "wolf_other": 30
+    }
+  },
+  "expected": {
+    "train": {
+      "water_empty": 480,
+      "other_empty": 240,
+      "water_prey": 240,
+      "land_prey": 150,
+      "wolf_other": 90
+    },
+    "cal": {
+      "water_empty": 160,
+      "other_empty": 80,
+      "water_prey": 80,
+      "land_prey": 50,
+      "wolf_other": 30
+    },
+    "test": {
+      "water_empty": 160,
+      "other_empty": 80,
+      "water_prey": 80,
+      "land_prey": 50,
+      "wolf_other": 30
+    }
+  },
+  "warnings": [],
+  "old_data": {
+    "local": "yolo_02_prep/local_yolo02_fixed",
+    "bg": "yolo_02_prep/local_yolo02_bg",
+    "public": "yolo_02_prep/public6_fixed",
+    "note": "old YOLO 02 maps remain in their original splits"
+  },
+  "note": "new controlled water maps; 7/2/3 split; first-batch 2,000"
+}

@@ -1,0 +1,9 @@
+{
+  "seed": 33560,
+  "ticks": 800,
+  "target_block": null,
+  "selected_samples": 0,
+  "reason": "no_target_in_navigation_budget",
+  "coverage": [],
+  "elapsed": 68.83354187011719
+}

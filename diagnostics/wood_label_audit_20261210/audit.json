@@ -1,0 +1,105 @@
+{
+  "limitations": "Saved corrections contain no expert target/ray/actual executed action; visual inspection cannot certify hidden target or reach. No labels are filtered using unavailable metadata.",
+  "episodes": [
+    {
+      "file": "wood_33001.npz",
+      "samples": 151,
+      "labels": {
+        "forward": 7,
+        "forward_jump": 19,
+        "turn_left": 11,
+        "turn_right": 12,
+        "turn_left_big": 37,
+        "turn_right_big": 25,
+        "look_down": 15,
+        "look_level": 1,
+        "chop": 24
+      },
+      "nonmonotonic_ticks": 0,
+      "large_gaps_over_192": 0
+    },
+    {
+      "file": "wood_33002.npz",
+      "samples": 166,
+      "labels": {
+        "forward": 14,
+        "forward_jump": 20,
+        "turn_left": 16,
+        "turn_right": 17,
+        "turn_left_big": 20,
+        "turn_right_big": 47,
+        "look_up": 8,
+        "chop": 24
+      },
+      "nonmonotonic_ticks": 0,
+      "large_gaps_over_192": 0
+    },
+    {
+      "file": "wood_33003.npz",
+      "samples": 203,
+      "labels": {
+        "forward": 14,
+        "forward_jump": 20,
+        "turn_left": 22,
+        "turn_right": 17,
+        "turn_left_big": 29,
+        "turn_right_big": 43,
+        "look_up": 11,
+        "look_level": 4,
+        "chop": 43
+      },
+      "nonmonotonic_ticks": 0,
+      "large_gaps_over_192": 0
+    },
+    {
+      "file": "wood_33004.npz",
+      "samples": 100,
+      "labels": {
+        "forward": 2,
+        "forward_jump": 3,
+        "turn_left": 6,
+        "turn_right": 7,
+        "turn_left_big": 29,
+        "turn_right_big": 21,
+        "look_up": 6,
+        "look_down": 1,
+        "chop": 25
+      },
+      "nonmonotonic_ticks": 0,
+      "large_gaps_over_192": 0
+    },
+    {
+      "file": "wood_33005.npz",
+      "samples": 48,
+      "labels": {
+        "forward": 3,
+        "forward_jump": 3,
+        "turn_left": 8,
+        "turn_right": 1,
+        "turn_left_big": 7,
+        "turn_right_big": 4,
+        "look_up": 3,
+        "look_down": 10,
+        "chop": 9
+      },
+      "nonmonotonic_ticks": 0,
+      "large_gaps_over_192": 0
+    },
+    {
+      "file": "wood_33006.npz",
+      "samples": 35,
+      "labels": {
+        "forward_jump": 2,
+        "turn_left": 3,
+        "turn_right": 1,
+        "turn_left_big": 5,
+        "turn_right_big": 2,
+        "look_up": 3,
+        "look_down": 6,
+        "chop": 13
+      },
+      "nonmonotonic_ticks": 0,
+      "large_gaps_over_192": 0
+    }
+  ]
+}

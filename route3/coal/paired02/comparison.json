@@ -1,0 +1,119 @@
+[
+  {
+    "seed": "149",
+    "old": {
+      "start": [
+        48.5,
+        91.0,
+        197.5,
+        0.0,
+        0.0
+      ],
+      "first": null,
+      "third": null,
+      "peak": 0,
+      "hp": 10.0,
+      "end": 196,
+      "lowest": 72.4886385542065,
+      "explore": null,
+      "scans": 0,
+      "impacts": []
+    },
+    "new": {
+      "start": [
+        48.5,
+        91.0,
+        197.5,
+        0.0,
+        0.0
+      ],
+      "first": null,
+      "third": null,
+      "peak": 0,
+      "hp": 20.0,
+      "end": 3200,
+      "lowest": 91.0,
+      "explore": null,
+      "scans": 26,
+      "impacts": []
+    }
+  },
+  {
+    "seed": "211",
+    "old": {
+      "start": [
+        -99.5,
+        83.0,
+        249.5,
+        0.0,
+        0.0
+      ],
+      "first": null,
+      "third": null,
+      "peak": 0,
+      "hp": 8.0,
+      "end": 851,
+      "lowest": 78.29566555349932,
+      "explore": 806,
+      "scans": 0,
+      "impacts": []
+    },
+    "new": {
+      "start": [
+        -99.5,
+        83.0,
+        249.5,
+        0.0,
+        0.0
+      ],
+      "first": 1735,
+      "third": null,
+      "peak": 1,
+      "hp": 20.0,
+      "end": 3200,
+      "lowest": 83.0,
+      "explore": null,
+      "scans": 4,
+      "impacts": []
+    }
+  },
+  {
+    "seed": "401",
+    "old": {
+      "start": [
+        234.5,
+        69.0,
+        250.5,
+        0.0,
+        0.0
+      ],
+      "first": null,
+      "third": null,
+      "peak": 0,
+      "hp": 17.0,
+      "end": 3200,
+      "lowest": 61.0,
+      "explore": 322,
+      "scans": 0,
+      "impacts": []
+    },
+    "new": {
+      "start": [
+        234.5,
+        69.0,
+        250.5,
+        0.0,
+        0.0
+      ],
+      "first": 1990,
+      "third": 2559,
+      "peak": 3.0,
+      "hp": 20.0,
+      "end": 2559,
+      "lowest": 69.0,
+      "explore": 1068,
+      "scans": 6,
+      "impacts": []
+    }
+  }
+]

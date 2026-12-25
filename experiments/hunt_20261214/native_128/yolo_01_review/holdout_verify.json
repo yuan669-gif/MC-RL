@@ -1,0 +1,157 @@
+{
+  "checkpoint": "experiments/hunt_20261214/native_128/yolo_01/candidate.pt",
+  "sha256": "bd82715c85540b1885f92c498280f22e005b38096b12ee390c9c0dc7d0537cb3",
+  "epoch": 17,
+  "cut": 0.4,
+  "classes": [
+    "cow",
+    "pig",
+    "sheep",
+    "wolf",
+    "other"
+  ],
+  "seed": {
+    "test": [
+      9030,
+      9031,
+      9230,
+      9231
+    ],
+    "calibration": [
+      9020,
+      9220
+    ]
+  },
+  "threshold_minimum": 0.05,
+  "old_cut": 0.45,
+  "reproduced": {
+    "old": true,
+    "yolo": true,
+    "calibration": true
+  },
+  "old": {
+    "cut": 0.45,
+    "counts": {
+      "empty": 160,
+      "cow": 36,
+      "pig": 36,
+      "sheep": 287,
+      "hard": 352
+    },
+    "hits_or_fp": {
+      "cow": 36,
+      "pig": 36,
+      "sheep": 236,
+      "empty": 6,
+      "hard": 85
+    },
+    "rates": {
+      "cow": 1.0,
+      "pig": 1.0,
+      "sheep": 0.8222996515679443,
+      "empty": 0.0375,
+      "hard": 0.24147727272727273
+    },
+    "hard_fp_by_band": {
+      "drop": 16,
+      "level": 17,
+      "flower": 20,
+      "stone": 11,
+      "hill": 10,
+      "birch": 11
+    }
+  },
+  "yolo": {
+    "cut": 0.4,
+    "counts": {
+      "empty": 160,
+      "cow": 36,
+      "pig": 36,
+      "sheep": 287,
+      "hard": 352
+    },
+    "hits_or_fp": {
+      "cow": 34,
+      "pig": 35,
+      "sheep": 206,
+      "empty": 6,
+      "hard": 3
+    },
+    "rates": {
+      "cow": 0.9444444444444444,
+      "pig": 0.9722222222222222,
+      "sheep": 0.7177700348432056,
+      "empty": 0.0375,
+      "hard": 0.008522727272727272
+    },
+    "hard_fp_by_band": {
+      "birch": 1,
+      "flower": 1,
+      "hill": 1
+    },
+    "typed_iou50": {
+      "cow": 34,
+      "pig": 35,
+      "sheep": 203
+    },
+    "utility": 0.9445720268890999
+  },
+  "calibration": {
+    "cut": 0.4,
+    "counts": {
+      "empty": 80,
+      "cow": 18,
+      "pig": 17,
+      "sheep": 150,
+      "hard": 176
+    },
+    "hits_or_fp": {
+      "cow": 17,
+      "pig": 16,
+      "sheep": 101,
+      "empty": 0,
+      "hard": 1
+    },
+    "rates": {
+      "cow": 0.9444444444444444,
+      "pig": 0.9411764705882353,
+      "sheep": 0.6733333333333333,
+      "empty": 0.0,
+      "hard": 0.005681818181818182
+    },
+    "hard_fp_by_band": {
+      "birch": 1
+    },
+    "typed_iou50": {
+      "cow": 17,
+      "pig": 16,
+      "sheep": 97
+    },
+    "utility": 0.9739173103584867
+  },
+  "sheep": {
+    "n": 287,
+    "strict": 206,
+    "any_prey_top_localized": 226,
+    "any_prey_box_localized": 226,
+    "failures": 81,
+    "primary": {
+      "low_score": 61,
+      "wrong_species_still_prey": 20
+    },
+    "flags": {
+      "any_box_localized": 20,
+      "wrong_species_still_prey": 20,
+      "wrong_top_object": 0,
+      "position_off": 0,
+      "wrong_species_off_target": 0,
+      "has_prey_box_any_score": 81,
+      "low_score": 61,
+      "no_candidate": 0,
+      "only_nonprey_post": 0,
+      "suppressed_by_nonprey": 0,
+      "suppressed_by_prey": 3
+    }
+  },
+  "timing_seconds": 4.7
+}

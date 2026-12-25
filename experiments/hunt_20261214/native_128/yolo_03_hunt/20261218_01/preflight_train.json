@@ -1,0 +1,33 @@
+{
+  "weight_sha256": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830",
+  "new_cal_frames": 400,
+  "old_cal_frames": 1876,
+  "total_cal_frames": 2276,
+  "sampler_batch": {
+    "images": 16,
+    "empty": 6,
+    "objects": 12,
+    "old_positive": 4
+  },
+  "epochs": 12,
+  "steps": 120,
+  "batch": 16,
+  "lr": 0.0003,
+  "aux_lambda": 0.5,
+  "seed": 20261218,
+  "parameter_count": 237960,
+  "test_loaded": false,
+  "first_batch_labels": [
+    [],
+    []
+  ],
+  "first_batch_objects": 13,
+  "loss_components": [
+    1.660797357559204,
+    0.9947308897972107,
+    0.7439417243003845,
+    0.3375774919986725
+  ],
+  "initial_state_sha": "e648b67839aaf42047f8946450bad913f68df26babdcb3139cede29cb562a6a7",
+  "grads_finite": true
+}

@@ -1,0 +1,488 @@
+[
+  {
+    "seed": 307,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      -238.5,
+      68.0,
+      247.5,
+      0.0,
+      0.0
+    ],
+    "log1": 685,
+    "log3": 915,
+    "logs2400": 3,
+    "dist32": 1146,
+    "pick": 1224,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "kept_approach": 1,
+      "near_model_cut": 1
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 100.0
+    },
+    "visual": {
+      "wood_proposal": 216,
+      "multiple_trunks": 197,
+      "hunt_checks": 7,
+      "hunt_veto_weak": 4
+    },
+    "done": false
+  },
+  {
+    "seed": 211,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      -98.5,
+      81.0,
+      247.5,
+      0.0,
+      0.0
+    ],
+    "log1": 2326,
+    "log3": 4620,
+    "logs2400": 1,
+    "dist32": null,
+    "pick": 4698,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "escape_scan": 9,
+      "escape_walk": 210,
+      "near_model_cut": 1,
+      "kept_approach": 1,
+      "blocked_repeat_jump": 2
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 40.0,
+      "craft": 10.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 45.0
+    },
+    "visual": {
+      "wood_proposal": 590,
+      "multiple_trunks": 204,
+      "orange_checks": 80,
+      "hunt_checks": 84,
+      "hunt_veto_other": 16,
+      "hunt_veto_weak": 9,
+      "hunt_support": 73
+    },
+    "done": false
+  },
+  {
+    "seed": 47,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      -149.5,
+      72.0,
+      246.5,
+      0.0,
+      0.0
+    ],
+    "log1": 294,
+    "log3": 470,
+    "logs2400": 3,
+    "dist32": 764,
+    "pick": 842,
+    "meat": 5247,
+    "ate": null,
+    "mine": 5247,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "near_model_cut": 1
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 75.0,
+      "eat": 30.0,
+      "torch": 20.0,
+      "explore": 100.0
+    },
+    "visual": {
+      "wood_proposal": 65,
+      "multiple_trunks": 66,
+      "orange_checks": 154,
+      "hunt_checks": 268,
+      "hunt_support": 6,
+      "hunt_veto_other": 209,
+      "hunt_veto_weak": 39,
+      "ore_checks": 47,
+      "ore_candidates": 1
+    },
+    "done": false
+  },
+  {
+    "seed": 401,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      230.5,
+      69.0,
+      249.5,
+      0.0,
+      0.0
+    ],
+    "log1": null,
+    "log3": null,
+    "logs2400": 0,
+    "dist32": null,
+    "pick": null,
+    "meat": null,
+    "ate": null,
+    "mine": null,
+    "stop": "no_tree_seen",
+    "night": 2319,
+    "day": false,
+    "near": {},
+    "life": 20.0,
+    "scores": {
+      "wood": 0.0,
+      "craft": 0.0,
+      "tools": 0.0,
+      "shelter": 80.0,
+      "nightfall": 35.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 0.0,
+      "explore": 70.0
+    },
+    "visual": {
+      "wood_proposal": 4
+    },
+    "done": false
+  },
+  {
+    "seed": 149,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      47.5,
+      73.0,
+      196.5,
+      0.0,
+      0.0
+    ],
+    "log1": 1521,
+    "log3": 1724,
+    "logs2400": 3,
+    "dist32": null,
+    "pick": 1802,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "escape_scan": 7,
+      "escape_walk": 157,
+      "near_model_cut": 1
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 45.0
+    },
+    "visual": {
+      "wood_proposal": 184,
+      "multiple_trunks": 123,
+      "orange_checks": 602
+    },
+    "done": false
+  },
+  {
+    "seed": 503,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      -4.5,
+      71.0,
+      205.5,
+      0.0,
+      0.0
+    ],
+    "log1": 3431,
+    "log3": 3624,
+    "logs2400": 0,
+    "dist32": null,
+    "pick": 3702,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "escape_scan": 10,
+      "escape_walk": 303,
+      "kept_approach": 1,
+      "near_model_cut": 1,
+      "blocked_repeat_jump": 2
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 0.0,
+      "craft": 10.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 45.0
+    },
+    "visual": {
+      "wood_proposal": 509,
+      "multiple_trunks": 303,
+      "orange_checks": 87,
+      "hunt_checks": 99,
+      "hunt_support": 38,
+      "hunt_veto_weak": 32,
+      "hunt_veto_other": 8
+    },
+    "done": false
+  },
+  {
+    "seed": 607,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      -200.5,
+      78.0,
+      191.5,
+      0.0,
+      0.0
+    ],
+    "log1": 1237,
+    "log3": 1495,
+    "logs2400": 3,
+    "dist32": null,
+    "pick": 1734,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "escape_scan": 4,
+      "escape_walk": 111
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 45.0
+    },
+    "visual": {
+      "wood_proposal": 88,
+      "multiple_trunks": 25,
+      "orange_checks": 428,
+      "hunt_checks": 251,
+      "hunt_support": 49,
+      "hunt_veto_weak": 43,
+      "hunt_veto_other": 121,
+      "hunt_veto_wolf": 1
+    },
+    "done": false
+  },
+  {
+    "seed": 11,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      -117.5,
+      65.0,
+      235.5,
+      0.0,
+      0.0
+    ],
+    "log1": 685,
+    "log3": 900,
+    "logs2400": 3,
+    "dist32": null,
+    "pick": 1678,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "escape_scan": 1,
+      "escape_walk": 45,
+      "kept_approach": 1,
+      "near_model_cut": 1,
+      "blocked_repeat_jump": 4
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 45.0
+    },
+    "visual": {
+      "wood_proposal": 93,
+      "multiple_trunks": 69,
+      "orange_checks": 662,
+      "hunt_checks": 125,
+      "hunt_support": 44,
+      "hunt_veto_weak": 31,
+      "hunt_veto_other": 10
+    },
+    "done": false
+  },
+  {
+    "seed": 83,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      -246.5,
+      68.0,
+      176.5,
+      0.0,
+      0.0
+    ],
+    "log1": 352,
+    "log3": 1553,
+    "logs2400": 3,
+    "dist32": null,
+    "pick": 1734,
+    "meat": null,
+    "ate": null,
+    "mine": 6000,
+    "stop": "episode_ended",
+    "night": null,
+    "day": false,
+    "near": {
+      "escape_scan": 7,
+      "escape_walk": 96,
+      "near_model_cut": 1,
+      "blocked_repeat_jump": 1
+    },
+    "life": 20.0,
+    "scores": {
+      "wood": 75.0,
+      "craft": 100.0,
+      "tools": 100.0,
+      "shelter": 0.0,
+      "nightfall": 10.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 20.0,
+      "explore": 0.0
+    },
+    "visual": {
+      "wood_proposal": 114,
+      "multiple_trunks": 72,
+      "orange_checks": 523,
+      "hunt_checks": 35,
+      "hunt_support": 27,
+      "hunt_veto_weak": 2
+    },
+    "done": false
+  },
+  {
+    "seed": 23,
+    "ticks": 6000,
+    "pose": "natural",
+    "spawn": [
+      177.5,
+      73.0,
+      248.5,
+      0.0,
+      0.0
+    ],
+    "log1": null,
+    "log3": null,
+    "logs2400": 0,
+    "dist32": null,
+    "pick": null,
+    "meat": null,
+    "ate": null,
+    "mine": null,
+    "stop": "no_tree_seen",
+    "night": 2328,
+    "day": false,
+    "near": {},
+    "life": 20.0,
+    "scores": {
+      "wood": 0.0,
+      "craft": 0.0,
+      "tools": 0.0,
+      "shelter": 80.0,
+      "nightfall": 35.0,
+      "survive_day": 20.0,
+      "hunt": 0.0,
+      "eat": 0.0,
+      "torch": 0.0,
+      "explore": 70.0
+    },
+    "visual": {},
+    "done": false
+  }
+]

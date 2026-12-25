@@ -1,0 +1,23 @@
+from pathlib import Path
+p=Path('brief/talk.mjs')
+s=p.read_text(encoding='utf8')
+a=s.index("slide('庇护阶段");b=s.index("slide('整日联测中",a)
+old=s[a:b].replace("slide('庇护阶段", "slide('附录｜历史庇护阶段").replace('note(55,','note(0,')
+s=s[:a]+"""const pairs=JSON.parse(fs.readFileSync('brief/pairs.json'))
+const arms=['rules','bc','dapg'], maps=['23','503','11']
+const rows=maps.map(seed=>[seed,...arms.map(arm=>String(pairs[seed][arm].elapsed??'未封顶'))])
+const counts=arms.map(arm=>maps.filter(k=>pairs[k][arm].ok).length)
+const decisions=maps.flatMap(k=>arms.slice(1).map(a=>pairs[k][a]))
+const total=key=>decisions.reduce((n,r)=>n+r[key],0)
+slide('新版中，模型何时改变了封顶决策？','三张地图复用各自的出生位置。表中为进入庇护到确认封顶的耗时，单位为刻。')
+table([['地图','规则','BC','DAPG'],...rows,['整日存活',...counts.map(v=>v+' / 3')]],[174,151,150,157],192,312)
+txt('分歧',755,188,458,68,total('diff')+' / '+total('queries')+' 次',45,blue,true)
+txt('同帧解读',756,269,452,225,'相同观测和可选动作下，两模型给出不同选择。每次只执行其中一个。\\n\\n23 号坑深两格时，规则继续下挖。两模型先封顶，首次放置都失败。',24,ink)
+txt('边界',68,531,1155,95,'三张图的白天经历没有完全配对。局部耗时差异无法证明整日收益。\\n历史 DAPG 权重对应 166 局，超过作业 100 局上限，仅用于诊断。',23,navy,true)
+note(55,'这次三组使用同一版本，复用了各自的出生位置。先看二十三号。第二千二百四十八刻，坑深两格，规则继续下挖，两个模型都想先封顶，第一次都没放上。最后规则用了一百二十八刻，两个模型需要一百八十刻左右。为了分清地形和模型的影响，我们让两个模型同时看完全相同的输入，每次只执行一个。在 '+total('queries')+' 次可选决策中有 '+total('diff')+' 次分歧。白天经历不完全一致，旧权重还超过局数预算，所以我们只用它诊断动作，不把它作为正式提交。','route3/paired18/决策对照.md、同帧选择.csv','route3/sprint18、route3/AUDIT.md')
+"""+s[b:]
+s=s.replace("fs.writeFileSync('brief/notes.json'",old+"fs.writeFileSync('brief/notes.json'")
+s=s.replace('接下来按地图验证，再回到整局','下一步优先补成功示范').replace('限制重复尝试的权重，补充成功示范。让规则、BC 和 DAPG 面对相同观测，记录改选与结局。','按地图留出验证集，单独检验下挖和封顶。新模型能否接管，仍要看整日存活与失败局。')
+p.write_text(s,encoding='utf8')
+q=Path('brief/qa.py')
+q.write_text(q.read_text(encoding='utf8').replace('range(11)','range(12)'),encoding='utf8')

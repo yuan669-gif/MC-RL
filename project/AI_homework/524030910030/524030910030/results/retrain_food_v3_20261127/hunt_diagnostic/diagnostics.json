@@ -1,0 +1,41 @@
+[
+  {
+    "seed": 1340,
+    "animal_visible_steps": 0,
+    "attack_steps": 0,
+    "attack_ready_steps": 0,
+    "out_of_reach_attacks": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 666,
+    "beta": 0.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 666
+  },
+  {
+    "seed": 1341,
+    "animal_visible_steps": 750,
+    "attack_steps": 0,
+    "attack_ready_steps": 0,
+    "out_of_reach_attacks": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 750,
+    "beta": 0.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 750
+  },
+  {
+    "seed": 1342,
+    "animal_visible_steps": 0,
+    "attack_steps": 0,
+    "attack_ready_steps": 0,
+    "out_of_reach_attacks": 0,
+    "drop_visible_steps": 0,
+    "student_steps": 336,
+    "beta": 0.0,
+    "meat": 0.0,
+    "ticks": 6000,
+    "samples": 336
+  }
+]

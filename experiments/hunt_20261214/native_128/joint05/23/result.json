@@ -1,0 +1,149 @@
+{
+  "seed": 23,
+  "ticks": 6000,
+  "done": false,
+  "transitions": [
+    {
+      "phase": "explore",
+      "start": 0,
+      "end": 1600,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "wood",
+      "start": 1600,
+      "end": 3200,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 17.0
+    },
+    {
+      "phase": "craft",
+      "start": 3200,
+      "end": 3200,
+      "reason": "insufficient_material",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 17.0
+    },
+    {
+      "phase": "tools",
+      "start": 3200,
+      "end": 3200,
+      "reason": "no_table",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 17.0
+    },
+    {
+      "phase": "hunt",
+      "start": 3200,
+      "end": 6000,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 17.0
+    }
+  ],
+  "marks": {
+    "wood": {},
+    "craft": {},
+    "tools": {},
+    "shelter": {},
+    "nightfall": {},
+    "survive_day": {
+      "t6000": 6000
+    },
+    "hunt": {},
+    "eat": {},
+    "torch": {},
+    "explore": {
+      "dist8": 92,
+      "dist16": 1582,
+      "unhurt": 1600
+    }
+  },
+  "times": {},
+  "final": {
+    "life": 18.0,
+    "food": 17.0,
+    "air": 300.0,
+    "x": 171.69999998807907,
+    "y": 65.0,
+    "z": 257.30000001192093,
+    "yaw": 61.666016,
+    "pitch": 8.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 0.0,
+    "dy": -7.0,
+    "hand": "air",
+    "planks": 0.0,
+    "stick": 0.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 0.0,
+    "wooden_pickaxe": 0.0,
+    "meat": 0.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 0.0,
+    "sun": 1.0
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 3200,
+    "craft": 3600,
+    "tools": 4200,
+    "hunt": 6000
+  },
+  "mining_handoff": {
+    "tick": 6000,
+    "pickaxe": false,
+    "food": 17.0,
+    "meat_obtained": false,
+    "ate": false
+  },
+  "meals": [],
+  "prey_estimates": [
+    [
+      1568,
+      197.20650804420703,
+      240.84776429384323
+    ],
+    [
+      1728,
+      203.80500981587446,
+      253.3161064052755
+    ],
+    [
+      1872,
+      187.6294768897975,
+      237.6686842122795
+    ],
+    [
+      1904,
+      191.7566722266822,
+      238.09846485004277
+    ],
+    [
+      2112,
+      202.29987925960043,
+      241.38994390834824
+    ]
+  ],
+  "peak_logs_by_2400": 0,
+  "sprint_ticks": 901,
+  "early_wood": [
+    {
+      "start": 0,
+      "signal": "trunk",
+      "stop": 480,
+      "logs": 0
+    }
+  ]
+}

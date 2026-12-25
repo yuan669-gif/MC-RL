@@ -1,0 +1,25 @@
+{
+  "seed": 76033,
+  "ticks": 2368,
+  "marks": {
+    "cobblestone": 1108,
+    "no_pickaxe": 2368
+  },
+  "actions": {
+    "aim": 116,
+    "chop": 406,
+    "walk": 24,
+    "settle": 46
+  },
+  "sha": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+  "start": {
+    "x": 194.5,
+    "y": 68.0,
+    "z": 141.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "policy": "Hybrid",
+  "life": 20.0,
+  "done": false
+}

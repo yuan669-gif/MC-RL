@@ -1,0 +1,6 @@
+names:
+- trunk
+path: D:/2027-1/AI/Assignment2/experiments/visual_sources/yolo_trunk
+test: test.txt
+train: train.txt
+val: val.txt

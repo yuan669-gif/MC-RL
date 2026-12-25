@@ -1,0 +1,1351 @@
+{
+  "seed": 211,
+  "ticks": 12000,
+  "done": false,
+  "transitions": [
+    {
+      "phase": "explore",
+      "start": 0,
+      "end": 1600,
+      "reason": "timeout",
+      "logs": 3.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "wood",
+      "start": 1600,
+      "end": 1600,
+      "reason": "success",
+      "logs": 3.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "craft",
+      "start": 1600,
+      "end": 1651,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "tools",
+      "start": 1651,
+      "end": 1686,
+      "reason": "success",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "hunt",
+      "start": 1686,
+      "end": 6000,
+      "reason": "timeout",
+      "logs": 0.0,
+      "meat": 0.0,
+      "food": 20.0
+    },
+    {
+      "phase": "mine",
+      "start": 6000,
+      "end": 12000,
+      "reason": "shelter_deadline"
+    }
+  ],
+  "marks": {
+    "wood": {
+      "log1": 568,
+      "log3": 651
+    },
+    "craft": {
+      "log1": 568,
+      "log3": 651,
+      "planks": 1603,
+      "stick": 1627,
+      "table": 1635,
+      "placed": 1651
+    },
+    "tools": {
+      "log3": 651,
+      "table": 1635,
+      "placed": 1651,
+      "sword": 1662,
+      "pickaxe": 1678,
+      "wield": 1686
+    },
+    "shelter": {},
+    "nightfall": {
+      "log3": 651,
+      "table": 1635
+    },
+    "survive_day": {
+      "log1": 568,
+      "table": 1635,
+      "t6000": 6000,
+      "t12000": 12000
+    },
+    "hunt": {},
+    "eat": {},
+    "torch": {
+      "pickaxe": 1678
+    },
+    "explore": {
+      "dist8": 771,
+      "dist16": 1300,
+      "unhurt": 1600
+    }
+  },
+  "times": {
+    "log1": 568,
+    "log3": 651,
+    "table": 1635,
+    "placed": 1651,
+    "sword": 1662,
+    "pickaxe": 1678,
+    "wield": 1686
+  },
+  "final": {
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "x": -101.2968281252172,
+    "y": 82.0,
+    "z": 241.54040234220992,
+    "yaw": 91.97125,
+    "pitch": 88.0,
+    "log": 0.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "sky": 1.0,
+    "dy": -1.0,
+    "hand": "wooden_sword",
+    "planks": 1.0,
+    "stick": 1.0,
+    "crafting_table": 0.0,
+    "wooden_sword": 1.0,
+    "wooden_pickaxe": 1.0,
+    "meat": 0.0,
+    "coal": 0.0,
+    "torch": 0.0,
+    "light": 15.0,
+    "sun": 0.928843
+  },
+  "limits": {
+    "explore": 1600,
+    "wood": 12000,
+    "craft": 12000,
+    "tools": 12000,
+    "hunt": 6000
+  },
+  "episode": {
+    "seed": 211,
+    "survival_steps": 12000,
+    "survived_day": false,
+    "alive": true,
+    "life": 20.0,
+    "food": 20.0
+  },
+  "skills": {
+    "wood": {
+      "score": 75.0,
+      "success": true,
+      "horizon": 2400,
+      "goal": "log3"
+    },
+    "craft": {
+      "score": 100.0,
+      "success": true,
+      "horizon": 3600,
+      "goal": "placed"
+    },
+    "tools": {
+      "score": 100.0,
+      "success": true,
+      "horizon": 6000,
+      "goal": "pickaxe"
+    },
+    "shelter": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 2400,
+      "goal": "sealed"
+    },
+    "nightfall": {
+      "score": 10.0,
+      "success": false,
+      "horizon": 16000,
+      "goal": "night"
+    },
+    "survive_day": {
+      "score": 35.0,
+      "success": false,
+      "horizon": 24000,
+      "goal": "t24000"
+    },
+    "hunt": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 6000,
+      "goal": "meat1"
+    },
+    "eat": {
+      "score": 0.0,
+      "success": false,
+      "horizon": 7200,
+      "goal": "ate"
+    },
+    "torch": {
+      "score": 20.0,
+      "success": false,
+      "horizon": 12000,
+      "goal": "torch"
+    },
+    "explore": {
+      "score": 70.0,
+      "success": false,
+      "horizon": 1600,
+      "goal": "dist32"
+    }
+  },
+  "mining_handoff": {
+    "tick": 6000,
+    "pickaxe": true,
+    "food": 20.0,
+    "meat_obtained": false,
+    "ate": false,
+    "picks": 1,
+    "sticks": 1
+  },
+  "meals": [],
+  "prey_estimates": [
+    [
+      80,
+      -97.41302482112113,
+      254.3097062086453
+    ],
+    [
+      224,
+      -99.61595727480939,
+      243.65965638913087
+    ],
+    [
+      240,
+      -103.08970465277409,
+      246.03694933067266
+    ],
+    [
+      288,
+      -102.86467832271606,
+      252.30469347004401
+    ],
+    [
+      944,
+      -93.36376788512071,
+      240.47672134801044
+    ],
+    [
+      1344,
+      -89.65154805667072,
+      234.41776808895955
+    ],
+    [
+      1504,
+      -82.79507975432195,
+      229.5106122662193
+    ]
+  ],
+  "peak_logs_by_2400": 3,
+  "sprint_ticks": 276,
+  "early_wood": [],
+  "trunk_sha": "33069f1358c613d2583aa213ef57b6a890e5f3e6f965c6672ecde391d43e3ef9",
+  "trunk_cut": 0.4,
+  "trunk_checks": 50,
+  "trunk_guided": 41,
+  "third_tick": 651,
+  "grace": 0,
+  "vine_clears": 0,
+  "chain": {
+    "hold_through_cracks": 3,
+    "check_gap": 2,
+    "gap_pickup": 2,
+    "aim_stump_before_jump": 1,
+    "reacquired_stump": 1,
+    "extra_pickup_step": 8,
+    "anchor_pickup": 1
+  },
+  "attempts": [
+    {
+      "reason": "visible_stump",
+      "logs_gained": 0,
+      "confirmed_break": true,
+      "pickup_moves": 5,
+      "automatic_pickup": false,
+      "cut_pitch": 10.0,
+      "position": [
+        -100.05830653602376,
+        83.0,
+        248.51877210328433
+      ],
+      "estimated_horizontal_range": 0.7,
+      "attack_ticks": 80,
+      "restarted": false
+    },
+    {
+      "reason": "log_collected",
+      "logs_gained": 2,
+      "confirmed_break": true,
+      "pickup_moves": 13,
+      "automatic_pickup": false,
+      "cut_pitch": 25.931393,
+      "position": [
+        -100.3755072800798,
+        83.0,
+        248.51932174647567
+      ],
+      "estimated_horizontal_range": 0.7,
+      "attack_ticks": 64,
+      "restarted": false
+    },
+    {
+      "reason": "log_collected",
+      "logs_gained": 1,
+      "confirmed_break": true,
+      "pickup_moves": 0,
+      "automatic_pickup": true,
+      "cut_pitch": -51.390324,
+      "position": [
+        -101.2069937514464,
+        83.0,
+        248.51613384563
+      ],
+      "estimated_horizontal_range": 0.7,
+      "attack_ticks": 80,
+      "restarted": false
+    }
+  ],
+  "safe_ticks": {
+    "landing_brake": 10
+  },
+  "use_trunk": true,
+  "mining": {
+    "start": 6000,
+    "stop": "shelter_deadline",
+    "times": {},
+    "peak_picks": 1,
+    "peak_stone": 0,
+    "actions": {
+      "return_home": 758,
+      "landing_brake": 10,
+      "to_site": 488,
+      "soil_look": 3,
+      "soil_land": 4698
+    },
+    "weights": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+    "budget": 6000,
+    "deadline": 12000,
+    "alignment": {
+      "actions": {},
+      "events": [],
+      "first_cut": null
+    },
+    "losses": [],
+    "reserve_attack_ticks": 0,
+    "first_reserve_attack": null
+  },
+  "night": {
+    "start": null,
+    "depth": 0,
+    "confirmed": null,
+    "stay400": null,
+    "longest_stay": 0,
+    "seal_attempts": 0,
+    "mode": "rules",
+    "weight_sha": null,
+    "placements": [],
+    "raw_actions": {},
+    "adaptive": true,
+    "lighting": {},
+    "fusion": false,
+    "wall_tries": 0,
+    "light_actions": {},
+    "bc_sha": null,
+    "cases_sha": null,
+    "policy_actions": {},
+    "rule_actions": {},
+    "dapg_actions": {},
+    "repairs": [],
+    "guards": {}
+  },
+  "dapg": false,
+  "night_entry": {
+    "x": -101.2968281252172,
+    "y": 82.0,
+    "z": 241.54040234220992,
+    "yaw": 91.97125,
+    "pitch": 88.0,
+    "life": 20.0,
+    "food": 20.0,
+    "air": 300.0,
+    "hand": "wooden_sword",
+    "wooden_pickaxe": 1.0,
+    "dirt": 0.0,
+    "cobblestone": 0.0,
+    "meat": 0.0,
+    "sky": 1.0
+  },
+  "diagnostic_version": 2,
+  "reached_day": false,
+  "refuge": {},
+  "footing": {
+    "counts": {
+      "guarded": 4228,
+      "supported_walk": 500,
+      "climb": 101,
+      "inspect_floor": 123,
+      "steady": 164,
+      "vertical_probe": 41,
+      "measure_floor": 533,
+      "avoid_drop": 19,
+      "restore_view": 164,
+      "step_verified": 21,
+      "take_step": 123,
+      "settle_step": 231,
+      "retry_clockwise": 1
+    },
+    "pace": {
+      "creep_ticks": 757,
+      "creep_blocks": 52.27388378074958,
+      "walk_ticks": 425,
+      "walk_blocks": 67.63306235250137
+    },
+    "descent": null,
+    "column": null,
+    "scans": [
+      [
+        868,
+        0,
+        0.742,
+        0.0
+      ],
+      [
+        1551,
+        1,
+        0.817,
+        0.0
+      ],
+      [
+        1799,
+        null,
+        0.924,
+        0.0
+      ],
+      [
+        1864,
+        1,
+        0.814,
+        0.0
+      ],
+      [
+        2039,
+        2,
+        0.752,
+        0.0
+      ],
+      [
+        2120,
+        null,
+        0.604,
+        0.0
+      ],
+      [
+        2250,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        2331,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        2461,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        2542,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        2672,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        2753,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        2883,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        2964,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        3094,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        3175,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        3305,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        3386,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        3516,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        3597,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        3727,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        3808,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        3938,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        4019,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        4149,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        4230,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        4360,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        4441,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        4571,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        4652,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        4782,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        4863,
+        null,
+        0.601,
+        0.0
+      ],
+      [
+        4993,
+        2,
+        0.758,
+        0.0
+      ],
+      [
+        5184,
+        0,
+        0.805,
+        0.0
+      ],
+      [
+        5249,
+        null,
+        0.81,
+        0.0
+      ],
+      [
+        5337,
+        null,
+        0.748,
+        0.0
+      ],
+      [
+        5463,
+        1,
+        0.698,
+        0.0
+      ],
+      [
+        5544,
+        null,
+        0.52,
+        0.0
+      ],
+      [
+        5693,
+        2,
+        0.748,
+        0.0
+      ],
+      [
+        5855,
+        2,
+        0.748,
+        0.0
+      ],
+      [
+        7056,
+        1,
+        0.401,
+        0.0
+      ]
+    ],
+    "impacts": [
+      [
+        1517,
+        8.25,
+        5.0
+      ],
+      [
+        6184,
+        4.25,
+        2.0
+      ]
+    ]
+  },
+  "log_target": 3,
+  "spawn": [
+    -101.5,
+    83.0,
+    250.5,
+    0.0,
+    0.0
+  ],
+  "near_sha": "3b2e7f7fdaf36d9ac7c2232285f649045d7c41aa5c711c12a96c08101f7d478f",
+  "upgrades": {},
+  "near_actions": {
+    "near_model_cut": 1
+  },
+  "hunt_corrections": {
+    "timber": 90,
+    "contact": 4
+  },
+  "actual_sprints": 8,
+  "radius1600": 26.56467704321241,
+  "policy": "three_logs_or_early_refuge",
+  "tree_search": {
+    "check": 2200,
+    "first": {
+      "tick": 8,
+      "source": "repeated_trunk",
+      "first_view": 0
+    },
+    "first_log": 568,
+    "protected_action": false,
+    "early_shelter": null
+  },
+  "three_logs_tick": 651,
+  "pick_only_at": null,
+  "shelter_deadline": 12000,
+  "exploration_return": [
+    {
+      "start": 651,
+      "dist_start": 2.0053871397179726,
+      "previous": "explore",
+      "end": 1600,
+      "dist_end": 26.44717597458141,
+      "reason": "deadline"
+    }
+  ],
+  "visual_counts": {
+    "wood_proposal": 43,
+    "multiple_trunks": 5,
+    "orange_checks": 319,
+    "hunt_checks": 53,
+    "hunt_support": 37,
+    "hunt_veto_other": 1,
+    "hunt_veto_weak": 11,
+    "ore_checks": 82
+  },
+  "visual_models": {
+    "wood03": [
+      "33069f1358c613d2583aa213ef57b6a890e5f3e6f965c6672ecde391d43e3ef9",
+      22
+    ],
+    "hunt06": [
+      "0d1b5f7e2df2190bea0d2439e7d7160065c96cbc98f3935f29baaceaa3ceeb53",
+      13
+    ],
+    "close01": [
+      "56e3676e016ffaa28fe1b0e615a22381d97dae1360d8095b04caa62f43e6961b",
+      29
+    ],
+    "close02": [
+      "5470b2d8ca913e28d6b016b8f240a9067b553c0ced4117271b10bffab9649db3",
+      1
+    ]
+  },
+  "course_training_maps": [
+    47,
+    307
+  ],
+  "opening": {
+    "scanning": false,
+    "turns": 0,
+    "start": 0,
+    "mode": "explore",
+    "reason": "three_logs",
+    "logs": 3,
+    "committed": false,
+    "events": [
+      {
+        "tick": 0,
+        "event": "wood",
+        "reason": "wood_only",
+        "turns": 0
+      },
+      {
+        "tick": 651,
+        "event": "explore",
+        "reason": "three_logs",
+        "turns": 0
+      }
+    ]
+  },
+  "table_events": [
+    [
+      1648,
+      "place",
+      [
+        -85.5985992401272,
+        70.0,
+        229.32639304804178,
+        292.97363,
+        50.0
+      ],
+      0
+    ]
+  ],
+  "route": {
+    "home": [
+      -101.5,
+      250.5
+    ],
+    "target": [
+      -102.5,
+      241.5,
+      77
+    ],
+    "returned": 6768,
+    "error": 2.9085744778727456,
+    "return_xz": [
+      -98.59498603689353,
+      250.35612725244454
+    ],
+    "error_xz": [
+      2.9050139631064695,
+      0.14387274755546287
+    ],
+    "stalled_at": [
+      -101.2968281252172,
+      241.54040234220992
+    ],
+    "stalled_goal": [
+      -102.5,
+      241.5
+    ],
+    "last_progress": 7099,
+    "fallback": "site_stall",
+    "fallback_tick": 7299
+  },
+  "hunt_line": {
+    "origin": [
+      -85.5985992401272,
+      70.0,
+      229.32639304804178
+    ],
+    "start": 1686,
+    "brake_until": 5050,
+    "hits": [
+      5046
+    ],
+    "detours": 73,
+    "mode": "search",
+    "changes": [
+      [
+        1726,
+        "pursue",
+        "sheep"
+      ],
+      [
+        1750,
+        "search",
+        "lost"
+      ],
+      [
+        5023,
+        "pursue",
+        "pig"
+      ],
+      [
+        5126,
+        "search",
+        "lost"
+      ],
+      [
+        5493,
+        "pursue",
+        "sheep"
+      ],
+      [
+        5514,
+        "search",
+        "lost"
+      ]
+    ],
+    "lost_checks": 6,
+    "target": null,
+    "previous_box": null,
+    "lead": 0.0
+  },
+  "path_recovery": {
+    "explore": [
+      [
+        687,
+        "blocked",
+        -269.52637,
+        -179.52637
+      ],
+      [
+        1029,
+        "blocked",
+        -37.026367,
+        52.973633
+      ],
+      [
+        1210,
+        "blocked",
+        142.97363,
+        232.97363
+      ]
+    ],
+    "hunt": [
+      [
+        1828,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        1966,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        2011,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        2085,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        2149,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        2194,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        2222,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        2296,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        2360,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        2405,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        2433,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        2507,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        2571,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        2616,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        2644,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        2718,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        2782,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        2827,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        2855,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        2929,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        2993,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        3038,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        3066,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        3140,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        3204,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        3249,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        3277,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        3351,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        3415,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        3460,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        3488,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        3562,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        3626,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        3671,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        3699,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        3773,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        3837,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        3882,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        3910,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        3984,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        4048,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        4093,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        4121,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        4195,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        4259,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        4304,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        4332,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        4406,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        4470,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        4515,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        4543,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        4617,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        4681,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        4726,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        4754,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        4828,
+        "blocked",
+        271.46008,
+        361.46008
+      ],
+      [
+        4892,
+        "blocked",
+        1.460083,
+        91.460083
+      ],
+      [
+        4937,
+        "blocked",
+        91.46008,
+        181.46008
+      ],
+      [
+        4965,
+        "blocked",
+        181.46008,
+        271.46008
+      ],
+      [
+        5213,
+        "blocked",
+        171.93262,
+        261.93262
+      ],
+      [
+        5366,
+        "blocked",
+        351.93262,
+        441.93262
+      ],
+      [
+        5425,
+        "blocked",
+        81.93262,
+        171.93262
+      ],
+      [
+        5573,
+        "blocked",
+        -2.0195312,
+        87.9804688
+      ],
+      [
+        5644,
+        "blocked",
+        87.98047,
+        177.98047
+      ],
+      [
+        5663,
+        "blocked",
+        177.98047,
+        267.98046999999997
+      ],
+      [
+        5738,
+        "blocked",
+        267.98047,
+        357.98047
+      ],
+      [
+        5757,
+        "blocked",
+        357.98047,
+        447.98047
+      ],
+      [
+        5806,
+        "blocked",
+        87.98047,
+        177.98047
+      ],
+      [
+        5825,
+        "blocked",
+        177.98047,
+        267.98046999999997
+      ],
+      [
+        5900,
+        "blocked",
+        267.98047,
+        357.98047
+      ],
+      [
+        5919,
+        "blocked",
+        357.98047,
+        447.98047
+      ],
+      [
+        5968,
+        "blocked",
+        87.98047,
+        177.98047
+      ],
+      [
+        5987,
+        "blocked",
+        177.98047,
+        267.98046999999997
+      ]
+    ]
+  },
+  "terrain_veto": {
+    "stone": 1
+  },
+  "revision": "32de32a11bc4077e06a1cd5df01fcb7f878defa185ccb1a4261f406a65e0ab20",
+  "fixture": "natural",
+  "stop_mode": "sites12000",
+  "official": false
+}

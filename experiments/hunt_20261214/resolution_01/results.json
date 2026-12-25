@@ -1,0 +1,1147 @@
+{
+  "model": "b519d6ad917175de1a5b22e3a6e43bc259183c97b44578f646944cea4df082aa",
+  "threshold": 0.31,
+  "render_seconds": {
+    "8910_64": 16.430044699,
+    "8910_128": 17.06088092799999,
+    "8911_64": 17.930738736999984,
+    "8911_128": 16.860161618999996
+  },
+  "threads": 1,
+  "modes": {
+    "native64": {
+      "all": {
+        "n": 144,
+        "covered": 69,
+        "accepted": 33,
+        "localized": 30,
+        "typed": 30,
+        "wrong": 3,
+        "high_wrong": 0,
+        "median_ms": 3.526
+      },
+      "near": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 22,
+        "localized": 22,
+        "typed": 22,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.748
+      },
+      "8910/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 12,
+        "localized": 12,
+        "typed": 12,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.679
+      },
+      "8911/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 10,
+        "localized": 10,
+        "typed": 10,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.776
+      },
+      "near/cow": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.664
+      },
+      "near/pig": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.748
+      },
+      "near/sheep": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 6,
+        "localized": 6,
+        "typed": 6,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.813
+      },
+      "far": {
+        "n": 48,
+        "covered": 45,
+        "accepted": 9,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 3.266
+      },
+      "8910/far": {
+        "n": 24,
+        "covered": 23,
+        "accepted": 6,
+        "localized": 5,
+        "typed": 5,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 3.557
+      },
+      "8911/far": {
+        "n": 24,
+        "covered": 22,
+        "accepted": 3,
+        "localized": 3,
+        "typed": 3,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.986
+      },
+      "far/cow": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 3,
+        "localized": 2,
+        "typed": 2,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 3.217
+      },
+      "far/pig": {
+        "n": 16,
+        "covered": 15,
+        "accepted": 4,
+        "localized": 4,
+        "typed": 4,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.261
+      },
+      "far/sheep": {
+        "n": 16,
+        "covered": 14,
+        "accepted": 2,
+        "localized": 2,
+        "typed": 2,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.373
+      },
+      "empty": {
+        "n": 72,
+        "covered": 0,
+        "accepted": 2,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 3.501
+      },
+      "8910/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 1,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 3.519
+      },
+      "8911/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 1,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 3.473
+      }
+    },
+    "native128": {
+      "all": {
+        "n": 144,
+        "covered": 72,
+        "accepted": 53,
+        "localized": 49,
+        "typed": 47,
+        "wrong": 4,
+        "high_wrong": 0,
+        "median_ms": 8.417
+      },
+      "near": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 19,
+        "localized": 19,
+        "typed": 17,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.522
+      },
+      "8910/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 11,
+        "localized": 11,
+        "typed": 9,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.726
+      },
+      "8911/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.466
+      },
+      "near/cow": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 7,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.615
+      },
+      "near/pig": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.57
+      },
+      "near/sheep": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 3,
+        "localized": 3,
+        "typed": 2,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.427
+      },
+      "far": {
+        "n": 48,
+        "covered": 48,
+        "accepted": 30,
+        "localized": 30,
+        "typed": 30,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.399
+      },
+      "8910/far": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 17,
+        "localized": 17,
+        "typed": 17,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.425
+      },
+      "8911/far": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 13,
+        "localized": 13,
+        "typed": 13,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.322
+      },
+      "far/cow": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 12,
+        "localized": 12,
+        "typed": 12,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.463
+      },
+      "far/pig": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 14,
+        "localized": 14,
+        "typed": 14,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.216
+      },
+      "far/sheep": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 4,
+        "localized": 4,
+        "typed": 4,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.451
+      },
+      "empty": {
+        "n": 72,
+        "covered": 0,
+        "accepted": 4,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 4,
+        "high_wrong": 0,
+        "median_ms": 8.366
+      },
+      "8910/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 2,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 8.483
+      },
+      "8911/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 2,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 8.291
+      }
+    },
+    "down64": {
+      "all": {
+        "n": 144,
+        "covered": 69,
+        "accepted": 31,
+        "localized": 26,
+        "typed": 25,
+        "wrong": 5,
+        "high_wrong": 1,
+        "median_ms": 3.088
+      },
+      "near": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 21,
+        "localized": 20,
+        "typed": 20,
+        "wrong": 1,
+        "high_wrong": 1,
+        "median_ms": 3.683
+      },
+      "8910/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 12,
+        "localized": 11,
+        "typed": 11,
+        "wrong": 1,
+        "high_wrong": 1,
+        "median_ms": 3.675
+      },
+      "8911/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 9,
+        "localized": 9,
+        "typed": 9,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.687
+      },
+      "near/cow": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.663
+      },
+      "near/pig": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.752
+      },
+      "near/sheep": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 5,
+        "localized": 4,
+        "typed": 4,
+        "wrong": 1,
+        "high_wrong": 1,
+        "median_ms": 3.622
+      },
+      "far": {
+        "n": 48,
+        "covered": 45,
+        "accepted": 8,
+        "localized": 6,
+        "typed": 5,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 2.862
+      },
+      "8910/far": {
+        "n": 24,
+        "covered": 23,
+        "accepted": 4,
+        "localized": 2,
+        "typed": 1,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 3.116
+      },
+      "8911/far": {
+        "n": 24,
+        "covered": 22,
+        "accepted": 4,
+        "localized": 4,
+        "typed": 4,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.692
+      },
+      "far/cow": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 3,
+        "localized": 3,
+        "typed": 2,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.816
+      },
+      "far/pig": {
+        "n": 16,
+        "covered": 14,
+        "accepted": 3,
+        "localized": 3,
+        "typed": 3,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.767
+      },
+      "far/sheep": {
+        "n": 16,
+        "covered": 15,
+        "accepted": 2,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 3.042
+      },
+      "empty": {
+        "n": 72,
+        "covered": 0,
+        "accepted": 2,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 3.075
+      },
+      "8910/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 2,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 3.135
+      },
+      "8911/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 0,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.878
+      }
+    },
+    "hybrid": {
+      "all": {
+        "n": 144,
+        "covered": 69,
+        "accepted": 35,
+        "localized": 32,
+        "typed": 31,
+        "wrong": 3,
+        "high_wrong": 0,
+        "median_ms": 3.105
+      },
+      "near": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 21,
+        "localized": 21,
+        "typed": 21,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.718
+      },
+      "8910/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 12,
+        "localized": 12,
+        "typed": 12,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.737
+      },
+      "8911/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 9,
+        "localized": 9,
+        "typed": 9,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.644
+      },
+      "near/cow": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.718
+      },
+      "near/pig": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.744
+      },
+      "near/sheep": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 5,
+        "localized": 5,
+        "typed": 5,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.623
+      },
+      "far": {
+        "n": 48,
+        "covered": 45,
+        "accepted": 11,
+        "localized": 11,
+        "typed": 10,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.838
+      },
+      "8910/far": {
+        "n": 24,
+        "covered": 23,
+        "accepted": 4,
+        "localized": 4,
+        "typed": 3,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.933
+      },
+      "8911/far": {
+        "n": 24,
+        "covered": 22,
+        "accepted": 7,
+        "localized": 7,
+        "typed": 7,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.761
+      },
+      "far/cow": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 3,
+        "localized": 3,
+        "typed": 2,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.827
+      },
+      "far/pig": {
+        "n": 16,
+        "covered": 14,
+        "accepted": 5,
+        "localized": 5,
+        "typed": 5,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.899
+      },
+      "far/sheep": {
+        "n": 16,
+        "covered": 15,
+        "accepted": 3,
+        "localized": 3,
+        "typed": 3,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 2.812
+      },
+      "empty": {
+        "n": 72,
+        "covered": 0,
+        "accepted": 3,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 3,
+        "high_wrong": 0,
+        "median_ms": 3.164
+      },
+      "8910/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 1,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 3.213
+      },
+      "8911/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 2,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 3.021
+      }
+    },
+    "scaled128": {
+      "all": {
+        "n": 144,
+        "covered": 72,
+        "accepted": 42,
+        "localized": 34,
+        "typed": 31,
+        "wrong": 8,
+        "high_wrong": 0,
+        "median_ms": 8.399
+      },
+      "near": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 20,
+        "localized": 20,
+        "typed": 19,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.5
+      },
+      "8910/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 11,
+        "localized": 11,
+        "typed": 10,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.562
+      },
+      "8911/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 9,
+        "localized": 9,
+        "typed": 9,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.41
+      },
+      "near/cow": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.481
+      },
+      "near/pig": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.836
+      },
+      "near/sheep": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 4,
+        "localized": 4,
+        "typed": 3,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.422
+      },
+      "far": {
+        "n": 48,
+        "covered": 48,
+        "accepted": 15,
+        "localized": 14,
+        "typed": 12,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 8.462
+      },
+      "8910/far": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 8,
+        "localized": 7,
+        "typed": 6,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 8.472
+      },
+      "8911/far": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 7,
+        "localized": 7,
+        "typed": 6,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.412
+      },
+      "far/cow": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 5,
+        "localized": 5,
+        "typed": 5,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.567
+      },
+      "far/pig": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 9,
+        "localized": 9,
+        "typed": 7,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.457
+      },
+      "far/sheep": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 1,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 8.467
+      },
+      "empty": {
+        "n": 72,
+        "covered": 0,
+        "accepted": 7,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 7,
+        "high_wrong": 0,
+        "median_ms": 8.297
+      },
+      "8910/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 4,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 4,
+        "high_wrong": 0,
+        "median_ms": 8.268
+      },
+      "8911/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 3,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 3,
+        "high_wrong": 0,
+        "median_ms": 8.304
+      }
+    },
+    "up128": {
+      "all": {
+        "n": 144,
+        "covered": 72,
+        "accepted": 23,
+        "localized": 20,
+        "typed": 19,
+        "wrong": 3,
+        "high_wrong": 0,
+        "median_ms": 7.88
+      },
+      "near": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 17,
+        "localized": 16,
+        "typed": 15,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 8.44
+      },
+      "8910/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 9,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 8.429
+      },
+      "8911/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 7,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.464
+      },
+      "near/cow": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 7,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.538
+      },
+      "near/pig": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 8.652
+      },
+      "near/sheep": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 1,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 8.065
+      },
+      "far": {
+        "n": 48,
+        "covered": 48,
+        "accepted": 5,
+        "localized": 4,
+        "typed": 4,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 7.806
+      },
+      "8910/far": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 4,
+        "localized": 3,
+        "typed": 3,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 7.918
+      },
+      "8911/far": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 1,
+        "localized": 1,
+        "typed": 1,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 7.719
+      },
+      "far/cow": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 1,
+        "localized": 1,
+        "typed": 1,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 7.626
+      },
+      "far/pig": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 3,
+        "localized": 3,
+        "typed": 3,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 7.758
+      },
+      "far/sheep": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 1,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 7.937
+      },
+      "empty": {
+        "n": 72,
+        "covered": 0,
+        "accepted": 1,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 7.692
+      },
+      "8910/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 1,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 1,
+        "high_wrong": 0,
+        "median_ms": 7.515
+      },
+      "8911/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 0,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 7.759
+      }
+    },
+    "cascade": {
+      "all": {
+        "n": 144,
+        "covered": 72,
+        "accepted": 59,
+        "localized": 50,
+        "typed": 49,
+        "wrong": 9,
+        "high_wrong": 1,
+        "median_ms": 11.271
+      },
+      "near": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 21,
+        "localized": 20,
+        "typed": 20,
+        "wrong": 1,
+        "high_wrong": 1,
+        "median_ms": 3.732
+      },
+      "8910/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 12,
+        "localized": 11,
+        "typed": 11,
+        "wrong": 1,
+        "high_wrong": 1,
+        "median_ms": 3.732
+      },
+      "8911/near": {
+        "n": 12,
+        "covered": 12,
+        "accepted": 9,
+        "localized": 9,
+        "typed": 9,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.719
+      },
+      "near/cow": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.626
+      },
+      "near/pig": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 8,
+        "localized": 8,
+        "typed": 8,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 3.731
+      },
+      "near/sheep": {
+        "n": 8,
+        "covered": 8,
+        "accepted": 5,
+        "localized": 4,
+        "typed": 4,
+        "wrong": 1,
+        "high_wrong": 1,
+        "median_ms": 4.125
+      },
+      "far": {
+        "n": 48,
+        "covered": 48,
+        "accepted": 32,
+        "localized": 30,
+        "typed": 29,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 11.081
+      },
+      "8910/far": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 19,
+        "localized": 17,
+        "typed": 16,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 11.227
+      },
+      "8911/far": {
+        "n": 24,
+        "covered": 24,
+        "accepted": 13,
+        "localized": 13,
+        "typed": 13,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 10.962
+      },
+      "far/cow": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 12,
+        "localized": 12,
+        "typed": 11,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 11.148
+      },
+      "far/pig": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 14,
+        "localized": 14,
+        "typed": 14,
+        "wrong": 0,
+        "high_wrong": 0,
+        "median_ms": 11.211
+      },
+      "far/sheep": {
+        "n": 16,
+        "covered": 16,
+        "accepted": 6,
+        "localized": 4,
+        "typed": 4,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 10.939
+      },
+      "empty": {
+        "n": 72,
+        "covered": 0,
+        "accepted": 6,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 6,
+        "high_wrong": 0,
+        "median_ms": 11.645
+      },
+      "8910/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 4,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 4,
+        "high_wrong": 0,
+        "median_ms": 11.694
+      },
+      "8911/empty": {
+        "n": 36,
+        "covered": 0,
+        "accepted": 2,
+        "localized": 0,
+        "typed": 0,
+        "wrong": 2,
+        "high_wrong": 0,
+        "median_ms": 11.429
+      }
+    }
+  }
+}

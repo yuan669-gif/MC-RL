@@ -1,0 +1,18 @@
+{
+  "arm": "dapg",
+  "train": false,
+  "decision_steps": 61,
+  "ticks": 480,
+  "return_sum": -0.2980750189920296,
+  "peak": 2.9107996961275293,
+  "logs": 0,
+  "selector_calls": 480,
+  "gradient_steps": 0,
+  "excluded_from_submission": true,
+  "counts": [
+    1,
+    60,
+    0
+  ],
+  "credited_ticks": 480
+}

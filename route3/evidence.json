@@ -1,0 +1,180 @@
+{
+  "answers": {
+    "ppo": [
+      "compute_gae",
+      "ppo_loss"
+    ],
+    "imitation": [
+      "bc_step"
+    ],
+    "agents": [
+      "DaytimeScript.choose"
+    ],
+    "expert": [
+      "Expert.survival_strategy"
+    ]
+  },
+  "source_sha": {
+    "ppo": "7601a3ec53ad64a5ee0d7e22acf75964650d12b827c6d1d69ba655494b01eee4",
+    "imitation": "a38f8b0613f72a245ef434e34c8367e21381d120064c11750b64f9dbf6fc285e",
+    "agents": "336d8f32ed6867c7fc68c184c29281875355ddd34946dfd88bb3504ed2935879",
+    "expert": "aabd1e48095eca2f7486de10073ba6b89f3062d0f43c03f4a790285d90387976"
+  },
+  "release": "3add573f62ec1aad576012ef38c02cc73bac0edb",
+  "bc_sha": "b7109857d6c7a7ba2e304f87a522660ad09a19cf8ef71f0ba449978514b77373",
+  "checkpoint_sha": "3b17397e0aa2359660e8a3372b68ae052ebeb46ab10bbacea974ab1370c44b6c",
+  "training": {
+    "num_envs": 1,
+    "rollout_steps": 256,
+    "epochs": 4,
+    "minibatch": 256,
+    "gamma": 0.99,
+    "lam": 0.95,
+    "clip": 0.2,
+    "lr": 0.0003,
+    "ent_coef": 0.01,
+    "vf_coef": 0.5,
+    "max_grad_norm": 0.5,
+    "bc_coef": 0.5,
+    "bc_decay": 0.97,
+    "bc_min": 0.0,
+    "total_ticks": 2000000,
+    "tasks": "explore,wood,craft,tools,hunt,eat,shelter,nightfall,survive_day,torch",
+    "curriculum_floor": 0.15,
+    "arch": "cnn",
+    "seed": 0,
+    "train_seeds": "1000-1999",
+    "save_every": 10,
+    "replay_every": 20,
+    "action_repeat": 8,
+    "normalize_reward": true,
+    "critic_warmup": 3,
+    "target_kl": 0.03,
+    "staged": true,
+    "start_stage": 0
+  },
+  "checkpoint": {
+    "update": 110,
+    "episodes": 166,
+    "ticks": 444415,
+    "bc_coef": 0.019210805315023245,
+    "bc_loss": 2.395290434360504,
+    "bc_acc": 0.1875
+  },
+  "model": {
+    "vec_dim": 61,
+    "num_actions": 33,
+    "arch": "cnn",
+    "hidden": 256,
+    "vec_hidden": 128,
+    "pov_size": 64
+  },
+  "saved_decisions_from_full_rollouts": 28160,
+  "last_metrics": {
+    "update": 115,
+    "episodes": 173,
+    "ticks": 475117
+  },
+  "episode_lines": 175,
+  "completed_decisions": 29569,
+  "first_100_decisions": 15387,
+  "last_episode_ticks": 478181,
+  "tasks": {
+    "wood": 19,
+    "explore": 48,
+    "craft": 30,
+    "shelter": 44,
+    "hunt": 13,
+    "eat": 11,
+    "tools": 10
+  },
+  "successes": {
+    "explore": 14,
+    "craft": 1,
+    "shelter": 34
+  },
+  "archive_metadata": {
+    "method": "learned wood navigation + explicit recipe rules + learned survival",
+    "additional_training": true,
+    "prior_online_decisions": 61777,
+    "prior_online_episodes": 100,
+    "wood_samples": 5926,
+    "epochs": 35
+  },
+  "archive_weight": "3861aa6c68abe0752d9ef6b37c2719d518bd7cdd086b1011e2cacc7b1ddb0fd8",
+  "tensor_matches": 0,
+  "tensor_count": 18,
+  "historical_only": {
+    "noop": {
+      "median_survival_steps": 17949.5,
+      "survived_day_count": 0,
+      "seeds": [
+        11,
+        23,
+        47,
+        83,
+        149,
+        211,
+        307,
+        401,
+        503,
+        607
+      ]
+    },
+    "daytime": {
+      "median_survival_steps": 17356.0,
+      "survived_day_count": 0,
+      "seeds": [
+        11,
+        23,
+        47,
+        83,
+        149,
+        211,
+        307,
+        401,
+        503,
+        607
+      ]
+    },
+    "random_macro": {
+      "median_survival_steps": 23177.5,
+      "survived_day_count": 0,
+      "seeds": [
+        11,
+        23,
+        47,
+        83,
+        149,
+        211,
+        307,
+        401,
+        503,
+        607
+      ]
+    },
+    "policy": {
+      "median_survival_steps": 23963.5,
+      "survived_day_count": 0,
+      "seeds": [
+        11,
+        23,
+        47,
+        83,
+        149,
+        211,
+        307,
+        401,
+        503,
+        607
+      ]
+    },
+    "ablation": {
+      "median_survival_steps": null,
+      "survived_day_count": null,
+      "seeds": null
+    }
+  },
+  "budget_exceeded": true,
+  "additional_online_steps": 0
+}

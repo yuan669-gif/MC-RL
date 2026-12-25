@@ -1,0 +1,1357 @@
+{
+  "model_vec_dim": 61,
+  "legacy_vector_length": 61,
+  "current_vector_length": 67,
+  "insertion_index": 33,
+  "old_inventory": [
+    "log",
+    "planks",
+    "stick",
+    "crafting_table",
+    "wooden_pickaxe",
+    "wooden_sword",
+    "dirt",
+    "cobblestone",
+    "coal",
+    "torch",
+    "furnace",
+    "beef",
+    "porkchop",
+    "cooked_beef",
+    "cooked_porkchop"
+  ],
+  "current_inventory": [
+    "log",
+    "planks",
+    "stick",
+    "crafting_table",
+    "wooden_pickaxe",
+    "wooden_sword",
+    "dirt",
+    "cobblestone",
+    "coal",
+    "torch",
+    "furnace",
+    "beef",
+    "porkchop",
+    "cooked_beef",
+    "cooked_porkchop",
+    "mutton",
+    "chicken",
+    "cooked_mutton",
+    "cooked_chicken",
+    "rabbit",
+    "cooked_rabbit"
+  ],
+  "misinterpreted_columns": [
+    {
+      "index": 33,
+      "expected": "hand:air",
+      "actual": "inventory:mutton"
+    },
+    {
+      "index": 34,
+      "expected": "hand:wooden_pickaxe",
+      "actual": "inventory:chicken"
+    },
+    {
+      "index": 35,
+      "expected": "hand:wooden_sword",
+      "actual": "inventory:cooked_mutton"
+    },
+    {
+      "index": 36,
+      "expected": "hand:torch",
+      "actual": "inventory:cooked_chicken"
+    },
+    {
+      "index": 37,
+      "expected": "hand:beef",
+      "actual": "inventory:rabbit"
+    },
+    {
+      "index": 38,
+      "expected": "hand:porkchop",
+      "actual": "inventory:cooked_rabbit"
+    },
+    {
+      "index": 39,
+      "expected": "hand:cooked_beef",
+      "actual": "hand:air"
+    },
+    {
+      "index": 40,
+      "expected": "hand:cooked_porkchop",
+      "actual": "hand:wooden_pickaxe"
+    },
+    {
+      "index": 41,
+      "expected": "hand:other",
+      "actual": "hand:wooden_sword"
+    },
+    {
+      "index": 42,
+      "expected": "task:explore",
+      "actual": "hand:torch"
+    },
+    {
+      "index": 43,
+      "expected": "task:wood",
+      "actual": "hand:beef"
+    },
+    {
+      "index": 44,
+      "expected": "task:craft",
+      "actual": "hand:porkchop"
+    },
+    {
+      "index": 45,
+      "expected": "task:tools",
+      "actual": "hand:cooked_beef"
+    },
+    {
+      "index": 46,
+      "expected": "task:hunt",
+      "actual": "hand:cooked_porkchop"
+    },
+    {
+      "index": 47,
+      "expected": "task:eat",
+      "actual": "hand:other"
+    },
+    {
+      "index": 48,
+      "expected": "task:shelter",
+      "actual": "task:explore"
+    },
+    {
+      "index": 49,
+      "expected": "task:nightfall",
+      "actual": "task:wood"
+    },
+    {
+      "index": 50,
+      "expected": "task:survive_day",
+      "actual": "task:craft"
+    },
+    {
+      "index": 51,
+      "expected": "task:torch",
+      "actual": "task:tools"
+    },
+    {
+      "index": 52,
+      "expected": "home_sin",
+      "actual": "task:hunt"
+    },
+    {
+      "index": 53,
+      "expected": "home_cos",
+      "actual": "task:eat"
+    },
+    {
+      "index": 54,
+      "expected": "home_dist",
+      "actual": "task:shelter"
+    },
+    {
+      "index": 55,
+      "expected": "xp",
+      "actual": "task:nightfall"
+    },
+    {
+      "index": 56,
+      "expected": "night",
+      "actual": "task:survive_day"
+    },
+    {
+      "index": 57,
+      "expected": "furnace_near",
+      "actual": "task:torch"
+    },
+    {
+      "index": 58,
+      "expected": "extra_task:0",
+      "actual": "home_sin"
+    },
+    {
+      "index": 59,
+      "expected": "extra_task:1",
+      "actual": "home_cos"
+    },
+    {
+      "index": 60,
+      "expected": "extra_task:2",
+      "actual": "home_dist"
+    }
+  ],
+  "note": "Historical validation is diagnostic, not a new final holdout. v120 shift assumes zero added meat items.",
+  "train": {
+    "episodes": [
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1100.npz",
+        "samples": 36
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1101.npz",
+        "samples": 36
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1102.npz",
+        "samples": 170
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1103.npz",
+        "samples": 43
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1105.npz",
+        "samples": 154
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1106.npz",
+        "samples": 275
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1107.npz",
+        "samples": 52
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1108.npz",
+        "samples": 97
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1110.npz",
+        "samples": 37
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1111.npz",
+        "samples": 128
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1500.npz",
+        "samples": 133
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1501.npz",
+        "samples": 235
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1503.npz",
+        "samples": 59
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1504.npz",
+        "samples": 63
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1505.npz",
+        "samples": 58
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1506.npz",
+        "samples": 300
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1508.npz",
+        "samples": 163
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1509.npz",
+        "samples": 45
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1510.npz",
+        "samples": 175
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1511.npz",
+        "samples": 142
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1701.npz",
+        "samples": 100
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1702.npz",
+        "samples": 55
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1703.npz",
+        "samples": 98
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1704.npz",
+        "samples": 107
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1706.npz",
+        "samples": 80
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1707.npz",
+        "samples": 180
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1708.npz",
+        "samples": 210
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1709.npz",
+        "samples": 110
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1711.npz",
+        "samples": 88
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2000.npz",
+        "samples": 61
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2001.npz",
+        "samples": 89
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2002.npz",
+        "samples": 80
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2003.npz",
+        "samples": 64
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2004.npz",
+        "samples": 49
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2005.npz",
+        "samples": 365
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2006.npz",
+        "samples": 337
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2007.npz",
+        "samples": 59
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2008.npz",
+        "samples": 65
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2009.npz",
+        "samples": 540
+      },
+      {
+        "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33001.npz",
+        "samples": 151
+      },
+      {
+        "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33002.npz",
+        "samples": 166
+      },
+      {
+        "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33003.npz",
+        "samples": 203
+      },
+      {
+        "path": "/mnt/d/2027-1/AI/Assignment2/experiments/wood_feedback_20261210/corrections/wood_33004.npz",
+        "samples": 100
+      }
+    ],
+    "original_layout": {
+      "samples": 5138,
+      "accuracy": 0.6537563254184507,
+      "macro_recall": 0.45926021074616113,
+      "expected_sample_accuracy": 0.46576377749443054,
+      "classes": {
+        "forward": {
+          "support": 1972,
+          "recall": 0.9213995943204868,
+          "predicted_count": 2161,
+          "mean_probability_on_true_class": 0.700082004070282,
+          "confusions": {
+            "forward": 1817,
+            "chop": 42,
+            "turn_right_big": 28
+          }
+        },
+        "forward_jump": {
+          "support": 655,
+          "recall": 0.650381679389313,
+          "predicted_count": 798,
+          "mean_probability_on_true_class": 0.42681586742401123,
+          "confusions": {
+            "forward_jump": 426,
+            "chop": 88,
+            "forward": 59
+          }
+        },
+        "turn_left": {
+          "support": 197,
+          "recall": 0.14720812182741116,
+          "predicted_count": 72,
+          "mean_probability_on_true_class": 0.12611998617649078,
+          "confusions": {
+            "forward": 61,
+            "chop": 39,
+            "turn_left": 29
+          }
+        },
+        "turn_right": {
+          "support": 176,
+          "recall": 0.1590909090909091,
+          "predicted_count": 76,
+          "mean_probability_on_true_class": 0.13625513017177582,
+          "confusions": {
+            "forward": 49,
+            "chop": 32,
+            "turn_right": 28
+          }
+        },
+        "turn_left_big": {
+          "support": 296,
+          "recall": 0.35135135135135137,
+          "predicted_count": 201,
+          "mean_probability_on_true_class": 0.24196352064609528,
+          "confusions": {
+            "turn_left_big": 104,
+            "forward_jump": 52,
+            "forward": 48
+          }
+        },
+        "turn_right_big": {
+          "support": 490,
+          "recall": 0.30612244897959184,
+          "predicted_count": 265,
+          "mean_probability_on_true_class": 0.2317681908607483,
+          "confusions": {
+            "turn_right_big": 150,
+            "forward": 81,
+            "forward_jump": 79
+          }
+        },
+        "look_up": {
+          "support": 242,
+          "recall": 0.40082644628099173,
+          "predicted_count": 216,
+          "mean_probability_on_true_class": 0.26965755224227905,
+          "confusions": {
+            "look_up": 97,
+            "chop": 70,
+            "forward_jump": 37
+          }
+        },
+        "look_down": {
+          "support": 126,
+          "recall": 0.7698412698412699,
+          "predicted_count": 221,
+          "mean_probability_on_true_class": 0.49517565965652466,
+          "confusions": {
+            "look_down": 97,
+            "chop": 17,
+            "look_up": 10
+          }
+        },
+        "look_level": {
+          "support": 165,
+          "recall": 0.17575757575757575,
+          "predicted_count": 86,
+          "mean_probability_on_true_class": 0.17641790211200714,
+          "confusions": {
+            "chop": 51,
+            "forward_jump": 45,
+            "look_level": 29
+          }
+        },
+        "chop": {
+          "support": 819,
+          "recall": 0.7106227106227107,
+          "predicted_count": 1042,
+          "mean_probability_on_true_class": 0.4178212583065033,
+          "confusions": {
+            "chop": 582,
+            "forward_jump": 82,
+            "look_down": 46
+          }
+        }
+      },
+      "changed_predictions_vs_original": 0.0
+    },
+    "v120_shift": {
+      "samples": 5138,
+      "accuracy": 0.6494745036979369,
+      "macro_recall": 0.44901942450759114,
+      "expected_sample_accuracy": 0.46295711398124695,
+      "classes": {
+        "forward": {
+          "support": 1972,
+          "recall": 0.9320486815415822,
+          "predicted_count": 2281,
+          "mean_probability_on_true_class": 0.7178252935409546,
+          "confusions": {
+            "forward": 1838,
+            "chop": 36,
+            "turn_right": 22
+          }
+        },
+        "forward_jump": {
+          "support": 655,
+          "recall": 0.601526717557252,
+          "predicted_count": 718,
+          "mean_probability_on_true_class": 0.38074225187301636,
+          "confusions": {
+            "forward_jump": 394,
+            "forward": 94,
+            "chop": 80
+          }
+        },
+        "turn_left": {
+          "support": 197,
+          "recall": 0.16243654822335024,
+          "predicted_count": 79,
+          "mean_probability_on_true_class": 0.1329231858253479,
+          "confusions": {
+            "forward": 69,
+            "chop": 36,
+            "turn_left": 32
+          }
+        },
+        "turn_right": {
+          "support": 176,
+          "recall": 0.18181818181818182,
+          "predicted_count": 107,
+          "mean_probability_on_true_class": 0.14236299693584442,
+          "confusions": {
+            "forward": 58,
+            "turn_right": 32,
+            "chop": 29
+          }
+        },
+        "turn_left_big": {
+          "support": 296,
+          "recall": 0.34121621621621623,
+          "predicted_count": 194,
+          "mean_probability_on_true_class": 0.2354353368282318,
+          "confusions": {
+            "turn_left_big": 101,
+            "forward": 61,
+            "chop": 45
+          }
+        },
+        "turn_right_big": {
+          "support": 490,
+          "recall": 0.3040816326530612,
+          "predicted_count": 250,
+          "mean_probability_on_true_class": 0.22149531543254852,
+          "confusions": {
+            "turn_right_big": 149,
+            "forward": 86,
+            "forward_jump": 77
+          }
+        },
+        "look_up": {
+          "support": 242,
+          "recall": 0.4090909090909091,
+          "predicted_count": 239,
+          "mean_probability_on_true_class": 0.26871421933174133,
+          "confusions": {
+            "look_up": 99,
+            "chop": 69,
+            "forward_jump": 36
+          }
+        },
+        "look_down": {
+          "support": 126,
+          "recall": 0.6825396825396826,
+          "predicted_count": 185,
+          "mean_probability_on_true_class": 0.4505762457847595,
+          "confusions": {
+            "look_down": 86,
+            "chop": 21,
+            "look_up": 16
+          }
+        },
+        "look_level": {
+          "support": 165,
+          "recall": 0.1696969696969697,
+          "predicted_count": 79,
+          "mean_probability_on_true_class": 0.17253296077251434,
+          "confusions": {
+            "chop": 51,
+            "forward_jump": 37,
+            "look_level": 28
+          }
+        },
+        "chop": {
+          "support": 819,
+          "recall": 0.7057387057387058,
+          "predicted_count": 1006,
+          "mean_probability_on_true_class": 0.4078183174133301,
+          "confusions": {
+            "chop": 578,
+            "forward_jump": 74,
+            "forward": 38
+          }
+        }
+      },
+      "changed_predictions_vs_original": 0.08797197353055664
+    },
+    "shuffled_images": {
+      "samples": 5138,
+      "accuracy": 0.38497469832619696,
+      "macro_recall": 0.17700956735103343,
+      "expected_sample_accuracy": 0.2774428427219391,
+      "classes": {
+        "forward": {
+          "support": 1972,
+          "recall": 0.7003042596348884,
+          "predicted_count": 1982,
+          "mean_probability_on_true_class": 0.4803871512413025,
+          "confusions": {
+            "forward": 1381,
+            "chop": 180,
+            "look_down": 85
+          }
+        },
+        "forward_jump": {
+          "support": 655,
+          "recall": 0.43206106870229005,
+          "predicted_count": 960,
+          "mean_probability_on_true_class": 0.28585946559906006,
+          "confusions": {
+            "forward_jump": 283,
+            "chop": 153,
+            "forward": 67
+          }
+        },
+        "turn_left": {
+          "support": 197,
+          "recall": 0.03553299492385787,
+          "predicted_count": 99,
+          "mean_probability_on_true_class": 0.06701276451349258,
+          "confusions": {
+            "forward": 76,
+            "chop": 47,
+            "forward_jump": 29
+          }
+        },
+        "turn_right": {
+          "support": 176,
+          "recall": 0.03409090909090909,
+          "predicted_count": 112,
+          "mean_probability_on_true_class": 0.06695299595594406,
+          "confusions": {
+            "forward": 70,
+            "chop": 42,
+            "forward_jump": 24
+          }
+        },
+        "turn_left_big": {
+          "support": 296,
+          "recall": 0.05067567567567568,
+          "predicted_count": 202,
+          "mean_probability_on_true_class": 0.08205950260162354,
+          "confusions": {
+            "forward": 98,
+            "chop": 62,
+            "forward_jump": 55
+          }
+        },
+        "turn_right_big": {
+          "support": 490,
+          "recall": 0.07959183673469387,
+          "predicted_count": 274,
+          "mean_probability_on_true_class": 0.10635504871606827,
+          "confusions": {
+            "forward": 136,
+            "forward_jump": 113,
+            "chop": 100
+          }
+        },
+        "look_up": {
+          "support": 242,
+          "recall": 0.0743801652892562,
+          "predicted_count": 224,
+          "mean_probability_on_true_class": 0.09438010305166245,
+          "confusions": {
+            "chop": 69,
+            "forward_jump": 66,
+            "turn_right_big": 25
+          }
+        },
+        "look_down": {
+          "support": 126,
+          "recall": 0.047619047619047616,
+          "predicted_count": 198,
+          "mean_probability_on_true_class": 0.04866902530193329,
+          "confusions": {
+            "chop": 40,
+            "forward": 27,
+            "forward_jump": 22
+          }
+        },
+        "look_level": {
+          "support": 165,
+          "recall": 0.05454545454545454,
+          "predicted_count": 134,
+          "mean_probability_on_true_class": 0.11759575456380844,
+          "confusions": {
+            "forward_jump": 58,
+            "chop": 46,
+            "forward": 19
+          }
+        },
+        "chop": {
+          "support": 819,
+          "recall": 0.2612942612942613,
+          "predicted_count": 953,
+          "mean_probability_on_true_class": 0.17237547039985657,
+          "confusions": {
+            "forward_jump": 264,
+            "chop": 214,
+            "forward": 88
+          }
+        }
+      },
+      "changed_predictions_vs_original": 0.5519657454262359
+    },
+    "zero_images": {
+      "samples": 5138,
+      "accuracy": 0.4371350720124562,
+      "macro_recall": 0.2130259430975066,
+      "expected_sample_accuracy": 0.15743020176887512,
+      "classes": {
+        "forward": {
+          "support": 1972,
+          "recall": 0.7900608519269777,
+          "predicted_count": 1936,
+          "mean_probability_on_true_class": 0.18446029722690582,
+          "confusions": {
+            "forward": 1558,
+            "turn_right_big": 245,
+            "turn_left_big": 83
+          }
+        },
+        "forward_jump": {
+          "support": 655,
+          "recall": 0.549618320610687,
+          "predicted_count": 964,
+          "mean_probability_on_true_class": 0.19853000342845917,
+          "confusions": {
+            "forward_jump": 360,
+            "turn_right_big": 206,
+            "turn_left_big": 46
+          }
+        },
+        "turn_left": {
+          "support": 197,
+          "recall": 0.0,
+          "predicted_count": 6,
+          "mean_probability_on_true_class": 0.09936074167490005,
+          "confusions": {
+            "turn_right_big": 71,
+            "forward": 66,
+            "forward_jump": 34
+          }
+        },
+        "turn_right": {
+          "support": 176,
+          "recall": 0.0,
+          "predicted_count": 0,
+          "mean_probability_on_true_class": 0.0960143581032753,
+          "confusions": {
+            "turn_right_big": 77,
+            "forward": 54,
+            "forward_jump": 23
+          }
+        },
+        "turn_left_big": {
+          "support": 296,
+          "recall": 0.06418918918918919,
+          "predicted_count": 272,
+          "mean_probability_on_true_class": 0.1383458822965622,
+          "confusions": {
+            "turn_right_big": 139,
+            "forward": 80,
+            "forward_jump": 43
+          }
+        },
+        "turn_right_big": {
+          "support": 490,
+          "recall": 0.5346938775510204,
+          "predicted_count": 1706,
+          "mean_probability_on_true_class": 0.1600092649459839,
+          "confusions": {
+            "turn_right_big": 262,
+            "forward": 87,
+            "forward_jump": 80
+          }
+        },
+        "look_up": {
+          "support": 242,
+          "recall": 0.0,
+          "predicted_count": 0,
+          "mean_probability_on_true_class": 0.06523221731185913,
+          "confusions": {
+            "turn_right_big": 135,
+            "forward_jump": 60,
+            "look_down": 16
+          }
+        },
+        "look_down": {
+          "support": 126,
+          "recall": 0.15873015873015872,
+          "predicted_count": 185,
+          "mean_probability_on_true_class": 0.11060678958892822,
+          "confusions": {
+            "turn_right_big": 91,
+            "look_down": 20,
+            "forward": 7
+          }
+        },
+        "look_level": {
+          "support": 165,
+          "recall": 0.0,
+          "predicted_count": 0,
+          "mean_probability_on_true_class": 0.11941178888082504,
+          "confusions": {
+            "turn_right_big": 79,
+            "forward_jump": 60,
+            "forward": 13
+          }
+        },
+        "chop": {
+          "support": 819,
+          "recall": 0.03296703296703297,
+          "predicted_count": 69,
+          "mean_probability_on_true_class": 0.13410302996635437,
+          "confusions": {
+            "turn_right_big": 401,
+            "forward_jump": 249,
+            "look_down": 57
+          }
+        }
+      },
+      "changed_predictions_vs_original": 0.5110938108213312
+    }
+  },
+  "heldout": {
+    "episodes": [
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1104.npz",
+        "samples": 100
+      },
+      {
+        "path": "/home/nxz/AI_homework/524030910030/524030910030/results/retrain_food_tools_20261127/demos/wood_1109.npz",
+        "samples": 183
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1502.npz",
+        "samples": 86
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/third_log_train_01/demos/wood_1507.npz",
+        "samples": 34
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1700.npz",
+        "samples": 58
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1705.npz",
+        "samples": 145
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/tree_recovery_train_02/demos/wood_1710.npz",
+        "samples": 65
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2010.npz",
+        "samples": 63
+      },
+      {
+        "path": "/home/nxz/mc_hw/experiments/food_tools/runs/bc_safety_train_01/demos/wood_2011.npz",
+        "samples": 595
+      }
+    ],
+    "original_layout": {
+      "samples": 1329,
+      "accuracy": 0.5620767494356659,
+      "macro_recall": 0.3066798994274568,
+      "expected_sample_accuracy": 0.406059592962265,
+      "classes": {
+        "forward": {
+          "support": 541,
+          "recall": 0.9500924214417745,
+          "predicted_count": 609,
+          "mean_probability_on_true_class": 0.7176768779754639,
+          "confusions": {
+            "forward": 514,
+            "chop": 13,
+            "look_down": 8
+          }
+        },
+        "forward_jump": {
+          "support": 206,
+          "recall": 0.2087378640776699,
+          "predicted_count": 118,
+          "mean_probability_on_true_class": 0.15443626046180725,
+          "confusions": {
+            "chop": 68,
+            "forward_jump": 43,
+            "look_up": 29
+          }
+        },
+        "turn_left": {
+          "support": 63,
+          "recall": 0.2222222222222222,
+          "predicted_count": 18,
+          "mean_probability_on_true_class": 0.15467628836631775,
+          "confusions": {
+            "chop": 17,
+            "forward": 15,
+            "turn_left": 14
+          }
+        },
+        "turn_right": {
+          "support": 40,
+          "recall": 0.075,
+          "predicted_count": 25,
+          "mean_probability_on_true_class": 0.09290869534015656,
+          "confusions": {
+            "chop": 14,
+            "forward": 11,
+            "forward_jump": 5
+          }
+        },
+        "turn_left_big": {
+          "support": 49,
+          "recall": 0.24489795918367346,
+          "predicted_count": 33,
+          "mean_probability_on_true_class": 0.15844370424747467,
+          "confusions": {
+            "turn_left_big": 12,
+            "forward": 9,
+            "forward_jump": 9
+          }
+        },
+        "turn_right_big": {
+          "support": 80,
+          "recall": 0.0125,
+          "predicted_count": 13,
+          "mean_probability_on_true_class": 0.1067252904176712,
+          "confusions": {
+            "forward": 26,
+            "chop": 14,
+            "forward_jump": 13
+          }
+        },
+        "look_up": {
+          "support": 48,
+          "recall": 0.4375,
+          "predicted_count": 95,
+          "mean_probability_on_true_class": 0.2743329107761383,
+          "confusions": {
+            "look_up": 21,
+            "chop": 10,
+            "look_down": 5
+          }
+        },
+        "look_down": {
+          "support": 23,
+          "recall": 0.17391304347826086,
+          "predicted_count": 60,
+          "mean_probability_on_true_class": 0.1981906294822693,
+          "confusions": {
+            "chop": 18,
+            "look_down": 4,
+            "turn_right_big": 1
+          }
+        },
+        "look_level": {
+          "support": 31,
+          "recall": 0.22580645161290322,
+          "predicted_count": 64,
+          "mean_probability_on_true_class": 0.1493663489818573,
+          "confusions": {
+            "forward_jump": 8,
+            "look_level": 7,
+            "chop": 6
+          }
+        },
+        "chop": {
+          "support": 248,
+          "recall": 0.5161290322580645,
+          "predicted_count": 294,
+          "mean_probability_on_true_class": 0.2720028758049011,
+          "confusions": {
+            "chop": 128,
+            "forward_jump": 34,
+            "look_down": 25
+          }
+        }
+      },
+      "changed_predictions_vs_original": 0.0
+    },
+    "v120_shift": {
+      "samples": 1329,
+      "accuracy": 0.5500376222723853,
+      "macro_recall": 0.2807362605987084,
+      "expected_sample_accuracy": 0.4138941466808319,
+      "classes": {
+        "forward": {
+          "support": 541,
+          "recall": 0.9482439926062847,
+          "predicted_count": 625,
+          "mean_probability_on_true_class": 0.7418165802955627,
+          "confusions": {
+            "forward": 513,
+            "chop": 11,
+            "look_down": 8
+          }
+        },
+        "forward_jump": {
+          "support": 206,
+          "recall": 0.22815533980582525,
+          "predicted_count": 138,
+          "mean_probability_on_true_class": 0.15809080004692078,
+          "confusions": {
+            "chop": 65,
+            "forward_jump": 47,
+            "look_up": 29
+          }
+        },
+        "turn_left": {
+          "support": 63,
+          "recall": 0.20634920634920634,
+          "predicted_count": 18,
+          "mean_probability_on_true_class": 0.15550853312015533,
+          "confusions": {
+            "chop": 16,
+            "forward": 15,
+            "turn_left": 13
+          }
+        },
+        "turn_right": {
+          "support": 40,
+          "recall": 0.1,
+          "predicted_count": 28,
+          "mean_probability_on_true_class": 0.0974336713552475,
+          "confusions": {
+            "forward": 11,
+            "forward_jump": 10,
+            "chop": 9
+          }
+        },
+        "turn_left_big": {
+          "support": 49,
+          "recall": 0.16326530612244897,
+          "predicted_count": 26,
+          "mean_probability_on_true_class": 0.1488487422466278,
+          "confusions": {
+            "forward": 13,
+            "forward_jump": 9,
+            "turn_left_big": 8
+          }
+        },
+        "turn_right_big": {
+          "support": 80,
+          "recall": 0.0,
+          "predicted_count": 6,
+          "mean_probability_on_true_class": 0.10198788344860077,
+          "confusions": {
+            "forward": 27,
+            "forward_jump": 15,
+            "look_up": 10
+          }
+        },
+        "look_up": {
+          "support": 48,
+          "recall": 0.4583333333333333,
+          "predicted_count": 98,
+          "mean_probability_on_true_class": 0.2665204703807831,
+          "confusions": {
+            "look_up": 22,
+            "chop": 8,
+            "forward": 6
+          }
+        },
+        "look_down": {
+          "support": 23,
+          "recall": 0.13043478260869565,
+          "predicted_count": 58,
+          "mean_probability_on_true_class": 0.16162064671516418,
+          "confusions": {
+            "chop": 19,
+            "look_down": 3,
+            "forward_jump": 1
+          }
+        },
+        "look_level": {
+          "support": 31,
+          "recall": 0.0967741935483871,
+          "predicted_count": 64,
+          "mean_probability_on_true_class": 0.14352111518383026,
+          "confusions": {
+            "forward_jump": 10,
+            "chop": 7,
+            "look_up": 4
+          }
+        },
+        "chop": {
+          "support": 248,
+          "recall": 0.47580645161290325,
+          "predicted_count": 268,
+          "mean_probability_on_true_class": 0.2664090692996979,
+          "confusions": {
+            "chop": 118,
+            "forward_jump": 35,
+            "look_level": 27
+          }
+        }
+      },
+      "changed_predictions_vs_original": 0.08051166290443942
+    },
+    "shuffled_images": {
+      "samples": 1329,
+      "accuracy": 0.3972911963882618,
+      "macro_recall": 0.1590733359318408,
+      "expected_sample_accuracy": 0.281972199678421,
+      "classes": {
+        "forward": {
+          "support": 541,
+          "recall": 0.7282809611829945,
+          "predicted_count": 553,
+          "mean_probability_on_true_class": 0.4939045011997223,
+          "confusions": {
+            "forward": 394,
+            "look_down": 51,
+            "chop": 40
+          }
+        },
+        "forward_jump": {
+          "support": 206,
+          "recall": 0.32038834951456313,
+          "predicted_count": 190,
+          "mean_probability_on_true_class": 0.2180161029100418,
+          "confusions": {
+            "forward_jump": 66,
+            "chop": 49,
+            "look_level": 23
+          }
+        },
+        "turn_left": {
+          "support": 63,
+          "recall": 0.0,
+          "predicted_count": 23,
+          "mean_probability_on_true_class": 0.06107905134558678,
+          "confusions": {
+            "forward": 28,
+            "chop": 11,
+            "forward_jump": 8
+          }
+        },
+        "turn_right": {
+          "support": 40,
+          "recall": 0.025,
+          "predicted_count": 33,
+          "mean_probability_on_true_class": 0.05204975605010986,
+          "confusions": {
+            "forward": 17,
+            "forward_jump": 10,
+            "chop": 7
+          }
+        },
+        "turn_left_big": {
+          "support": 49,
+          "recall": 0.0,
+          "predicted_count": 35,
+          "mean_probability_on_true_class": 0.07229853421449661,
+          "confusions": {
+            "forward_jump": 13,
+            "forward": 12,
+            "chop": 9
+          }
+        },
+        "turn_right_big": {
+          "support": 80,
+          "recall": 0.0,
+          "predicted_count": 24,
+          "mean_probability_on_true_class": 0.07701200246810913,
+          "confusions": {
+            "forward": 27,
+            "chop": 17,
+            "forward_jump": 12
+          }
+        },
+        "look_up": {
+          "support": 48,
+          "recall": 0.20833333333333334,
+          "predicted_count": 93,
+          "mean_probability_on_true_class": 0.12230399996042252,
+          "confusions": {
+            "chop": 14,
+            "look_up": 10,
+            "forward_jump": 7
+          }
+        },
+        "look_down": {
+          "support": 23,
+          "recall": 0.08695652173913043,
+          "predicted_count": 91,
+          "mean_probability_on_true_class": 0.07770964503288269,
+          "confusions": {
+            "chop": 10,
+            "forward": 3,
+            "forward_jump": 3
+          }
+        },
+        "look_level": {
+          "support": 31,
+          "recall": 0.0,
+          "predicted_count": 64,
+          "mean_probability_on_true_class": 0.13534675538539886,
+          "confusions": {
+            "chop": 11,
+            "forward_jump": 9,
+            "look_up": 6
+          }
+        },
+        "chop": {
+          "support": 248,
+          "recall": 0.2217741935483871,
+          "predicted_count": 223,
+          "mean_probability_on_true_class": 0.14169421792030334,
+          "confusions": {
+            "forward_jump": 61,
+            "chop": 55,
+            "forward": 48
+          }
+        }
+      },
+      "changed_predictions_vs_original": 0.5364936042136945
+    },
+    "zero_images": {
+      "samples": 1329,
+      "accuracy": 0.41309255079006774,
+      "macro_recall": 0.17641232899669385,
+      "expected_sample_accuracy": 0.1504538208246231,
+      "classes": {
+        "forward": {
+          "support": 541,
+          "recall": 0.7985212569316081,
+          "predicted_count": 523,
+          "mean_probability_on_true_class": 0.18022572994232178,
+          "confusions": {
+            "forward": 432,
+            "turn_right_big": 51,
+            "look_down": 34
+          }
+        },
+        "forward_jump": {
+          "support": 206,
+          "recall": 0.3737864077669903,
+          "predicted_count": 212,
+          "mean_probability_on_true_class": 0.15026916563510895,
+          "confusions": {
+            "turn_right_big": 119,
+            "forward_jump": 77,
+            "turn_left_big": 6
+          }
+        },
+        "turn_left": {
+          "support": 63,
+          "recall": 0.0,
+          "predicted_count": 1,
+          "mean_probability_on_true_class": 0.09123317897319794,
+          "confusions": {
+            "turn_right_big": 32,
+            "forward": 20,
+            "forward_jump": 6
+          }
+        },
+        "turn_right": {
+          "support": 40,
+          "recall": 0.0,
+          "predicted_count": 0,
+          "mean_probability_on_true_class": 0.08708741515874863,
+          "confusions": {
+            "turn_right_big": 15,
+            "forward": 11,
+            "forward_jump": 11
+          }
+        },
+        "turn_left_big": {
+          "support": 49,
+          "recall": 0.04081632653061224,
+          "predicted_count": 41,
+          "mean_probability_on_true_class": 0.142225980758667,
+          "confusions": {
+            "turn_right_big": 19,
+            "forward_jump": 16,
+            "forward": 11
+          }
+        },
+        "turn_right_big": {
+          "support": 80,
+          "recall": 0.4125,
+          "predicted_count": 485,
+          "mean_probability_on_true_class": 0.16147229075431824,
+          "confusions": {
+            "turn_right_big": 33,
+            "forward": 22,
+            "forward_jump": 17
+          }
+        },
+        "look_up": {
+          "support": 48,
+          "recall": 0.0,
+          "predicted_count": 0,
+          "mean_probability_on_true_class": 0.0643325001001358,
+          "confusions": {
+            "turn_right_big": 30,
+            "forward_jump": 8,
+            "forward": 6
+          }
+        },
+        "look_down": {
+          "support": 23,
+          "recall": 0.13043478260869565,
+          "predicted_count": 64,
+          "mean_probability_on_true_class": 0.09557104110717773,
+          "confusions": {
+            "turn_right_big": 19,
+            "look_down": 3,
+            "forward": 1
+          }
+        },
+        "look_level": {
+          "support": 31,
+          "recall": 0.0,
+          "predicted_count": 0,
+          "mean_probability_on_true_class": 0.1172647699713707,
+          "confusions": {
+            "turn_right_big": 21,
+            "forward_jump": 8,
+            "turn_left_big": 2
+          }
+        },
+        "chop": {
+          "support": 248,
+          "recall": 0.008064516129032258,
+          "predicted_count": 3,
+          "mean_probability_on_true_class": 0.13490413129329681,
+          "confusions": {
+            "turn_right_big": 146,
+            "forward_jump": 62,
+            "forward": 19
+          }
+        }
+      },
+      "changed_predictions_vs_original": 0.563581640331076
+    }
+  }
+}

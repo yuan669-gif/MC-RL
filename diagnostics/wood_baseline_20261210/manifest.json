@@ -1,0 +1,30 @@
+{
+  "seeds": [
+    32011,
+    32023,
+    32047,
+    32083
+  ],
+  "modes": [
+    "sample",
+    "argmax"
+  ],
+  "ticks": 2400,
+  "policy_seed": 0,
+  "official_environment": "v1.2.0",
+  "action_repeat": 1,
+  "resolution": [
+    64,
+    64
+  ],
+  "checkpoint_sha256": "3861aa6c68abe0752d9ef6b37c2719d518bd7cdd086b1011e2cacc7b1ddb0fd8",
+  "script_sha256": "c8726bb3b34013114a676eeee2d74d1ea2bf43976a4b649158b443837afb4e66",
+  "changes": "wood branch only; no recipes, food or survival phase; unchanged movement/water safety",
+  "training": false,
+  "purpose": "development diagnostic, not final heldout score",
+  "reserved_seeds": [
+    32149,
+    32211
+  ],
+  "stopping": "3 logs in inventory, death, or tick budget; one Minecraft instance"
+}

@@ -1,0 +1,17 @@
+{
+  "epoch": 7,
+  "mode": "approach",
+  "passed": false,
+  "balanced_action_accuracy": 0.28104575163398693,
+  "movement_recall": 0.022222222222222223,
+  "validation_loss": 2.203089282197772,
+  "attack": {
+    "passed": false,
+    "threshold": null,
+    "tp": 0,
+    "fp": 0,
+    "fn": 0,
+    "precision": 0.0,
+    "recall": 0.0
+  }
+}

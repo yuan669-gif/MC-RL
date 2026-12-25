@@ -1,0 +1,9 @@
+{
+  "seed": 33401,
+  "decisions": 70,
+  "ticks": 1200,
+  "logs": 2.0,
+  "elapsed": 52.65764331817627,
+  "alignment_checks_passed": true,
+  "expert_execution_count": 28
+}

@@ -1,0 +1,39 @@
+{
+  "status": "COMPLETE",
+  "completed_at": "2026-12-18 15:57:27",
+  "used_test_for_selection": false,
+  "selection_file": "experiments/hunt_20261214/native_128/yolo_02/FROZEN_SELECTION.json",
+  "selection_sha256": "86110cebcf37d0a15b33fd2e31418a4dc0c396c63a6efecefb72279481762320",
+  "configs": {
+    "A_final": {
+      "epoch": 40,
+      "threshold": 0.84,
+      "weight_sha256": "c4e79c7de7e587add7e0f77283610518a9054c4de8455f6faedc87231790f652"
+    },
+    "A_cal_best": {
+      "epoch": 12,
+      "threshold": 0.64,
+      "weight_sha256": "cdcae8578dec63e96ba5432b750978964e99437501b99125a8127b0de9a8a465"
+    },
+    "B_final": {
+      "epoch": 40,
+      "threshold": 0.76,
+      "weight_sha256": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830"
+    },
+    "B_cal_best": {
+      "epoch": 14,
+      "threshold": 0.56,
+      "weight_sha256": "3dc8769f0b09ddf810e143ed23032ccd7aaec211bf4c2e3e85e5694d67bd81d5"
+    }
+  },
+  "test": {
+    "frames": 2221,
+    "objects": 1313,
+    "backgrounds": 922,
+    "local_objects": 648,
+    "local_backgrounds": 720,
+    "public_objects": 665,
+    "public_backgrounds": 202
+  },
+  "note": "All four configurations were evaluated after preference freezing; no threshold/epoch change followed TEST."
+}

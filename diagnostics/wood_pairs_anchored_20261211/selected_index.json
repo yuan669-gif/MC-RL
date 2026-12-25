@@ -1,0 +1,4321 @@
+[
+  {
+    "seed": 33401,
+    "row": 49,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.68084515794814,
+      "y": 73.75374910140522,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3538036346435547
+    },
+    "frame_sha256": "52e6eb340d15b5e61f71b2a3af3a25d4e4a1d7dd8119a14d9291c5acc5ec74c1"
+  },
+  {
+    "seed": 33401,
+    "row": 58,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.27346773331053,
+      "y": 73.73451774502517,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.015357494354248
+    },
+    "frame_sha256": "670a5227dc46e88f41c304c8fa795d43c1cfd73f6695d78e7c9f390ca30a7d0c"
+  },
+  {
+    "seed": 33401,
+    "row": 67,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 0,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.72378153850688,
+      "z": 251.03243010561445,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 1.826414704322815
+    },
+    "frame_sha256": "4fab53aa1670bd7ad958a103d402b00be93561d7977c6a45ace0310ef395bd95"
+  },
+  {
+    "seed": 33401,
+    "row": 76,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.73572303328639,
+      "z": 251.3233318193734,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.036569118499756
+    },
+    "frame_sha256": "501f247cc6a67c8e0d01757f8b22e668b268b647707a991d7a793306f45b3889"
+  },
+  {
+    "seed": 33401,
+    "row": 85,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.75240843128526,
+      "z": 251.69447489539877,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.330209493637085
+    },
+    "frame_sha256": "0ee8a61af6638006deead14fac661cc6e838230d348361818b3f84cda8381912"
+  },
+  {
+    "seed": 33401,
+    "row": 95,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.68084527092603,
+      "y": 73.50771302015684,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3526816368103027
+    },
+    "frame_sha256": "ae6054a83f1dfc751d033bef2137c404a15000ae970fe6b4837c622a424d2aab"
+  },
+  {
+    "seed": 33401,
+    "row": 104,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.27346775194047,
+      "y": 73.52385841096306,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.014396905899048
+    },
+    "frame_sha256": "a892e8ba2923d73d3c0a3cbb78b8fadf472faa597ad18836b3cbeeb20fd016d8"
+  },
+  {
+    "seed": 33401,
+    "row": 113,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.53287183106411,
+      "z": 251.0324300384641,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 1.8255441188812256
+    },
+    "frame_sha256": "411889d779d40639f6780f6bd80653226997a9c271cfc14cf5c4af74d52ede8c"
+  },
+  {
+    "seed": 33401,
+    "row": 122,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.52284653769422,
+      "z": 251.32333165652764,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.0355982780456543
+    },
+    "frame_sha256": "67bdf3971824d31c710e6035310fcda67fb3a72e76cf44f1272a1c3b6377ebe1"
+  },
+  {
+    "seed": 33401,
+    "row": 131,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.508838561518,
+      "z": 251.69447489452682,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.329098701477051
+    },
+    "frame_sha256": "8c73138922052439b5a3a38002446c5490f2becbd6d046bc35e298a011fd4ae7"
+  },
+  {
+    "seed": 33401,
+    "row": 141,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.6808451786997,
+      "y": 73.25896126333326,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.377572536468506
+    },
+    "frame_sha256": "8f1983fe78a23171169a4c87e4c497945ab59c22cb040a809131fdcef2d1fd8f"
+  },
+  {
+    "seed": 33401,
+    "row": 150,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.27346783239705,
+      "y": 73.31087386246242,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.0357089042663574
+    },
+    "frame_sha256": "04cad5c41fdca21adb4ee0a3b537c3d9c299922308e0f738e04bedb72a38b0ac"
+  },
+  {
+    "seed": 33401,
+    "row": 159,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 0,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.33985491170513,
+      "z": 251.0324300642574,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 1.8448580503463745
+    },
+    "frame_sha256": "4674da683eb92cdd00d41ba4aec453f1dfc27b0f043aa3438fa7ca82bff1acaa"
+  },
+  {
+    "seed": 33401,
+    "row": 168,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.30762037271556,
+      "z": 251.3233316237485,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.0571343898773193
+    },
+    "frame_sha256": "f1be7afc918ce0ecd376c8b301883f0eadfc01d70fafc583c558e5f2ef536e0c"
+  },
+  {
+    "seed": 33401,
+    "row": 177,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.26258024082662,
+      "z": 251.69447485760682,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3537402153015137
+    },
+    "frame_sha256": "a2e403b3967c256769a595e50342cf8048d540ae1e92c47faedb6aa3629638f0"
+  },
+  {
+    "seed": 33401,
+    "row": 217,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 189.83750676640193,
+      "y": 74.4839239285829,
+      "z": 255.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 11.836055755615234
+    },
+    "frame_sha256": "f964687b7563b8f97784d58f644ca0dea9eb9754eaa99a782109255147f72ae4"
+  },
+  {
+    "seed": 33401,
+    "row": 226,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.4971129201121,
+      "y": 73.87409205715747,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.4811487197875977
+    },
+    "frame_sha256": "9838e844f62575542c8733ee7553816499ccac105be7db28859a88bfe45cb9e2"
+  },
+  {
+    "seed": 33401,
+    "row": 235,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 0,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.84774095500768,
+      "z": 251.03235141813357,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.1201295852661133
+    },
+    "frame_sha256": "f047f03a746c8e19ae4bd9f6ec943fefc26ea2423aca5f3e421008180228739d"
+  },
+  {
+    "seed": 33401,
+    "row": 244,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.87394568594617,
+      "z": 251.52878544757462,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.4791433811187744
+    },
+    "frame_sha256": "fd8da6185eecaccf7775d17449be5672610b9e4f6d3a14aadac40ac86db8170b"
+  },
+  {
+    "seed": 33401,
+    "row": 253,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 197.0,
+      "y": 75.82806153907092,
+      "z": 273.64373809759473,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 30.251205444335938
+    },
+    "frame_sha256": "0f26c90cf012141e29374c807b2741a9af5b41125787f1aa8f6b2fcd4f989791"
+  },
+  {
+    "seed": 33401,
+    "row": 263,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 196.55667579532093,
+      "y": 73.0,
+      "z": 259.0492365151111,
+      "type": "grass",
+      "prop_snowy": false,
+      "inRange": false,
+      "distance": 19.65923309326172
+    },
+    "frame_sha256": "0bf009ce0f4c6f4c721191afe5389072ca4b37460f2cb9fd6c480671add8020d"
+  },
+  {
+    "seed": 33401,
+    "row": 272,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.49711261177958,
+      "y": 73.51045217565816,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.473590850830078
+    },
+    "frame_sha256": "c5a2654b75714abef204233afc53b1f3935f42244ed9841f7ab536e6c95a1822"
+  },
+  {
+    "seed": 33401,
+    "row": 281,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.52181303565315,
+      "z": 251.03235140229123,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.1133553981781006
+    },
+    "frame_sha256": "95349bba037cbb9647060028a6cf52f71614ce703f71781aef68f5e9e503c266"
+  },
+  {
+    "seed": 33401,
+    "row": 290,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.5105152755935,
+      "z": 251.5287853522819,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.471590042114258
+    },
+    "frame_sha256": "8b2937457c8bb0e62f3f8296c060e2cb0f6d531147ebf35ec6e870cea21425dd"
+  },
+  {
+    "seed": 33401,
+    "row": 299,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 195.0,
+      "y": 72.77825530830127,
+      "z": 270.7795278856992,
+      "type": "grass",
+      "prop_snowy": false,
+      "inRange": false,
+      "distance": 26.690410614013672
+    },
+    "frame_sha256": "51a0e13b4763b84c8ffb7aeea352371b208a82ab75facfc4f273e9e6da4332b3"
+  },
+  {
+    "seed": 33401,
+    "row": 309,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 185.09999999403954,
+      "y": 72.76002102737655,
+      "z": 252.14499169047002,
+      "type": "tallgrass",
+      "prop_type": "tall_grass",
+      "inRange": false,
+      "distance": 6.331877708435059
+    },
+    "frame_sha256": "781f5d942248463c5eec17c609987e35de0ea2bf621f6f4dee7fff3f64cee1ad"
+  },
+  {
+    "seed": 33401,
+    "row": 318,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.49711267666123,
+      "y": 73.14405049074426,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.5043344497680664
+    },
+    "frame_sha256": "74cc0d1a5639052da9cdda372a3acf5692421d799a9170c186e54777274ea6b9"
+  },
+  {
+    "seed": 33401,
+    "row": 327,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 0,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.19340974781011,
+      "z": 251.03235126374938,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.1409108638763428
+    },
+    "frame_sha256": "b3618390f54426d2d768d6b65d86b9cf239f6ce6e99d3e0f8b362a62dc91e732"
+  },
+  {
+    "seed": 33401,
+    "row": 336,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.14432464178878,
+      "z": 251.52878544324415,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.5023159980773926
+    },
+    "frame_sha256": "baf9caa4b0ca97336371d8af7f19190d6dacc7a9cad12a19c4f8bdd7ead3066a"
+  },
+  {
+    "seed": 33401,
+    "row": 345,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 190.0,
+      "y": 71.16014283646052,
+      "z": 263.61899894268583,
+      "type": "grass",
+      "prop_snowy": false,
+      "inRange": false,
+      "distance": 18.11150550842285
+    },
+    "frame_sha256": "85fdc0439f761c05e78aac8703f6da9bcf720c8e92f10f992cfadbec1b0362d2"
+  },
+  {
+    "seed": 33401,
+    "row": 387,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 190.53061328652743,
+      "y": 74.79038989286778,
+      "z": 255.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 14.129033088684082
+    },
+    "frame_sha256": "a0fc267c393f70a17aefbe6a57404274f93abda9a5a97e75913a2aa37c319acb"
+  },
+  {
+    "seed": 33401,
+    "row": 396,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.7948091734451,
+      "y": 74.07051079475877,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.438599109649658
+    },
+    "frame_sha256": "16762c1678ae07f2f165faebfea776091a59e2fc60594b30e2081b8444727817"
+  },
+  {
+    "seed": 33401,
+    "row": 405,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 0,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 74.02161818640228,
+      "z": 251.03224611377703,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 4.848363876342773
+    },
+    "frame_sha256": "0bf8ce198670e5137432071312639a788e67cca0d71ce49ae07d33af0c9215ac"
+  },
+  {
+    "seed": 33401,
+    "row": 414,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 74.06782988528582,
+      "z": 251.80305905297112,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.406235218048096
+    },
+    "frame_sha256": "98958b8ab4062feecdb6be75359634e9cbbb5963b63c890cc2f64f14aa75b3e7"
+  },
+  {
+    "seed": 33401,
+    "row": 423,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 197.0,
+      "y": 76.31021186397234,
+      "z": 274.2680760211434,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 32.476436614990234
+    },
+    "frame_sha256": "da685da9b6990731e050a787900473a53ce7fb9416f210a325f869ec06a3b336"
+  },
+  {
+    "seed": 33401,
+    "row": 433,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 195.0,
+      "y": 73.20177928858023,
+      "z": 257.69342929531314,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 19.303241729736328
+    },
+    "frame_sha256": "ffd368e320e46e0885aa3d9fc56b4cb08c30752f7eb6d90bc3324a93fcea4250"
+  },
+  {
+    "seed": 33401,
+    "row": 442,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.79480906641928,
+      "y": 73.5025456378216,
+      "z": 251.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.421180248260498
+    },
+    "frame_sha256": "ae2c63689ad7336bc3bd2670305061f7427b7002b3374a9c523a7125685f23d6"
+  },
+  {
+    "seed": 33401,
+    "row": 451,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.51529261286481,
+      "z": 251.03224590146104,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 4.832835674285889
+    },
+    "frame_sha256": "36ed687ef02cce6114ef7cb2f3e3156251d18a94df5c9946dcc0aef62e554680"
+  },
+  {
+    "seed": 33401,
+    "row": 460,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.50324458226834,
+      "z": 251.80305918135454,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.388920307159424
+    },
+    "frame_sha256": "2dd4e2f76495263168992ee4ab6bbf132da26a33c48b4ae3e3238ca5920f41d6"
+  },
+  {
+    "seed": 33401,
+    "row": 469,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 194.85019232571548,
+      "y": 73.0,
+      "z": 271.18932568127747,
+      "type": "grass",
+      "prop_snowy": false,
+      "inRange": false,
+      "distance": 28.616491317749023
+    },
+    "frame_sha256": "57b41a49ab71eb34c3bfbfb9d5e1b7c02bbaafd762d6f4d768a46b59a12b3965"
+  },
+  {
+    "seed": 33401,
+    "row": 479,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.647557836989,
+      "y": 73.0,
+      "z": 250.2493600591534,
+      "type": "grass",
+      "prop_snowy": false,
+      "inRange": false,
+      "distance": 4.915863990783691
+    },
+    "frame_sha256": "46e141fd73ba02cd3ac5f3e3c13b915ee66f9b0103df6ae11dd3616ebe383299"
+  },
+  {
+    "seed": 33401,
+    "row": 488,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.36136204286308,
+      "y": 73.0,
+      "z": 250.67243750425322,
+      "type": "grass",
+      "prop_snowy": false,
+      "inRange": false,
+      "distance": 4.915863513946533
+    },
+    "frame_sha256": "872cb65db4e77d28501325b99bf57e56f3f3651ea90c3682087a7d80f41ef484"
+  },
+  {
+    "seed": 33401,
+    "row": 497,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 0,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 73.0057094537416,
+      "z": 251.03224607019504,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 4.870594501495361
+    },
+    "frame_sha256": "625b049aed8f8fd3fdce12fd1b42fe482eb7f4e0301633060c4e5faa291e5bed"
+  },
+  {
+    "seed": 33401,
+    "row": 506,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 182.0,
+      "y": 72.9350268786758,
+      "z": 251.80305900807699,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.431023597717285
+    },
+    "frame_sha256": "2c3b8d47bd2e7e5c9688578144c5cbfed0d783ff9fa857b4b5813b6bf24cde11"
+  },
+  {
+    "seed": 33401,
+    "row": 515,
+    "target_block": [
+      182,
+      73,
+      251
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": 187.80509485690442,
+      "y": 71.54712824097554,
+      "z": 261.09999999403954,
+      "type": "tallgrass",
+      "prop_type": "tall_grass",
+      "inRange": false,
+      "distance": 16.43541145324707
+    },
+    "frame_sha256": "e063731f8d3f2d0f0e98991c3f4950dab0466bd9b4eede69aade46330ae50509"
+  },
+  {
+    "seed": 33424,
+    "row": 46,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.84511415499117,
+      "y": 72.74170170892316,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.1417856216430664
+    },
+    "frame_sha256": "9e5dc5506f9c53fb0953071af723cc1690faeee4eaf164bec598e3fe9da84331"
+  },
+  {
+    "seed": 33424,
+    "row": 55,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.6095498444129,
+      "y": 72.73679319934573,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.0554025173187256
+    },
+    "frame_sha256": "bd56eab0262ec8b5ef202e5d1aa2d668a4118e66c919e5a8310548cce09a57df"
+  },
+  {
+    "seed": 33424,
+    "row": 64,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 0,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.3897431691959,
+      "y": 72.73345720059949,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 1.9966933727264404
+    },
+    "frame_sha256": "ae6760488da5899a4b10f2b1e642cd384cd610c8985a6b3d58634ffa5c359c8f"
+  },
+  {
+    "seed": 33424,
+    "row": 73,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.1800954430651,
+      "y": 72.73149692941989,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 1.9621952772140503
+    },
+    "frame_sha256": "30920fe58eaebaeff947d87ca5eb72a88e06fbd40595bef2aac17606bcdba481"
+  },
+  {
+    "seed": 33424,
+    "row": 82,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.01419487197967,
+      "y": 73.01537702168058,
+      "z": 219.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 6.958101749420166
+    },
+    "frame_sha256": "e704497fb6829a7803e749ae7e78fa5a208d2779179584a2cc274e7b0b9e7e2f"
+  },
+  {
+    "seed": 33424,
+    "row": 92,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.84511410239514,
+      "y": 72.51762175145176,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.1407744884490967
+    },
+    "frame_sha256": "ca82437817d4d99b0649739e13820493c671199c620dd9e75f0d0975eafc1473"
+  },
+  {
+    "seed": 33424,
+    "row": 101,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.6095498935038,
+      "y": 72.52175089725519,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.0544321537017822
+    },
+    "frame_sha256": "2c4aec43bf26323627c5065f0835f89d26c39f2e745f099964de9106200aa112"
+  },
+  {
+    "seed": 33424,
+    "row": 110,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.38974315804853,
+      "y": 72.5245572186749,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 1.9957507848739624
+    },
+    "frame_sha256": "394d3dd943a7e522428f92b32bc954bfb61b76e41819c6513f41b7b755265e60"
+  },
+  {
+    "seed": 33424,
+    "row": 119,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.18009543306584,
+      "y": 72.52620624642088,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 1.9612690210342407
+    },
+    "frame_sha256": "1edf05c1fe0f7dc0106a233b0a8ba4d03c27242b3b61411e2110642da524fd14"
+  },
+  {
+    "seed": 33424,
+    "row": 128,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.01419487099054,
+      "y": 72.28739982715298,
+      "z": 219.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 6.954816818237305
+    },
+    "frame_sha256": "6da48e7253ee0b3cfe8a89427f062b95de83c0bacef8b937713efda3767e8079"
+  },
+  {
+    "seed": 33424,
+    "row": 138,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.84511418626374,
+      "y": 72.29127182618875,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.163445472717285
+    },
+    "frame_sha256": "dca44c3162b83ac115981a0e30d87efd4dcc2e72a3eaedcfcac71d998f68cec3"
+  },
+  {
+    "seed": 33424,
+    "row": 147,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.60954987935736,
+      "y": 72.30453019576373,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.076188802719116
+    },
+    "frame_sha256": "efe01260267e7b595328e563a796db4ee049cc8b4c4d32877a7c66a5ba2c43a7"
+  },
+  {
+    "seed": 33424,
+    "row": 156,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 0,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.38974317455404,
+      "y": 72.31354105724905,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.016885995864868
+    },
+    "frame_sha256": "b89e567e2bfe3e17ad9c507c26b55a8f1bee28da028f959c6237db83baa46cb4"
+  },
+  {
+    "seed": 33424,
+    "row": 165,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.18009544470465,
+      "y": 72.31883594494045,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 1.982038974761963
+    },
+    "frame_sha256": "5beb9628ed329d570b2d0d64206666f5a5e3e6e5b066a21a0e03411df8864462"
+  },
+  {
+    "seed": 33424,
+    "row": 174,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.0297267393558,
+      "y": 71.24457564429478,
+      "z": 217.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 9.05202579498291
+    },
+    "frame_sha256": "4f440a217b5fda7c1e9f66d44bd526a4bb8804a4a4e850cb199af341de9e7cd0"
+  },
+  {
+    "seed": 33424,
+    "row": 214,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": -1,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": null,
+    "frame_sha256": "e49141bb535c3d662c6abec66f873c9c3d9a0fa8572dedd580176dc9741d5eac"
+  },
+  {
+    "seed": 33424,
+    "row": 223,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.7516029169571,
+      "y": 72.86717473775036,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.3863792419433594
+    },
+    "frame_sha256": "fee94035da528037cb1f2924bf4515bf7c38e732b993618a7c36c4a348c441b4"
+  },
+  {
+    "seed": 33424,
+    "row": 232,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 0,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.39024024924504,
+      "y": 72.86014565618106,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.2900781631469727
+    },
+    "frame_sha256": "3562b6cfed4b8601958dc052f3aae644e7e89e20b8553986eb780680fad44723"
+  },
+  {
+    "seed": 33424,
+    "row": 241,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.04518778367947,
+      "y": 72.8560184456975,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.2335338592529297
+    },
+    "frame_sha256": "52daaa03f68ac66ca3fcd9a66c4dcd37bd7eea0e8445aa5f4fb84b8ebeadcfdb"
+  },
+  {
+    "seed": 33424,
+    "row": 250,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -301.7426820990209,
+      "y": 73.22049499580999,
+      "z": 219.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 8.226988792419434
+    },
+    "frame_sha256": "803478fb84897dcf12bd3e815db49d097d1bb5d08b3af27ce63d1283aef9e52b"
+  },
+  {
+    "seed": 33424,
+    "row": 260,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -316.0,
+      "y": 71.52649127081254,
+      "z": 195.64279110622994,
+      "type": "leaves",
+      "variant": "birch",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 34.67345428466797
+    },
+    "frame_sha256": "c4f1a71d4866cc6d7a1ca8cf9d4165abb67d4e52c9411ce4eefffe6ad18cbdfb"
+  },
+  {
+    "seed": 33424,
+    "row": 269,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.751602913984,
+      "y": 72.51343445998259,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.3790271282196045
+    },
+    "frame_sha256": "1dd64ba6852df7dfdf1b128acf48b0c6137e5cdb246cadf4b7131b7753986027"
+  },
+  {
+    "seed": 33424,
+    "row": 278,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.39024027497175,
+      "y": 72.51646494078524,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.282935380935669
+    },
+    "frame_sha256": "4ede40f0bc6c3036abc63641ad037868e9c28eed83ae65bf5bd703de0cb51f8c"
+  },
+  {
+    "seed": 33424,
+    "row": 287,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.0451877907542,
+      "y": 72.51824432389574,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.2265138626098633
+    },
+    "frame_sha256": "64d504866876df959e2f6357dfbdb50fd07234ebed8359a5a5301a3b611af80d"
+  },
+  {
+    "seed": 33424,
+    "row": 296,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -301.74268209931984,
+      "y": 72.36110592233824,
+      "z": 219.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 8.209127426147461
+    },
+    "frame_sha256": "59d9fd830fe1bda6438fd7dcf48435471ca4ead95b6104854342893388b6046e"
+  },
+  {
+    "seed": 33424,
+    "row": 306,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -317.198554280655,
+      "y": 67.46758164506495,
+      "z": 193.0,
+      "type": "grass",
+      "prop_snowy": false,
+      "inRange": false,
+      "distance": 37.909854888916016
+    },
+    "frame_sha256": "23b1fc5acb6560947539f44c7377969d82c341daab3b0828e562d877aaa3bc5f"
+  },
+  {
+    "seed": 33424,
+    "row": 315,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.75160295793836,
+      "y": 72.15667760521555,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.4089787006378174
+    },
+    "frame_sha256": "053e65f9bd43334c51c130c470ccd1a21e22667a9f4a36c1960eb94f10be512c"
+  },
+  {
+    "seed": 33424,
+    "row": 324,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 0,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.3902402856969,
+      "y": 72.16985342980537,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.312035083770752
+    },
+    "frame_sha256": "58acb16130e064322c29d2a7ef92dad16308e1583c86c3c169b0659e85e193f0"
+  },
+  {
+    "seed": 33424,
+    "row": 333,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.0451877739758,
+      "y": 72.1775898084037,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.255113363265991
+    },
+    "frame_sha256": "065b577be41280affe154c9734ad50ef9794d9afeeb968e15a127e784f610b7e"
+  },
+  {
+    "seed": 33424,
+    "row": 342,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -301.8945486000943,
+      "y": 68.47623907586001,
+      "z": 197.0,
+      "type": "dirt",
+      "prop_snowy": false,
+      "prop_variant": "dirt",
+      "inRange": false,
+      "distance": 30.488473892211914
+    },
+    "frame_sha256": "7970005d1d13f71591f595634d620f226605ce23625afe88e57dcde551b4a969"
+  },
+  {
+    "seed": 33424,
+    "row": 384,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": -1,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": null,
+    "frame_sha256": "3e45dd2772bedc726fd94db430a15c2d33c1974536d2d1bd103defcc676abccf"
+  },
+  {
+    "seed": 33424,
+    "row": 393,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.94183986166354,
+      "y": 73.04805746824769,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.16754150390625
+    },
+    "frame_sha256": "84e916af7d8ad79eff5e26934acfb17416dd7ab1883dbf3ef93dcf724895ee6a"
+  },
+  {
+    "seed": 33424,
+    "row": 402,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 0,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.39091474161916,
+      "y": 73.03591596982675,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.020967960357666
+    },
+    "frame_sha256": "e44d42834e877512b3f84ade43aa3967e51719d50e2f0be4937beadd18e66125"
+  },
+  {
+    "seed": 33424,
+    "row": 411,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.4207341660364,
+      "y": 73.44696608415946,
+      "z": 219.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 9.983196258544922
+    },
+    "frame_sha256": "638e056ce38b675744866644e2d162b00e7603080ed5860328642c88e970dde8"
+  },
+  {
+    "seed": 33424,
+    "row": 420,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -301.3810258848678,
+      "y": 73.44190785896197,
+      "z": 219.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 9.92213249206543
+    },
+    "frame_sha256": "5408fc85e8a1bab2d076c72962b82210c0847f7576cc78e03b007e89a5fd3b6f"
+  },
+  {
+    "seed": 33424,
+    "row": 430,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -316.2051789892696,
+      "y": 71.83769240598977,
+      "z": 196.0,
+      "type": "leaves",
+      "variant": "birch",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 36.1078987121582
+    },
+    "frame_sha256": "420bb8088482727358521be7a99bb6d0677117206c3adca90270b7bb814106b1"
+  },
+  {
+    "seed": 33424,
+    "row": 439,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.9418398435869,
+      "y": 72.50839952304761,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.150990962982178
+    },
+    "frame_sha256": "653a30a59b35b0caf29105b08b93858426fd20b22648cc08199fd8e07bccbb28"
+  },
+  {
+    "seed": 33424,
+    "row": 448,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.390914726643,
+      "y": 72.51156498225724,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.004887104034424
+    },
+    "frame_sha256": "e263c3d066ad7b2d905265f2f6e6ca09fb1f2d228567dc0c877684d1e324c5ef"
+  },
+  {
+    "seed": 33424,
+    "row": 457,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.4207342287938,
+      "y": 72.40439854374827,
+      "z": 219.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 9.951221466064453
+    },
+    "frame_sha256": "68578050d3de68370080960cf504448f58cd3314c0d985e289f053d534dbe68e"
+  },
+  {
+    "seed": 33424,
+    "row": 466,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -301.3810258875618,
+      "y": 72.4057173008318,
+      "z": 219.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": false,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 9.890353202819824
+    },
+    "frame_sha256": "6f739c28d36fcd704be8d7a985e0144c0a5523fc34b09f87e8f739ae6b2fb2e7"
+  },
+  {
+    "seed": 33424,
+    "row": 476,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -317.5629591769388,
+      "y": 67.6117500336574,
+      "z": 193.0,
+      "type": "grass",
+      "prop_snowy": false,
+      "inRange": false,
+      "distance": 39.70947265625
+    },
+    "frame_sha256": "a89c0b8b8bee84e03a43dfac16cda72b75690e0f9a853adb209f5ff622ab3a14"
+  },
+  {
+    "seed": 33424,
+    "row": 485,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.94183996633745,
+      "y": 71.9652695198899,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.191235065460205
+    },
+    "frame_sha256": "f28eeb877a84f778e56827939c34849458a21055f2ce67249591cbe9f8f79105"
+  },
+  {
+    "seed": 33424,
+    "row": 494,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 0,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.3909147307645,
+      "y": 71.98384044907577,
+      "z": 224.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 5.043989658355713
+    },
+    "frame_sha256": "685fed2e3fb9d98aea84ec931e5b9eab4fe0fd3d87ef684bc4ae6d51af1fb19d"
+  },
+  {
+    "seed": 33424,
+    "row": 503,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -302.6433064643201,
+      "y": 71.09927860211224,
+      "z": 217.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 12.057515144348145
+    },
+    "frame_sha256": "fb49b065c09105c729e7da0264892cf6f27199fc6264d406ede353b3f19bbfea"
+  },
+  {
+    "seed": 33424,
+    "row": 512,
+    "target_block": [
+      -303,
+      72,
+      223
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -301.516017885359,
+      "y": 68.56578208227091,
+      "z": 197.0,
+      "type": "dirt",
+      "prop_snowy": false,
+      "prop_variant": "dirt",
+      "inRange": false,
+      "distance": 32.14513397216797
+    },
+    "frame_sha256": "82edc16fea4a10c57ec5e759677bdfc40e0904c9899f83b46932b4158c9cd86d"
+  },
+  {
+    "seed": 33425,
+    "row": 73,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.99626473758536,
+      "y": 74.76504214883938,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3469908237457275
+    },
+    "frame_sha256": "ca0d514cd76b5c7288cb310af8071d6e34fb2f4154851bf6b13986aca0fabdc6"
+  },
+  {
+    "seed": 33425,
+    "row": 82,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.750555798829833,
+      "y": 74.76293977970442,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.312971591949463
+    },
+    "frame_sha256": "bd8d3a729ed09c50ba04b64d805f0f4584ca24cf5ae66a3cbdcd32526bdfb8db"
+  },
+  {
+    "seed": 33425,
+    "row": 91,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 0,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.509484044339246,
+      "y": 74.76243499013412,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3047993183135986
+    },
+    "frame_sha256": "c4f40e148712c4ee886cdc3926309d1b2dadff44f2d71b7b6e12c878b91c849b"
+  },
+  {
+    "seed": 33425,
+    "row": 100,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.267022737306146,
+      "y": 74.76350137733628,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3220317363739014
+    },
+    "frame_sha256": "e6cd6674c552d65da62b07dbc608b33f895920c25e1b09e615723893b17b75d0"
+  },
+  {
+    "seed": 33425,
+    "row": 109,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.018385060204423,
+      "y": 74.7661966279926,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3656222820281982
+    },
+    "frame_sha256": "5c25c0cefb6bbe1e22b6300d824454937d20bc00b6bd0aaf2f77ba68f406e10c"
+  },
+  {
+    "seed": 33425,
+    "row": 119,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.996264755221368,
+      "y": 74.5197736682775,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3446481227874756
+    },
+    "frame_sha256": "33331ad59345a04049278f3ac5bfb05ce6f0cc812ea3017e165de9b169b00543"
+  },
+  {
+    "seed": 33425,
+    "row": 128,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.75055579735417,
+      "y": 74.5212264335895,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3106627464294434
+    },
+    "frame_sha256": "e9d376815d64d6ba1607b47f0dc0c79d174c8553192c1a031587693cc099ded1"
+  },
+  {
+    "seed": 33425,
+    "row": 137,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.509484041756412,
+      "y": 74.52157525185932,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3024983406066895
+    },
+    "frame_sha256": "85e8a33f853dbd991d766a5bee3c82ffe90a4ee1a2a622d0823b202381a7f387"
+  },
+  {
+    "seed": 33425,
+    "row": 146,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.26702273066943,
+      "y": 74.52083836087066,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.319713830947876
+    },
+    "frame_sha256": "34a585c57fbee4ceae35bdf3202bea5ee263feb38611f32fcacade283a3a1ff5"
+  },
+  {
+    "seed": 33425,
+    "row": 155,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.018385026908128,
+      "y": 74.51897590064442,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3632607460021973
+    },
+    "frame_sha256": "fea47d1f12420018e4a6905be7e1160704c8230f67d5c2470fa147424f0e12dd"
+  },
+  {
+    "seed": 33425,
+    "row": 165,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.99626476342517,
+      "y": 74.27205821478587,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3682045936584473
+    },
+    "frame_sha256": "a5012915f72fe2e050e2459a9b31a81d4a65746c873433330c8f4b045134a3c4"
+  },
+  {
+    "seed": 33425,
+    "row": 174,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": -6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.750555813433017,
+      "y": 74.27710158019333,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.3338775634765625
+    },
+    "frame_sha256": "ea950b83ebd13b26aaa9f62cc98de6b8aa17c4d20925043ea5cf01e904c40455"
+  },
+  {
+    "seed": 33425,
+    "row": 183,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 0,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.509484044361127,
+      "y": 74.27831252967809,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.325631618499756
+    },
+    "frame_sha256": "bf1748ca694c69eab7b1ec93fce753ab701dcab30b8b2a3738c98ecdd7b76e68"
+  },
+  {
+    "seed": 33425,
+    "row": 192,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.267022731071595,
+      "y": 74.27575436806951,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.34302020072937
+    },
+    "frame_sha256": "b572e5862de8468f8f823b3b588abb3d6bf8c30c96160f8b85a9fa9d59c5e9d6"
+  },
+  {
+    "seed": 33425,
+    "row": 201,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 2.5,
+      "yaw_offset": 12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.018385044345187,
+      "y": 74.26928871597406,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 2.38700532913208
+    },
+    "frame_sha256": "15af966e277382b50174e6138e51fa921da36ca843117b12fa8e0cad7a295864"
+  },
+  {
+    "seed": 33425,
+    "row": 242,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -23.222763144989152,
+      "y": 74.87399560715667,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": true,
+      "distance": 3.4482078552246094
+    },
+    "frame_sha256": "cdcd23356805c6e23cdaa223eb31a624310edc4308ffe612dcd37ae88db5dd1a"
+  },
+  {
+    "seed": 33425,
+    "row": 251,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.86196683283866,
+      "y": 74.87023704846698,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.397181987762451
+    },
+    "frame_sha256": "1abca45c64a197e1699a1a297c360eb804af0ce53be8f5de9b9281d83d80fd4e"
+  },
+  {
+    "seed": 33425,
+    "row": 260,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 0,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.50787156762534,
+      "y": 74.86927846350703,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.3841633796691895
+    },
+    "frame_sha256": "010c7f37c0fd49254b3a4bba8f1ac10e888e482e100e9c31ceb9427ca6b8ee4f"
+  },
+  {
+    "seed": 33425,
+    "row": 269,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.152599658563098,
+      "y": 74.87106825502472,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.4084277153015137
+    },
+    "frame_sha256": "ec09bb64ed6869c4b64ec6bc0e4e8ae1ba0bf4ddcad323fe9b62c8d8f6e85b5d"
+  },
+  {
+    "seed": 33425,
+    "row": 278,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -21.788169527078956,
+      "y": 74.87570438346218,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": true,
+      "distance": 3.4713337421417236
+    },
+    "frame_sha256": "e859367cf62b331c4c98d3cf4423f454b939f168516bc3b88ee7bf45a5f8aa32"
+  },
+  {
+    "seed": 33425,
+    "row": 288,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -23.22276316292125,
+      "y": 74.51380425545305,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": true,
+      "distance": 3.4404797554016113
+    },
+    "frame_sha256": "97c6c49d5ce0db662b8a966ef5ec521616f3b2950dcb9d747cf2179e4268d97e"
+  },
+  {
+    "seed": 33425,
+    "row": 297,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.861966811399533,
+      "y": 74.51537571662506,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.389568328857422
+    },
+    "frame_sha256": "f99b674c50ea8535cb70d4c42a42762040a0ebb74d15dfb43f451ede40d1e51a"
+  },
+  {
+    "seed": 33425,
+    "row": 306,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.507871565331243,
+      "y": 74.51577649695221,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.3765788078308105
+    },
+    "frame_sha256": "8cfa8adec1ebb0b4818d1b182809a53e3453c65d5592303b712a1458f0317f82"
+  },
+  {
+    "seed": 33425,
+    "row": 315,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.152599632412315,
+      "y": 74.51502818080746,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.4007887840270996
+    },
+    "frame_sha256": "0ea13bb3b050be5909cdd58af2322ca5f9f7ff11f2e209ef22c9a234e6b99120"
+  },
+  {
+    "seed": 33425,
+    "row": 324,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -21.788169504194553,
+      "y": 74.5130898156507,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": true,
+      "distance": 3.4635536670684814
+    },
+    "frame_sha256": "035301e5130f1dc897f5a1b16722408bdc9420b1fac7a5a03ec7abfe6871119f"
+  },
+  {
+    "seed": 33425,
+    "row": 334,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -23.222763131154768,
+      "y": 74.15059270310992,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": true,
+      "distance": 3.4707300662994385
+    },
+    "frame_sha256": "9da66da3de4231559957939ee4ae0f3f359c546cf33ffdc131895c70ff85cf98"
+  },
+  {
+    "seed": 33425,
+    "row": 343,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": -6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.86196680990074,
+      "y": 74.15753887866758,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.4193708896636963
+    },
+    "frame_sha256": "b6a16477c89678f7353bbc413ac375505bda2c5884accffe8a9bc44c7aa0cc92"
+  },
+  {
+    "seed": 33425,
+    "row": 352,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 0,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.50787156595639,
+      "y": 74.15931039546285,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.4062674045562744
+    },
+    "frame_sha256": "c3fb1ff2e9eb701cc90323d5293e12d59a9691288f02edce357fe3f67cf54b7d"
+  },
+  {
+    "seed": 33425,
+    "row": 361,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 1,
+      "joint_choppable": 1
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.15259966456746,
+      "y": 74.15600271164492,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": true,
+      "distance": 3.4306905269622803
+    },
+    "frame_sha256": "b251ddcc284f06f678240415adbcde8a740fb50bb8143b97af879a2441c9ad60"
+  },
+  {
+    "seed": 33425,
+    "row": 370,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 3.8,
+      "yaw_offset": 12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -21.788169491849438,
+      "y": 74.14743471530554,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": true,
+      "distance": 3.4940080642700195
+    },
+    "frame_sha256": "6d8f698d0bcdc9d710d988131b83d432c043417dc76cc81598a8f1f343aae364"
+  },
+  {
+    "seed": 33425,
+    "row": 413,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -23.50306734994223,
+      "y": 75.01179664259865,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 4.807431697845459
+    },
+    "frame_sha256": "03bfdd73a75f99e46183dd2d8183bb892142015eb82cb895198f49442068ff5c"
+  },
+  {
+    "seed": 33425,
+    "row": 422,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.993250592219958,
+      "y": 75.0,
+      "z": 246.07200721496557,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 4.662684440612793
+    },
+    "frame_sha256": "2515bc10069914fc5e99dfbf3110dd193f16c7ed62c22325596d432d78dae3e8"
+  },
+  {
+    "seed": 33425,
+    "row": 431,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 0,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.507747282590106,
+      "y": 75.0,
+      "z": 246.05326889551236,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 4.662678241729736
+    },
+    "frame_sha256": "232fc9257f059be126cda573f3dbdd2396451cfc6f1b95b53d622347d36e02b9"
+  },
+  {
+    "seed": 33425,
+    "row": 440,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 6,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.02249797232002,
+      "y": 75.0,
+      "z": 246.08541618561307,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 4.662632465362549
+    },
+    "frame_sha256": "94e284619fdf16c42e7987e439aaa3be7ebedc34030d4a46b296de6bd5751a43"
+  },
+  {
+    "seed": 33425,
+    "row": 449,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 12,
+      "pitch_offset": -6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -21.543260220514767,
+      "y": 75.0,
+      "z": 246.16809724152574,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 4.662588596343994
+    },
+    "frame_sha256": "5e04fc34595e90c08b5b3040e23d8e80cd483c7534b2459d63fad1ec7f738577"
+  },
+  {
+    "seed": 33425,
+    "row": 459,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -23.503067331940183,
+      "y": 74.50973064377784,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 4.792708396911621
+    },
+    "frame_sha256": "32f27d24c3114017151101905543ce23464fee9f1e621da20422953c09908c69"
+  },
+  {
+    "seed": 33425,
+    "row": 468,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.999813267568516,
+      "y": 74.51138672658612,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 4.720729351043701
+    },
+    "frame_sha256": "846f97265a5dbd6c0cb26d2866cad15618640763f4d67a87b9b205a0c1a1fbb7"
+  },
+  {
+    "seed": 33425,
+    "row": 477,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 0,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.507016922706345,
+      "y": 74.51182471858039,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 4.701686382293701
+    },
+    "frame_sha256": "dee7f1f6c25596e51908d0509e74fda6eda6f4bd765fd97111afa3c437535b4c"
+  },
+  {
+    "seed": 33425,
+    "row": 486,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 6,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.012336692457083,
+      "y": 74.51107112089036,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 4.73439359664917
+    },
+    "frame_sha256": "9362916c155158a32a0551f784a59541984d98ef73e0a559f31c507c1f3dd0c3"
+  },
+  {
+    "seed": 33425,
+    "row": 495,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 12,
+      "pitch_offset": 0
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -21.505122380612434,
+      "y": 74.50908379955753,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 4.820723533630371
+    },
+    "frame_sha256": "b048a59461783e916d28f671254220f86166795189c305fd6e793c33048887d2"
+  },
+  {
+    "seed": 33425,
+    "row": 505,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -23.503067345084865,
+      "y": 74.00475872030653,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 4.830778121948242
+    },
+    "frame_sha256": "72a8f0c6ab130ace0f29db280804bfc5ec6f4117eec6fcb161be35658d328cfb"
+  },
+  {
+    "seed": 33425,
+    "row": 514,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": -6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.99981326699091,
+      "y": 74.01399875024916,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 4.758227348327637
+    },
+    "frame_sha256": "dfbbcc51500e8ece49af841a33af3bc1e2e125be85955d6c17055ee81f93a644"
+  },
+  {
+    "seed": 33425,
+    "row": 523,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 0,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.507016925236407,
+      "y": 74.01644248712132,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 4.739033222198486
+    },
+    "frame_sha256": "87c1c3acf16a73f276f36f05583ae50554122d8de228007c245b8c54d6649c5e"
+  },
+  {
+    "seed": 33425,
+    "row": 532,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": true,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 6,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 1,
+      "log_reachable": 0,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -22.012336727208726,
+      "y": 74.01223785218893,
+      "z": 246.0,
+      "type": "log",
+      "variant": "oak",
+      "prop_axis": "y",
+      "inRange": false,
+      "distance": 4.772000789642334
+    },
+    "frame_sha256": "0462da5ccc89ef47862ba8b1c4f852a390c750e6ed3e3d532b08b06b2091be2f"
+  },
+  {
+    "seed": 33425,
+    "row": 541,
+    "target_block": [
+      -23,
+      74,
+      245
+    ],
+    "same_target": false,
+    "metadata": {
+      "requested_range": 5.5,
+      "yaw_offset": 12,
+      "pitch_offset": 6
+    },
+    "targets": {
+      "center_log": 0,
+      "log_reachable": -1,
+      "joint_choppable": 0
+    },
+    "full_ray": {
+      "hitType": "block",
+      "x": -21.505122432326655,
+      "y": 74.00114968865462,
+      "z": 246.0,
+      "type": "leaves",
+      "variant": "oak",
+      "prop_check_decay": true,
+      "prop_decayable": true,
+      "inRange": false,
+      "distance": 4.8590168952941895
+    },
+    "frame_sha256": "d0fa52ae233b784633607edfcca64d549893d21a76498ebef766c4abb912c076"
+  }
+]

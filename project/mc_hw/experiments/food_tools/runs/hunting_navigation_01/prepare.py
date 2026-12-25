@@ -1,0 +1,3 @@
+from pathlib import Path
+import torch
+r=Path('/home/nxz/mc_hw/experiments/food_tools/runs/hunting_navigation_01');w=r/'weights';m=torch.load(w/'mask.pt',map_location='cpu');m['baseline_checkpoint']=str(w/'baseline.pt');torch.save(m,w/'mask.pt');d=torch.load(w/'previous.pt',map_location='cpu');d.update(baseline_checkpoint=str(w/'baseline.pt'),mask_checkpoint=str(w/'mask.pt'));torch.save(d,w/'previous.pt');n=dict(d);n.update(controller_version=4,recover_horizontal=False);torch.save(n,w/'navigation.pt');assert all(torch.equal(v,n['state_dict'][k]) for k,v in d['state_dict'].items());assert all(torch.equal(v,n['verifier_state_dict'][k]) for k,v in d['verifier_state_dict'].items());print('ALL_PERCEPTION_WEIGHTS_IDENTICAL')

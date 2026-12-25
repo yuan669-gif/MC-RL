@@ -1,0 +1,82 @@
+[
+  {
+    "seed": 33601,
+    "mode": "argmax",
+    "policy_seed": 0,
+    "budget_ticks": 1800,
+    "ticks": 1800,
+    "done": false,
+    "success": false,
+    "first_log_tick": null,
+    "third_log_tick": null,
+    "final_state": {
+      "life": 20.0,
+      "food": 20.0,
+      "air": 300.0,
+      "x": 520.8971225937777,
+      "y": 65.0,
+      "z": 519.2018444823001,
+      "yaw": 30.0,
+      "pitch": 0.0,
+      "log": 0.0,
+      "dirt": 0.0,
+      "cobblestone": 0.0,
+      "sky": 0.0,
+      "dy": -6.0
+    },
+    "decisions": 230,
+    "action_ticks": {
+      "forward": 120,
+      "turn_right_big": 32,
+      "turn_left_big": 56,
+      "forward_jump": 64,
+      "aim_left": 32,
+      "turn_left": 80,
+      "tree_step": 5,
+      "aim_right": 8,
+      "turn_right": 152,
+      "look_level": 1251
+    },
+    "action_decisions": {
+      "forward": 15,
+      "turn_right_big": 4,
+      "turn_left_big": 7,
+      "forward_jump": 8,
+      "aim_left": 4,
+      "turn_left": 10,
+      "tree_step": 5,
+      "aim_right": 1,
+      "turn_right": 19,
+      "look_level": 157
+    },
+    "max_consecutive_swing_ticks_without_log": 0,
+    "initial": {
+      "state": {
+        "life": 20.0,
+        "food": 20.0,
+        "air": 300.0,
+        "x": 512.5,
+        "y": 71.0,
+        "z": 497.5,
+        "yaw": 0.0,
+        "pitch": 0.0,
+        "log": 0.0,
+        "dirt": 0.0,
+        "cobblestone": 0.0,
+        "sky": 1.0,
+        "dy": 0.0
+      },
+      "pov_sha256": "24e0a522a3e11d52f3472eb4d99d6ef572d0aae7fa79c28c79e35f6bc0867721"
+    },
+    "elapsed": 90.24667859077454,
+    "big_yaw": 30.0,
+    "cut_order": [
+      "initial",
+      "below",
+      "above"
+    ],
+    "batch_attempts": [],
+    "recorded_start": "experiments/wood_scene_bc_20261211/game_validation/plain_bc/33601/initial.json",
+    "control": "fully automatic"
+  }
+]

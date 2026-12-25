@@ -1,0 +1,26 @@
+{
+  "seed": 76038,
+  "ticks": 2600,
+  "marks": {},
+  "actions": {
+    "yaw+30": 3,
+    "pitch+30": 3,
+    "pitch+5": 2,
+    "chop": 35,
+    "walk": 592,
+    "wait": 12,
+    "pitch-20": 2,
+    "pitch+15": 1
+  },
+  "sha": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+  "start": {
+    "x": -96.5,
+    "y": 73.0,
+    "z": 230.5,
+    "yaw": 0.0,
+    "pitch": 0.0
+  },
+  "policy": "Frozen",
+  "life": 20.0,
+  "done": false
+}
