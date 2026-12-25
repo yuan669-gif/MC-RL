@@ -113,7 +113,9 @@ def main():
     ap.add_argument('--batch', required=True)
     ap.add_argument('--seed', type=int, required=True)
     ap.add_argument('--ticks', type=int, default=24000)
-    args = ap.parse_args()
+    args, unknown = ap.parse_known_args()
+    if unknown:
+        print('COLLECT_IGNORED_ARGS', unknown, flush=True)
     if args.seed in (11, 23, 47, 83, 149, 211, 307, 401, 503, 607):
         raise SystemExit('course seeds are not training data')
     out = HERE / args.batch
