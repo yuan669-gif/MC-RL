@@ -145,9 +145,11 @@ def main():
             print('SKIP_HEAD', key, 'no collected data', flush=True)
             continue
         x, y, xv, yv = got
-        datasets[key] = dict(x=x, y=y, mask=np.ones_like(y, dtype=bool), xv=xv, yv=yv,
-                             maskv=np.ones_like(yv, dtype=bool) if yv is not None else None,
-                             names=names)
+        datasets[key] = dict(
+            x=x, y=y, mask=np.ones((len(y), len(names)), dtype=bool),
+            xv=xv, yv=yv,
+            maskv=np.ones((len(yv), len(names)), dtype=bool) if yv is not None else None,
+            names=names)
     if not datasets:
         raise SystemExit('no datasets')
     keys = list(datasets)

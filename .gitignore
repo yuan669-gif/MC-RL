@@ -75,3 +75,7 @@ logs/
 # Per-run expert BC teacher data and training artifacts (kept on disk)
 route3/expert_bc*/
 
+# Compact, reviewed expert decision features may be tracked explicitly
+!route3/expert_data/
+!route3/expert_data/*.npz
+

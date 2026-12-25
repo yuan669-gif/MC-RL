@@ -58,13 +58,15 @@ never use them to train, choose checkpoints, tune thresholds, or calibrate BC/PP
 Current practical target for the three heads:
 
 - **Minimum viable pilot**: 4 train + 2 validation = 6 full-day non-course maps
-- **Recommended delivery**: **8 train + 4 validation = 12 full-day non-course maps**
-- **If time permits**: add 4 never-used non-course maps as a separate held-out test set
-  (total 16); do not merge these into training
+- **Minimum delivery**: 8 train + 4 validation = 12 full-day non-course maps
+- **Recommended delivery**: **16 train + 8 validation = 24 full-day non-course maps**
+- **If time permits**: add 4 never-used non-course maps as a separate held-out test set;
+  do not merge these into training
 
 Opening BC already has 8 train + 4 validation maps from the existing `teacher18` pool. The
 new full-day maps are primarily for HomeShaft and HuntLine, while also providing more Opening
-decisions.
+decisions. A map with no tree or no mining/hunt phase may contribute only Opening labels;
+check per-head sample counts before trusting a split.
 
 Each full-day game yields all available heads. Keep the map → batch seed mapping recorded so
 train/validation maps never overlap. A known tree-rich non-course seed is more useful than a
@@ -90,8 +92,13 @@ dataset. The parallel helper runs each child under its own Xvfb display and JVM.
 
 After a full-day collection, `route3/expert_bc08/<seed>/expert_data.npz` contains:
 `opening_*`, `shaft_*`, and `hunt_*` arrays (where available), plus `expert_collection.json`.
-Please return those `.npz` files and the small `result.json` / logs; they are ignored by Git
-and must be transferred separately.
+The per-run `expert_bc*` directories are ignored by Git; return those `.npz` files and the
+small `result.json` / logs separately.
+
+The compact teacher features are very small (about 8.5 KB per map). If a shared/backup copy
+is useful, copy only `expert_data.npz` into `route3/expert_data/` and track that directory;
+do not force-add raw frames, replays or model weights (`*.pt` are tens to hundreds of MB and
+are excluded deliberately).
 
 ## Training
 
