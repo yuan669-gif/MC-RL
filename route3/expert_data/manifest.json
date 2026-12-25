@@ -1,0 +1,22 @@
+{
+  "source": "teacher18 full-day collection; non-course maps",
+  "files": [
+    {
+      "seed": 78101,
+      "opening": 717,
+      "shaft": 4278,
+      "hunt": 295,
+      "shaft_features": 56,
+      "hunt_features": 32
+    },
+    {
+      "seed": 78111,
+      "opening": 1514,
+      "shaft": 152,
+      "hunt": 713,
+      "shaft_features": 56,
+      "hunt_features": 32
+    }
+  ],
+  "note": "compact teacher decision features; weights and raw frames intentionally excluded"
+}
