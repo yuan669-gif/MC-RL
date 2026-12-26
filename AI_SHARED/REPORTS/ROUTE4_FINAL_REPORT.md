@@ -149,6 +149,18 @@ GPT 另用同一 16/8 划分构造了“五项事件特征 + scan 合法位”�
 
 历史路线4的三基线和旧策略结果来自 `project/AI_homework/.../results`，权重与当前 24-map 混合BC不同，报告应把两者分开。`random_macro` 的 seed 211 存活到 23,950 刻但 `life=0/death_cause=cave`，按 completed_day 只能算 4/10；旧 `survived_day_count` 字段不能直接使用。
 
+### 4.4 技能里程碑与技能分数
+
+**不能只用存活判断策略。** 现有路线 4 的正式十种子结果是在加入技能汇总前产出的，`ROUTE4_EVAL.json` 只保存了 `survival_steps / survived_day / life / food / alive`；因此不能从 10/10 推断拿木、工作台、工具、狩猎或进食技能。
+
+已知的历史/单局证据：
+
+- 历史路线 4 旧权重（9/10、非当前权重）的技能记录：获得原木 **8/10**、制作工作台 **7/10**、木剑 **4/10**、木镐 **4/10**；这些不能套给当前 24-map 新权重。
+- GPT 的 clean seed 607 直接验收日志能看到 `DAY_EVENT 465 wood log1`、`708 wood log3`、随后 craft/tools 事件；这只是单局/单种子，不能代替十种子技能统计。
+- 早期 replay 的画面检查也能看到原木、木板、木棍、木镐、木剑等，但 replay 元数据有占位字段，只能作为画面证据。
+
+因此，**当前 10/10 的结论必须同时注明“技能分数尚未在十种子上重新统计”**。为此新加入了 `Observer.tasks` 技能采集：`route3/eval_route4_parallel.py` 会在每局结束后把 `explore / wood / craft / tools / shelter / nightfall / survive_day / hunt / eat / torch` 各任务里程碑和分数附到 episode，并在报告顶部做 `skills` rollup；下一次十种子运行会同时给出存活和技能。历史结果与新的技能运行必须分开。
+
 ## 5. Manager / DAPG 的设计设想的边界
 
 长期架构可设计为：

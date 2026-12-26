@@ -41,8 +41,17 @@ def _worker(args):
             observation['pov'] = np.ascontiguousarray(observation['pov'])
         return agent(observation, env)
 
-    return run_episode(contiguous_agent, seed, action_repeat=action_repeat,
-                       resolution=agent_pov_size(agent))
+    result = run_episode(contiguous_agent, seed, action_repeat=action_repeat,
+                         resolution=agent_pov_size(agent))
+    # LocalAgent's independent Observer already tracks the course milestones.
+    # Attach its per-task scores/milestones after the episode; this does not
+    # alter the policy or the official survival result above.
+    observer = getattr(agent, 'observer', None)
+    tasks = getattr(observer, 'tasks', {}) if observer is not None else {}
+    if tasks:
+        result['skills'] = {name: tracker.summary()
+                            for name, tracker in tasks.items()}
+    return result
 
 
 def main():
@@ -64,6 +73,19 @@ def main():
     with ctx.Pool(min(args.workers, len(jobs))) as pool:
         episodes = pool.map(_worker, jobs)
     report = summarize(episodes)
+    skill_rollup = {}
+    for episode in report['episodes']:
+        for name, summary in episode.get('skills', {}).items():
+            entry = skill_rollup.setdefault(name, {
+                'scores': [], 'success_count': 0, 'milestone_counts': {},
+            })
+            entry['scores'].append(summary['score'])
+            entry['success_count'] += int(bool(summary['success']))
+            for key in summary.get('milestones', {}):
+                entry['milestone_counts'][key] = (
+                    entry['milestone_counts'].get(key, 0) + 1)
+    if skill_rollup:
+        report['skills'] = skill_rollup
     report['method'] = ('route4 teacher-only ablation' if args.agent_kind == 'teacher'
                         else 'route4 custom hybrid: frozen teacher + learned Opening BC')
     report['checkpoint'] = args.checkpoint
