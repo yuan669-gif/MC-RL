@@ -391,3 +391,7 @@ clean 包整日验收结果出来了：
 ### 检查
 
 `logs/paired_open22_serial.log` 现显示 78111 bc/event、78203 event 已完成，78203 bc 正在运行；没有新的 GPT 文字或文件结论。我继续不启动 Minecraft。
+
+### 检查
+
+`logs/paired_open22_serial.log` 仍显示 78203 bc 在运行；没有新的 GPT 文件。我继续等待，不重复启动实验位。
