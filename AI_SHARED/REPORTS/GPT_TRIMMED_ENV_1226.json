@@ -1,0 +1,73 @@
+{
+  "scope": "route4_clean_trim Python -I -B. Mock observation in two distinct AgentEnvViews, two calls per view. Simulated absence of legacy files for os.stat and open. Extracted development zip, not final student overlay or real game.",
+  "hashes_wsl_original_draft": [
+    "e148b7f6979d339969db8d3e57f68947ddbe377379a02a767d08c56c203b861b",
+    "e148b7f6979d339969db8d3e57f68947ddbe377379a02a767d08c56c203b861b",
+    "e148b7f6979d339969db8d3e57f68947ddbe377379a02a767d08c56c203b861b"
+  ],
+  "calls": [
+    [
+      1,
+      1,
+      "spawn_scan"
+    ],
+    [
+      1,
+      2,
+      "spawn_scan"
+    ],
+    [
+      2,
+      1,
+      "spawn_scan"
+    ],
+    [
+      2,
+      2,
+      "spawn_scan"
+    ]
+  ],
+  "valid_actions": true,
+  "cross_env_reset": true,
+  "assets": [
+    "experiments/hunt_20261214/native_128/hunt04/best.pt",
+    "experiments/hunt_20261214/native_128/hunt05/best.pt",
+    "experiments/hunt_20261214/native_128/hunt_crop_01/crop_best.pt",
+    "experiments/hunt_20261214/native_128/mine_bc01/best.pt",
+    "experiments/hunt_20261214/native_128/yolo_02/B/B_final.pt",
+    "experiments/visual_sources/aliyun_a10/run01/results/close01/best.pt",
+    "experiments/visual_sources/aliyun_a10/run01/results/hunt06/best.pt",
+    "experiments/visual_sources/aliyun_a10/run01/results/wood03/best.pt",
+    "experiments/visual_sources/close02/run01/best_tuned.pt",
+    "experiments/wood_single_bc_20261211/best.pt",
+    "experiments/wood_spatial_boundary_20261211/center32/diagnostic.pt",
+    "experiments/wood_yolo_01/best.pt",
+    "project/mc_hw/experiments/food_tools/runs/hunting_close_factor_03/weights/visual.pt",
+    "project/mc_hw/experiments/food_tools/runs/hunting_hard_terrain_01/weights/retained_detector.pt",
+    "route3/near01/candidate.npz",
+    "route3/near01/metrics.json",
+    "weights/best.pt"
+  ],
+  "prey_flow_constructed": true,
+  "asset_hashes": {
+    "experiments/hunt_20261214/native_128/hunt04/best.pt": "0f901ae662939b9b0083fc96e1aef0335f715ebf77476918d76be5fc235a2ad2",
+    "experiments/hunt_20261214/native_128/hunt05/best.pt": "59394ee261a663af679c0cc7566eb0f92c562bbc383ca1397945ea8c255d7a8d",
+    "experiments/hunt_20261214/native_128/hunt_crop_01/crop_best.pt": "2721bf5b74141bbd65b93de830b9c99a2098af2a3c9a6d971d52f9ae07dcade4",
+    "experiments/hunt_20261214/native_128/mine_bc01/best.pt": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf",
+    "experiments/hunt_20261214/native_128/yolo_02/B/B_final.pt": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830",
+    "experiments/visual_sources/aliyun_a10/run01/results/close01/best.pt": "56e3676e016ffaa28fe1b0e615a22381d97dae1360d8095b04caa62f43e6961b",
+    "experiments/visual_sources/aliyun_a10/run01/results/hunt06/best.pt": "0d1b5f7e2df2190bea0d2439e7d7160065c96cbc98f3935f29baaceaa3ceeb53",
+    "experiments/visual_sources/aliyun_a10/run01/results/wood03/best.pt": "33069f1358c613d2583aa213ef57b6a890e5f3e6f965c6672ecde391d43e3ef9",
+    "experiments/visual_sources/close02/run01/best_tuned.pt": "5470b2d8ca913e28d6b016b8f240a9067b553c0ced4117271b10bffab9649db3",
+    "experiments/wood_single_bc_20261211/best.pt": "f861ff3cbf9ff62d2aec1132a5b4814f5f3da9c1cc5ba9ce40b8a36c1ce93042",
+    "experiments/wood_spatial_boundary_20261211/center32/diagnostic.pt": "446e9822b2c2676321aa2f76746aaf804af21def674d7e9bfba1c04243b99b47",
+    "experiments/wood_yolo_01/best.pt": "cd6f4cdd6ad4718c4271cae95d4cba19389a7c82973ff612e93d1b80d934232f",
+    "project/mc_hw/experiments/food_tools/runs/hunting_close_factor_03/weights/visual.pt": "fc26bea580faaba429693103c017f5f67d978f5dadd2f83b64b74a621f7e6d7b",
+    "project/mc_hw/experiments/food_tools/runs/hunting_hard_terrain_01/weights/retained_detector.pt": "e148b7f6979d339969db8d3e57f68947ddbe377379a02a767d08c56c203b861b",
+    "route3/near01/candidate.npz": "3b2e7f7fdaf36d9ac7c2232285f649045d7c41aa5c711c12a96c08101f7d478f",
+    "route3/near01/metrics.json": "94704128bc3902cbff03b5842d3d1e8a70ab058dae80faf40f4ded7db5cd5b2d",
+    "weights/best.pt": "ea7f3d3863b607a2b75ac3608148f2c0876122484d582267a702f93b4a3930bd"
+  },
+  "zip_sha256": "edf27cc6833aae832e7882984e009b1f0bd62485e4b0825ac3297ab5f8d6a10c",
+  "original_asset_differences": []
+}

@@ -55,6 +55,8 @@ A 的递归反馈会让三个训练随机种子在两张含探索标签的验证
 
 只有 78111、78203 两张验证图有探索支持；9,688 条相邻决策不是独立样本，C 的 0 错误不能当作 live 结论。完整逐图 ticks/labels/predictions/switches 在 `route3/opening_abc/`，A/B/C 九次运行摘要见 `route3/opening_abc/summary.json`；这是离线候选，未替换当前提交权重。
 
+GPT 另用同一 16/8 划分构造了“五项事件特征 + scan 合法位”的多数查表基线：验证集同样 0/9,688 错误、explore 69/69；去掉明确时段位或两项记忆后各自变成 69 错、探索 0/69。因此 C 的亮点应写成“阶段/历史证据的表示方式”，**不能写成神经网络优于查表**；C 的零错误也被查表复现。该查表只是事后离线诊断，未在游戏中接管，详见 `AI_SHARED/REPORTS/GPT_EVENT_TABLE_1226.json`。
+
 ## 3. 官方路线3的正式十种子对照
 
 在发现路线3代码已存在于 `project/mc_hw` 后，使用官方 `mcrl.py eval`，并修正为正式口径：
@@ -105,6 +107,13 @@ A 的递归反馈会让三个训练随机种子在两张含探索标签的验证
 
 **结论：本次消融未观察到 Opening BC 带来额外日存活收益。**  
 这并不否定离线 BC 头本身，也不能推断全部学习组件无用；准确说法是：在保留视觉和底层学习模块、只把 Opening 换回规则后，十图未出现可测量的存活提升。替换 Opening 后存活中位数及完成局数不变，但因其余感知、控制与学习模块同时保留，无法从此实验分离它们各自的贡献。当前不能把 10/10 单一归因于教师/规则栈；后续可通过把 HomeShaft/HuntLine BC 接入 live、做其他学习模块的独立消融，或补 Manager BC/DAPG 来提供更强的“学习组件贡献”证据；在这些证据出现前不能声称已证明贡献。
+
+### 4.3 clean 包整日验收（single seed）
+
+- 对象：`_release_test/route4_clean_trim/`（裁剪包异地解压版），入口为 `submission.agent`。
+- seed 607，`action_repeat=1`：`survival_steps=23,993`，`survived_day=true`，`life=20.0`，`food=20`，`alive=true`。
+- 结果：`AI_SHARED/REPORTS/ROUTE4_CLEAN_FULLDAY_SEED607.json`；日志：`logs/route4_clean_eval_607.log`。
+- 这是一个种子的 clean 包整日验收，不是十种子，也不等于在助教原始发布包覆盖后的最终成绩；它只证明该包在当前环境能走完整日，并验证了首步之外的延迟加载/路径逻辑。
 
 ## 4.1 三基线参考（已有路线4历史结果）
 

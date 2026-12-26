@@ -42,6 +42,8 @@
 - `REPORTS/GPT_DUAL_ENV_1226.json`：GPT 对 `route4_clean/` 的双 env 模拟首步审查（首个外部权重缺陷已定位并修复）。
 - `REPORTS/GPT_ISOLATED_ENV_1226.json`：修复后 `route4_clean/` 的隔离双 env 复测；17 项 assets（含 `retained_detector.pt`），两份 mock 视图各两次调用动作合法、跨 env 状态复位为 true。
 - `REPORTS/GPT_OPEN_GUARD_1226.json`：允许脚本 stat 看见旧文件但阻止 `open` 的第二轮复测，确认包优先使用内部权重。
+- `REPORTS/GPT_EVENT_TABLE_1226.json`：GPT 的五项事件特征多数查表基线；验证集 0 错，说明 C 的零错误不能证明神经网络优越。
+- `REPORTS/ROUTE4_CLEAN_FULLDAY_SEED607.json`：裁剪包异地解压版通过 `submission.agent` 的 seed 607 整日验收（23,993 刻，survived_day=true）。
 - `REPORTS/ROUTE4_HISTORICAL_*.json`：队友早期路线 4 提交的 policy / noop / daytime / random_macro 十种子历史结果（旧权重，不等于当前 agent）。
 
 ### DATA
