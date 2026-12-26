@@ -1,0 +1,2228 @@
+{
+  "scope": "Sparse trace only. Adjacent changes use consecutive ticks. Transition intervals exclude start=0 in summary. Missing entries are not labels.",
+  "totals": {
+    "train": {
+      "maps": 16,
+      "ticks": 215984,
+      "recorded": 35575,
+      "phase_counts": {
+        "explore": 6349,
+        "craft": 79,
+        "tools": 39,
+        "hunt": 9791,
+        "mine": 5780,
+        "night": 1956,
+        "wood": 11581
+      },
+      "map_counts": {
+        "explore": 16,
+        "craft": 9,
+        "tools": 9,
+        "hunt": 8,
+        "mine": 9,
+        "night": 12,
+        "wood": 9
+      },
+      "changes": 56,
+      "adjacent_changes": 10,
+      "interval_starts": 52,
+      "matched_starts": 37,
+      "missing_starts": 7,
+      "matched_with_previous": 6
+    },
+    "val": {
+      "maps": 8,
+      "ticks": 119964,
+      "recorded": 19805,
+      "phase_counts": {
+        "explore": 2975,
+        "craft": 58,
+        "tools": 36,
+        "hunt": 12955,
+        "mine": 3268,
+        "night": 276,
+        "wood": 237
+      },
+      "map_counts": {
+        "explore": 8,
+        "craft": 8,
+        "tools": 8,
+        "hunt": 8,
+        "mine": 8,
+        "night": 8,
+        "wood": 3
+      },
+      "changes": 43,
+      "adjacent_changes": 11,
+      "interval_starts": 40,
+      "matched_starts": 32,
+      "missing_starts": 3,
+      "matched_with_previous": 4
+    }
+  },
+  "maps": [
+    {
+      "seed": 78101,
+      "split": "train",
+      "ticks": 23996,
+      "observed": 2072,
+      "phases": {
+        "explore": 390,
+        "craft": 11,
+        "tools": 6,
+        "hunt": 543,
+        "mine": 1070,
+        "night": 52
+      },
+      "phase_changes": [
+        [
+          1599,
+          1600,
+          "explore",
+          "craft"
+        ],
+        [
+          1675,
+          1686,
+          "craft",
+          "tools"
+        ],
+        [
+          1750,
+          1753,
+          "tools",
+          "hunt"
+        ],
+        [
+          3029,
+          3032,
+          "hunt",
+          "mine"
+        ],
+        [
+          7307,
+          7308,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 390
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1600,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": "explore"
+        },
+        {
+          "phase": "craft",
+          "start": 1600,
+          "end": 1686,
+          "support": {
+            "craft": 11
+          },
+          "observed_at_start": "craft",
+          "previous": "explore"
+        },
+        {
+          "phase": "tools",
+          "start": 1686,
+          "end": 1753,
+          "support": {
+            "tools": 6
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1753,
+          "end": 3030,
+          "support": {
+            "hunt": 543
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 3030,
+          "end": 7308,
+          "support": {
+            "mine": 1070
+          },
+          "observed_at_start": null,
+          "previous": "hunt"
+        }
+      ],
+      "source": "route3\\expert_bc08\\78101"
+    },
+    {
+      "seed": 78102,
+      "split": "val",
+      "ticks": 23998,
+      "observed": 3357,
+      "phases": {
+        "explore": 482,
+        "craft": 6,
+        "tools": 6,
+        "hunt": 1900,
+        "mine": 916,
+        "night": 47
+      },
+      "phase_changes": [
+        [
+          1596,
+          1600,
+          "explore",
+          "craft"
+        ],
+        [
+          1640,
+          1651,
+          "craft",
+          "tools"
+        ],
+        [
+          1715,
+          1718,
+          "tools",
+          "hunt"
+        ],
+        [
+          5999,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          9658,
+          9659,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 482
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1600,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1600,
+          "end": 1651,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1651,
+          "end": 1718,
+          "support": {
+            "tools": 6
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1718,
+          "end": 6000,
+          "support": {
+            "hunt": 1900
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 9659,
+          "support": {
+            "mine": 916
+          },
+          "observed_at_start": "mine",
+          "previous": "hunt"
+        }
+      ],
+      "source": "route3\\expert_bc09\\78102"
+    },
+    {
+      "seed": 78103,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 2751,
+      "phases": {
+        "explore": 388,
+        "wood": 2363
+      },
+      "phase_changes": [
+        [
+          1594,
+          1602,
+          "explore",
+          "wood"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 388
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 12000,
+          "support": {
+            "wood": 2363
+          },
+          "observed_at_start": null,
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc16\\78103"
+    },
+    {
+      "seed": 78104,
+      "split": "train",
+      "ticks": 23988,
+      "observed": 2570,
+      "phases": {
+        "explore": 500,
+        "craft": 11,
+        "tools": 6,
+        "hunt": 1921,
+        "mine": 39,
+        "night": 93
+      },
+      "phase_changes": [
+        [
+          1599,
+          1600,
+          "explore",
+          "craft"
+        ],
+        [
+          1675,
+          1686,
+          "craft",
+          "tools"
+        ],
+        [
+          1750,
+          1753,
+          "tools",
+          "hunt"
+        ],
+        [
+          5999,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          6151,
+          6152,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 500
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1600,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": "explore"
+        },
+        {
+          "phase": "craft",
+          "start": 1600,
+          "end": 1686,
+          "support": {
+            "craft": 11
+          },
+          "observed_at_start": "craft",
+          "previous": "explore"
+        },
+        {
+          "phase": "tools",
+          "start": 1686,
+          "end": 1753,
+          "support": {
+            "tools": 6
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1753,
+          "end": 6000,
+          "support": {
+            "hunt": 1921
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 6152,
+          "support": {
+            "mine": 39
+          },
+          "observed_at_start": "mine",
+          "previous": "hunt"
+        }
+      ],
+      "source": "route3\\expert_bc09\\78104"
+    },
+    {
+      "seed": 78105,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 1859,
+      "phases": {
+        "explore": 540,
+        "craft": 11,
+        "tools": 3,
+        "hunt": 645,
+        "mine": 630,
+        "night": 30
+      },
+      "phase_changes": [
+        [
+          1596,
+          1600,
+          "explore",
+          "craft"
+        ],
+        [
+          1675,
+          1686,
+          "craft",
+          "tools"
+        ],
+        [
+          1718,
+          1721,
+          "tools",
+          "hunt"
+        ],
+        [
+          3025,
+          3028,
+          "hunt",
+          "mine"
+        ],
+        [
+          5544,
+          5547,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 540
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1600,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1600,
+          "end": 1686,
+          "support": {
+            "craft": 11
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1686,
+          "end": 1721,
+          "support": {
+            "tools": 3
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1721,
+          "end": 3027,
+          "support": {
+            "hunt": 645
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 3027,
+          "end": 5547,
+          "support": {
+            "mine": 630
+          },
+          "observed_at_start": null,
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc11\\78105"
+    },
+    {
+      "seed": 78106,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 3063,
+      "phases": {
+        "explore": 405,
+        "wood": 2658
+      },
+      "phase_changes": [
+        [
+          1593,
+          1601,
+          "explore",
+          "wood"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 405
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 12000,
+          "support": {
+            "wood": 2658
+          },
+          "observed_at_start": null,
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc16\\78106"
+    },
+    {
+      "seed": 78107,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 489,
+      "phases": {
+        "explore": 279,
+        "wood": 166,
+        "night": 44
+      },
+      "phase_changes": [
+        [
+          1120,
+          1123,
+          "explore",
+          "wood"
+        ],
+        [
+          2198,
+          2200,
+          "wood",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1123,
+          "support": {
+            "explore": 279
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1123,
+          "end": 2200,
+          "support": {
+            "wood": 166
+          },
+          "observed_at_start": "wood",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc11\\78107"
+    },
+    {
+      "seed": 78108,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 2276,
+      "phases": {
+        "explore": 397,
+        "wood": 85,
+        "craft": 6,
+        "tools": 3,
+        "hunt": 1131,
+        "mine": 626,
+        "night": 28
+      },
+      "phase_changes": [
+        [
+          1593,
+          1601,
+          "explore",
+          "wood"
+        ],
+        [
+          2014,
+          2022,
+          "wood",
+          "craft"
+        ],
+        [
+          2062,
+          2073,
+          "craft",
+          "tools"
+        ],
+        [
+          2105,
+          2108,
+          "tools",
+          "hunt"
+        ],
+        [
+          3972,
+          3976,
+          "hunt",
+          "mine"
+        ],
+        [
+          6476,
+          6478,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 397
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 2022,
+          "support": {
+            "wood": 85
+          },
+          "observed_at_start": null,
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 2022,
+          "end": 2073,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 2073,
+          "end": 2108,
+          "support": {
+            "tools": 3
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 2108,
+          "end": 3974,
+          "support": {
+            "hunt": 1131
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 3974,
+          "end": 6478,
+          "support": {
+            "mine": 626
+          },
+          "observed_at_start": null,
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc17\\78108"
+    },
+    {
+      "seed": 78109,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 669,
+      "phases": {
+        "explore": 310,
+        "wood": 222,
+        "night": 137
+      },
+      "phase_changes": [
+        [
+          1088,
+          1091,
+          "explore",
+          "wood"
+        ],
+        [
+          2194,
+          2200,
+          "wood",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1091,
+          "support": {
+            "explore": 310
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1091,
+          "end": 2200,
+          "support": {
+            "wood": 222
+          },
+          "observed_at_start": "wood",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc17\\78109"
+    },
+    {
+      "seed": 78110,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 2977,
+      "phases": {
+        "explore": 224,
+        "craft": 16,
+        "tools": 6,
+        "hunt": 1660,
+        "mine": 1055,
+        "night": 16
+      },
+      "phase_changes": [
+        [
+          888,
+          889,
+          "explore",
+          "craft"
+        ],
+        [
+          999,
+          1010,
+          "craft",
+          "tools"
+        ],
+        [
+          1074,
+          1077,
+          "tools",
+          "hunt"
+        ],
+        [
+          5997,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          10213,
+          10214,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 889,
+          "support": {
+            "explore": 224
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 889,
+          "end": 889,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": "explore"
+        },
+        {
+          "phase": "craft",
+          "start": 889,
+          "end": 1010,
+          "support": {
+            "craft": 16
+          },
+          "observed_at_start": "craft",
+          "previous": "explore"
+        },
+        {
+          "phase": "tools",
+          "start": 1010,
+          "end": 1077,
+          "support": {
+            "tools": 6
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1077,
+          "end": 6000,
+          "support": {
+            "hunt": 1660
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 10214,
+          "support": {
+            "mine": 1055
+          },
+          "observed_at_start": "mine",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc18\\78110"
+    },
+    {
+      "seed": 78111,
+      "split": "val",
+      "ticks": 23966,
+      "observed": 1768,
+      "phases": {
+        "explore": 295,
+        "wood": 202,
+        "craft": 6,
+        "tools": 6,
+        "hunt": 1156,
+        "mine": 39,
+        "night": 64
+      },
+      "phase_changes": [
+        [
+          1594,
+          1602,
+          "explore",
+          "wood"
+        ],
+        [
+          2636,
+          2643,
+          "wood",
+          "craft"
+        ],
+        [
+          2683,
+          2694,
+          "craft",
+          "tools"
+        ],
+        [
+          2758,
+          2761,
+          "tools",
+          "hunt"
+        ],
+        [
+          5999,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          6151,
+          6152,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 295
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 2643,
+          "support": {
+            "wood": 202
+          },
+          "observed_at_start": null,
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 2643,
+          "end": 2694,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 2694,
+          "end": 2761,
+          "support": {
+            "tools": 6
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 2761,
+          "end": 6000,
+          "support": {
+            "hunt": 1156
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 6152,
+          "support": {
+            "mine": 39
+          },
+          "observed_at_start": "mine",
+          "previous": "hunt"
+        }
+      ],
+      "source": "route3\\expert_bc08\\78111"
+    },
+    {
+      "seed": 78112,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 1972,
+      "phases": {
+        "explore": 346,
+        "wood": 335,
+        "night": 1291
+      },
+      "phase_changes": [
+        [
+          1596,
+          1600,
+          "explore",
+          "wood"
+        ],
+        [
+          2196,
+          2200,
+          "wood",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 346
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 2200,
+          "support": {
+            "wood": 335
+          },
+          "observed_at_start": "wood",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc18\\78112"
+    },
+    {
+      "seed": 78201,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 3738,
+      "phases": {
+        "explore": 369,
+        "craft": 6,
+        "tools": 6,
+        "hunt": 1992,
+        "mine": 1348,
+        "night": 17
+      },
+      "phase_changes": [
+        [
+          1596,
+          1600,
+          "explore",
+          "craft"
+        ],
+        [
+          1640,
+          1651,
+          "craft",
+          "tools"
+        ],
+        [
+          1715,
+          1718,
+          "tools",
+          "hunt"
+        ],
+        [
+          5999,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          11388,
+          11391,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 369
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1600,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1600,
+          "end": 1651,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1651,
+          "end": 1718,
+          "support": {
+            "tools": 6
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1718,
+          "end": 6000,
+          "support": {
+            "hunt": 1992
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 11391,
+          "support": {
+            "mine": 1348
+          },
+          "observed_at_start": "mine",
+          "previous": "hunt"
+        }
+      ],
+      "source": "route3\\expert_bc12\\78201"
+    },
+    {
+      "seed": 78202,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 424,
+      "phases": {
+        "explore": 186,
+        "wood": 198,
+        "night": 40
+      },
+      "phase_changes": [
+        [
+          913,
+          921,
+          "explore",
+          "wood"
+        ],
+        [
+          2196,
+          2200,
+          "wood",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 921,
+          "support": {
+            "explore": 186
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 921,
+          "end": 2200,
+          "support": {
+            "wood": 198
+          },
+          "observed_at_start": "wood",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc14\\78202"
+    },
+    {
+      "seed": 78203,
+      "split": "val",
+      "ticks": 12000,
+      "observed": 2778,
+      "phases": {
+        "explore": 407,
+        "wood": 24,
+        "craft": 6,
+        "tools": 3,
+        "hunt": 1663,
+        "mine": 652,
+        "night": 23
+      },
+      "phase_changes": [
+        [
+          1595,
+          1603,
+          "explore",
+          "wood"
+        ],
+        [
+          1787,
+          1791,
+          "wood",
+          "craft"
+        ],
+        [
+          1831,
+          1842,
+          "craft",
+          "tools"
+        ],
+        [
+          1874,
+          1877,
+          "tools",
+          "hunt"
+        ],
+        [
+          5999,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          8604,
+          8606,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 407
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1791,
+          "support": {
+            "wood": 24
+          },
+          "observed_at_start": null,
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1791,
+          "end": 1842,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1842,
+          "end": 1877,
+          "support": {
+            "tools": 3
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1877,
+          "end": 6000,
+          "support": {
+            "hunt": 1663
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 8606,
+          "support": {
+            "mine": 652
+          },
+          "observed_at_start": "mine",
+          "previous": "hunt"
+        }
+      ],
+      "source": "route3\\expert_bc13\\78203"
+    },
+    {
+      "seed": 78204,
+      "split": "val",
+      "ticks": 12000,
+      "observed": 2387,
+      "phases": {
+        "explore": 307,
+        "wood": 11,
+        "craft": 6,
+        "tools": 3,
+        "hunt": 1407,
+        "mine": 630,
+        "night": 23
+      },
+      "phase_changes": [
+        [
+          1594,
+          1602,
+          "explore",
+          "wood"
+        ],
+        [
+          1682,
+          1689,
+          "wood",
+          "craft"
+        ],
+        [
+          1729,
+          1740,
+          "craft",
+          "tools"
+        ],
+        [
+          1772,
+          1775,
+          "tools",
+          "hunt"
+        ],
+        [
+          5999,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          8516,
+          8517,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 307
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1689,
+          "support": {
+            "wood": 11
+          },
+          "observed_at_start": null,
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1689,
+          "end": 1740,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1740,
+          "end": 1775,
+          "support": {
+            "tools": 3
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1775,
+          "end": 6000,
+          "support": {
+            "hunt": 1407
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 8517,
+          "support": {
+            "mine": 630
+          },
+          "observed_at_start": "mine",
+          "previous": "hunt"
+        }
+      ],
+      "source": "route3\\expert_bc14\\78204"
+    },
+    {
+      "seed": 78301,
+      "split": "val",
+      "ticks": 12000,
+      "observed": 2496,
+      "phases": {
+        "explore": 421,
+        "craft": 6,
+        "tools": 3,
+        "hunt": 1985,
+        "mine": 39,
+        "night": 42
+      },
+      "phase_changes": [
+        [
+          1596,
+          1600,
+          "explore",
+          "craft"
+        ],
+        [
+          1640,
+          1651,
+          "craft",
+          "tools"
+        ],
+        [
+          1683,
+          1686,
+          "tools",
+          "hunt"
+        ],
+        [
+          5998,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          6151,
+          6152,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 421
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1600,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1600,
+          "end": 1651,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1651,
+          "end": 1686,
+          "support": {
+            "tools": 3
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1686,
+          "end": 6000,
+          "support": {
+            "hunt": 1985
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 6152,
+          "support": {
+            "mine": 39
+          },
+          "observed_at_start": "mine",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc19\\78301"
+    },
+    {
+      "seed": 78302,
+      "split": "val",
+      "ticks": 12000,
+      "observed": 2957,
+      "phases": {
+        "explore": 372,
+        "craft": 6,
+        "tools": 6,
+        "hunt": 1642,
+        "mine": 914,
+        "night": 17
+      },
+      "phase_changes": [
+        [
+          1596,
+          1600,
+          "explore",
+          "craft"
+        ],
+        [
+          1640,
+          1651,
+          "craft",
+          "tools"
+        ],
+        [
+          1715,
+          1718,
+          "tools",
+          "hunt"
+        ],
+        [
+          5998,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          9650,
+          9651,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 372
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1600,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1600,
+          "end": 1651,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1651,
+          "end": 1718,
+          "support": {
+            "tools": 6
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1718,
+          "end": 6000,
+          "support": {
+            "hunt": 1642
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 9651,
+          "support": {
+            "mine": 914
+          },
+          "observed_at_start": "mine",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc19\\78302"
+    },
+    {
+      "seed": 78303,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 1227,
+      "phases": {
+        "explore": 399,
+        "craft": 6,
+        "tools": 6,
+        "hunt": 379,
+        "mine": 251,
+        "night": 186
+      },
+      "phase_changes": [
+        [
+          1596,
+          1600,
+          "explore",
+          "craft"
+        ],
+        [
+          1640,
+          1651,
+          "craft",
+          "tools"
+        ],
+        [
+          1715,
+          1718,
+          "tools",
+          "hunt"
+        ],
+        [
+          2350,
+          2352,
+          "hunt",
+          "mine"
+        ],
+        [
+          3350,
+          3351,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 399
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1600,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1600,
+          "end": 1651,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1651,
+          "end": 1718,
+          "support": {
+            "tools": 6
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1718,
+          "end": 2352,
+          "support": {
+            "hunt": 379
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 2352,
+          "end": 3351,
+          "support": {
+            "mine": 251
+          },
+          "observed_at_start": "mine",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc20\\78303"
+    },
+    {
+      "seed": 78304,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 3372,
+      "phases": {
+        "explore": 459,
+        "wood": 2851,
+        "craft": 6,
+        "tools": 1,
+        "mine": 55
+      },
+      "phase_changes": [
+        [
+          1599,
+          1600,
+          "explore",
+          "wood"
+        ],
+        [
+          11714,
+          11718,
+          "wood",
+          "craft"
+        ],
+        [
+          11758,
+          11769,
+          "craft",
+          "tools"
+        ],
+        [
+          11769,
+          11780,
+          "tools",
+          "mine"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 459
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 11718,
+          "support": {
+            "wood": 2851
+          },
+          "observed_at_start": "wood",
+          "previous": "explore"
+        },
+        {
+          "phase": "craft",
+          "start": 11718,
+          "end": 11769,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 11769,
+          "end": 11780,
+          "support": {
+            "tools": 1
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 11780,
+          "end": 11780,
+          "support": {},
+          "observed_at_start": "mine",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 11780,
+          "end": 12000,
+          "support": {
+            "mine": 55
+          },
+          "observed_at_start": "mine",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc20\\78304"
+    },
+    {
+      "seed": 78501,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 3395,
+      "phases": {
+        "explore": 692,
+        "wood": 2703
+      },
+      "phase_changes": [
+        [
+          1599,
+          1607,
+          "explore",
+          "wood"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 692
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 12000,
+          "support": {
+            "wood": 2703
+          },
+          "observed_at_start": null,
+          "previous": "explore"
+        }
+      ],
+      "source": "route3\\expert_bc15\\78501"
+    },
+    {
+      "seed": 78502,
+      "split": "train",
+      "ticks": 12000,
+      "observed": 2721,
+      "phases": {
+        "explore": 465,
+        "craft": 6,
+        "tools": 2,
+        "hunt": 1520,
+        "mine": 706,
+        "night": 22
+      },
+      "phase_changes": [
+        [
+          1596,
+          1600,
+          "explore",
+          "craft"
+        ],
+        [
+          1640,
+          1651,
+          "craft",
+          "tools"
+        ],
+        [
+          1667,
+          1678,
+          "tools",
+          "hunt"
+        ],
+        [
+          5998,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          8820,
+          8822,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1600,
+          "support": {
+            "explore": 465
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1600,
+          "end": 1600,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1600,
+          "end": 1651,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1651,
+          "end": 1678,
+          "support": {
+            "tools": 2
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1678,
+          "end": 6000,
+          "support": {
+            "hunt": 1520
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 8822,
+          "support": {
+            "mine": 706
+          },
+          "observed_at_start": "mine",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc12\\78502"
+    },
+    {
+      "seed": 78503,
+      "split": "val",
+      "ticks": 12000,
+      "observed": 1903,
+      "phases": {
+        "explore": 325,
+        "craft": 16,
+        "tools": 3,
+        "hunt": 1494,
+        "mine": 39,
+        "night": 26
+      },
+      "phase_changes": [
+        [
+          1356,
+          1360,
+          "explore",
+          "craft"
+        ],
+        [
+          1470,
+          1481,
+          "craft",
+          "tools"
+        ],
+        [
+          1513,
+          1516,
+          "tools",
+          "hunt"
+        ],
+        [
+          5996,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          6151,
+          6152,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 1360,
+          "support": {
+            "explore": 325
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 1360,
+          "end": 1360,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 1360,
+          "end": 1481,
+          "support": {
+            "craft": 16
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1481,
+          "end": 1516,
+          "support": {
+            "tools": 3
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1516,
+          "end": 6000,
+          "support": {
+            "hunt": 1494
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 6152,
+          "support": {
+            "mine": 39
+          },
+          "observed_at_start": "mine",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc15\\78503"
+    },
+    {
+      "seed": 78504,
+      "split": "val",
+      "ticks": 12000,
+      "observed": 2159,
+      "phases": {
+        "explore": 366,
+        "craft": 6,
+        "tools": 6,
+        "hunt": 1708,
+        "mine": 39,
+        "night": 34
+      },
+      "phase_changes": [
+        [
+          980,
+          983,
+          "explore",
+          "craft"
+        ],
+        [
+          1023,
+          1034,
+          "craft",
+          "tools"
+        ],
+        [
+          1098,
+          1101,
+          "tools",
+          "hunt"
+        ],
+        [
+          5997,
+          6000,
+          "hunt",
+          "mine"
+        ],
+        [
+          6151,
+          6152,
+          "mine",
+          "night"
+        ]
+      ],
+      "intervals": [
+        {
+          "phase": "explore",
+          "start": 0,
+          "end": 983,
+          "support": {
+            "explore": 366
+          },
+          "observed_at_start": "explore",
+          "previous": null
+        },
+        {
+          "phase": "wood",
+          "start": 983,
+          "end": 983,
+          "support": {},
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "craft",
+          "start": 983,
+          "end": 1034,
+          "support": {
+            "craft": 6
+          },
+          "observed_at_start": "craft",
+          "previous": null
+        },
+        {
+          "phase": "tools",
+          "start": 1034,
+          "end": 1101,
+          "support": {
+            "tools": 6
+          },
+          "observed_at_start": "tools",
+          "previous": null
+        },
+        {
+          "phase": "hunt",
+          "start": 1101,
+          "end": 6000,
+          "support": {
+            "hunt": 1708
+          },
+          "observed_at_start": "hunt",
+          "previous": null
+        },
+        {
+          "phase": "mine",
+          "start": 6000,
+          "end": 6152,
+          "support": {
+            "mine": 39
+          },
+          "observed_at_start": "mine",
+          "previous": null
+        }
+      ],
+      "source": "route3\\expert_bc13\\78504"
+    }
+  ]
+}

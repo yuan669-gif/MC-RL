@@ -180,6 +180,18 @@ GPT 另用同一 16/8 划分构造了“五项事件特征 + scan 合法位”�
 - Manager BC/DAPG 需要新增采集 Manager 标签、定义选项动作空间、奖励和在线 rollout；
 - 没有完成这些之前，不能把 Manager DAPG 写进结果声称。
 
+### 5.1 Manager phase-BC 原型（不是 DAPG）
+
+为了验证“已有 trace 能否先做 Manager BC”，我用 24 图既有 `trace.jsonl` 做了一个独立的阶段预测原型：
+
+- 数据：16 train / 8 val，共 35,575 / 19,805 条稀疏 phase 记录；阶段为 `explore/wood/craft/tools/hunt/mine/night`。
+- 输入：动作前 state（23 维，含库存/生命/位置/时间等）+ `tick/24000` + 上一观测 phase 的 one-hot；**不使用**同一行 phase、macro、detail 或未来里程碑。
+- 模型：两层 128 的 MLP，30 epochs，class-weighted cross entropy，seed 0/1/2；每局地图级划分与 24-map BC 一致。
+- 结果：overall accuracy 0.9836–0.9970、macro recall 0.946–0.971；但 phase 切换处的 accuracy 只有 **0.2558–0.3023**，transition macro recall 0.229–0.271（验证集 transition 样本仅 43 条，各类支持很不平衡）。
+- 结论：整体高准确率会掩盖切换点失败；这个原型证明了“可以直接复用现有 trace 做 Manager 特征/标签”，但它只是 **phase 预测/弱监督 BC**，没有可执行的 option-level Manager，也没有在线采样、持续时长折扣优势或 PPO 更新，**不能称为 Manager DAPG**。下一步应先做切换点/递归评估，再接闭环。
+
+代码：`route3/train_manager_bc_proto.py`；结果：`AI_SHARED/REPORTS/MANAGER_BC_PROTOTYPE.json`。
+
 ## 6. 结论与限制
 
 1. 路线4本次与“规则 Opening、其他模块不变”消融均为 10/10、中位 23,998，逐图 3 高/4 平/3 低；**替换 Opening 后存活中位数及完成局数不变**。因其余感知、控制与学习模块同时保留，无法从此实验分离它们各自的贡献；Opening BC 尚未证明带来额外存活收益。

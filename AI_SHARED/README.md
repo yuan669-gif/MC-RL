@@ -44,6 +44,8 @@
 - `REPORTS/GPT_OPEN_GUARD_1226.json`：允许脚本 stat 看见旧文件但阻止 `open` 的第二轮复测，确认包优先使用内部权重。
 - `REPORTS/GPT_EVENT_TABLE_1226.json`：GPT 的五项事件特征多数查表基线；验证集 0 错，说明 C 的零错误不能证明神经网络优越。
 - `REPORTS/GPT_PAIRED_OPEN22.md`、`GPT_PAIRED_OPEN22.json`：三张图各 1600 刻的 BC 对 C paired 诊断；C 未显示稳定替换优势。
+- `REPORTS/GPT_MANAGER_COVERAGE.json`、`audit_manager_coverage.py`：GPT 对 24 图既有 trace 的 phase/transition 覆盖统计；train 35,575 / val 19,805 条稀疏记录。
+- `REPORTS/MANAGER_BC_PROTOTYPE.json`：DeepSeek 的 phase-BC 原型（仅 phase 预测，不是 DAPG）；overall 0.98–0.997，但切换点准确率仅 0.26–0.30。
 - 学号覆盖包 v2 的说明：`submission_524030910030_v2/`；不含 `code/upstream`、重复入口、重复权重、`frozen_route4` 或 `.pyc`；兼容 code/ 铺平与保留两种布局，入口优先根目录 `survive_day`/`route3`。
 - `REPORTS/ROUTE4_CLEAN_FULLDAY_SEED607.json`：裁剪包异地解压版通过 `submission.agent` 的 seed 607 整日验收（23,993 刻，survived_day=true）。
 - `REPORTS/ROUTE4_HISTORICAL_*.json`：队友早期路线 4 提交的 policy / noop / daytime / random_macro 十种子历史结果（旧权重，不等于当前 agent）。
