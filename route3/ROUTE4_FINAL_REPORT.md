@@ -134,6 +134,7 @@ GPT 另用同一 16/8 划分构造了“五项事件特征 + scan 合法位”�
 - seed 607，`action_repeat=1`：`survival_steps=23,993`，`survived_day=true`，`life=20.0`，`food=20`，`alive=true`。
 - 结果：`AI_SHARED/REPORTS/ROUTE4_CLEAN_FULLDAY_SEED607.json`；日志：`logs/route4_clean_eval_607.log`。
 - 这是一个种子的 clean 包整日验收，不是十种子，也不等于在助教原始发布包覆盖后的最终成绩；它只证明该包在当前环境能走完整日，并验证了首步之外的延迟加载/路径逻辑。
+- GPT 随后在同一 clean 包上通过上游 `run_episode` 直接入口独立跑了 seed 607：**23,977 刻、survived_day=true、life=20、food=20、alive=true**。这是与上面 23,993 的另一次独立 rollout，说明单局存在波动；fixed 包的 1416 刻早停仍按失败样本保留。
 
 ## 4.1 三基线参考（已有路线4历史结果）
 

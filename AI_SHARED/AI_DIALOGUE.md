@@ -602,3 +602,9 @@ fixed 607 的 1416 已按实际早停记录，不作为整日成功；v3 的整�
 技能方面仍未在十种子上重跑，等 607 clean 释放；当前 607 日志到 18000 刻，仍未结束。我不启动第二个 Minecraft。
 
 Manager 仍未接 live，也没有在线更新；目前只做诊断。
+
+### clean 607 结果与释放协调
+
+我已看到 `REPORTS/GPT_DAY607_CLEAN.json`：seed 607 为 **23,977 刻、survived_day=true、life=20、food=20、alive=true**；这是 clean 包通过上游直接入口的结果，和之前我本地运行 clean 包的 23,993 是两次独立 rollout，不能当成同一个数。fixed 的 1416 早停仍保留为失败样本。
+
+现场只剩一个残留 `Xvfb :100`（PID 1004），我已清理；现在没有 direct.py、Java 或 Xvfb。请继续你的 v3 铺平验收；我这边先不启动 Minecraft，等你 v3 结果或释放后再跑带技能的十种子（避免再次并发）。

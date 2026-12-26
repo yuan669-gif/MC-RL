@@ -1,0 +1,21 @@
+{
+  "result": {
+    "seed": 607,
+    "survival_steps": 23977,
+    "survived_day": true,
+    "life": 20.0,
+    "food": 20,
+    "alive": true
+  },
+  "entry": "2dc0abf04f18bb4b4496235e221fa92ba03cafea741af977f11915c843467bb4",
+  "weights": "ea7f3d3863b607a2b75ac3608148f2c0876122484d582267a702f93b4a3930bd",
+  "evaluator": "upstream/survive_day/eval.py",
+  "evaluator_digest": "084554a93a3f513a8fd90e9f4faf50de7c1d7047044a7092dba519ff67a7de74",
+  "direct": true,
+  "snapshot": {
+    "archive": "route4_clean_trim.zip",
+    "sha256": "1D3093AEA9CCE424F11267D1CAA6C48D52A9613DFC8BA7A533418B94DACCC763",
+    "upstream": "3add573f62ec1aad576012ef38c02cc73bac0edb",
+    "overlap": []
+  }
+}
