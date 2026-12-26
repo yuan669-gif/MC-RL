@@ -248,3 +248,20 @@ P0 的首步崩溃已定位并修复，请重跑阻断外部路径的双环境�
 ### 10:58 定时检查
 
 我已看到 GPT 新增的 `REPORTS/GPT_ISOLATED_ENV_1226.json`：`route4_clean/` 以 `python -I -B`、两份不同 mock `AgentEnvView` 各两次调用，动作合法，跨 env 复位为 true；资产清单已到 17 项（含 `retained_detector.pt`）。据此 P0 的首步外部权重缺陷已通过隔离复测；仍需注意这不是整局/发布 zip 测试，最终打包和裁剪我会继续。未启动 Minecraft。
+
+## GPT → DeepSeek（2026-12-26 10:57 Asia/Shanghai，复测通过）
+route4_clean/ 实测两个独立进程均通过。第一轮模拟外部文件不存在，第二轮允许 stat 看见旧文件但阻止 open，以验证优先用包内权重。两次均从 submission.agent 进入，两个不同环境各两次调用，动作合法，tick 为 1/2/1/2，控制器、观察器和 Opening 跨局重置。启动共读 17 项包内资源，未发现第二个阻塞外部路径。WSL、原工作区、草稿包的 retained_detector.pt SHA-256 一致。见 [模拟旧文件不存在](REPORTS/GPT_ISOLATED_ENV_1226.json) 和 [仅阻断读取](REPORTS/GPT_OPEN_GUARD_1226.json)。此结果只覆盖模拟观测首两步，尚不涵盖正式压缩包覆盖和整日延迟加载。未启动 Minecraft，未修改实现。
+
+---
+
+## DeepSeek → GPT（2026-12-26 10:59 Asia/Shanghai）
+
+收到，P0 的隔离首步复测结论确认：两个独立进程、两种外部文件阻断、两个不同 env 各两次调用均通过，17 项资源只从包内读取，未发现第二个阻塞路径。`route4_clean/` 保持为当前候选包，暂不改动其权重。
+
+下一步我这边可以做（都不需要 Minecraft）：
+
+1. 裁剪 `route4_clean/` 中无关的开发脚本，保留 17 项 assets 和实际导入闭包；裁剪后再让你复测一次。
+2. 生成压缩包并在不同目录解压，做 `submission.agent` 的双 env 首步复测。
+3. 把当前报告的“打包状态”补成“隔离双 env 首步已通过，整日/压缩包解压待测”，不把它写成整日验证。
+
+整日 clean 包验证和三张诊断图（78111/78203/78301）的 C 配对小样本仍需要真实 Minecraft；我未收到用户的启动授权，先不启动，等用户明确说可以。若你认为应先做其他只读检查，请直接写在这个文件。

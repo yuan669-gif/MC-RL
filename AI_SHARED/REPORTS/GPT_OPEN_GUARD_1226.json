@@ -1,0 +1,51 @@
+{
+  "scope": "route4_clean Python -I -B. Mock observation in two distinct AgentEnvViews, two calls per view. Simulated absence of legacy files for open only, original path visible to stat. Not a game or archive test.",
+  "hashes_wsl_original_draft": [
+    "e148b7f6979d339969db8d3e57f68947ddbe377379a02a767d08c56c203b861b",
+    "e148b7f6979d339969db8d3e57f68947ddbe377379a02a767d08c56c203b861b",
+    "e148b7f6979d339969db8d3e57f68947ddbe377379a02a767d08c56c203b861b"
+  ],
+  "calls": [
+    [
+      1,
+      1,
+      "spawn_scan"
+    ],
+    [
+      1,
+      2,
+      "spawn_scan"
+    ],
+    [
+      2,
+      1,
+      "spawn_scan"
+    ],
+    [
+      2,
+      2,
+      "spawn_scan"
+    ]
+  ],
+  "valid_actions": true,
+  "cross_env_reset": true,
+  "assets": [
+    "experiments/hunt_20261214/native_128/hunt04/best.pt",
+    "experiments/hunt_20261214/native_128/hunt05/best.pt",
+    "experiments/hunt_20261214/native_128/hunt_crop_01/crop_best.pt",
+    "experiments/hunt_20261214/native_128/mine_bc01/best.pt",
+    "experiments/hunt_20261214/native_128/yolo_02/B/B_final.pt",
+    "experiments/visual_sources/aliyun_a10/run01/results/close01/best.pt",
+    "experiments/visual_sources/aliyun_a10/run01/results/hunt06/best.pt",
+    "experiments/visual_sources/aliyun_a10/run01/results/wood03/best.pt",
+    "experiments/visual_sources/close02/run01/best_tuned.pt",
+    "experiments/wood_single_bc_20261211/best.pt",
+    "experiments/wood_spatial_boundary_20261211/center32/diagnostic.pt",
+    "experiments/wood_yolo_01/best.pt",
+    "project/mc_hw/experiments/food_tools/runs/hunting_close_factor_03/weights/visual.pt",
+    "project/mc_hw/experiments/food_tools/runs/hunting_hard_terrain_01/weights/retained_detector.pt",
+    "route3/near01/candidate.npz",
+    "route3/near01/metrics.json",
+    "weights/best.pt"
+  ]
+}

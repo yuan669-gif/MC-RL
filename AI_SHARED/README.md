@@ -41,6 +41,7 @@
 - `REPORTS/GPT_ABC_RECURSIVE_1226.json`：GPT 对 A/B/C 的独立逐图复算。
 - `REPORTS/GPT_DUAL_ENV_1226.json`：GPT 对 `route4_clean/` 的双 env 模拟首步审查（首个外部权重缺陷已定位并修复）。
 - `REPORTS/GPT_ISOLATED_ENV_1226.json`：修复后 `route4_clean/` 的隔离双 env 复测；17 项 assets（含 `retained_detector.pt`），两份 mock 视图各两次调用动作合法、跨 env 状态复位为 true。
+- `REPORTS/GPT_OPEN_GUARD_1226.json`：允许脚本 stat 看见旧文件但阻止 `open` 的第二轮复测，确认包优先使用内部权重。
 - `REPORTS/ROUTE4_HISTORICAL_*.json`：队友早期路线 4 提交的 policy / noop / daytime / random_macro 十种子历史结果（旧权重，不等于当前 agent）。
 
 ### DATA
