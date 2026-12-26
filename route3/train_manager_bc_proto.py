@@ -60,15 +60,19 @@ class Net(nn.Module):
         return self.net(x)
 
 
-def fit(train, val, seed):
+def fit(train, val, seed, use_prev=True):
     torch.manual_seed(seed)
     xs = torch.tensor(np.stack([r[2] for r in train]))
     ys = torch.tensor([r[3] for r in train], dtype=torch.long)
+    if not use_prev:
+        xs[:, -len(PHASES):] = 0.0
     mean = xs.mean(0)
     std = xs.std(0).clamp_min(1e-4)
     xs = (xs - mean) / std
     xv = torch.tensor(np.stack([r[2] for r in val]))
     yv = np.asarray([r[3] for r in val])
+    if not use_prev:
+        xv[:, -len(PHASES):] = 0.0
     xv = (xv - mean) / std
     net = Net(xs.shape[1])
     counts = np.bincount(ys.numpy(), minlength=len(PHASES))
@@ -129,17 +133,20 @@ def main():
     train_rows = load_rows(SPLIT['train'])
     val_rows = load_rows(SPLIT['val'])
     results = {'scope': 'sparse teacher traces; phase is weak label after action; '
-                        'input state before action and previous phase only; not DAPG',
+                        'input state before action and optional previous phase; not DAPG; '
+                        'with_prev vs no_prev ablation',
                'features': list(STATE) + ['tick/24000'] + ['prev_' + p for p in PHASES],
                'names': list(PHASES), 'split': SPLIT, 'runs': []}
-    for seed in (0, 1, 2):
-        pred, y, counts, mean, std = fit(train_rows, val_rows, seed)
-        m = metrics(pred, y, val_rows)
-        m['seed'] = seed
-        m['train_counts'] = counts.tolist()
-        results['runs'].append(m)
-        print('MANAGER_BC', seed, m['accuracy'], m['macro_recall'],
-              m['transition_accuracy'], m['transition_macro_recall'], flush=True)
+    for use_prev in (True, False):
+        for seed in (0, 1, 2):
+            pred, y, counts, mean, std = fit(train_rows, val_rows, seed, use_prev)
+            m = metrics(pred, y, val_rows)
+            m['seed'] = seed
+            m['variant'] = 'with_prev_phase' if use_prev else 'no_prev_phase'
+            m['train_counts'] = counts.tolist()
+            results['runs'].append(m)
+            print('MANAGER_BC', m['variant'], seed, m['accuracy'], m['macro_recall'],
+                  m['transition_accuracy'], m['transition_macro_recall'], flush=True)
     OUT.mkdir(exist_ok=True)
     (OUT / 'summary.json').write_text(json.dumps(results, ensure_ascii=False, indent=2))
     (ROOT / 'AI_SHARED' / 'REPORTS' / 'MANAGER_BC_PROTOTYPE.json').write_text(

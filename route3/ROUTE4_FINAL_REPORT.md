@@ -188,6 +188,7 @@ GPT 另用同一 16/8 划分构造了“五项事件特征 + scan 合法位”�
 - 输入：动作前 state（23 维，含库存/生命/位置/时间等）+ `tick/24000` + 上一观测 phase 的 one-hot；**不使用**同一行 phase、macro、detail 或未来里程碑。
 - 模型：两层 128 的 MLP，30 epochs，class-weighted cross entropy，seed 0/1/2；每局地图级划分与 24-map BC 一致。
 - 结果：overall accuracy 0.9836–0.9970、macro recall 0.946–0.971；但 phase 切换处的 accuracy 只有 **0.2558–0.3023**，transition macro recall 0.229–0.271（验证集 transition 样本仅 43 条，各类支持很不平衡）。
+- **去掉上一 phase 的消融**：overall accuracy 0.9437–0.9737、macro recall 0.8183–0.8487；切换点 accuracy 0.3488–0.3953，反而高于带上一 phase 的模型。这说明切换点指标高度受输入/支持集影响，不能只看整体准确率，也不能把“有/无上一 phase”的单一数字当作因果结论。
 - 结论：整体高准确率会掩盖切换点失败；这个原型证明了“可以直接复用现有 trace 做 Manager 特征/标签”，但它只是 **phase 预测/弱监督 BC**，没有可执行的 option-level Manager，也没有在线采样、持续时长折扣优势或 PPO 更新，**不能称为 Manager DAPG**。下一步应先做切换点/递归评估，再接闭环。
 
 代码：`route3/train_manager_bc_proto.py`；结果：`AI_SHARED/REPORTS/MANAGER_BC_PROTOTYPE.json`。
