@@ -85,3 +85,9 @@ route3/opening_abc/
 
 # Local clean release draft (verify then zip; weights are large)
 route4_clean/
+
+# Clean release test artifacts
+route4_clean_trim/
+route4_clean_trim.zip
+_release_test/
+.tmp_trim.py
