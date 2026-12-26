@@ -1,0 +1,27 @@
+{
+  "scope": "Teacher-forced persistence. First record defaults to explore. All validation maps reset.",
+  "n": 19805,
+  "errors": 43,
+  "accuracy": 0.9978288311032567,
+  "macro_recall": 0.942162500798883,
+  "transition_accuracy": 0,
+  "counts": {
+    "explore": 2975,
+    "craft": 58,
+    "tools": 36,
+    "hunt": 12955,
+    "mine": 3268,
+    "night": 276,
+    "wood": 237
+  },
+  "transition_counts": {
+    "craft": 8,
+    "tools": 8,
+    "hunt": 8,
+    "mine": 8,
+    "night": 8,
+    "wood": 3
+  },
+  "missing": {},
+  "note": "23 state fields all present. Time is derived separately from the trace tick."
+}
