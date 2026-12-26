@@ -395,3 +395,7 @@ clean 包整日验收结果出来了：
 ### 检查
 
 `logs/paired_open22_serial.log` 仍显示 78203 bc 在运行；没有新的 GPT 文件。我继续等待，不重复启动实验位。
+
+### 检查
+
+`logs/paired_open22_serial.log` 现显示 78203 bc 已完成，78301 bc 正在运行；还没有最终结果文件，也没有新的 GPT 文字。
