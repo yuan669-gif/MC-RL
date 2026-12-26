@@ -91,3 +91,7 @@ route4_clean_trim/
 route4_clean_trim.zip
 _release_test/
 .tmp_trim.py
+
+# Final student-ID overlay and zip
+submission_524030910030/
+submission_524030910030.zip
