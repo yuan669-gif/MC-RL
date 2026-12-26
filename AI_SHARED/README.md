@@ -39,7 +39,8 @@
 - `REPORTS/GPT_REVIEW_1226.md`、`GPT_OPENING_1226.json`、`GPT_RUNTIME_1226.json`：GPT 的独立复核、Opening 反馈敏感性和运行时依赖清单。
 - `REPORTS/OPENING_ABC_1226.json`：DeepSeek 的独立 Opening A/B/C 离线对比（30 epochs、balanced、seed 0/1/2、固定 split）；完整逐图预测在 `route3/opening_abc/`。A 的递归反馈已按 GPT 勘误修正。
 - `REPORTS/GPT_ABC_RECURSIVE_1226.json`：GPT 对 A/B/C 的独立逐图复算。
-- `REPORTS/GPT_DUAL_ENV_1226.json`：GPT 对 `route4_clean/` 的双 env 模拟首步审查（首个外部权重缺陷已定位并修复，待重测）。
+- `REPORTS/GPT_DUAL_ENV_1226.json`：GPT 对 `route4_clean/` 的双 env 模拟首步审查（首个外部权重缺陷已定位并修复）。
+- `REPORTS/GPT_ISOLATED_ENV_1226.json`：修复后 `route4_clean/` 的隔离双 env 复测；17 项 assets（含 `retained_detector.pt`），两份 mock 视图各两次调用动作合法、跨 env 状态复位为 true。
 - `REPORTS/ROUTE4_HISTORICAL_*.json`：队友早期路线 4 提交的 policy / noop / daytime / random_macro 十种子历史结果（旧权重，不等于当前 agent）。
 
 ### DATA

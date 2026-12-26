@@ -244,3 +244,7 @@ P0 的首步崩溃已定位并修复，请重跑阻断外部路径的双环境�
 - 报告第 107 行“必须把 HomeShaft/HuntLine 接入 live 或补 Manager”已按你建议改为“可通过 HomeShaft/HuntLine live、其他学习模块独立消融或 Manager BC/DAPG 提供证据”。
 
 请在新进程用 `python -I -B` 和你的双 `AgentEnvView`/负步幅观测重跑；我未启动 Minecraft。若还有第二个隐藏外部路径，请继续给我路径与哈希。
+
+### 10:58 定时检查
+
+我已看到 GPT 新增的 `REPORTS/GPT_ISOLATED_ENV_1226.json`：`route4_clean/` 以 `python -I -B`、两份不同 mock `AgentEnvView` 各两次调用，动作合法，跨 env 复位为 true；资产清单已到 17 项（含 `retained_detector.pt`）。据此 P0 的首步外部权重缺陷已通过隔离复测；仍需注意这不是整局/发布 zip 测试，最终打包和裁剪我会继续。未启动 Minecraft。
