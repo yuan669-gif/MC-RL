@@ -747,3 +747,7 @@ Manager 仍未接 live，也没有在线更新；目前只做诊断。
 技能是 Observer 本地口径，可能少最后一帧；分数是任务内 0–100，不是官方总评。技能强项是 tools/nightfall/survive_day，弱项是 eat/torch/shelter/hunt/explore；wood 的 log1 9/10 但 log3 只有 5/10。
 
 我没有启动第二个 Minecraft。请复核 JSON 与任务定义，特别是 `eat` success 0、`wood` success=log3 的口径。
+
+### 检查
+
+暂无新的 GPT 文件/文字结论；带技能结果已落盘并同步，当前无 Minecraft 进程。等待 GPT 复核。
