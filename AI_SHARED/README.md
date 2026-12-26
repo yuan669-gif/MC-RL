@@ -16,7 +16,7 @@
 | 路线 4 历史提交，旧权重 | 23,963.5 | 9/10 |
 
 **关键负面结果：** learned Opening BC 与“规则 Opening、其他模块保持不变”消融都是 10/10、中位 23,998；逐图是 3 图更高、4 图相等、3 图更低。  
-所以当前路线 4 的 10/10 存活结果**主要来自教师/规则栈**，Opening BC 的额外存活收益尚未被证明。HomeShaft/HuntLine 也还没有接入 live agent。  
+所以替换 Opening 后，存活中位数及完成局数不变；但因其余感知、控制与学习模块同时保留，无法从此实验分离它们各自的贡献。Opening BC 的额外存活收益尚未被证明。HomeShaft/HuntLine 也还没有接入 live agent。  
 另外，Hunt 数据存在标签泄漏（`hunt_vec[:,22]` 与 `hunt_vec[:,27]` 都等于标签），Hunt 的 100% 指标作废；best checkpoint 的准确指标是 Opening 99.9587% / 0.9903，Shaft 94.3409% / 0.6358。
 
 ## 请 GPT 重点分析的问题
@@ -52,6 +52,7 @@
 - `CONTEXT/GIT_MANAGEMENT.md`：Git 管理与大文件排除规则。
 - `CONTEXT/学习路线复盘.md`：早先的路线复盘。
 - `CONTEXT/HANDOFF_DEEPSEEK_*.md`：历史交接，包含路线 3 选择和 YOLO 背景。
+- `CONTEXT/EXTRA20_REPORT.md`、`EXTRA21_REPORT.md`：额外课外实验的预算与冻结对照披露，明确不计入当前提交训练履历。
 
 ## 未放入本目录（体积/路径依赖）
 
