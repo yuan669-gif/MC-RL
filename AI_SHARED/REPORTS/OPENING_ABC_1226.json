@@ -1,0 +1,2637 @@
+{
+  "scope": "offline fixed trajectory; single Opening head; 30 epochs; balanced; seeds 0,1,2",
+  "variants": {
+    "A": "original 22 features, previous action present",
+    "B": "columns 17:20 zeroed (no previous action)",
+    "C": "event19 five-feature projection with Context(memory)"
+  },
+  "split": {
+    "train": [
+      78101,
+      78103,
+      78104,
+      78105,
+      78106,
+      78107,
+      78108,
+      78109,
+      78110,
+      78112,
+      78201,
+      78202,
+      78303,
+      78304,
+      78501,
+      78502
+    ],
+    "val": [
+      78102,
+      78111,
+      78203,
+      78204,
+      78301,
+      78302,
+      78503,
+      78504
+    ],
+    "source": "24 non-course maps; course seeds excluded",
+    "rows": [
+      {
+        "seed": 78101,
+        "split": "train",
+        "opening": 717,
+        "shaft": 4278,
+        "hunt": 295
+      },
+      {
+        "seed": 78103,
+        "split": "train",
+        "opening": 1453,
+        "shaft": 0,
+        "hunt": 0
+      },
+      {
+        "seed": 78104,
+        "split": "train",
+        "opening": 1134,
+        "shaft": 152,
+        "hunt": 903
+      },
+      {
+        "seed": 78105,
+        "split": "train",
+        "opening": 758,
+        "shaft": 2520,
+        "hunt": 309
+      },
+      {
+        "seed": 78106,
+        "split": "train",
+        "opening": 1574,
+        "shaft": 0,
+        "hunt": 0
+      },
+      {
+        "seed": 78107,
+        "split": "train",
+        "opening": 958,
+        "shaft": 0,
+        "hunt": 0
+      },
+      {
+        "seed": 78108,
+        "split": "train",
+        "opening": 1557,
+        "shaft": 2504,
+        "hunt": 437
+      },
+      {
+        "seed": 78109,
+        "split": "train",
+        "opening": 936,
+        "shaft": 0,
+        "hunt": 0
+      },
+      {
+        "seed": 78110,
+        "split": "train",
+        "opening": 786,
+        "shaft": 4214,
+        "hunt": 1130
+      },
+      {
+        "seed": 78112,
+        "split": "train",
+        "opening": 1430,
+        "shaft": 0,
+        "hunt": 0
+      },
+      {
+        "seed": 78201,
+        "split": "train",
+        "opening": 1147,
+        "shaft": 5391,
+        "hunt": 865
+      },
+      {
+        "seed": 78202,
+        "split": "train",
+        "opening": 852,
+        "shaft": 0,
+        "hunt": 0
+      },
+      {
+        "seed": 78303,
+        "split": "train",
+        "opening": 1041,
+        "shaft": 999,
+        "hunt": 160
+      },
+      {
+        "seed": 78304,
+        "split": "train",
+        "opening": 1488,
+        "shaft": 220,
+        "hunt": 0
+      },
+      {
+        "seed": 78501,
+        "split": "train",
+        "opening": 1344,
+        "shaft": 0,
+        "hunt": 0
+      },
+      {
+        "seed": 78502,
+        "split": "train",
+        "opening": 975,
+        "shaft": 2822,
+        "hunt": 1065
+      },
+      {
+        "seed": 78102,
+        "split": "val",
+        "opening": 1132,
+        "shaft": 3659,
+        "hunt": 879
+      },
+      {
+        "seed": 78111,
+        "split": "val",
+        "opening": 1514,
+        "shaft": 152,
+        "hunt": 713
+      },
+      {
+        "seed": 78203,
+        "split": "val",
+        "opening": 1488,
+        "shaft": 2606,
+        "hunt": 930
+      },
+      {
+        "seed": 78204,
+        "split": "val",
+        "opening": 1600,
+        "shaft": 2517,
+        "hunt": 996
+      },
+      {
+        "seed": 78301,
+        "split": "val",
+        "opening": 1071,
+        "shaft": 152,
+        "hunt": 864
+      },
+      {
+        "seed": 78302,
+        "split": "val",
+        "opening": 1217,
+        "shaft": 3651,
+        "hunt": 951
+      },
+      {
+        "seed": 78503,
+        "split": "val",
+        "opening": 1172,
+        "shaft": 152,
+        "hunt": 1121
+      },
+      {
+        "seed": 78504,
+        "split": "val",
+        "opening": 494,
+        "shaft": 152,
+        "hunt": 1133
+      }
+    ]
+  },
+  "runs": [
+    {
+      "variant": "A",
+      "seed": 0,
+      "totals": {
+        "n": 9688,
+        "teacher_errors": 2,
+        "feedback_errors": 4,
+        "teacher_explore_tp": 67,
+        "teacher_explore_support": 69,
+        "feedback_explore_tp": 65,
+        "feedback_explore_support": 69
+      },
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          9597,
+          0
+        ],
+        [
+          0,
+          2,
+          67
+        ]
+      ],
+      "maps": {
+        "78102": {
+          "n": 1132,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78111": {
+          "n": 1514,
+          "explore_support": 66,
+          "teacher_errors": 1,
+          "feedback_errors": 2,
+          "teacher_explore_tp": 65,
+          "feedback_explore_tp": 64,
+          "first_explore_teacher_tick": 1001,
+          "first_explore_feedback_tick": 1002,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1002,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ]
+        },
+        "78203": {
+          "n": 1488,
+          "explore_support": 3,
+          "teacher_errors": 1,
+          "feedback_errors": 2,
+          "teacher_explore_tp": 2,
+          "feedback_explore_tp": 1,
+          "first_explore_teacher_tick": 1001,
+          "first_explore_feedback_tick": 1002,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1002,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ]
+        },
+        "78204": {
+          "n": 1600,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78301": {
+          "n": 1071,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78302": {
+          "n": 1217,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78503": {
+          "n": 1172,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78504": {
+          "n": 494,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "variant": "A",
+      "seed": 1,
+      "totals": {
+        "n": 9688,
+        "teacher_errors": 2,
+        "feedback_errors": 4,
+        "teacher_explore_tp": 67,
+        "teacher_explore_support": 69,
+        "feedback_explore_tp": 65,
+        "feedback_explore_support": 69
+      },
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          9597,
+          0
+        ],
+        [
+          0,
+          2,
+          67
+        ]
+      ],
+      "maps": {
+        "78102": {
+          "n": 1132,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78111": {
+          "n": 1514,
+          "explore_support": 66,
+          "teacher_errors": 1,
+          "feedback_errors": 2,
+          "teacher_explore_tp": 65,
+          "feedback_explore_tp": 64,
+          "first_explore_teacher_tick": 1001,
+          "first_explore_feedback_tick": 1002,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1002,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ]
+        },
+        "78203": {
+          "n": 1488,
+          "explore_support": 3,
+          "teacher_errors": 1,
+          "feedback_errors": 2,
+          "teacher_explore_tp": 2,
+          "feedback_explore_tp": 1,
+          "first_explore_teacher_tick": 1001,
+          "first_explore_feedback_tick": 1002,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1002,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ]
+        },
+        "78204": {
+          "n": 1600,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78301": {
+          "n": 1071,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78302": {
+          "n": 1217,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78503": {
+          "n": 1172,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78504": {
+          "n": 494,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "variant": "A",
+      "seed": 2,
+      "totals": {
+        "n": 9688,
+        "teacher_errors": 2,
+        "feedback_errors": 4,
+        "teacher_explore_tp": 67,
+        "teacher_explore_support": 69,
+        "feedback_explore_tp": 65,
+        "feedback_explore_support": 69
+      },
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          9597,
+          0
+        ],
+        [
+          0,
+          2,
+          67
+        ]
+      ],
+      "maps": {
+        "78102": {
+          "n": 1132,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78111": {
+          "n": 1514,
+          "explore_support": 66,
+          "teacher_errors": 1,
+          "feedback_errors": 2,
+          "teacher_explore_tp": 65,
+          "feedback_explore_tp": 64,
+          "first_explore_teacher_tick": 1001,
+          "first_explore_feedback_tick": 1002,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1002,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ]
+        },
+        "78203": {
+          "n": 1488,
+          "explore_support": 3,
+          "teacher_errors": 1,
+          "feedback_errors": 2,
+          "teacher_explore_tp": 2,
+          "feedback_explore_tp": 1,
+          "first_explore_teacher_tick": 1001,
+          "first_explore_feedback_tick": 1002,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1002,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ]
+        },
+        "78204": {
+          "n": 1600,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78301": {
+          "n": 1071,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78302": {
+          "n": 1217,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78503": {
+          "n": 1172,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78504": {
+          "n": 494,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "variant": "B",
+      "seed": 0,
+      "totals": {
+        "n": 9688,
+        "teacher_errors": 138,
+        "feedback_errors": 138,
+        "teacher_explore_tp": 68,
+        "teacher_explore_support": 69,
+        "feedback_explore_tp": 68,
+        "feedback_explore_support": 69
+      },
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          9460,
+          137
+        ],
+        [
+          0,
+          1,
+          68
+        ]
+      ],
+      "maps": {
+        "78102": {
+          "n": 1132,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78111": {
+          "n": 1514,
+          "explore_support": 66,
+          "teacher_errors": 49,
+          "feedback_errors": 49,
+          "teacher_explore_tp": 66,
+          "feedback_explore_tp": 66,
+          "first_explore_teacher_tick": 951,
+          "first_explore_feedback_tick": 951,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              951,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              951,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ]
+        },
+        "78203": {
+          "n": 1488,
+          "explore_support": 3,
+          "teacher_errors": 89,
+          "feedback_errors": 89,
+          "teacher_explore_tp": 2,
+          "feedback_explore_tp": 2,
+          "first_explore_teacher_tick": 1001,
+          "first_explore_feedback_tick": 1001,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ],
+            [
+              1178,
+              "explore"
+            ],
+            [
+              1188,
+              "wood"
+            ],
+            [
+              1339,
+              "explore"
+            ],
+            [
+              1417,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ],
+            [
+              1178,
+              "explore"
+            ],
+            [
+              1188,
+              "wood"
+            ],
+            [
+              1339,
+              "explore"
+            ],
+            [
+              1417,
+              "wood"
+            ]
+          ]
+        },
+        "78204": {
+          "n": 1600,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78301": {
+          "n": 1071,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78302": {
+          "n": 1217,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78503": {
+          "n": 1172,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78504": {
+          "n": 494,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "variant": "B",
+      "seed": 1,
+      "totals": {
+        "n": 9688,
+        "teacher_errors": 18,
+        "feedback_errors": 18,
+        "teacher_explore_tp": 68,
+        "teacher_explore_support": 69,
+        "feedback_explore_tp": 68,
+        "feedback_explore_support": 69
+      },
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          9580,
+          17
+        ],
+        [
+          0,
+          1,
+          68
+        ]
+      ],
+      "maps": {
+        "78102": {
+          "n": 1132,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78111": {
+          "n": 1514,
+          "explore_support": 66,
+          "teacher_errors": 7,
+          "feedback_errors": 7,
+          "teacher_explore_tp": 66,
+          "feedback_explore_tp": 66,
+          "first_explore_teacher_tick": 993,
+          "first_explore_feedback_tick": 993,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              993,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              993,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ]
+        },
+        "78203": {
+          "n": 1488,
+          "explore_support": 3,
+          "teacher_errors": 11,
+          "feedback_errors": 11,
+          "teacher_explore_tp": 2,
+          "feedback_explore_tp": 2,
+          "first_explore_teacher_tick": 1001,
+          "first_explore_feedback_tick": 1001,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ],
+            [
+              1178,
+              "explore"
+            ],
+            [
+              1188,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1001,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ],
+            [
+              1178,
+              "explore"
+            ],
+            [
+              1188,
+              "wood"
+            ]
+          ]
+        },
+        "78204": {
+          "n": 1600,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78301": {
+          "n": 1071,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78302": {
+          "n": 1217,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78503": {
+          "n": 1172,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78504": {
+          "n": 494,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "variant": "B",
+      "seed": 2,
+      "totals": {
+        "n": 9688,
+        "teacher_errors": 14,
+        "feedback_errors": 14,
+        "teacher_explore_tp": 66,
+        "teacher_explore_support": 69,
+        "feedback_explore_tp": 66,
+        "feedback_explore_support": 69
+      },
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          9586,
+          11
+        ],
+        [
+          0,
+          3,
+          66
+        ]
+      ],
+      "maps": {
+        "78102": {
+          "n": 1132,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78111": {
+          "n": 1514,
+          "explore_support": 66,
+          "teacher_errors": 1,
+          "feedback_errors": 1,
+          "teacher_explore_tp": 66,
+          "feedback_explore_tp": 66,
+          "first_explore_teacher_tick": 999,
+          "first_explore_feedback_tick": 999,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              999,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              999,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ]
+        },
+        "78203": {
+          "n": 1488,
+          "explore_support": 3,
+          "teacher_errors": 13,
+          "feedback_errors": 13,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": 1178,
+          "first_explore_feedback_tick": 1178,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1178,
+              "explore"
+            ],
+            [
+              1188,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1178,
+              "explore"
+            ],
+            [
+              1188,
+              "wood"
+            ]
+          ]
+        },
+        "78204": {
+          "n": 1600,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78301": {
+          "n": 1071,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78302": {
+          "n": 1217,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78503": {
+          "n": 1172,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78504": {
+          "n": 494,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "variant": "C",
+      "seed": 0,
+      "totals": {
+        "n": 9688,
+        "teacher_errors": 0,
+        "feedback_errors": 0,
+        "teacher_explore_tp": 69,
+        "teacher_explore_support": 69,
+        "feedback_explore_tp": 69,
+        "feedback_explore_support": 69
+      },
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          9597,
+          0
+        ],
+        [
+          0,
+          0,
+          69
+        ]
+      ],
+      "maps": {
+        "78102": {
+          "n": 1132,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78111": {
+          "n": 1514,
+          "explore_support": 66,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 66,
+          "feedback_explore_tp": 66,
+          "first_explore_teacher_tick": 1000,
+          "first_explore_feedback_tick": 1000,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ]
+        },
+        "78203": {
+          "n": 1488,
+          "explore_support": 3,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 3,
+          "feedback_explore_tp": 3,
+          "first_explore_teacher_tick": 1000,
+          "first_explore_feedback_tick": 1000,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ]
+        },
+        "78204": {
+          "n": 1600,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78301": {
+          "n": 1071,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78302": {
+          "n": 1217,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78503": {
+          "n": 1172,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78504": {
+          "n": 494,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "variant": "C",
+      "seed": 1,
+      "totals": {
+        "n": 9688,
+        "teacher_errors": 0,
+        "feedback_errors": 0,
+        "teacher_explore_tp": 69,
+        "teacher_explore_support": 69,
+        "feedback_explore_tp": 69,
+        "feedback_explore_support": 69
+      },
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          9597,
+          0
+        ],
+        [
+          0,
+          0,
+          69
+        ]
+      ],
+      "maps": {
+        "78102": {
+          "n": 1132,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78111": {
+          "n": 1514,
+          "explore_support": 66,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 66,
+          "feedback_explore_tp": 66,
+          "first_explore_teacher_tick": 1000,
+          "first_explore_feedback_tick": 1000,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ]
+        },
+        "78203": {
+          "n": 1488,
+          "explore_support": 3,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 3,
+          "feedback_explore_tp": 3,
+          "first_explore_teacher_tick": 1000,
+          "first_explore_feedback_tick": 1000,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ]
+        },
+        "78204": {
+          "n": 1600,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78301": {
+          "n": 1071,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78302": {
+          "n": 1217,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78503": {
+          "n": 1172,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78504": {
+          "n": 494,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        }
+      }
+    },
+    {
+      "variant": "C",
+      "seed": 2,
+      "totals": {
+        "n": 9688,
+        "teacher_errors": 0,
+        "feedback_errors": 0,
+        "teacher_explore_tp": 69,
+        "teacher_explore_support": 69,
+        "feedback_explore_tp": 69,
+        "feedback_explore_support": 69
+      },
+      "confusion": [
+        [
+          22,
+          0,
+          0
+        ],
+        [
+          0,
+          9597,
+          0
+        ],
+        [
+          0,
+          0,
+          69
+        ]
+      ],
+      "maps": {
+        "78102": {
+          "n": 1132,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78111": {
+          "n": 1514,
+          "explore_support": 66,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 66,
+          "feedback_explore_tp": 66,
+          "first_explore_teacher_tick": 1000,
+          "first_explore_feedback_tick": 1000,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              12,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1066,
+              "wood"
+            ]
+          ]
+        },
+        "78203": {
+          "n": 1488,
+          "explore_support": 3,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 3,
+          "feedback_explore_tp": 3,
+          "first_explore_teacher_tick": 1000,
+          "first_explore_feedback_tick": 1000,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ],
+            [
+              1000,
+              "explore"
+            ],
+            [
+              1003,
+              "wood"
+            ]
+          ]
+        },
+        "78204": {
+          "n": 1600,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78301": {
+          "n": 1071,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78302": {
+          "n": 1217,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        },
+        "78503": {
+          "n": 1172,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "scan"
+            ],
+            [
+              5,
+              "wood"
+            ]
+          ]
+        },
+        "78504": {
+          "n": 494,
+          "explore_support": 0,
+          "teacher_errors": 0,
+          "feedback_errors": 0,
+          "teacher_explore_tp": 0,
+          "feedback_explore_tp": 0,
+          "first_explore_teacher_tick": null,
+          "first_explore_feedback_tick": null,
+          "switches_teacher": [
+            [
+              0,
+              "wood"
+            ]
+          ],
+          "switches_feedback": [
+            [
+              0,
+              "wood"
+            ]
+          ]
+        }
+      }
+    }
+  ],
+  "detailed_predictions_dir": "route3/opening_abc/predictions",
+  "detailed_summary": "route3/opening_abc/summary.json"
+}

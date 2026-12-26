@@ -41,6 +41,18 @@
 
 后续修复顺序：在 `observe()` 前记录当步可见特征，`observe()` 后记录 teacher 标签；所有可变状态（含 `lost_checks` 等）前移；保留旧版作对照并重新采集/训练。当前 live agent 未启用 Hunt 头，因此不改变 10/10 存活结果，但必须撤下 Hunt 的准确率结论。
 
+### 2.2 Opening A/B/C 离线对比（2026-12-26）
+
+在同一 16/8 地图划分、30 epochs、64-hidden 单头、balanced 类采样、seed 0/1/2、固定 epoch 不按验证集选 checkpoint 的条件下：
+
+| 变体 | 定义 | 固定轨迹错误（3 seeds） | 反馈错误（3 seeds） | 探索召回（teacher/feedback） |
+|---|---|---|---:|---:|
+| A | 原 22 维；反馈用上一步学生预测替换 17:20 | 2 / 2 / 2 | 4 / 4 / 4 | 67/69；65/69 |
+| B | 17:20 置 0（无上次动作） | 138 / 18 / 14 | 同静态 | 68/69；68/69；66/69 |
+| C | event19 五项事件特征 + Context(memory) | **0 / 0 / 0** | **0 / 0 / 0** | **69/69** |
+
+只有 78111、78203 两张验证图有探索支持；9,688 条相邻决策不是独立样本，C 的 0 错误不能当作 live 结论。完整逐图 ticks/labels/predictions/switches 在 `route3/opening_abc/`，A/B/C 九次运行摘要见 `route3/opening_abc/summary.json`；这是离线候选，未替换当前提交权重。
+
 ## 3. 官方路线3的正式十种子对照
 
 在发现路线3代码已存在于 `project/mc_hw` 后，使用官方 `mcrl.py eval`，并修正为正式口径：

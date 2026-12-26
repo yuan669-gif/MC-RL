@@ -79,3 +79,6 @@ route3/expert_bc*/
 !route3/expert_data/
 !route3/expert_data/*.npz
 
+
+# Full Opening A/B/C predictions (compact summary is tracked in AI_SHARED)
+route3/opening_abc/

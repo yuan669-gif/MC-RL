@@ -1,0 +1,204 @@
+{
+  "scope": "Current workspace: submission import, controller construction and offline smoke probe. Dynamic baseline only, not a complete list. No game started.",
+  "assets": [
+    {
+      "file": "experiments/hunt_20261214/native_128/hunt04/best.pt",
+      "bytes": 994570,
+      "sha256": "0f901ae662939b9b0083fc96e1aef0335f715ebf77476918d76be5fc235a2ad2"
+    },
+    {
+      "file": "experiments/hunt_20261214/native_128/hunt05/best.pt",
+      "bytes": 994634,
+      "sha256": "59394ee261a663af679c0cc7566eb0f92c562bbc383ca1397945ea8c255d7a8d"
+    },
+    {
+      "file": "experiments/hunt_20261214/native_128/hunt_crop_01/crop_best.pt",
+      "bytes": 234616,
+      "sha256": "2721bf5b74141bbd65b93de830b9c99a2098af2a3c9a6d971d52f9ae07dcade4"
+    },
+    {
+      "file": "experiments/hunt_20261214/native_128/mine_bc01/best.pt",
+      "bytes": 1175262,
+      "sha256": "dd5461f1101e937dafd803d7244c1979e24bb9bc00c0b67cac03d94819ca0bdf"
+    },
+    {
+      "file": "experiments/hunt_20261214/native_128/yolo_02/B/B_final.pt",
+      "bytes": 994314,
+      "sha256": "42b4aad1eb1f78442c70a8f15a1fcf35ea2731aa11b89bec068529699e581830"
+    },
+    {
+      "file": "experiments/visual_sources/aliyun_a10/run01/results/close01/best.pt",
+      "bytes": 990518,
+      "sha256": "56e3676e016ffaa28fe1b0e615a22381d97dae1360d8095b04caa62f43e6961b"
+    },
+    {
+      "file": "experiments/visual_sources/aliyun_a10/run01/results/hunt06/best.pt",
+      "bytes": 991714,
+      "sha256": "0d1b5f7e2df2190bea0d2439e7d7160065c96cbc98f3935f29baaceaa3ceeb53"
+    },
+    {
+      "file": "experiments/visual_sources/aliyun_a10/run01/results/wood03/best.pt",
+      "bytes": 987510,
+      "sha256": "33069f1358c613d2583aa213ef57b6a890e5f3e6f965c6672ecde391d43e3ef9"
+    },
+    {
+      "file": "experiments/visual_sources/close02/run01/best_tuned.pt",
+      "bytes": 994222,
+      "sha256": "5470b2d8ca913e28d6b016b8f240a9067b553c0ced4117271b10bffab9649db3"
+    },
+    {
+      "file": "experiments/wood_single_bc_20261211/best.pt",
+      "bytes": 3861778,
+      "sha256": "f861ff3cbf9ff62d2aec1132a5b4814f5f3da9c1cc5ba9ce40b8a36c1ce93042"
+    },
+    {
+      "file": "experiments/wood_spatial_boundary_20261211/center32/diagnostic.pt",
+      "bytes": 203810,
+      "sha256": "446e9822b2c2676321aa2f76746aaf804af21def674d7e9bfba1c04243b99b47"
+    },
+    {
+      "file": "experiments/wood_yolo_01/best.pt",
+      "bytes": 990482,
+      "sha256": "cd6f4cdd6ad4718c4271cae95d4cba19389a7c82973ff612e93d1b80d934232f"
+    },
+    {
+      "file": "project/mc_hw/experiments/food_tools/runs/hunting_close_factor_03/weights/visual.pt",
+      "bytes": 208401,
+      "sha256": "fc26bea580faaba429693103c017f5f67d978f5dadd2f83b64b74a621f7e6d7b"
+    },
+    {
+      "file": "route3/near01/candidate.npz",
+      "bytes": 210395,
+      "sha256": "3b2e7f7fdaf36d9ac7c2232285f649045d7c41aa5c711c12a96c08101f7d478f"
+    },
+    {
+      "file": "route3/near01/metrics.json",
+      "bytes": 3074,
+      "sha256": "94704128bc3902cbff03b5842d3d1e8a70ab058dae80faf40f4ded7db5cd5b2d"
+    },
+    {
+      "file": "weights/best.pt",
+      "bytes": 157046,
+      "sha256": "ea7f3d3863b607a2b75ac3608148f2c0876122484d582267a702f93b4a3930bd"
+    }
+  ],
+  "local_modules": [
+    "benchmark_wood.py",
+    "day_chain.py",
+    "experiments/hunt_20261214/active_hunt.py",
+    "experiments/hunt_20261214/bark04.py",
+    "experiments/hunt_20261214/chase_hunt.py",
+    "experiments/hunt_20261214/check_active.py",
+    "experiments/hunt_20261214/close_hunt.py",
+    "experiments/hunt_20261214/code/final_bc_wood/__init__.py",
+    "experiments/hunt_20261214/code/final_bc_wood/agents.py",
+    "experiments/hunt_20261214/code/final_bc_wood/features.py",
+    "experiments/hunt_20261214/code/final_bc_wood/log_patch.py",
+    "experiments/hunt_20261214/code/final_bc_wood/macros.py",
+    "experiments/hunt_20261214/code/final_bc_wood/models.py",
+    "experiments/hunt_20261214/code/final_bc_wood/privileged.py",
+    "experiments/hunt_20261214/code/final_bc_wood/skill_chain.py",
+    "experiments/hunt_20261214/code/final_bc_wood/task_env.py",
+    "experiments/hunt_20261214/code/final_bc_wood/tasks.py",
+    "experiments/hunt_20261214/code/final_bc_wood/wood_feedback.py",
+    "experiments/hunt_20261214/collect_flock.py",
+    "experiments/hunt_20261214/collect_resolution.py",
+    "experiments/hunt_20261214/course_active.py",
+    "experiments/hunt_20261214/course_chase.py",
+    "experiments/hunt_20261214/course_recover05.py",
+    "experiments/hunt_20261214/cross04.py",
+    "experiments/hunt_20261214/feedback_hunt.py",
+    "experiments/hunt_20261214/fix04.py",
+    "experiments/hunt_20261214/follow_target.py",
+    "experiments/hunt_20261214/horizon04.py",
+    "experiments/hunt_20261214/hunt_probe.py",
+    "experiments/hunt_20261214/hunt_search.py",
+    "experiments/hunt_20261214/joint_chain.py",
+    "experiments/hunt_20261214/joint_day.py",
+    "experiments/hunt_20261214/joint_flex.py",
+    "experiments/hunt_20261214/joint_forest.py",
+    "experiments/hunt_20261214/joint_mine.py",
+    "experiments/hunt_20261214/joint_next.py",
+    "experiments/hunt_20261214/joint_safe.py",
+    "experiments/hunt_20261214/joint_trunk.py",
+    "experiments/hunt_20261214/mine_bc01.py",
+    "experiments/hunt_20261214/mine_dual.py",
+    "experiments/hunt_20261214/mine_hybrid.py",
+    "experiments/hunt_20261214/mine_light.py",
+    "experiments/hunt_20261214/mine_live.py",
+    "experiments/hunt_20261214/mine_stone.py",
+    "experiments/hunt_20261214/mine_straight.py",
+    "experiments/hunt_20261214/mouth_rules.py",
+    "experiments/hunt_20261214/native_128/hunt_crop_01/collect.py",
+    "experiments/hunt_20261214/native_128/hunt_crop_01/train.py",
+    "experiments/hunt_20261214/native_128/yolo_02_prep/yolo02_model.py",
+    "experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/water_filter.py",
+    "experiments/hunt_20261214/native_128/yolo_03_hunt/20261218_01/src/yolo03_adapter.py",
+    "experiments/hunt_20261214/pursuit.py",
+    "experiments/hunt_20261214/pursuit04.py",
+    "experiments/hunt_20261214/recover05.py",
+    "experiments/hunt_20261214/refined03.py",
+    "experiments/hunt_20261214/resolution_pairs.py",
+    "experiments/hunt_20261214/route10.py",
+    "experiments/hunt_20261214/route11.py",
+    "experiments/hunt_20261214/safe_hunt05.py",
+    "experiments/hunt_20261214/spare_pick.py",
+    "experiments/hunt_20261214/tiny_yolo.py",
+    "experiments/hunt_20261214/validate_hunt04.py",
+    "experiments/hunt_20261214/vegetation.py",
+    "experiments/wood_yolo_01/trunk.py",
+    "project/mc_hw/experiments/food_tools/mc_rl/hunt_local_species.py",
+    "project/mc_hw/experiments/food_tools/mc_rl/hunt_local_verifier.py",
+    "project/mc_hw/experiments/food_tools/mc_rl/hunt_render_grounding.py",
+    "route3/agent_expert_bc.py",
+    "route3/column_descent.py",
+    "route3/expert_bc_model.py",
+    "route3/explore_first.py",
+    "route3/footing.py",
+    "route3/home_shaft.py",
+    "route3/hunt_line.py",
+    "route3/hunt_upgrade.py",
+    "route3/joint_night.py",
+    "route3/landing_guard.py",
+    "route3/legacy.py",
+    "route3/local_shaft.py",
+    "route3/mine_alignment.py",
+    "route3/near_wood.py",
+    "route3/night.py",
+    "route3/night_upgrade.py",
+    "route3/open_scan.py",
+    "route3/refuge.py",
+    "route3/shelter_memory.py",
+    "route3/sprint_day.py",
+    "route3/student_opening.py",
+    "route3/tree_focus.py",
+    "route3/vision_day.py",
+    "route3/wood_recovery.py",
+    "run_wood_navigation.py",
+    "spatial_wood_model.py",
+    "submission.py",
+    "upstream/mc_rl/__init__.py",
+    "upstream/mc_rl/features.py",
+    "upstream/mc_rl/macros.py",
+    "upstream/mc_rl/models.py",
+    "upstream/mc_rl/tasks.py",
+    "wood_batch_controller.py",
+    "wood_close_signal.py",
+    "wood_exploration.py",
+    "wood_foliage.py",
+    "wood_shore_escape.py",
+    "wood_single_controller.py",
+    "wood_trunk_range.py"
+  ],
+  "external_course_imports": [
+    "/home/nxz/mc_upstream/survive_day/__init__.py",
+    "/home/nxz/mc_upstream/survive_day/constants.py",
+    "/home/nxz/mc_upstream/survive_day/eval.py",
+    "/home/nxz/mc_upstream/survive_day/scoring.py",
+    "/home/nxz/mc_upstream/survive_day/survive_specs.py",
+    "/home/nxz/mc_upstream/survive_day/wrappers.py"
+  ],
+  "absolute_paths": [
+    "benchmark_wood.py"
+  ]
+}
