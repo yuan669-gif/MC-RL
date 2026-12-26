@@ -1,0 +1,153 @@
+{
+  "scope": "Extracted development build. Synthetic identical pixels, directly call agent, force hunt phase after first call. No game or training.",
+  "rows": [
+    {
+      "phase": "explore",
+      "contiguous": false,
+      "macros": [
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "forward",
+        "forward",
+        "forward",
+        "forward",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor"
+      ],
+      "ok": true
+    },
+    {
+      "phase": "explore",
+      "contiguous": true,
+      "macros": [
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "spawn_scan",
+        "forward",
+        "forward",
+        "forward",
+        "forward",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor",
+        "inspect_floor"
+      ],
+      "ok": true
+    },
+    {
+      "phase": "hunt_unarmed",
+      "contiguous": false,
+      "macros": [
+        "level",
+        "level",
+        "level",
+        "level"
+      ],
+      "ok": true
+    },
+    {
+      "phase": "hunt_unarmed",
+      "contiguous": true,
+      "macros": [
+        "level",
+        "level",
+        "level",
+        "level"
+      ],
+      "ok": true
+    },
+    {
+      "phase": "hunt_armed",
+      "contiguous": false,
+      "macros": [
+        "equip",
+        "equip",
+        "equip",
+        "equip"
+      ],
+      "ok": true
+    },
+    {
+      "phase": "hunt_armed",
+      "contiguous": true,
+      "macros": [
+        "equip",
+        "equip",
+        "equip",
+        "equip"
+      ],
+      "ok": true
+    }
+  ],
+  "meta": {
+    "archive": "submission_524030910030.zip",
+    "sha256": "02705C1DDB5F3FC27F9C3D9A56936C8C23AE389028374FD2B62F5E2EC26E5F35",
+    "upstream": "3add573f62ec1aad576012ef38c02cc73bac0edb",
+    "overlap": [
+      [
+        "submission.py",
+        false
+      ],
+      [
+        "weights\\best.pt",
+        true
+      ]
+    ],
+    "modifications": [
+      "prefer flattened module root",
+      "exclude nested upstream",
+      "prefer root entry and weights",
+      "bind course mc_rl.models before loading legacy skill packages"
+    ],
+    "entry_sha256": "29789f3b8c4f225b49f76975ec11e3187a0355e10d26903c12b58c385b065794"
+  },
+  "eval_file": "survive_day/eval.py",
+  "assets": [
+    "experiments/hunt_20261214/native_128/hunt04/best.pt",
+    "experiments/hunt_20261214/native_128/hunt05/best.pt",
+    "experiments/hunt_20261214/native_128/hunt_crop_01/crop_best.pt",
+    "experiments/hunt_20261214/native_128/mine_bc01/best.pt",
+    "experiments/hunt_20261214/native_128/yolo_02/B/B_final.pt",
+    "experiments/visual_sources/aliyun_a10/run01/results/close01/best.pt",
+    "experiments/visual_sources/aliyun_a10/run01/results/hunt06/best.pt",
+    "experiments/visual_sources/aliyun_a10/run01/results/wood03/best.pt",
+    "experiments/visual_sources/close02/run01/best_tuned.pt",
+    "experiments/wood_single_bc_20261211/best.pt",
+    "experiments/wood_spatial_boundary_20261211/center32/diagnostic.pt",
+    "experiments/wood_yolo_01/best.pt",
+    "project/mc_hw/experiments/food_tools/runs/hunting_close_factor_03/weights/visual.pt",
+    "project/mc_hw/experiments/food_tools/runs/hunting_hard_terrain_01/weights/retained_detector.pt",
+    "route3/near01/candidate.npz",
+    "route3/near01/metrics.json",
+    "weights/best.pt"
+  ]
+}
