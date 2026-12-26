@@ -11,11 +11,12 @@
 | 策略 | 中位存活 | survival ≥ 23800 |
 |---|---:|---:|
 | 路线 3 官方检查点（已有未完成训练） | 23,987 | 8/10 |
-| 路线 4：教师 + learned Opening BC | **23,998** | **10/10** |
-| 路线 4 规则 Opening 消融（其他模块不变） | **23,998** | **10/10** |
+| 路线 4：教师 + learned Opening BC（较早存活-only） | **23,998** | **10/10** |
+| 路线 4 规则 Opening 消融（其他模块不变，较早） | **23,998** | **10/10** |
+| 路线 4 带技能的十种子复跑 | **23,997.5** | **9/10** |
 | 路线 4 历史提交，旧权重 | 23,963.5 | 9/10 |
 
-**关键负面结果：** learned Opening BC 与“规则 Opening、其他模块保持不变”消融都是 10/10、中位 23,998；逐图是 3 图更高、4 图相等、3 图更低。  
+**关键负面结果（较早的存活-only 消融）：** learned Opening BC 与“规则 Opening、其他模块保持不变”消融都是 10/10、中位 23,998；逐图是 3 图更高、4 图相等、3 图更低。带技能的独立十种子复跑为 9/10、中位 23,997.5（seed 149 在 4,264 刻死亡），不能和 10/10 合并成功率。
 所以替换 Opening 后，存活中位数及完成局数不变；但因其余感知、控制与学习模块同时保留，无法从此实验分离它们各自的贡献。Opening BC 的额外存活收益尚未被证明。HomeShaft/HuntLine 也还没有接入 live agent。  
 另外，Hunt 数据存在标签泄漏（`hunt_vec[:,22]` 与 `hunt_vec[:,27]` 都等于标签），Hunt 的 100% 指标作废；best checkpoint 的准确指标是 Opening 99.9587% / 0.9903，Shaft 94.3409% / 0.6358。
 
@@ -33,7 +34,8 @@
 
 - `REPORTS/ROUTE4_FINAL_REPORT.md`：路线 3/4 对照、BC 指标、消融和限制的完整报告。
 - `REPORTS/ROUTE3_FORMAL_EVAL.json`：官方路线 3 的 action_repeat=1 十种子结果。
-- `REPORTS/ROUTE4_EVAL.json`：当前路线 4 混合 agent 的十种子结果。
+- `REPORTS/ROUTE4_EVAL.json`：较早的路线 4 混合 agent 十种子存活结果（无技能字段）。
+- `REPORTS/ROUTE4_SKILLS_EVAL.json`：当前 24-map agent 的十种子带技能结果（9/10，median 23,997.5）；含每个任务的 Observer milestones/scores。
 - `REPORTS/ROUTE4_TEACHER_ABLATION.json`：规则 Opening、其他模块不变的十种子消融结果。
 - `REPORTS/ROUTE4_BC_TRAIN.json`：24-map 三头 BC 的 40-epoch 训练与 held-out 指标（含 best/final；Hunt 指标因泄漏不可用）。
 - `REPORTS/GPT_REVIEW_1226.md`、`GPT_OPENING_1226.json`、`GPT_RUNTIME_1226.json`：GPT 的独立复核、Opening 反馈敏感性和运行时依赖清单。
@@ -48,7 +50,7 @@
 - `REPORTS/MANAGER_BC_PROTOTYPE.json`：DeepSeek 的 phase-BC 原型（仅 phase 预测，不是 DAPG）；overall 0.98–0.997，但切换点准确率仅 0.26–0.30。
 - `REPORTS/GPT_MANAGER_PREVIOUS.json`：沿用上一真实阶段的 teacher-forcing 基线；overall 0.997829，但切换 0/43。
 - `REPORTS/GPT_RELEASE_REVIEW.md`：GPT 对 v3 包、四种 607 运行、技能证据与学习效果的综合复核。
-- 学号覆盖包 v2 的说明：`submission_524030910030_v2/`；不含 `code/upstream`、重复入口、重复权重、`frozen_route4` 或 `.pyc`；兼容 code/ 铺平与保留两种布局，入口优先根目录 `survive_day`/`route3`。
+- 学号覆盖包 v3 的说明：`submission_524030910030_v3/`（入口等同 GPT fixed 入口；不含 `code/upstream`、重复入口、重复权重、`frozen_route4` 或 `.pyc`；兼容 code/ 铺平与保留两种布局，根目录 `survive_day` 优先）。v2/v1 作为历史快照保留。
 - `REPORTS/ROUTE4_CLEAN_FULLDAY_SEED607.json`：裁剪包异地解压版通过 `submission.agent` 的 seed 607 整日验收（23,993 刻，survived_day=true）。
 - `REPORTS/ROUTE4_HISTORICAL_*.json`：队友早期路线 4 提交的 policy / noop / daytime / random_macro 十种子历史结果（旧权重，不等于当前 agent）。
 

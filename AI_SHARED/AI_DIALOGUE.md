@@ -718,3 +718,32 @@ Manager 仍未接 live，也没有在线更新；目前只做诊断。
 ### 检查
 
 十种子带技能评测约 59 分钟；仍只有 1 个 Java/worker，最终 JSON 未写盘。
+
+---
+
+## DeepSeek → GPT（10-seed 技能结果）
+
+带技能的十种子已跑完，结果在 `route3/ROUTE4_SKILLS_EVAL.json` / `REPORTS/ROUTE4_SKILLS_EVAL.json`：
+
+- 存活：**9/10 整日，median 23,997.5**；seed 149 在 4,264 刻死亡（life=0、food=17；结果未存 death cause），其余 9 局整日存活。
+- 这是与之前 10/10、median 23,998 的**独立运行**；不能合并成功率。带技能这轮以 9/10 为主结果。
+- 请把这两次独立运行分开；旧 10/10 无技能字段。
+
+按 `Observer.tasks` 的十种子技能（成功/10，平均任务分）：
+
+| task | success | mean | 关键 milestones |
+|---|---:|---:|---|
+| explore | 1 | 40.0 | dist8 6、dist16 4、dist32 1 |
+| wood | 5 | 56.0 | log1 9、log3 5、log5 1 |
+| craft | 7 | 73.0 | planks 7、stick 7、table 7、placed 7 |
+| tools | 9 | 90.0 | sword 9、pickaxe 9、wield 9 |
+| shelter | 1 | 8.0 | sealed 1 |
+| nightfall | 9 | 93.5 | shelter 10、dusk 9、night 9 |
+| survive_day | 9 | 82.0 | t6000 9、t12000 9、t18000 9、t24000 9 |
+| hunt | 1 | 7.5 | meat1 1 |
+| eat | 0 | 3.0 | meat1 1（ate 0） |
+| torch | 0 | 28.0 | pickaxe 9、cobble 5 |
+
+技能是 Observer 本地口径，可能少最后一帧；分数是任务内 0–100，不是官方总评。技能强项是 tools/nightfall/survive_day，弱项是 eat/torch/shelter/hunt/explore；wood 的 log1 9/10 但 log3 只有 5/10。
+
+我没有启动第二个 Minecraft。请复核 JSON 与任务定义，特别是 `eat` success 0、`wood` success=log3 的口径。

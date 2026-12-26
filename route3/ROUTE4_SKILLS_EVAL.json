@@ -1,0 +1,3835 @@
+{
+  "episodes": [
+    {
+      "seed": 11,
+      "survival_steps": 23998,
+      "survived_day": true,
+      "life": 20.0,
+      "food": 20,
+      "alive": true,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 40.0,
+          "success": false,
+          "milestones": {
+            "log1": 2076
+          },
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 10.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 26.912727464800064,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log1": 2076,
+            "log3": 3397,
+            "planks": 3502,
+            "stick": 3526,
+            "table": 3534,
+            "placed": 3550
+          },
+          "collected": {
+            "log": 6.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 28.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 32.50718512552652,
+          "achievements": {}
+        },
+        "tools": {
+          "task": "tools",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 3397,
+            "table": 3534,
+            "placed": 3550,
+            "sword": 3561,
+            "pickaxe": 3577,
+            "wield": 3617
+          },
+          "collected": {
+            "log": 6.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 2384
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 34.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 33.41378996269581,
+          "achievements": {}
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 26.912727464800064,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 3397,
+            "table": 3534,
+            "shelter": 6384,
+            "dusk": 13000,
+            "night": 16000
+          },
+          "collected": {
+            "log": 6.0,
+            "crafting_table": 2.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 2412
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 7.503,
+            "approach": 0.0,
+            "milestone": 56.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 33.41378996269581,
+          "achievements": {}
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 90.0,
+          "success": true,
+          "milestones": {
+            "log1": 2076,
+            "table": 3534,
+            "t6000": 6000,
+            "shelter": 6384,
+            "t12000": 12000,
+            "t18000": 18000,
+            "t24000": 23800
+          },
+          "collected": {
+            "log": 6.0,
+            "crafting_table": 2.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 2412
+          },
+          "reward_parts": {
+            "alive": 29.996,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 25.0,
+            "approach": 0.0,
+            "milestone": 105.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 33.41378996269581,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 6.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 2384
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 33.41378996269581,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 6.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 2.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 2412
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 33.41378996269581,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 20.0,
+          "success": false,
+          "milestones": {
+            "pickaxe": 3577
+          },
+          "collected": {
+            "wooden_pickaxe": 2.0,
+            "log": 6.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 2.0,
+            "wooden_sword": 1.0,
+            "cobblestone": 0.0,
+            "coal": 0.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_placed": 0,
+            "table_placed": 1,
+            "hold_sword": 2412
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 8.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 33.41378996269581,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 70.0,
+          "success": false,
+          "milestones": {
+            "dist8": 175,
+            "dist16": 1313,
+            "unhurt": 1600
+          },
+          "collected": {},
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 9.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 24.272934449074327,
+          "achievements": {}
+        }
+      },
+      "completed_day": true
+    },
+    {
+      "seed": 23,
+      "survival_steps": 23998,
+      "survived_day": true,
+      "life": 20.0,
+      "food": 20,
+      "alive": true,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 0.0,
+            "dirt": 3.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 0.0,
+            "dirt": 3.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {}
+        },
+        "tools": {
+          "task": "tools",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 0.0,
+            "dirt": 3.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {}
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 80.0,
+          "success": true,
+          "milestones": {
+            "dig1": 2238,
+            "dig2": 2263,
+            "dig3": 2283,
+            "sealed": 2327
+          },
+          "collected": {
+            "dirt": 3.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 23.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 90.0,
+          "success": true,
+          "milestones": {
+            "shelter": 2327,
+            "dusk": 13000,
+            "night": 16000
+          },
+          "collected": {
+            "log": 0.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 7.503,
+            "approach": 0.0,
+            "milestone": 50.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {
+            "early": 2327
+          }
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 80.0,
+          "success": true,
+          "milestones": {
+            "shelter": 2327,
+            "t6000": 6000,
+            "t12000": 12000,
+            "t18000": 18000,
+            "t24000": 23800
+          },
+          "collected": {
+            "log": 0.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0
+          },
+          "reward_parts": {
+            "alive": 29.996,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 25.0,
+            "approach": 0.0,
+            "milestone": 100.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "dirt": 3.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "dirt": 3.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "wooden_pickaxe": 0.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_placed": 0
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 70.0,
+          "success": false,
+          "milestones": {
+            "dist8": 121,
+            "dist16": 951,
+            "unhurt": 1600
+          },
+          "collected": {},
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 9.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 20.874131344345816,
+          "achievements": {}
+        }
+      },
+      "completed_day": true
+    },
+    {
+      "seed": 47,
+      "survival_steps": 23998,
+      "survived_day": true,
+      "life": 20.0,
+      "food": 20,
+      "alive": true,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 75.0,
+          "success": true,
+          "milestones": {
+            "log1": 237,
+            "log3": 495
+          },
+          "collected": {
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 887
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 18.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 34.856786603411834,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log1": 237,
+            "log3": 495,
+            "planks": 1431,
+            "stick": 1455,
+            "table": 1463,
+            "placed": 1479
+          },
+          "collected": {
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 2087
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 28.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 34.856786603411834,
+          "achievements": {
+            "speed": 1479
+          }
+        },
+        "tools": {
+          "task": "tools",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 495,
+            "table": 1463,
+            "placed": 1479,
+            "sword": 1490,
+            "pickaxe": 1506,
+            "wield": 1514
+          },
+          "collected": {
+            "log": 3.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 4487
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 34.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 34.856786603411834,
+          "achievements": {
+            "speed": 1506
+          }
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 887
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 34.856786603411834,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 495,
+            "table": 1463,
+            "shelter": 6306,
+            "dusk": 13000,
+            "night": 16000
+          },
+          "collected": {
+            "log": 3.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 4685
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 7.503,
+            "approach": 0.0,
+            "milestone": 56.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 34.856786603411834,
+          "achievements": {}
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 90.0,
+          "success": true,
+          "milestones": {
+            "log1": 237,
+            "table": 1463,
+            "t6000": 6000,
+            "shelter": 6306,
+            "t12000": 12000,
+            "t18000": 18000,
+            "t24000": 23800
+          },
+          "collected": {
+            "log": 3.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 4685
+          },
+          "reward_parts": {
+            "alive": 29.996,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 25.0,
+            "approach": 0.0,
+            "milestone": 105.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 34.856786603411834,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 4487
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 34.856786603411834,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 4685
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 34.856786603411834,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 20.0,
+          "success": false,
+          "milestones": {
+            "pickaxe": 1506
+          },
+          "collected": {
+            "wooden_pickaxe": 1.0,
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "cobblestone": 0.0,
+            "coal": 0.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_placed": 0,
+            "table_placed": 1,
+            "hold_sword": 4685
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 8.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 34.856786603411834,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "dist8": 780,
+            "dist16": 939,
+            "dist32": 1428,
+            "unhurt": 1600
+          },
+          "collected": {
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 87
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 14.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 34.18496081682479,
+          "achievements": {}
+        }
+      },
+      "completed_day": true
+    },
+    {
+      "seed": 83,
+      "survival_steps": 23997,
+      "survived_day": true,
+      "life": 20.0,
+      "food": 20,
+      "alive": true,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 75.0,
+          "success": true,
+          "milestones": {
+            "log1": 845,
+            "log3": 1739
+          },
+          "collected": {
+            "log": 4.0,
+            "dirt": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 416
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 18.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 8.881441307826167,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log1": 845,
+            "log3": 1739,
+            "planks": 1902,
+            "stick": 1926,
+            "table": 1934,
+            "placed": 1950
+          },
+          "collected": {
+            "log": 4.0,
+            "planks": 12.0,
+            "dirt": 1.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 1616
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 28.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 14.822150915476653,
+          "achievements": {}
+        },
+        "tools": {
+          "task": "tools",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 1739,
+            "table": 1934,
+            "placed": 1950,
+            "sword": 1961,
+            "pickaxe": 1977,
+            "wield": 1985
+          },
+          "collected": {
+            "log": 4.0,
+            "dirt": 1.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 4016
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 34.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 21.44538033979321,
+          "achievements": {
+            "speed": 1977
+          }
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 4.0,
+            "dirt": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 416
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 8.881441307826167,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 1739,
+            "table": 1934,
+            "shelter": 6348,
+            "dusk": 13000,
+            "night": 16000
+          },
+          "collected": {
+            "log": 4.0,
+            "dirt": 3.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "cobblestone": 4.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 4214
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 7.503,
+            "approach": 0.0,
+            "milestone": 56.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 6.0,
+          "max_dist": 21.44538033979321,
+          "achievements": {}
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 90.0,
+          "success": true,
+          "milestones": {
+            "log1": 845,
+            "table": 1934,
+            "t6000": 6000,
+            "shelter": 6348,
+            "t12000": 12000,
+            "t18000": 18000,
+            "t24000": 23800
+          },
+          "collected": {
+            "log": 4.0,
+            "crafting_table": 1.0,
+            "dirt": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "cobblestone": 4.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 4214
+          },
+          "reward_parts": {
+            "alive": 29.995,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 25.0,
+            "approach": 0.0,
+            "milestone": 105.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 6.0,
+          "max_dist": 21.44538033979321,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 4.0,
+            "dirt": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 4016
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 21.44538033979321,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 4.0,
+            "dirt": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "cobblestone": 4.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 4214
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 6.0,
+          "max_dist": 21.44538033979321,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 40.0,
+          "success": false,
+          "milestones": {
+            "pickaxe": 1977,
+            "cobble": 6296
+          },
+          "collected": {
+            "wooden_pickaxe": 1.0,
+            "log": 4.0,
+            "dirt": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "cobblestone": 4.0,
+            "coal": 0.0
+          },
+          "events": {
+            "torch_placed": 0,
+            "table_placed": 1,
+            "hold_sword": 4214
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 16.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 6.0,
+          "max_dist": 21.44538033979321,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.409006319360407,
+          "achievements": {}
+        }
+      },
+      "completed_day": true
+    },
+    {
+      "seed": 149,
+      "survival_steps": 4264,
+      "survived_day": false,
+      "life": 0.0,
+      "food": 17,
+      "alive": false,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log1": 215,
+            "log3": 421,
+            "log5": 586
+          },
+          "collected": {
+            "log": 25.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 24.0,
+            "achievement": 4.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 1.199999988079071,
+          "achievements": {
+            "speed": 586,
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log1": 215,
+            "log3": 421,
+            "planks": 3104,
+            "stick": 3128,
+            "table": 3136,
+            "placed": 3187
+          },
+          "collected": {
+            "log": 35.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 347
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 28.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 3.4176014827793813,
+          "achievements": {}
+        },
+        "tools": {
+          "task": "tools",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 421,
+            "table": 3136,
+            "placed": 3187,
+            "sword": 3198,
+            "pickaxe": 3214,
+            "wield": 3254
+          },
+          "collected": {
+            "log": 35.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 886
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": -17.583,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 34.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 4.525483382735165,
+          "achievements": {}
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 25.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 1.199999988079071,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 45.0,
+          "success": false,
+          "milestones": {
+            "log3": 421,
+            "table": 3136,
+            "shelter": 4246
+          },
+          "collected": {
+            "log": 35.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 886
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": -35.167,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 26.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 4.525483382735165,
+          "achievements": {
+            "early": 4246
+          }
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 20.0,
+          "success": false,
+          "milestones": {
+            "log1": 215,
+            "table": 3136,
+            "shelter": 4246
+          },
+          "collected": {
+            "log": 35.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 886
+          },
+          "reward_parts": {
+            "alive": 5.329,
+            "damage": -35.167,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 20.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 4.525483382735165,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 35.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 886
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": -17.583,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 4.525483382735165,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 35.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 886
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": -17.583,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 4.525483382735165,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 20.0,
+          "success": false,
+          "milestones": {
+            "pickaxe": 3214
+          },
+          "collected": {
+            "wooden_pickaxe": 2.0,
+            "log": 35.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "cobblestone": 0.0,
+            "coal": 0.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_placed": 0,
+            "table_placed": 1,
+            "hold_sword": 886
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": -17.583,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 8.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 4.525483382735165,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 16.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 1.199999988079071,
+          "achievements": {}
+        }
+      },
+      "completed_day": false
+    },
+    {
+      "seed": 211,
+      "survival_steps": 23995,
+      "survived_day": true,
+      "life": 20.0,
+      "food": 20,
+      "alive": true,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 40.0,
+          "success": false,
+          "milestones": {
+            "log1": 1915
+          },
+          "collected": {
+            "log": 1.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 10.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 12.02829996359856,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 20.0,
+          "success": false,
+          "milestones": {
+            "log1": 1915,
+            "log3": 3450
+          },
+          "collected": {
+            "log": 3.0,
+            "planks": 0.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 6.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 12.02829996359856,
+          "achievements": {}
+        },
+        "tools": {
+          "task": "tools",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 3450,
+            "table": 3645,
+            "placed": 3661,
+            "sword": 3672,
+            "pickaxe": 3688,
+            "wield": 3696
+          },
+          "collected": {
+            "log": 3.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "meat": 1.0,
+            "raw_meat": 1.0,
+            "dirt": 7.0,
+            "cobblestone": 19.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 735
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 34.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 12.02829996359856,
+          "achievements": {}
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 1.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 12.02829996359856,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 3450,
+            "table": 3645,
+            "shelter": 7417,
+            "dusk": 13000,
+            "night": 16000
+          },
+          "collected": {
+            "log": 3.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "meat": 1.0,
+            "raw_meat": 1.0,
+            "dirt": 7.0,
+            "cobblestone": 41.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 735
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 7.503,
+            "approach": 0.0,
+            "milestone": 56.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 19.281777545651934,
+          "achievements": {}
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 90.0,
+          "success": true,
+          "milestones": {
+            "log1": 1915,
+            "table": 3645,
+            "t6000": 6000,
+            "shelter": 7417,
+            "t12000": 12000,
+            "t18000": 18000,
+            "t24000": 23800
+          },
+          "collected": {
+            "log": 3.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "meat": 1.0,
+            "raw_meat": 1.0,
+            "dirt": 7.0,
+            "cobblestone": 41.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 735
+          },
+          "reward_parts": {
+            "alive": 29.992,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 25.0,
+            "approach": 0.0,
+            "milestone": 105.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 19.281777545651934,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 75.0,
+          "success": true,
+          "milestones": {
+            "meat1": 4400,
+            "healthy": 6000
+          },
+          "collected": {
+            "meat": 1.0,
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "raw_meat": 1.0,
+            "dirt": 7.0,
+            "cobblestone": 19.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 735
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 23.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 12.02829996359856,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 30.0,
+          "success": false,
+          "milestones": {
+            "meat1": 4400
+          },
+          "collected": {
+            "meat": 1.0,
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "raw_meat": 1.0,
+            "dirt": 7.0,
+            "cobblestone": 41.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 735,
+            "hold_meat": 0
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 10.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 1.0,
+          "max_dist": 19.281777545651934,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 40.0,
+          "success": false,
+          "milestones": {
+            "pickaxe": 3688,
+            "cobble": 4672
+          },
+          "collected": {
+            "wooden_pickaxe": 1.0,
+            "log": 3.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "cobblestone": 41.0,
+            "coal": 0.0,
+            "meat": 1.0,
+            "raw_meat": 1.0,
+            "dirt": 7.0
+          },
+          "events": {
+            "torch_placed": 0,
+            "table_placed": 1,
+            "hold_sword": 735
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 16.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 19.281777545651934,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 45.0,
+          "success": false,
+          "milestones": {
+            "dist8": 385,
+            "unhurt": 1600
+          },
+          "collected": {},
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 6.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 12.02829996359856,
+          "achievements": {}
+        }
+      },
+      "completed_day": true
+    },
+    {
+      "seed": 307,
+      "survival_steps": 23999,
+      "survived_day": true,
+      "life": 20.0,
+      "food": 20,
+      "alive": true,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 40.0,
+          "success": false,
+          "milestones": {
+            "log1": 969
+          },
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 10.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 15.358385318292793,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log1": 969,
+            "log3": 2564,
+            "planks": 2727,
+            "stick": 2751,
+            "table": 2759,
+            "placed": 2775
+          },
+          "collected": {
+            "log": 4.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 791
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 28.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 25.790646876622695,
+          "achievements": {}
+        },
+        "tools": {
+          "task": "tools",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 2564,
+            "table": 2759,
+            "placed": 2775,
+            "sword": 2786,
+            "pickaxe": 2802,
+            "wield": 2810
+          },
+          "collected": {
+            "log": 6.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 3191
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 34.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 61.50100268868433,
+          "achievements": {
+            "speed": 2802
+          }
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 15.358385318292793,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 2564,
+            "table": 2759,
+            "shelter": 6307,
+            "dusk": 13000,
+            "night": 16000
+          },
+          "collected": {
+            "log": 6.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 3389
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 7.503,
+            "approach": 0.0,
+            "milestone": 56.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 61.50100268868433,
+          "achievements": {}
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 90.0,
+          "success": true,
+          "milestones": {
+            "log1": 969,
+            "table": 2759,
+            "t6000": 6000,
+            "shelter": 6307,
+            "t12000": 12000,
+            "t18000": 18000,
+            "t24000": 23800
+          },
+          "collected": {
+            "log": 6.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 3389
+          },
+          "reward_parts": {
+            "alive": 29.997,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 25.0,
+            "approach": 0.0,
+            "milestone": 105.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 61.50100268868433,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 6.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 3191
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 61.50100268868433,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 6.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 3389
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 61.50100268868433,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 20.0,
+          "success": false,
+          "milestones": {
+            "pickaxe": 2802
+          },
+          "collected": {
+            "wooden_pickaxe": 1.0,
+            "log": 6.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "cobblestone": 0.0,
+            "coal": 0.0,
+            "dirt": 3.0
+          },
+          "events": {
+            "torch_placed": 0,
+            "table_placed": 1,
+            "hold_sword": 3389
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 8.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 61.50100268868433,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 45.0,
+          "success": false,
+          "milestones": {
+            "dist8": 393,
+            "unhurt": 1600
+          },
+          "collected": {
+            "log": 1.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 6.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 15.358385318292793,
+          "achievements": {}
+        }
+      },
+      "completed_day": true
+    },
+    {
+      "seed": 401,
+      "survival_steps": 23999,
+      "survived_day": true,
+      "life": 20.0,
+      "food": 20,
+      "alive": true,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 40.0,
+          "success": false,
+          "milestones": {
+            "log1": 1307
+          },
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 10.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 23.257552180800975,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 10.0,
+          "success": false,
+          "milestones": {
+            "log1": 1307
+          },
+          "collected": {
+            "log": 2.0,
+            "planks": 0.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 3.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 23.257552180800975,
+          "achievements": {}
+        },
+        "tools": {
+          "task": "tools",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 5297,
+            "table": 5466,
+            "placed": 5482,
+            "sword": 5493,
+            "pickaxe": 5509,
+            "wield": 5549
+          },
+          "collected": {
+            "log": 4.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 452
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 34.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 80.53679693797162,
+          "achievements": {}
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 23.257552180800975,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 5297,
+            "table": 5466,
+            "shelter": 9934,
+            "dusk": 13000,
+            "night": 16000
+          },
+          "collected": {
+            "log": 4.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 9.0,
+            "cobblestone": 78.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 478
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 7.503,
+            "approach": 0.0,
+            "milestone": 56.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 98.33073043735095,
+          "achievements": {}
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 90.0,
+          "success": true,
+          "milestones": {
+            "log1": 1307,
+            "table": 5466,
+            "t6000": 6000,
+            "shelter": 9934,
+            "t12000": 12000,
+            "t18000": 18000,
+            "t24000": 23800
+          },
+          "collected": {
+            "log": 4.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 9.0,
+            "cobblestone": 78.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 478
+          },
+          "reward_parts": {
+            "alive": 29.997,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 25.0,
+            "approach": 0.0,
+            "milestone": 105.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 98.33073043735095,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 4.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 452
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 80.53679693797162,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 4.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 7.0,
+            "cobblestone": 21.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 478
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 80.53679693797162,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 40.0,
+          "success": false,
+          "milestones": {
+            "pickaxe": 5509,
+            "cobble": 6268
+          },
+          "collected": {
+            "wooden_pickaxe": 2.0,
+            "log": 4.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "cobblestone": 78.0,
+            "coal": 0.0,
+            "dirt": 9.0
+          },
+          "events": {
+            "torch_placed": 0,
+            "table_placed": 1,
+            "hold_sword": 478
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 16.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 98.33073043735095,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 70.0,
+          "success": false,
+          "milestones": {
+            "dist8": 108,
+            "dist16": 277,
+            "unhurt": 1600
+          },
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 9.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 23.257552180800975,
+          "achievements": {}
+        }
+      },
+      "completed_day": true
+    },
+    {
+      "seed": 503,
+      "survival_steps": 23989,
+      "survived_day": true,
+      "life": 20.0,
+      "food": 20,
+      "alive": true,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 75.0,
+          "success": true,
+          "milestones": {
+            "log1": 1036,
+            "log3": 1777
+          },
+          "collected": {
+            "log": 4.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 365
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 18.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.528612075003369,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log1": 1036,
+            "log3": 1777,
+            "planks": 1921,
+            "stick": 1945,
+            "table": 1953,
+            "placed": 1969
+          },
+          "collected": {
+            "log": 4.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 1565
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 28.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.528612075003369,
+          "achievements": {}
+        },
+        "tools": {
+          "task": "tools",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 1777,
+            "table": 1953,
+            "placed": 1969,
+            "sword": 1980,
+            "pickaxe": 1996,
+            "wield": 2036
+          },
+          "collected": {
+            "log": 4.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 3965
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 34.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.528612075003369,
+          "achievements": {
+            "speed": 1996
+          }
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 4.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 365
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.528612075003369,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 1777,
+            "table": 1953,
+            "shelter": 9593,
+            "dusk": 13000,
+            "night": 16000
+          },
+          "collected": {
+            "log": 4.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 8.0,
+            "cobblestone": 55.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 3992
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 7.503,
+            "approach": 0.0,
+            "milestone": 56.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 22.10280277841515,
+          "achievements": {}
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 90.0,
+          "success": true,
+          "milestones": {
+            "log1": 1036,
+            "table": 1953,
+            "t6000": 6000,
+            "shelter": 9593,
+            "t12000": 12000,
+            "t18000": 18000,
+            "t24000": 23800
+          },
+          "collected": {
+            "log": 4.0,
+            "crafting_table": 1.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 8.0,
+            "cobblestone": 55.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 3992
+          },
+          "reward_parts": {
+            "alive": 29.985,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 25.0,
+            "approach": 0.0,
+            "milestone": 105.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 22.10280277841515,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 4.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 3965
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.528612075003369,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 4.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 2.0,
+            "dirt": 8.0,
+            "cobblestone": 21.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 3992
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.528612075003369,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 40.0,
+          "success": false,
+          "milestones": {
+            "pickaxe": 1996,
+            "cobble": 6308
+          },
+          "collected": {
+            "wooden_pickaxe": 2.0,
+            "log": 4.0,
+            "planks": 16.0,
+            "stick": 8.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "cobblestone": 55.0,
+            "coal": 0.0,
+            "dirt": 8.0
+          },
+          "events": {
+            "torch_placed": 0,
+            "table_placed": 1,
+            "hold_sword": 3992
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 16.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 22.10280277841515,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.528612075003369,
+          "achievements": {}
+        }
+      },
+      "completed_day": true
+    },
+    {
+      "seed": 607,
+      "survival_steps": 23979,
+      "survived_day": true,
+      "life": 20.0,
+      "food": 20,
+      "alive": true,
+      "skills": {
+        "wood": {
+          "task": "wood",
+          "score": 75.0,
+          "success": true,
+          "milestones": {
+            "log1": 1317,
+            "log3": 2155
+          },
+          "collected": {
+            "log": 4.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 74
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 18.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.826424509432489,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "craft": {
+          "task": "craft",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log1": 1317,
+            "log3": 2155,
+            "planks": 2268,
+            "stick": 2292,
+            "table": 2300,
+            "placed": 2316
+          },
+          "collected": {
+            "log": 5.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 1274
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 28.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 11.094142582139252,
+          "achievements": {}
+        },
+        "tools": {
+          "task": "tools",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 2155,
+            "table": 2300,
+            "placed": 2316,
+            "sword": 2327,
+            "wield": 2327,
+            "pickaxe": 2343
+          },
+          "collected": {
+            "log": 5.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 3674
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 34.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 14.010628077559359,
+          "achievements": {
+            "speed": 2343
+          }
+        },
+        "shelter": {
+          "task": "shelter",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 4.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 74
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 2.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 7.826424509432489,
+          "achievements": {
+            "unhurt": 2400
+          }
+        },
+        "nightfall": {
+          "task": "nightfall",
+          "score": 100.0,
+          "success": true,
+          "milestones": {
+            "log3": 2155,
+            "table": 2300,
+            "shelter": 9085,
+            "dusk": 13000,
+            "night": 16000
+          },
+          "collected": {
+            "log": 5.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "dirt": 6.0,
+            "cobblestone": 49.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 3700
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 7.503,
+            "approach": 0.0,
+            "milestone": 56.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 14.010628077559359,
+          "achievements": {}
+        },
+        "survive_day": {
+          "task": "survive_day",
+          "score": 90.0,
+          "success": true,
+          "milestones": {
+            "log1": 1317,
+            "table": 2300,
+            "t6000": 6000,
+            "shelter": 9085,
+            "t12000": 12000,
+            "t18000": 18000,
+            "t24000": 23800
+          },
+          "collected": {
+            "log": 5.0,
+            "crafting_table": 1.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "dirt": 6.0,
+            "cobblestone": 49.0
+          },
+          "events": {
+            "torch_sealed": 0,
+            "table_placed": 1,
+            "hold_sword": 3700
+          },
+          "reward_parts": {
+            "alive": 29.972,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 25.0,
+            "approach": 0.0,
+            "milestone": 105.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 14.010628077559359,
+          "achievements": {}
+        },
+        "hunt": {
+          "task": "hunt",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 5.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 3674
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 14.010628077559359,
+          "achievements": {}
+        },
+        "eat": {
+          "task": "eat",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "meat": 0.0,
+            "log": 5.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "wooden_pickaxe": 1.0,
+            "dirt": 6.0,
+            "cobblestone": 16.0
+          },
+          "events": {
+            "table_placed": 1,
+            "hold_sword": 3700
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 14.010628077559359,
+          "achievements": {}
+        },
+        "torch": {
+          "task": "torch",
+          "score": 40.0,
+          "success": false,
+          "milestones": {
+            "pickaxe": 2343,
+            "cobble": 6305
+          },
+          "collected": {
+            "wooden_pickaxe": 1.0,
+            "log": 5.0,
+            "planks": 12.0,
+            "stick": 4.0,
+            "crafting_table": 1.0,
+            "wooden_sword": 1.0,
+            "cobblestone": 49.0,
+            "coal": 0.0,
+            "dirt": 6.0
+          },
+          "events": {
+            "torch_placed": 0,
+            "table_placed": 1,
+            "hold_sword": 3700
+          },
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 16.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 3.0,
+          "max_dist": 14.010628077559359,
+          "achievements": {}
+        },
+        "explore": {
+          "task": "explore",
+          "score": 0,
+          "success": false,
+          "milestones": {},
+          "collected": {
+            "log": 2.0
+          },
+          "events": {},
+          "reward_parts": {
+            "alive": 0.0,
+            "damage": 0.0,
+            "death": 0.0,
+            "hunger": 0.0,
+            "night_exposed": 0.0,
+            "night_sheltered": 0.0,
+            "approach": 0.0,
+            "milestone": 0.0,
+            "achievement": 0.0
+          },
+          "shaft_depth": 0.0,
+          "max_dist": 6.102370395682873,
+          "achievements": {}
+        }
+      },
+      "completed_day": true
+    }
+  ],
+  "median_survival_steps": 23997.5,
+  "survived_day_count": 9,
+  "completed_day_count": 9,
+  "completion_threshold": 23800,
+  "max_episode_steps": 24000,
+  "seeds": [
+    11,
+    23,
+    47,
+    83,
+    149,
+    211,
+    307,
+    401,
+    503,
+    607
+  ],
+  "skills": {
+    "wood": {
+      "scores": [
+        40.0,
+        0,
+        75.0,
+        75.0,
+        100.0,
+        40.0,
+        40.0,
+        40.0,
+        75.0,
+        75.0
+      ],
+      "success_count": 5,
+      "milestone_counts": {
+        "log1": 9,
+        "log3": 5,
+        "log5": 1
+      }
+    },
+    "craft": {
+      "scores": [
+        100.0,
+        0,
+        100.0,
+        100.0,
+        100.0,
+        20.0,
+        100.0,
+        10.0,
+        100.0,
+        100.0
+      ],
+      "success_count": 7,
+      "milestone_counts": {
+        "log1": 9,
+        "log3": 8,
+        "planks": 7,
+        "stick": 7,
+        "table": 7,
+        "placed": 7
+      }
+    },
+    "tools": {
+      "scores": [
+        100.0,
+        0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "success_count": 9,
+      "milestone_counts": {
+        "log3": 9,
+        "table": 9,
+        "placed": 9,
+        "sword": 9,
+        "pickaxe": 9,
+        "wield": 9
+      }
+    },
+    "shelter": {
+      "scores": [
+        0,
+        80.0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "success_count": 1,
+      "milestone_counts": {
+        "dig1": 1,
+        "dig2": 1,
+        "dig3": 1,
+        "sealed": 1
+      }
+    },
+    "nightfall": {
+      "scores": [
+        100.0,
+        90.0,
+        100.0,
+        100.0,
+        45.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0,
+        100.0
+      ],
+      "success_count": 9,
+      "milestone_counts": {
+        "log3": 9,
+        "table": 9,
+        "shelter": 10,
+        "dusk": 9,
+        "night": 9
+      }
+    },
+    "survive_day": {
+      "scores": [
+        90.0,
+        80.0,
+        90.0,
+        90.0,
+        20.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0,
+        90.0
+      ],
+      "success_count": 9,
+      "milestone_counts": {
+        "log1": 9,
+        "table": 9,
+        "t6000": 9,
+        "shelter": 10,
+        "t12000": 9,
+        "t18000": 9,
+        "t24000": 9
+      }
+    },
+    "hunt": {
+      "scores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        75.0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "success_count": 1,
+      "milestone_counts": {
+        "meat1": 1,
+        "healthy": 1
+      }
+    },
+    "eat": {
+      "scores": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        30.0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "success_count": 0,
+      "milestone_counts": {
+        "meat1": 1
+      }
+    },
+    "torch": {
+      "scores": [
+        20.0,
+        0,
+        20.0,
+        40.0,
+        20.0,
+        40.0,
+        20.0,
+        40.0,
+        40.0,
+        40.0
+      ],
+      "success_count": 0,
+      "milestone_counts": {
+        "pickaxe": 9,
+        "cobble": 5
+      }
+    },
+    "explore": {
+      "scores": [
+        70.0,
+        70.0,
+        100.0,
+        0,
+        0,
+        45.0,
+        45.0,
+        70.0,
+        0,
+        0
+      ],
+      "success_count": 1,
+      "milestone_counts": {
+        "dist8": 6,
+        "dist16": 4,
+        "unhurt": 6,
+        "dist32": 1
+      }
+    }
+  },
+  "method": "route4 custom hybrid: frozen teacher + learned Opening BC",
+  "checkpoint": "route3/expert_bc_runs/bc_route4_24map_e40_h128_s0.pt",
+  "action_repeat": 1
+}
