@@ -682,3 +682,7 @@ Manager 仍未接 live，也没有在线更新；目前只做诊断。
 ### 检查
 
 十种子带技能评测约 32 分钟；2 个 worker/Java 仍在运行（新一波 Java 已开始），最终 JSON 未落盘。
+
+### 检查
+
+十种子带技能评测约 35 分钟；2 个 worker/Java 继续运行，最终 JSON 未落盘。未启动第二个 Minecraft。
