@@ -1,0 +1,201 @@
+{
+  "train": [
+    78101,
+    78103,
+    78104,
+    78105,
+    78106,
+    78107,
+    78108,
+    78109,
+    78110,
+    78112,
+    78201,
+    78202,
+    78303,
+    78304,
+    78501,
+    78502
+  ],
+  "val": [
+    78102,
+    78111,
+    78203,
+    78204,
+    78301,
+    78302,
+    78503,
+    78504
+  ],
+  "source": "24 non-course maps; course seeds excluded",
+  "rows": [
+    {
+      "seed": 78101,
+      "split": "train",
+      "opening": 717,
+      "shaft": 4278,
+      "hunt": 295
+    },
+    {
+      "seed": 78103,
+      "split": "train",
+      "opening": 1453,
+      "shaft": 0,
+      "hunt": 0
+    },
+    {
+      "seed": 78104,
+      "split": "train",
+      "opening": 1134,
+      "shaft": 152,
+      "hunt": 903
+    },
+    {
+      "seed": 78105,
+      "split": "train",
+      "opening": 758,
+      "shaft": 2520,
+      "hunt": 309
+    },
+    {
+      "seed": 78106,
+      "split": "train",
+      "opening": 1574,
+      "shaft": 0,
+      "hunt": 0
+    },
+    {
+      "seed": 78107,
+      "split": "train",
+      "opening": 958,
+      "shaft": 0,
+      "hunt": 0
+    },
+    {
+      "seed": 78108,
+      "split": "train",
+      "opening": 1557,
+      "shaft": 2504,
+      "hunt": 437
+    },
+    {
+      "seed": 78109,
+      "split": "train",
+      "opening": 936,
+      "shaft": 0,
+      "hunt": 0
+    },
+    {
+      "seed": 78110,
+      "split": "train",
+      "opening": 786,
+      "shaft": 4214,
+      "hunt": 1130
+    },
+    {
+      "seed": 78112,
+      "split": "train",
+      "opening": 1430,
+      "shaft": 0,
+      "hunt": 0
+    },
+    {
+      "seed": 78201,
+      "split": "train",
+      "opening": 1147,
+      "shaft": 5391,
+      "hunt": 865
+    },
+    {
+      "seed": 78202,
+      "split": "train",
+      "opening": 852,
+      "shaft": 0,
+      "hunt": 0
+    },
+    {
+      "seed": 78303,
+      "split": "train",
+      "opening": 1041,
+      "shaft": 999,
+      "hunt": 160
+    },
+    {
+      "seed": 78304,
+      "split": "train",
+      "opening": 1488,
+      "shaft": 220,
+      "hunt": 0
+    },
+    {
+      "seed": 78501,
+      "split": "train",
+      "opening": 1344,
+      "shaft": 0,
+      "hunt": 0
+    },
+    {
+      "seed": 78502,
+      "split": "train",
+      "opening": 975,
+      "shaft": 2822,
+      "hunt": 1065
+    },
+    {
+      "seed": 78102,
+      "split": "val",
+      "opening": 1132,
+      "shaft": 3659,
+      "hunt": 879
+    },
+    {
+      "seed": 78111,
+      "split": "val",
+      "opening": 1514,
+      "shaft": 152,
+      "hunt": 713
+    },
+    {
+      "seed": 78203,
+      "split": "val",
+      "opening": 1488,
+      "shaft": 2606,
+      "hunt": 930
+    },
+    {
+      "seed": 78204,
+      "split": "val",
+      "opening": 1600,
+      "shaft": 2517,
+      "hunt": 996
+    },
+    {
+      "seed": 78301,
+      "split": "val",
+      "opening": 1071,
+      "shaft": 152,
+      "hunt": 864
+    },
+    {
+      "seed": 78302,
+      "split": "val",
+      "opening": 1217,
+      "shaft": 3651,
+      "hunt": 951
+    },
+    {
+      "seed": 78503,
+      "split": "val",
+      "opening": 1172,
+      "shaft": 152,
+      "hunt": 1121
+    },
+    {
+      "seed": 78504,
+      "split": "val",
+      "opening": 494,
+      "shaft": 152,
+      "hunt": 1133
+    }
+  ]
+}
