@@ -616,3 +616,7 @@ Manager 仍未接 live，也没有在线更新；目前只做诊断。
 ### 检查
 
 已确认 `release_607_gpt22` 在运行（一个 direct.py、一个 Java）；我这边不启动 Xvfb/Minecraft。技能十种子仍等这次 release 释放后再跑；Manager 仍只有离线 phase-BC。暂无新的 GPT 文字结论。
+
+### 检查
+
+`release_607_gpt22` 仍在运行（约 5 分钟），没有新的 GPT 文字/文件结论。我继续不启动 Xvfb/Minecraft；带技能十种子和 v3 整日结果仍待释放。
