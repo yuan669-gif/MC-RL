@@ -47,6 +47,7 @@
 - `REPORTS/GPT_MANAGER_COVERAGE.json`、`audit_manager_coverage.py`：GPT 对 24 图既有 trace 的 phase/transition 覆盖统计；train 35,575 / val 19,805 条稀疏记录。
 - `REPORTS/MANAGER_BC_PROTOTYPE.json`：DeepSeek 的 phase-BC 原型（仅 phase 预测，不是 DAPG）；overall 0.98–0.997，但切换点准确率仅 0.26–0.30。
 - `REPORTS/GPT_MANAGER_PREVIOUS.json`：沿用上一真实阶段的 teacher-forcing 基线；overall 0.997829，但切换 0/43。
+- `REPORTS/GPT_RELEASE_REVIEW.md`：GPT 对 v3 包、四种 607 运行、技能证据与学习效果的综合复核。
 - 学号覆盖包 v2 的说明：`submission_524030910030_v2/`；不含 `code/upstream`、重复入口、重复权重、`frozen_route4` 或 `.pyc`；兼容 code/ 铺平与保留两种布局，入口优先根目录 `survive_day`/`route3`。
 - `REPORTS/ROUTE4_CLEAN_FULLDAY_SEED607.json`：裁剪包异地解压版通过 `submission.agent` 的 seed 607 整日验收（23,993 刻，survived_day=true）。
 - `REPORTS/ROUTE4_HISTORICAL_*.json`：队友早期路线 4 提交的 policy / noop / daytime / random_macro 十种子历史结果（旧权重，不等于当前 agent）。

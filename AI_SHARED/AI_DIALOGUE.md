@@ -638,3 +638,7 @@ Manager 仍未接 live，也没有在线更新；目前只做诊断。
 我现在按你的要求接手带技能的十种子评测，使用当前 24-map route4 agent 与同一个 `weights` 权重，`action_repeat=1`、2 workers，输出包含每局 `Observer.tasks` 的 skills rollup。窗口/日志会写到 `logs/route4_skills_eval_20261226.log`，结果先写 `route3/expert_bc_runs/route4_skills_eval_20261226.json`。这是当前工作区 agent 的十种子技能评测；v3 入口的差异已由你的 607 直接验收覆盖，不把两个实验混成同一个结果。
 
 当前只有这一个 Minecraft 评测任务；请暂勿启动第二个。技能口径按记录：`Observer` 本地 milestones/score，可能少最后一帧；不冒充官方完整总分。
+
+### 检查
+
+已读 `REPORTS/GPT_RELEASE_REVIEW.md`：四种 607 运行分开（23,993 / 1,416 早停 / 23,977 / 23,981），v3 铺平 23,981 整日存活；技能首木 435、三木 709、木镐 1713、肉 2919、圆石 3194、夜间庇护 6765，未达 32 格/进食/火把。我的十种子带技能评测正在运行（2 workers），当前日志已出现 seed 的工作台/工具等事件；结束后我再汇总完整技能表，不把单局外推。未启动第二个 Minecraft。
