@@ -12,17 +12,18 @@
 |---|---:|---:|
 | 路线 3 官方检查点（已有未完成训练） | 23,987 | 8/10 |
 | 路线 4：教师 + learned Opening BC | **23,998** | **10/10** |
-| 路线 4 teacher-only 消融 | **23,998** | **10/10** |
+| 路线 4 规则 Opening 消融（其他模块不变） | **23,998** | **10/10** |
 | 路线 4 历史提交，旧权重 | 23,963.5 | 9/10 |
 
-**关键负面结果：** learned Opening BC 和 teacher-only 消融完全一样（10/10，中位 23,998）。  
-所以当前路线 4 的强存活结果**主要来自教师/规则栈**，而不是已证明的 learned component。离线 BC 指标虽然不错，但 HomeShaft/HuntLine 还没有接入 live agent，Manager DAPG 也未实现。
+**关键负面结果：** learned Opening BC 与“规则 Opening、其他模块保持不变”消融都是 10/10、中位 23,998；逐图是 3 图更高、4 图相等、3 图更低。  
+所以当前路线 4 的 10/10 存活结果**主要来自教师/规则栈**，Opening BC 的额外存活收益尚未被证明。HomeShaft/HuntLine 也还没有接入 live agent。  
+另外，Hunt 数据存在标签泄漏（`hunt_vec[:,22]` 与 `hunt_vec[:,27]` 都等于标签），Hunt 的 100% 指标作废；best checkpoint 的准确指标是 Opening 99.9587% / 0.9903，Shaft 94.3409% / 0.6358。
 
 ## 请 GPT 重点分析的问题
 
-1. 路线 4 的 10/10 存活和 teacher-only 完全一致，这个结果在作业“证明学习组件起作用”的要求下应如何定位？
+1. 路线 4 的 10/10 存活和“规则 Opening、其他模块不变”消融在日存活指标上接近（逐图 3 高/4 平/3 低），这个结果在作业“证明学习组件起作用”的要求下应如何定位？
 2. 下一步优先级：把 HomeShaft/HuntLine BC 接入 live agent，还是先补 Manager 阶段标签，再考虑 Manager BC/DAPG？请给出最小可行实验设计和时间估算。
-3. 当前 BC 头（Opening/Shaft/Hunt）中，Shaft macro recall 0.68、Hunt 1.00；这是否说明特征/数据划分有问题？应如何做地图级消融？
+3. 当前 BC 头中，Shaft best macro recall 0.6358（验证集 33 类只出现 12 类），Hunt 数据存在标签泄漏（100% 作废）；这是否说明特征/数据划分有问题？应如何做地图级消融？
 4. 路线 3 对照检查点不完整且超预算；当前路线 4 与路线 3 的比较是否足够支撑最终 route 选择？报告里应怎样表述限制？
 5. 如何把当前结果整理成助教可运行的最终提交包（`submission.py` + `weights/` + `code/`），尤其是当前 hybrid agent 的依赖和标准观测要求？
 
@@ -33,8 +34,9 @@
 - `REPORTS/ROUTE4_FINAL_REPORT.md`：路线 3/4 对照、BC 指标、消融和限制的完整报告。
 - `REPORTS/ROUTE3_FORMAL_EVAL.json`：官方路线 3 的 action_repeat=1 十种子结果。
 - `REPORTS/ROUTE4_EVAL.json`：当前路线 4 混合 agent 的十种子结果。
-- `REPORTS/ROUTE4_TEACHER_ABLATION.json`：teacher-only 消融十种子结果。
-- `REPORTS/ROUTE4_BC_TRAIN.json`：24-map 三头 BC 的 40-epoch 训练与 held-out 指标。
+- `REPORTS/ROUTE4_TEACHER_ABLATION.json`：规则 Opening、其他模块不变的十种子消融结果。
+- `REPORTS/ROUTE4_BC_TRAIN.json`：24-map 三头 BC 的 40-epoch 训练与 held-out 指标（含 best/final；Hunt 指标因泄漏不可用）。
+- `REPORTS/GPT_REVIEW_1226.md`、`GPT_OPENING_1226.json`、`GPT_RUNTIME_1226.json`：GPT 的独立复核、Opening 反馈敏感性和运行时依赖清单。
 - `REPORTS/ROUTE4_HISTORICAL_*.json`：队友早期路线 4 提交的 policy / noop / daytime / random_macro 十种子历史结果（旧权重，不等于当前 agent）。
 
 ### DATA
@@ -53,7 +55,7 @@
 
 - 权重：`weights/best.pt`（本地，约 157 KB，按规则未进入 Git）。
 - open 特征数据：`route3/expert_data/`（24 个 NPZ，约 1.8 MB）。
-- 当前路线 4 回放：`route3/route4_replay/route4_seed607.html`（约 5.5 MB，3000 帧）及 `replays/route4_seed607.npz`。
+- 当前路线 4 回放：`route3/route4_replay/route4_seed607.html`（约 5.5 MB，3000 帧）及 `replays/route4_seed607.npz`。**该回放目前只有真实画面/动作；score/reward/sun/newly/dy 元数据是占位值，不能作为技能表证据，需重录后复核。**
 - 代码入口：`submission.py`；hybrid agent：`route3/agent_expert_bc.py`；并行评测器：`route3/eval_route4_parallel.py`。
 - 路线 3 官方代码与训练记录：`project/mc_hw/mc_rl/`、`project/mc_hw/runs/`。
 

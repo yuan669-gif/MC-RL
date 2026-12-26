@@ -162,9 +162,12 @@ def main():
 
     class RecordHunt(hunt_line.HuntLine):
         def observe(self, t, s, detail, agent):
+            # Record only information visible before the teacher transition.
+            # The old version called super() first, which put the post-transition
+            # mode / target-presence into features and leaked the label.
+            visible = hunt_features(self, t, s, detail)
             super().observe(t, s, detail, agent)
-            hunt.append((t, hunt_features(self, t, s, detail),
-                         HUNT_INDEX[getattr(self, 'mode', 'search')]))
+            hunt.append((t, visible, HUNT_INDEX[getattr(self, 'mode', 'search')]))
 
     original_with_shaft = home_shaft.with_shaft
 
