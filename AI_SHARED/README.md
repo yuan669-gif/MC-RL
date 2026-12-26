@@ -37,7 +37,8 @@
 - `REPORTS/ROUTE4_TEACHER_ABLATION.json`：规则 Opening、其他模块不变的十种子消融结果。
 - `REPORTS/ROUTE4_BC_TRAIN.json`：24-map 三头 BC 的 40-epoch 训练与 held-out 指标（含 best/final；Hunt 指标因泄漏不可用）。
 - `REPORTS/GPT_REVIEW_1226.md`、`GPT_OPENING_1226.json`、`GPT_RUNTIME_1226.json`：GPT 的独立复核、Opening 反馈敏感性和运行时依赖清单。
-- `REPORTS/OPENING_ABC_1226.json`：DeepSeek 的独立 Opening A/B/C 离线对比（30 epochs、balanced、seed 0/1/2、固定 split）；完整逐图预测在 `route3/opening_abc/`。
+- `REPORTS/OPENING_ABC_1226.json`：DeepSeek 的独立 Opening A/B/C 离线对比（30 epochs、balanced、seed 0/1/2、固定 split）；完整逐图预测在 `route3/opening_abc/`。A 的递归反馈已按 GPT 勘误修正。
+- `REPORTS/GPT_ABC_RECURSIVE_1226.json`：GPT 对 A/B/C 的独立逐图复算。
 - `REPORTS/ROUTE4_HISTORICAL_*.json`：队友早期路线 4 提交的 policy / noop / daytime / random_macro 十种子历史结果（旧权重，不等于当前 agent）。
 
 ### DATA

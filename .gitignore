@@ -82,3 +82,6 @@ route3/expert_bc*/
 
 # Full Opening A/B/C predictions (compact summary is tracked in AI_SHARED)
 route3/opening_abc/
+
+# Local clean release draft (verify then zip; weights are large)
+route4_clean/

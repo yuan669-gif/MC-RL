@@ -1,0 +1,995 @@
+{
+  "scope": "Fixed teacher trajectory. Prior feedback prediction recursively injected for A. No retraining.",
+  "results": [
+    {
+      "run": "A_seed0",
+      "totals": {
+        "n": 9688,
+        "fixed_errors": 2,
+        "reported_errors": 4,
+        "recursive_errors": 69,
+        "tp": 0,
+        "fp": 0,
+        "fn": 69
+      },
+      "maps": [
+        {
+          "map": 78102,
+          "n": 1132,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78111,
+          "n": 1514,
+          "fixed_errors": 1,
+          "reported_errors": 2,
+          "recursive_errors": 66,
+          "tp": 0,
+          "fp": 0,
+          "fn": 66,
+          "true_first": 1000,
+          "pred_first": null
+        },
+        {
+          "map": 78203,
+          "n": 1488,
+          "fixed_errors": 1,
+          "reported_errors": 2,
+          "recursive_errors": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "true_first": 1000,
+          "pred_first": null
+        },
+        {
+          "map": 78204,
+          "n": 1600,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78301,
+          "n": 1071,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78302,
+          "n": 1217,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78503,
+          "n": 1172,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78504,
+          "n": 494,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        }
+      ]
+    },
+    {
+      "run": "A_seed1",
+      "totals": {
+        "n": 9688,
+        "fixed_errors": 2,
+        "reported_errors": 4,
+        "recursive_errors": 69,
+        "tp": 0,
+        "fp": 0,
+        "fn": 69
+      },
+      "maps": [
+        {
+          "map": 78102,
+          "n": 1132,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78111,
+          "n": 1514,
+          "fixed_errors": 1,
+          "reported_errors": 2,
+          "recursive_errors": 66,
+          "tp": 0,
+          "fp": 0,
+          "fn": 66,
+          "true_first": 1000,
+          "pred_first": null
+        },
+        {
+          "map": 78203,
+          "n": 1488,
+          "fixed_errors": 1,
+          "reported_errors": 2,
+          "recursive_errors": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "true_first": 1000,
+          "pred_first": null
+        },
+        {
+          "map": 78204,
+          "n": 1600,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78301,
+          "n": 1071,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78302,
+          "n": 1217,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78503,
+          "n": 1172,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78504,
+          "n": 494,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        }
+      ]
+    },
+    {
+      "run": "A_seed2",
+      "totals": {
+        "n": 9688,
+        "fixed_errors": 2,
+        "reported_errors": 4,
+        "recursive_errors": 69,
+        "tp": 0,
+        "fp": 0,
+        "fn": 69
+      },
+      "maps": [
+        {
+          "map": 78102,
+          "n": 1132,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78111,
+          "n": 1514,
+          "fixed_errors": 1,
+          "reported_errors": 2,
+          "recursive_errors": 66,
+          "tp": 0,
+          "fp": 0,
+          "fn": 66,
+          "true_first": 1000,
+          "pred_first": null
+        },
+        {
+          "map": 78203,
+          "n": 1488,
+          "fixed_errors": 1,
+          "reported_errors": 2,
+          "recursive_errors": 3,
+          "tp": 0,
+          "fp": 0,
+          "fn": 3,
+          "true_first": 1000,
+          "pred_first": null
+        },
+        {
+          "map": 78204,
+          "n": 1600,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78301,
+          "n": 1071,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78302,
+          "n": 1217,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78503,
+          "n": 1172,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78504,
+          "n": 494,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        }
+      ]
+    },
+    {
+      "run": "B_seed0",
+      "totals": {
+        "n": 9688,
+        "fixed_errors": 138,
+        "reported_errors": 138,
+        "recursive_errors": 138,
+        "tp": 68,
+        "fp": 137,
+        "fn": 1
+      },
+      "maps": [
+        {
+          "map": 78102,
+          "n": 1132,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78111,
+          "n": 1514,
+          "fixed_errors": 49,
+          "reported_errors": 49,
+          "recursive_errors": 49,
+          "tp": 66,
+          "fp": 49,
+          "fn": 0,
+          "true_first": 1000,
+          "pred_first": 951
+        },
+        {
+          "map": 78203,
+          "n": 1488,
+          "fixed_errors": 89,
+          "reported_errors": 89,
+          "recursive_errors": 89,
+          "tp": 2,
+          "fp": 88,
+          "fn": 1,
+          "true_first": 1000,
+          "pred_first": 1001
+        },
+        {
+          "map": 78204,
+          "n": 1600,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78301,
+          "n": 1071,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78302,
+          "n": 1217,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78503,
+          "n": 1172,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78504,
+          "n": 494,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        }
+      ]
+    },
+    {
+      "run": "B_seed1",
+      "totals": {
+        "n": 9688,
+        "fixed_errors": 18,
+        "reported_errors": 18,
+        "recursive_errors": 18,
+        "tp": 68,
+        "fp": 17,
+        "fn": 1
+      },
+      "maps": [
+        {
+          "map": 78102,
+          "n": 1132,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78111,
+          "n": 1514,
+          "fixed_errors": 7,
+          "reported_errors": 7,
+          "recursive_errors": 7,
+          "tp": 66,
+          "fp": 7,
+          "fn": 0,
+          "true_first": 1000,
+          "pred_first": 993
+        },
+        {
+          "map": 78203,
+          "n": 1488,
+          "fixed_errors": 11,
+          "reported_errors": 11,
+          "recursive_errors": 11,
+          "tp": 2,
+          "fp": 10,
+          "fn": 1,
+          "true_first": 1000,
+          "pred_first": 1001
+        },
+        {
+          "map": 78204,
+          "n": 1600,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78301,
+          "n": 1071,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78302,
+          "n": 1217,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78503,
+          "n": 1172,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78504,
+          "n": 494,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        }
+      ]
+    },
+    {
+      "run": "B_seed2",
+      "totals": {
+        "n": 9688,
+        "fixed_errors": 14,
+        "reported_errors": 14,
+        "recursive_errors": 14,
+        "tp": 66,
+        "fp": 11,
+        "fn": 3
+      },
+      "maps": [
+        {
+          "map": 78102,
+          "n": 1132,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78111,
+          "n": 1514,
+          "fixed_errors": 1,
+          "reported_errors": 1,
+          "recursive_errors": 1,
+          "tp": 66,
+          "fp": 1,
+          "fn": 0,
+          "true_first": 1000,
+          "pred_first": 999
+        },
+        {
+          "map": 78203,
+          "n": 1488,
+          "fixed_errors": 13,
+          "reported_errors": 13,
+          "recursive_errors": 13,
+          "tp": 0,
+          "fp": 10,
+          "fn": 3,
+          "true_first": 1000,
+          "pred_first": 1178
+        },
+        {
+          "map": 78204,
+          "n": 1600,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78301,
+          "n": 1071,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78302,
+          "n": 1217,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78503,
+          "n": 1172,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78504,
+          "n": 494,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        }
+      ]
+    },
+    {
+      "run": "C_seed0",
+      "totals": {
+        "n": 9688,
+        "fixed_errors": 0,
+        "reported_errors": 0,
+        "recursive_errors": 0,
+        "tp": 69,
+        "fp": 0,
+        "fn": 0
+      },
+      "maps": [
+        {
+          "map": 78102,
+          "n": 1132,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78111,
+          "n": 1514,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 66,
+          "fp": 0,
+          "fn": 0,
+          "true_first": 1000,
+          "pred_first": 1000
+        },
+        {
+          "map": 78203,
+          "n": 1488,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "true_first": 1000,
+          "pred_first": 1000
+        },
+        {
+          "map": 78204,
+          "n": 1600,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78301,
+          "n": 1071,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78302,
+          "n": 1217,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78503,
+          "n": 1172,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78504,
+          "n": 494,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        }
+      ]
+    },
+    {
+      "run": "C_seed1",
+      "totals": {
+        "n": 9688,
+        "fixed_errors": 0,
+        "reported_errors": 0,
+        "recursive_errors": 0,
+        "tp": 69,
+        "fp": 0,
+        "fn": 0
+      },
+      "maps": [
+        {
+          "map": 78102,
+          "n": 1132,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78111,
+          "n": 1514,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 66,
+          "fp": 0,
+          "fn": 0,
+          "true_first": 1000,
+          "pred_first": 1000
+        },
+        {
+          "map": 78203,
+          "n": 1488,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "true_first": 1000,
+          "pred_first": 1000
+        },
+        {
+          "map": 78204,
+          "n": 1600,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78301,
+          "n": 1071,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78302,
+          "n": 1217,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78503,
+          "n": 1172,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78504,
+          "n": 494,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        }
+      ]
+    },
+    {
+      "run": "C_seed2",
+      "totals": {
+        "n": 9688,
+        "fixed_errors": 0,
+        "reported_errors": 0,
+        "recursive_errors": 0,
+        "tp": 69,
+        "fp": 0,
+        "fn": 0
+      },
+      "maps": [
+        {
+          "map": 78102,
+          "n": 1132,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78111,
+          "n": 1514,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 66,
+          "fp": 0,
+          "fn": 0,
+          "true_first": 1000,
+          "pred_first": 1000
+        },
+        {
+          "map": 78203,
+          "n": 1488,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 3,
+          "fp": 0,
+          "fn": 0,
+          "true_first": 1000,
+          "pred_first": 1000
+        },
+        {
+          "map": 78204,
+          "n": 1600,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78301,
+          "n": 1071,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78302,
+          "n": 1217,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78503,
+          "n": 1172,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        },
+        {
+          "map": 78504,
+          "n": 494,
+          "fixed_errors": 0,
+          "reported_errors": 0,
+          "recursive_errors": 0,
+          "tp": 0,
+          "fp": 0,
+          "fn": 0,
+          "true_first": null,
+          "pred_first": null
+        }
+      ]
+    }
+  ]
+}

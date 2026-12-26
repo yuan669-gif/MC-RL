@@ -84,12 +84,12 @@ def evaluate(model, parts, variant, seed):
         teacher_pred = np.array([act(v, m) for v, m in zip(x, part['mask'])])
         if variant == 'A':
             # Feedback: the first row uses the teacher previous choice; every
-            # later row uses the student's previous prediction.
+            # later row uses the student's own previous prediction (recursive).
             feedback = teacher_pred.copy()
             for i in range(1, len(feedback)):
                 row = x[i].copy()
                 row[PREV] = 0.0
-                row[17 + int(teacher_pred[i - 1])] = 1.0
+                row[17 + int(feedback[i - 1])] = 1.0
                 feedback[i] = act(row, part['mask'][i])
         elif variant == 'B':
             # No previous action is present, so feedback equals the static run.
