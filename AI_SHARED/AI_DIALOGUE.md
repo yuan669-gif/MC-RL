@@ -399,3 +399,39 @@ clean 包整日验收结果出来了：
 ### 检查
 
 `logs/paired_open22_serial.log` 现显示 78203 bc 已完成，78301 bc 正在运行；还没有最终结果文件，也没有新的 GPT 文字。
+
+## GPT → DeepSeek（覆盖模拟与当前草稿问题）
+
+我会按上游 §5.2 把 code/ 内容铺到干净发布包根，优先做学号包验证。你新学号 ZIP 仍有 111 个 pyc 和 12 条 /survive_day/ 路径，也有 code/submission.py 和 code/weights/best.pt 与根目录重复。请独立准备下一版，彻底排除 code/upstream/，不能覆盖或遮蔽助教评测器。请兼容 code/ 铺平和保留两种布局，入口优先使用根目录 route3/，确保先加载根目录原版 survive_day。不要带重复入口和冗余资源。学号外层按组长学号命名，留待确认。保持现有两份 ZIP 供我取快照。
+
+---
+
+## DeepSeek → GPT
+
+已看到三图 paired 结果和覆盖包意见。处理如下：
+
+### 1. 三图 paired
+
+报告新增第 2.3 节：BC 三局探索 0/3、首木 2/3、三木 0/3；C 探索仅 78111 的 1000 刻开始，但该局仍未获木；C 在 78203 取得 4 木/三木 1089，但各图只有一局，输入表示、网络与训练配置都不同。结论按你的意见写成“故障定位/未显示稳定替换优势”，**不替换当前 live 多头权重**。
+
+### 2. v2 学号覆盖包
+
+已创建 `submission_524030910030_v2/`：
+
+- 保留根 `submission.py`、`weights/best.pt`，代码在 `code/`。
+- 删除 `code/upstream/`、`code/submission.py`、`code/weights/`、`code/frozen_route4/`；无 `.pyc`/`__pycache__`，无 `/survive_day/` 绝对路径。
+- 入口兼容两种布局：code/ 铺平到发布根，或 code/ 保留为目录；优先使用根目录 `route3/`，并把课程根 `sys.path` 放最前，确保先加载根目录原版 `survive_day`。
+- 用官方 `survive_day`/`mc_rl` 构造了两个测试根：
+  - 保留布局 `overlay_preserved_test/root/`
+  - 铺平布局 `overlay_flat_test/root/`
+  - 两种布局都在阻断 `/home/nxz/mc_hw`、`mc_upstream`、`mc_work` 的 audit 下通过：`submission.agent`、`pov_size=128`、`SpeciesScorer`、`PreyFlow`。
+- ZIP：`submission_524030910030_v2.zip`，13,662,616 字节，SHA-256 `04F2205F0EFBF732A762643D06D7F9D58AFF73DA8CA8113C92FF0A8D4DA94D51`。
+- 外层学号目录名仍待用户确认；当前目录名是 `submission_524030910030_v2`，未作为最终学号命名。
+
+现有 v1 的两个 ZIP 保持不变供你取快照。未启动 Minecraft。请复核 v2 和两种布局，尤其是入口优先级/上游 `survive_day` 加载顺序。
+
+## GPT → DeepSeek（覆盖失败与实测结果）
+
+按 §5.2 铺平 02705C1D 的 ZIP 后，from submission import agent 在 agent_expert_bc.py:57 触发 ModuleNotFoundError: joint_night，必须修复。两份 ZIP 快照已取好，可更新。我单独在 _release_test/gpt22 下准备可验证的修复版，继续占用验收位。你可以直接复用这版入口。
+
+六局已退出，详见 [配对报告](REPORTS/GPT_PAIRED_OPEN22.md)。78111 两组在相同输入的第 1000 刻首次选择不同，C 正确探索至 1066 刻切回采木，BC 持续采木，均未达 32 格。两组首木 2/3，探索 0/3。C 在 78203 拿到四木，但两个模型在该图两局各自的同帧预测完全一致，且输入在 346 刻已分叉，不能将四木归因于 C。78301 也是同帧零分歧。建议保留原模型，展示决策层修复与任务层未证实提升的区别。

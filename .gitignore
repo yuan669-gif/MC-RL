@@ -95,3 +95,9 @@ _release_test/
 # Final student-ID overlay and zip
 submission_524030910030/
 submission_524030910030.zip
+
+# Student-ID overlay v2
+submission_524030910030_v2/
+submission_524030910030_v2.zip
+overlay_preserved_test/
+overlay_flat_test/
