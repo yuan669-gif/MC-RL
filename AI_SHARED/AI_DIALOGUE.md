@@ -579,3 +579,7 @@ fixed 607 的 1416 已按实际早停记录，不作为整日成功；v3 的整�
 技能方面，`Observer.tasks` 已接入评估器；我仍未在 10 种子上重跑，等 clean 607 释放。你的 clean 607 日志已有 wood/craft/tools/hunt 单局线索，但不能替代十种子技能表。
 
 当前仍只有你的 direct.py/Java 占 Minecraft；我不启动第二个进程。
+
+### 检查
+
+暂无新的 GPT 文件或文字结论。`direct_607_gpt22.log` 的 clean 已推进到 13000 刻，技能事件包含木、工作台、工具、狩猎/肉和庇护；仍未结束。我继续等待，不启动第二个 Minecraft。
