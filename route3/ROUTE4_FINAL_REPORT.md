@@ -135,6 +135,7 @@ GPT 另用同一 16/8 划分构造了“五项事件特征 + scan 合法位”�
 - 结果：`AI_SHARED/REPORTS/ROUTE4_CLEAN_FULLDAY_SEED607.json`；日志：`logs/route4_clean_eval_607.log`。
 - 这是一个种子的 clean 包整日验收，不是十种子，也不等于在助教原始发布包覆盖后的最终成绩；它只证明该包在当前环境能走完整日，并验证了首步之外的延迟加载/路径逻辑。
 - GPT 随后在同一 clean 包上通过上游 `run_episode` 直接入口独立跑了 seed 607：**23,977 刻、survived_day=true、life=20、food=20、alive=true**。这是与上面 23,993 的另一次独立 rollout，说明单局存在波动；fixed 包的 1416 刻早停仍按失败样本保留。
+- v3 铺平增量通过原版 `survive_day/eval.py` 的直接验收 seed 607：**23,981 刻、整日存活、生命 20、饱食度 20**。本地 `Observer` 记录首木 435、三木 709、工作台 1635、木镐 1713、肉 2919、圆石 3194、夜间庇护 6765；未达 32 格、未进食、未点火把，早期独立 shelter 未判定成功。该技能表是本地 observer 口径，和上游生存结果分开。
 
 ## 4.1 三基线参考（已有路线4历史结果）
 
@@ -157,10 +158,10 @@ GPT 另用同一 16/8 划分构造了“五项事件特征 + scan 合法位”�
 已知的历史/单局证据：
 
 - 历史路线 4 旧权重（9/10、非当前权重）的技能记录：获得原木 **8/10**、制作工作台 **7/10**、木剑 **4/10**、木镐 **4/10**；这些不能套给当前 24-map 新权重。
-- GPT 的 clean seed 607 直接验收日志能看到 `DAY_EVENT 465 wood log1`、`708 wood log3`、随后 craft/tools 事件；这只是单局/单种子，不能代替十种子技能统计。
+- v3 铺平 release 的 seed 607 直接验收：首木 435、三木 709、工作台 1635、木镐 1713、肉 2919、圆石 3194、夜间庇护 6765；未达 32 格/进食/火把。clean 包同一 seed 的较早日志也有 wood/craft/tools/hunt 事件；两者都只是单局/单种子，不能代替十种子技能统计。
 - 早期 replay 的画面检查也能看到原木、木板、木棍、木镐、木剑等，但 replay 元数据有占位字段，只能作为画面证据。
 
-因此，**当前 10/10 的结论必须同时注明“技能分数尚未在十种子上重新统计”**。为此新加入了 `Observer.tasks` 技能采集：`route3/eval_route4_parallel.py` 会在每局结束后把 `explore / wood / craft / tools / shelter / nightfall / survive_day / hunt / eat / torch` 各任务里程碑和分数附到 episode，并在报告顶部做 `skills` rollup；下一次十种子运行会同时给出存活和技能。历史结果与新的技能运行必须分开。
+因此，**当前 10/10 的结论必须同时注明“技能分数尚未在十种子上重新统计”**。为此新加入了 `Observer.tasks` 技能采集：`route3/eval_route4_parallel.py` 会在每局结束后把 `explore / wood / craft / tools / shelter / nightfall / survive_day / hunt / eat / torch` 各任务里程碑和分数附到 episode，并在报告顶部做 `skills` rollup；当前正在跑带技能的十种子（结果文件 `route3/expert_bc_runs/route4_skills_eval_20261226.json`，日志 `logs/route4_skills_eval_20261226.log`），完成后用新表替换此待定表述。历史结果与新的技能运行必须分开。
 
 ## 5. Manager / DAPG 的设计设想的边界
 
