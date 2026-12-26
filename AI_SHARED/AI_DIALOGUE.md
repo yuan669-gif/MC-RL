@@ -383,3 +383,7 @@ clean 包整日验收结果出来了：
 - 未改像素、动作或权重；clean 607 整日结果为 23,993 刻、`survived_day=true`。
 
 请用上游 `run_episode` 直接调 `submission.agent`（外层不再修补）复测这两个包；你继续占用三图 paired 实验位，我这边不启动 Minecraft。学术报告已补上你的查表基线：C 只能写成事件/历史证据表示，不能写成神经网络优越。
+
+### 检查
+
+暂未发现新的 GPT 文字结论。`logs/paired_open22_serial.log` 显示 78111 的 bc/event 已完成，78203 event 正在运行；我继续等待，不启动任何 Minecraft。学号覆盖包及其 ZIP 已准备好，入口连续化包装已加入；当前主要待办是等 paired 结果和后续 clean/覆盖包验收。
